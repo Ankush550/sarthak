@@ -22,7 +22,7 @@ function renderHeader(activeNav) {
     ['Search', 'खोजें', 'pages/search.html', 1]
   ];
   document.getElementById('site-header').innerHTML = `<div class="bar">
-    <a class="brand" href="${R}">SarthakYojana<span>.in</span></a>
+    <a class="brand" href="${R}">SarthakYojana</a>
     <button class="menu" type="button" aria-label="मेनू" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('site-nav').classList.toggle('on'))"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M3 7h20M3 13h20M3 19h20"></path></svg></button>
     <nav id="site-nav" aria-label="मुख्य मेनू">${links.map(l =>
       `<a href="${R}${l[2]}"${l[0] === activeNav ? ' class="active"' : l[3] ? ' class="more"' : ''}>${l[1]}</a>`).join('')}</nav>
@@ -56,10 +56,15 @@ function shortName(j) {
 }
 function jobRow(j, full) {
   const d = lastDateOf(j), left = daysLeft(j), posts = Number(String(j.totalPosts || '').replace(/,/g, ''));
-  const box = !d ? '<i>तारीख</i><b>?</b>' : left < 0 ? '<i>फॉर्म</i><b style="font-size:19px;padding:9px 0 7px">बंद</b>' : `<i>${HI_MONTH[d.getMonth()]}</i><b>${String(d.getDate()).padStart(2, '0')}</b>`;
-  return `<a class="row1" href="${itemUrl('job', j.id)}"><span class="d${left !== null && left < 0 ? ' off' : ''}">${box}</span><span class="m"><strong>${full ? j.title.replace(/\s+[–-]\s+[\d,]+ Posts?$/, '') : shortName(j)}</strong><small>${full ? j.qualification || '' : j.needHindi || j.qualification || ''}</small></span><span class="p">${posts ? `<b>${posts.toLocaleString('en-IN')}</b>पद` : ''}</span></a>`;
+  const off = left !== null && left < 0, hot = left !== null && left >= 0 && left < 10;
+  const when = !d ? '' : off ? 'फॉर्म बंद' : left === 0 ? 'आज आखिरी दिन' : left + ' दिन बाकी';
+  return `<a class="row1${off ? ' off' : hot ? ' hot' : ''}" href="${itemUrl('job', j.id)}"><span class="d"><b>${!d ? 'देखें' : off ? 'बंद' : d.getDate() + ' ' + HI_MONTH[d.getMonth()]}</b></span><span class="m"><strong>${full ? j.title.replace(/\s+[–-]\s+[\d,]+ Posts?$/, '') : shortName(j)}</strong><small>${full ? j.qualification || '' : j.needHindi || j.qualification || ''}</small></span><span class="p">${posts ? `<b>${posts.toLocaleString('en-IN')}</b> पद` : ''}</span><span class="w">${when}</span></a>`;
 }
-const LAST_DATE_NOTE = 'नीले डिब्बे में फॉर्म की आखिरी तारीख है।';
+// the form that closes first comes first; closed ones go to the end
+function bySoon(list) {
+  const key = j => { const n = daysLeft(j); return n === null ? 5000 : n < 0 ? 9000 - n : n; };
+  return list.map((j, i) => [key(j), i, j]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map(x => x[2]);
+}
 
 function secBox(title, items, viewAllHref) {
   const rows = items.slice(0,10).map(item => {

@@ -120,7 +120,7 @@ function detailPage(t, x) {
 <meta name="twitter:card" content="summary_large_image">
 <meta name="google-adsense-account" content="ca-pub-8602963796651751">
 <link rel="stylesheet" href="/assets/style.css">
-<link rel="preload" href="/assets/fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/khand-latin-700.woff2" as="font" type="font/woff2" crossorigin>
 ${schema.map(s => `<script type="application/ld+json">${JSON.stringify(s).replace(/</g, '\\u003c')}</script>`).join('\n')}
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8602963796651751" crossorigin="anonymous"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-HG8H9C38KD"></script>
@@ -150,7 +150,7 @@ ${article}
 </main>
 <aside lang="hi">
 <div class="tip"><h2>${t === 'job' ? 'इस फॉर्म में मदद' : 'काम की गाइड'}</h2>${helpFor(t, x).map(g => `<a href="${G.itemUrl('guide', g.id)}">${esc(g.title)}</a>`).join('')}</div>
-<div class="list"><h2>${{ job: 'और नौकरियाँ', result: 'और रिज़ल्ट', admit: 'और एडमिट कार्ड', answer: 'और आंसर की' }[t]}</h2>${related(t, x).map(y => `<a href="${G.itemUrl(t, y.id)}">${t === 'job' ? `<strong>${esc(G.shortName(y))}</strong><small>${sideLine(y)}</small>` : esc(y.title)}</a>`).join('')}<a class="all" href="${K.list}">सभी देखें</a></div>
+<div class="list"><h2><span>${{ job: 'और नौकरियाँ', result: 'और रिज़ल्ट', admit: 'और एडमिट कार्ड', answer: 'और आंसर की' }[t]}</span></h2>${related(t, x).map(y => `<a href="${G.itemUrl(t, y.id)}">${t === 'job' ? `<strong>${esc(G.shortName(y))}</strong><small>${sideLine(y)}</small>` : esc(y.title)}</a>`).join('')}<a class="all" href="${K.list}">सभी देखें</a></div>
 </aside>
 </div>
 <div id="site-footer">${C.footer}</div>
@@ -182,9 +182,9 @@ const shell = (o) => `<!DOCTYPE html>
 <meta property="og:image" content="${DOMAIN}/assets/images/logo.png">
 <meta name="google-adsense-account" content="ca-pub-8602963796651751">
 <link rel="stylesheet" href="/assets/style.css">
-<link rel="preload" href="/assets/fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/khand-latin-700.woff2" as="font" type="font/woff2" crossorigin>
 ${(o.schema || []).map(s => `<script type="application/ld+json">${JSON.stringify(s).replace(/</g, '\\u003c')}</script>`).join('\n')}
-${ADHEAD}
+${o.noads ? ADHEAD.replace(/^.*\n/, '') : ADHEAD}
 </head>
 <body>
 <div id="site-header">${o.C.header}</div>
@@ -218,11 +218,11 @@ ${g.faq.map(f => `<h3>${f[0]}</h3><p>${f[1]}</p>`).join('\n')}
 ${g.src.length ? `<h2>आधिकारिक लिंक</h2><ul>${g.src.map(s => `<li>${link(s[1], esc(s[0]))}</li>`).join('')}</ul>` : ''}
 </article></main>
 <aside><div class="tip"><h2>मुफ्त टूल</h2><a href="/tools/image-resizer.html">फोटो छोटा करें</a><a href="/tools/signature-resizer.html">सिग्नेचर साइज़</a><a href="/tools/jpg-to-pdf.html">JPG से PDF</a></div>
-<div class="list"><h2>और गाइड</h2>${[...G.guides.filter(x => x.sec === g.sec && x.id !== g.id), ...G.guides.filter(x => x.sec !== g.sec)].slice(0, 6).map(y => `<a href="${G.itemUrl('guide', y.id)}">${esc(y.title)}</a>`).join('')}</div></aside></div>` }));
+<div class="list"><h2><span>और गाइड</span></h2>${[...G.guides.filter(x => x.sec === g.sec && x.id !== g.id), ...G.guides.filter(x => x.sec !== g.sec)].slice(0, 6).map(y => `<a href="${G.itemUrl('guide', y.id)}">${esc(y.title)}</a>`).join('')}</div></aside></div>` }));
 }
 for (const [k, S] of Object.entries(G.sections)) {
   const url = '/pages/' + S.page;
-  write(url.slice(1), shell({ url, title: S.title, desc: S.intro, C: chrome(S.nav), crumb: S.nav,
+  write(url.slice(1), shell({ url, title: S.title, desc: S.intro, noads: true, C: chrome(S.nav), crumb: S.nav,
     body: `<div class="page-title-box"><h1>${S.title}</h1><p>${S.intro}</p></div>
 <div class="guide-list">${G.guides.filter(g => g.sec === k).map(card).join('')}</div>
 <div class="content-section"><h2>यह गाइड क्यों?</h2><p>${S.why}</p></div>
@@ -273,7 +273,7 @@ write('404.html', `<!DOCTYPE html>
 
 // ---- fill the lists, header and footer of the normal pages
 const S = '<!--auto-->', E = '<!--/auto-->';
-const normal = ['index.html', ...fs.readdirSync(path.join(ROOT, 'pages')).filter(f => f.endsWith('.html') && !/-detail\.html$|^(terms|alerts|scholarships|form-help|ai-taiyari|sarkari-app)\.html$/.test(f)).map(f => 'pages/' + f)];
+const normal = ['index.html', ...fs.readdirSync(path.join(ROOT, 'pages')).filter(f => f.endsWith('.html') && !/-detail\.html$|^(terms|alerts|scholarships|private-jobs|private-jobs-list|form-help|ai-taiyari|sarkari-app)\.html$/.test(f)).map(f => 'pages/' + f)];
 const tools = fs.readdirSync(path.join(ROOT, 'tools')).filter(f => f.endsWith('.html')).map(f => 'tools/' + f);
 for (const f of tools) {
   const C = chrome('');
