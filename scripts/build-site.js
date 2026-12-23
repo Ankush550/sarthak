@@ -284,7 +284,7 @@ for (const f of normal) {
   const body = html.slice(html.indexOf('<body')), box = sandbox('/' + (f === 'index.html' ? '' : f));
   for (const m of body.matchAll(/<script(?:\s+src="([^"]+)")?\s*>([\s\S]*?)<\/script>/g)) {
     if (m[1] && /^https?:/.test(m[1])) continue;
-    if (m[1]) box.run(read(path.posix.join(path.posix.dirname(f), m[1])), m[1]); else box.run(m[2], f);
+    if (m[1]) box.run(read(path.posix.join(path.posix.dirname(f), m[1].split('?')[0])), m[1]); else box.run(m[2], f);
   }
   for (const [id, e] of Object.entries(box.els)) {
     if (id === 'ticker-wrap') continue;
@@ -297,6 +297,13 @@ for (const f of normal) {
     html = html.replace(re, (m, a, tag, z) => a + S + e.innerHTML.trim().replace(/\n\s+/g, '\n') + E + z);
   }
   write(f, html);
+}
+
+// ---- put a version on every style and script link, so a browser never mixes an old file with a new page
+const ver = {};
+const version = f => ver[f] || (ver[f] = require('crypto').createHash('md5').update(fs.readFileSync(path.join(ROOT, f))).digest('hex').slice(0, 8));
+for (const f of ['index.html', '404.html', ...['pages', 'tools', 'guide', ...Object.values(KIND).map(k => k.dir)].flatMap(d => fs.readdirSync(path.join(ROOT, d)).filter(x => x.endsWith('.html')).map(x => d + '/' + x))]) {
+  write(f, read(f).replace(/((?:href|src)=")((?:\/|\.\/|\.\.\/)?)(assets\/(?:style\.css|js\/[\w-]+\.js))(?:\?v=\w+)?"/g, (m, a, pre, file) => fs.existsSync(path.join(ROOT, file)) ? `${a}${pre}${file}?v=${version(file)}"` : m));
 }
 
 // ---- sitemaps and feed
