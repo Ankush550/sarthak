@@ -1,0 +1,49 @@
+name: Social auto post
+
+# GitHub starts timed workflows only from the default branch (main), so the same
+# file is kept on main and on master. The work is always done on master.
+
+# One new job or admit card to each channel, five times a day (India time 8:13, 11:13, 14:13, 17:13, 20:13).
+# Keys: Settings > Secrets and variables > Actions.
+#   Telegram:  TELEGRAM_BOT_TOKEN, TELEGRAM_CHANNEL_ID
+#   Facebook:  FB_PAGE_ID, FB_PAGE_ACCESS_TOKEN
+#   Instagram: IG_USER_ID (uses the same FB_PAGE_ACCESS_TOKEN)
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '43 2,5,8,11,14 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: social-post
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Post
+        run: node scripts/social-post.js
+        env:
+          BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      - name: Remember what was posted
+        if: always()
+        run: |
+          [ -d data ] && git add data
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Remember social posts"
+          git pull --rebase origin master
+          git push

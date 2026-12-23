@@ -1,0 +1,48 @@
+name: Build site pages
+
+# Runs when a data file, template or script changes, and once a day so that
+# jobs whose last date has passed are marked as closed.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '35 19 * * *'   # 01:05 India time
+  push:
+    branches: [master]
+    paths:
+      - 'assets/js/**'
+      - 'scripts/build-site.js'
+      - 'pages/**'
+      - 'index.html'
+      - '.github/workflows/build-site.yml'
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: build-site
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node scripts/build-site.js
+      - name: Save the new pages and refresh the live site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -A -- jobs result admit-card answer-key guide tools pages index.html 404.html sitemap.xml sitemaps feed.xml
+          if git diff --cached --quiet; then echo "Nothing changed"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Build site pages"
+          git pull --rebase origin master
+          git push
+          # A push made with this token does not start GitHub Pages by itself
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" || echo "Pages build could not be requested"
