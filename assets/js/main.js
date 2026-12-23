@@ -16,9 +16,10 @@ function renderHeader(activeNav) {
     {label:'Result', href: R+'pages/results.html'},
     {label:'Answer Key', href: R+'pages/results.html#answer'},
     {label:'Schemes', href: R+'pages/schemes.html'},
-    {label:'Scholarship', href: R+'pages/scholarships.html'},
+    {label:'Form Help', href: R+'pages/form-help.html'},
+    {label:'AI Taiyari', href: R+'pages/ai-taiyari.html'},
+    {label:'Sarkari App', href: R+'pages/sarkari-app.html'},
     {label:'Job Finder', href: R+'pages/job-finder.html'},
-    {label:'Sitemap', href: R+'pages/sitemap.html'},
   ];
   document.getElementById('site-header').innerHTML = `
     <div class="hdr-inner">
@@ -75,6 +76,9 @@ function renderFooter() {
     <div class="footer-col">
       <h3>Quick Links</h3>
       <ul>
+        <li><a href="${R}pages/form-help.html">Form Help</a></li>
+        <li><a href="${R}pages/ai-taiyari.html">AI se Taiyari</a></li>
+        <li><a href="${R}pages/sarkari-app.html">Sarkari App Guide</a></li>
         <li><a href="${R}pages/job-finder.html">Job Finder</a></li>
         <li><a href="${R}pages/search.html">Search Jobs</a></li>
         <li><a href="${R}pages/about-us.html">About Us</a></li>
@@ -155,7 +159,7 @@ function renderCookieConsent() {
 
 // Address of the ready-made page for one entry
 function itemUrl(type, id) {
-  const folder = { job:'jobs', admit:'admit-card', result:'result', answer:'answer-key', scholarship:'scholarship' }[type];
+  const folder = { job:'jobs', admit:'admit-card', result:'result', answer:'answer-key', guide:'guide' }[type];
   return '/' + folder + '/' + encodeURIComponent(id) + '.html';
 }
 

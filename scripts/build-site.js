@@ -2,7 +2,7 @@
 // SarthakYojana.in - site builder.   Run: node scripts/build-site.js
 //
 // Reads assets/js/*-data.js and *-content.js and writes:
-//   jobs/ result/ admit-card/ answer-key/ scholarship/  one ready HTML page per entry
+//   jobs/ result/ admit-card/ answer-key/ guide/  one ready HTML page per entry
 //   the lists, header and footer inside index.html and pages/*.html
 //   sitemap.xml, sitemaps/*.xml, feed.xml
 // You never edit those output files by hand. GitHub runs this after every
@@ -32,20 +32,19 @@ function sandbox(urlPath) {
 
 // ---- load all data
 const D = sandbox('/');
-['jobs-data', 'job-content', 'result-data', 'result-content', 'admit-card-data', 'admit-card-content', 'answerkey-data', 'answerkey-content', 'scholarships-data', 'scholarship-content', 'common', 'main', 'seo-engine']
+['jobs-data', 'job-content', 'result-data', 'result-content', 'admit-card-data', 'admit-card-content', 'answerkey-data', 'answerkey-content', 'guides-data', 'common', 'main', 'seo-engine']
   .forEach(f => D.run(read(`assets/js/${f}.js`), f + '.js'));
-const G = D.run(`({ job: JOBS_DATA, result: RESULTS_DATA, admit: ADMIT_CARDS_DATA, answer: ANSWER_KEYS_DATA, scholarship: SCHOLARSHIPS_DATA,
-  content: { job: JOB_CONTENT, result: RESULT_CONTENT, admit: ADMIT_CARD_CONTENT, answer: ANSWER_KEY_CONTENT, scholarship: SCHOLARSHIP_CONTENT },
+const G = D.run(`({ job: JOBS_DATA, result: RESULTS_DATA, admit: ADMIT_CARDS_DATA, answer: ANSWER_KEYS_DATA, guides: GUIDES_DATA, sections: GUIDE_SECTIONS,
+  content: { job: JOB_CONTENT, result: RESULT_CONTENT, admit: ADMIT_CARD_CONTENT, answer: ANSWER_KEY_CONTENT },
   itemUrl, cleanArticle, resolveJobStatus, statusBadge, renderHeader, renderFooter, jobSchema: _buildJobPostingSchema })`);
-const has = Object.fromEntries(['job', 'result', 'admit', 'answer', 'scholarship'].map(t => [t, new Set(G[t].map(x => x.id))]));
+const has = Object.fromEntries(['job', 'result', 'admit', 'answer'].map(t => [t, new Set(G[t].map(x => x.id))]));
 const exists = (t, id) => !!has[t] && has[t].has(id);
 
 const KIND = {
   job:         { nav: 'Latest Job', list: '/pages/jobs.html',            listName: 'Govt Jobs',    dir: 'jobs' },
   result:      { nav: 'Result',     list: '/pages/results.html',         listName: 'Results',      dir: 'result' },
   admit:       { nav: 'Admit Card', list: '/pages/results.html#admit',   listName: 'Admit Cards',  dir: 'admit-card' },
-  answer:      { nav: 'Answer Key', list: '/pages/results.html#answer',  listName: 'Answer Keys',  dir: 'answer-key' },
-  scholarship: { nav: 'Schemes',    list: '/pages/scholarships.html',    listName: 'Scholarships', dir: 'scholarship' }
+  answer:      { nav: 'Answer Key', list: '/pages/results.html#answer',  listName: 'Answer Keys',  dir: 'answer-key' }
 };
 const chrome = nav => { G.renderHeader(nav); G.renderFooter(); return { header: D.els['site-header'].innerHTML, footer: D.els['site-footer'].innerHTML }; };
 const isoDate = x => { const d = String(x.datePosted || x.publishedDate || x.releaseDate || '').slice(0, 10); return /^\d{4}-\d{2}-\d{2}$/.test(d) ? d : ''; };
@@ -143,6 +142,8 @@ ${article}
 <div class="apply-links">${/^https?:/.test(main || '') ? `<a href="${esc(main)}" class="apply-btn-main" target="_blank" rel="nofollow noopener">${mainText} &rarr;</a>` : ''}${pdf ? ` <a href="${esc(pdf)}" class="apply-btn-main" target="_blank" rel="nofollow noopener">Official Notification &rarr;</a>` : ''}</div>
 <p class="source-note">SarthakYojana.in is an independent information website, not ${esc(org) || 'the recruiting body'}. Check dates, fees and eligibility on the official website before you act. Found a mistake? <a href="/pages/contact.html">Tell us</a>.</p>
 </div>
+<h2 style="font-size:20px;margin:18px 0 4px;">काम की गाइड</h2>
+<div class="guide-list" lang="hi">${helpFor(t, x).map(card).join('')}</div>
 <div class="sec-box">
 <div class="sec-hdr"><h2>More ${K.listName}</h2></div>
 <ul class="sec-list">${related(t, x).map(y => `<li><a href="${G.itemUrl(t, y.id)}">${esc(y.title)}</a></li>`).join('')}</ul>
@@ -157,6 +158,80 @@ ${article}
 `);
   return index;
 }
+
+// ---- guides (Form Help, AI se Taiyari, Sarkari App Guide)
+const ADHEAD = `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8602963796651751" crossorigin="anonymous"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HG8H9C38KD"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-HG8H9C38KD');</script>`;
+const COPYJS = `<script>document.querySelectorAll('.guide-copy button').forEach(function(b){b.onclick=function(){var t=b.parentNode.firstChild.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='कॉपी हो गया';},function(){b.textContent='चुनकर कॉपी करें';});};});</script>`;
+const shell = (o) => `<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${esc(o.title)} | SarthakYojana.in</title>
+<meta name="description" content="${esc(o.desc)}">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="${DOMAIN}${o.url}">
+<meta property="og:title" content="${esc(o.title)}">
+<meta property="og:description" content="${esc(o.desc)}">
+<meta property="og:url" content="${DOMAIN}${o.url}">
+<meta property="og:image" content="${DOMAIN}/assets/images/logo.png">
+<meta name="google-adsense-account" content="ca-pub-8602963796651751">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/css/detail.css">
+${(o.schema || []).map(s => `<script type="application/ld+json">${JSON.stringify(s).replace(/</g, '\\u003c')}</script>`).join('\n')}
+${ADHEAD}
+</head>
+<body>
+<div id="site-header">${o.C.header}</div>
+<div class="breadcrumb"><div class="breadcrumb-inner"><a href="/">Home</a> &rsaquo; ${o.crumb}</div></div>
+<div class="center">
+${o.body}
+</div>
+<div id="site-footer">${o.C.footer}</div>
+<script src="/assets/js/main.js"></script>
+<script>renderCookieConsent();</script>
+${o.copy ? COPYJS : ''}
+</body>
+</html>
+`;
+const card = g => `<a class="guide-card" href="${G.itemUrl('guide', g.id)}"><strong>${esc(g.title)}</strong><span>${esc(g.short)}</span></a>`;
+const gTable = t => `<table class="detail-table"><thead><tr>${t[0].map(x => `<th>${x}</th>`).join('')}</tr></thead><tbody>${t[1].map(r => `<tr>${r.map(x => `<td>${x}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+const block = b => typeof b === 'string' ? `<p>${b}</p>` : b.h ? `<h2>${b.h}</h2>` : b.l ? `<ul>${b.l.map(x => `<li>${x}</li>`).join('')}</ul>` : b.o ? `<ol>${b.o.map(x => `<li>${x}</li>`).join('')}</ol>` : b.t ? gTable(b.t) : b.n ? `<div class="guide-tip">${b.n}</div>` : `<div class="guide-copy"><span>${esc(b.c)}</span><button type="button">कॉपी करें</button></div>`;
+const hiDate = d => new Date(d + 'T00:00:00+05:30').toLocaleDateString('hi-IN-u-nu-latn', { day: 'numeric', month: 'long', year: 'numeric' });
+for (const g of G.guides) {
+  const S = G.sections[g.sec], url = G.itemUrl('guide', g.id);
+  pages.push({ t: 'guide', url, title: g.title, desc: g.short, date: g.date });
+  write(url.slice(1), shell({ url, title: g.title, desc: g.short, C: chrome(S.nav), copy: g.body.some(b => b.c),
+    crumb: `<a href="/pages/${S.page}">${S.nav}</a> &rsaquo; ${esc(g.title)}`,
+    schema: [{ '@context': 'https://schema.org', '@type': 'Article', headline: g.title, description: g.short, inLanguage: 'hi', datePublished: g.date, dateModified: g.date, mainEntityOfPage: DOMAIN + url, author: { '@type': 'Person', name: 'Ankush Jain' }, publisher: { '@type': 'Organization', name: 'SarthakYojana.in' } }],
+    body: `<div class="jd-box"><div class="jd-title-bar"><h1>${esc(g.title)}</h1></div></div>
+<article class="content-article">
+<p class="guide-meta"><strong>Ankush Jain</strong> | जानकारी जाँची गई: ${hiDate(g.date)}</p>
+${g.body.map(block).join('\n')}
+<h2>अक्सर पूछे जाने वाले सवाल</h2>
+${g.faq.map(f => `<h3>${f[0]}</h3><p>${f[1]}</p>`).join('\n')}
+${g.src.length ? `<h2>आधिकारिक लिंक</h2><ul>${g.src.map(s => `<li>${link(s[1], esc(s[0]))}</li>`).join('')}</ul>` : ''}
+</article>
+<h2 style="font-size:20px;margin:18px 0 4px;">और गाइड</h2>
+<div class="guide-list">${[...G.guides.filter(x => x.sec === g.sec && x.id !== g.id), ...G.guides.filter(x => x.sec !== g.sec)].slice(0, 4).map(card).join('')}</div>` }));
+}
+for (const [k, S] of Object.entries(G.sections)) {
+  const url = '/pages/' + S.page;
+  write(url.slice(1), shell({ url, title: S.title, desc: S.intro, C: chrome(S.nav), crumb: S.nav,
+    body: `<div class="page-title-box"><h1>${S.title}</h1></div>
+<div class="content-section"><p style="font-size:16px;">${S.intro}</p></div>
+<div class="guide-list">${G.guides.filter(g => g.sec === k).map(card).join('')}</div>
+<div class="content-section"><h2>यह गाइड क्यों?</h2><p style="font-size:16px;">${S.why}</p></div>
+<h2 style="font-size:20px;margin:18px 0 4px;">दूसरे विषय</h2>
+<div class="guide-list">${Object.values(G.sections).filter(x => x !== S).map(x => `<a class="guide-card" href="/pages/${x.page}"><strong>${x.title}</strong><span>${x.intro}</span></a>`).join('')}</div>` }));
+}
+{ const keep = new Set(G.guides.map(g => g.id + '.html')); for (const f of fs.readdirSync(path.join(ROOT, 'guide'))) if (!keep.has(f)) fs.unlinkSync(path.join(ROOT, 'guide', f)); }
+// guides that help on a job or admit card page
+const helpFor = (t, x) => (t === 'admit' ? ['admit-card-nahi-khul-raha', 'aadhaar-app-biometric-unlock', 'ai-prompts-sarkari-exam']
+  : t === 'job' ? [/police/i.test(x.title + x.organization) && /uttar pradesh/i.test(x.organization) ? 'up-police-otr-kaise-kare' : 'digilocker-marksheet-kaise-nikale', 'photo-signature-size-kb-kaise-kare', 'obc-ncl-ews-certificate-antar']
+  : ['farzi-naukri-website-pehchan', 'ai-se-exam-taiyari']).map(id => G.guides.find(g => g.id === id)).filter(Boolean);
 
 const report = {};
 for (const t of Object.keys(KIND)) {
@@ -177,9 +252,9 @@ write('404.html', `<!DOCTYPE html>
 <link rel="stylesheet" href="/assets/style.css">
 <script>
 (function(){
-  var m = location.pathname.match(/^\\/(jobs|admit-card|result|answer-key|scholarship)\\/([\\w-]+)\\.html$/);
+  var m = location.pathname.match(/^\\/(jobs|admit-card|result|answer-key)\\/([\\w-]+)\\.html$/);
   if (!m) return;
-  var to = { jobs:'job-detail.html?id=', 'admit-card':'admit-card-detail.html?id=', result:'item-detail.html?type=result&id=', 'answer-key':'item-detail.html?type=answer&id=', scholarship:'scholarship-detail.html?id=' };
+  var to = { jobs:'job-detail.html?id=', 'admit-card':'admit-card-detail.html?id=', result:'item-detail.html?type=result&id=', 'answer-key':'item-detail.html?type=answer&id=' };
   location.replace('/pages/' + to[m[1]] + m[2]);
 })();
 </script>
@@ -196,7 +271,7 @@ write('404.html', `<!DOCTYPE html>
 
 // ---- fill the lists, header and footer of the normal pages
 const S = '<!--auto-->', E = '<!--/auto-->';
-const normal = ['index.html', ...fs.readdirSync(path.join(ROOT, 'pages')).filter(f => f.endsWith('.html') && !/-detail\.html$|^terms\.html$|^alerts\.html$/.test(f)).map(f => 'pages/' + f)];
+const normal = ['index.html', ...fs.readdirSync(path.join(ROOT, 'pages')).filter(f => f.endsWith('.html') && !/-detail\.html$|^(terms|alerts|scholarships|form-help|ai-taiyari|sarkari-app)\.html$/.test(f)).map(f => 'pages/' + f)];
 for (const f of normal) {
   let html = read(f);
   const body = html.slice(html.indexOf('<body')), box = sandbox('/' + (f === 'index.html' ? '' : f));
@@ -219,11 +294,11 @@ for (const f of normal) {
 
 // ---- sitemaps and feed
 const newest = pages.map(p => p.date).sort().pop() || '';
-const fixed = ['/', ...normal.filter(f => f !== 'index.html' && !/content="noindex/.test(read(f))).map(f => '/' + f), ...fs.readdirSync(path.join(ROOT, 'tools')).filter(f => f.endsWith('.html')).map(f => '/tools/' + f)]
+const fixed = ['/', ...normal.filter(f => f !== 'index.html' && !/content="noindex/.test(read(f))).map(f => '/' + f), ...Object.values(G.sections).map(x => '/pages/' + x.page), ...fs.readdirSync(path.join(ROOT, 'tools')).filter(f => f.endsWith('.html')).map(f => '/tools/' + f)]
   .map(url => ({ url, date: /^\/$|jobs\.html$|results\.html$/.test(url) ? newest : '' }));
 const xml = list => `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${list.map(p => `<url><loc>${esc(DOMAIN + p.url)}</loc>${p.date ? `<lastmod>${p.date}</lastmod>` : ''}</url>`).join('\n')}\n</urlset>\n`;
 write('sitemap.xml', xml([...fixed, ...pages]));
-for (const [name, list] of [['pages', fixed], ['jobs', pages.filter(p => p.t === 'job')], ['results', pages.filter(p => p.t === 'result')], ['admitcards', pages.filter(p => p.t === 'admit')], ['answerkeys', pages.filter(p => p.t === 'answer')], ['schemes', [{ url: '/pages/schemes.html' }, ...pages.filter(p => p.t === 'scholarship')]]]) write(`sitemaps/sitemap-${name}.xml`, xml(list));
+for (const [name, list] of [['pages', fixed], ['jobs', pages.filter(p => p.t === 'job')], ['results', pages.filter(p => p.t === 'result')], ['admitcards', pages.filter(p => p.t === 'admit')], ['answerkeys', pages.filter(p => p.t === 'answer')], ['schemes', [{ url: '/pages/schemes.html' }]], ['guides', pages.filter(p => p.t === 'guide')]]) write(`sitemaps/sitemap-${name}.xml`, xml(list));
 
 const items = pages.filter(p => p.date).sort((a, b) => (a.date < b.date ? 1 : -1)).slice(0, 25);
 const rfc = d => new Date(d + 'T09:00:00+05:30').toUTCString();

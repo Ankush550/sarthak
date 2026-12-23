@@ -103,13 +103,9 @@ R+"pages/schemes.html"
 +
 
 secBox(
-"💰 Scholarship",
-(SCHOLARSHIPS_DATA || []).map(s=>({
-  label:s.title,
-  href:itemUrl("scholarship",s.id),
-  isNew:s.isNew
-})),
-R+"pages/scholarships.html"
+"📝 Form Help aur Guides",
+GUIDES_DATA.map(g=>({label:g.title,href:itemUrl("guide",g.id)})),
+R+"pages/form-help.html"
 )
 
 +

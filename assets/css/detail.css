@@ -414,3 +414,15 @@
   .jd-title-bar h1{font-size:19px;}
 }
 .content-article th{text-align:left;padding:8px 10px;}
+
+/* Guides */
+.guide-tip{background:#eef8f2;border-left:4px solid #1e7a46;border-radius:6px;padding:12px 16px;margin:16px 0;font-size:16px;line-height:1.7;}
+.guide-copy{position:relative;background:#f4f6fb;border:1px solid #ccd6ea;border-radius:8px;padding:14px 16px 52px;margin:12px 0;font-size:16px;line-height:1.7;white-space:pre-wrap;}
+.guide-copy button{position:absolute;right:12px;bottom:10px;background:#1565c0;color:#fff;border:0;border-radius:6px;padding:8px 16px;font-size:14px;font-weight:700;cursor:pointer;}
+.guide-meta{font-size:14px;color:#555;margin-bottom:12px;}
+.guide-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px;margin:12px 0;}
+.guide-card{display:block;background:#fff;border:1px solid #d5dcea;border-radius:10px;padding:16px;color:#222;}
+.guide-card:hover{border-color:#1565c0;text-decoration:none;color:#222;}
+.guide-card strong{display:block;color:#0d47a1;font-size:17px;line-height:1.5;margin-bottom:6px;}
+.guide-card span{font-size:15px;line-height:1.6;color:#444;}
+.content-article ol{list-style:decimal;}

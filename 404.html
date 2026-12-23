@@ -8,9 +8,9 @@
 <link rel="stylesheet" href="/assets/style.css">
 <script>
 (function(){
-  var m = location.pathname.match(/^\/(jobs|admit-card|result|answer-key|scholarship)\/([\w-]+)\.html$/);
+  var m = location.pathname.match(/^\/(jobs|admit-card|result|answer-key)\/([\w-]+)\.html$/);
   if (!m) return;
-  var to = { jobs:'job-detail.html?id=', 'admit-card':'admit-card-detail.html?id=', result:'item-detail.html?type=result&id=', 'answer-key':'item-detail.html?type=answer&id=', scholarship:'scholarship-detail.html?id=' };
+  var to = { jobs:'job-detail.html?id=', 'admit-card':'admit-card-detail.html?id=', result:'item-detail.html?type=result&id=', 'answer-key':'item-detail.html?type=answer&id=' };
   location.replace('/pages/' + to[m[1]] + m[2]);
 })();
 </script>
@@ -21,7 +21,7 @@
       <div class="hdr-title"><a href="/" style="color:#fff;text-decoration:none;">SarthakYojana.in</a></div>
       <p class="hdr-sub">Ab Har Sarkari Yojana Hogi Aasan</p>
     </div>
-    <nav id="site-nav"><div class="nav-inner"><a href="/" class="">Home</a><a href="/pages/jobs.html" class="">Latest Job</a><a href="/pages/results.html#admit" class="">Admit Card</a><a href="/pages/results.html" class="">Result</a><a href="/pages/results.html#answer" class="">Answer Key</a><a href="/pages/schemes.html" class="">Schemes</a><a href="/pages/scholarships.html" class="">Scholarship</a><a href="/pages/job-finder.html" class="">Job Finder</a><a href="/pages/sitemap.html" class="">Sitemap</a></div></nav>
+    <nav id="site-nav"><div class="nav-inner"><a href="/" class="">Home</a><a href="/pages/jobs.html" class="">Latest Job</a><a href="/pages/results.html#admit" class="">Admit Card</a><a href="/pages/results.html" class="">Result</a><a href="/pages/results.html#answer" class="">Answer Key</a><a href="/pages/schemes.html" class="">Schemes</a><a href="/pages/form-help.html" class="">Form Help</a><a href="/pages/ai-taiyari.html" class="">AI Taiyari</a><a href="/pages/sarkari-app.html" class="">Sarkari App</a><a href="/pages/job-finder.html" class="">Job Finder</a></div></nav>
     <div class="tagline-bar"><b>SarthakYojana</b> — Independent information website for Sarkari Naukri, Results, Admit Cards &amp; Schemes. Not a government website.</div></div>
 <div class="center"><div class="content-section"><h1 style="font-size:22px;margin-bottom:10px;">Page not found</h1>
 <p>This page does not exist or has moved.</p>
@@ -53,6 +53,9 @@
     <div class="footer-col">
       <h3>Quick Links</h3>
       <ul>
+        <li><a href="/pages/form-help.html">Form Help</a></li>
+        <li><a href="/pages/ai-taiyari.html">AI se Taiyari</a></li>
+        <li><a href="/pages/sarkari-app.html">Sarkari App Guide</a></li>
         <li><a href="/pages/job-finder.html">Job Finder</a></li>
         <li><a href="/pages/search.html">Search Jobs</a></li>
         <li><a href="/pages/about-us.html">About Us</a></li>
