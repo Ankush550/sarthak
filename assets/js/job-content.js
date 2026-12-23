@@ -1,5 +1,424 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
+JOB_CONTENT["tgpsc-technical-assistant-surveyor-recruitment-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-23">Published: 23 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Telangana has <strong>235 technical posts for ITI and diploma holders</strong> in its engineering, forest, town planning, ground water and tribal welfare departments. The Telangana Public Service Commission (TGPSC) is filling them through notification 08/G/MS/2026, dated 21 December 2026.</p>
+
+<p style="font-size:20px;line-height:1.9;">One trade matters more than any other here: <strong>ITI Draughtsman (Civil)</strong>. The form opened on 23 December 2026 and closes on <strong>20 January 2027 at 5 PM</strong>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Organisation</th><td>Telangana Public Service Commission (TGPSC)</td></tr>
+<tr><th>Notification No.</th><td>08/G/MS/2026</td></tr>
+<tr><th>Total Posts</th><td>235</td></tr>
+<tr><th>Form Opened</th><td>23 December 2026</td></tr>
+<tr><th>Last Date</th><td><strong>20 January 2027 (5:00 PM)</strong></td></tr>
+<tr><th>Qualification</th><td>ITI Draughtsman (Civil) for most posts</td></tr>
+<tr><th>Age</th><td>18 to 44 years on 1 July 2026</td></tr>
+<tr><th>Fee</th><td>Processing fee Rs. 1,000 (OC and BC) or Rs. 500 (SC, ST and PwD), plus an exam fee of Rs. 80 for those who must pay it</td></tr>
+<tr><th>Exam</th><td>April 2027 (tentative)</td></tr>
+<tr><th>Official Website</th><td><a href="https://www.tgpsc.gov.in" target="_blank" rel="nofollow noopener">tgpsc.gov.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Department-wise Vacancies</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post and Department</th><th>Posts</th></tr>
+<tr><td>Technical Assistant, Irrigation and CAD</td><td>95</td></tr>
+<tr><td>Technical Assistant, Environment, Forest, Science and Technology</td><td>32</td></tr>
+<tr><td>Technical Assistant, Roads and Buildings</td><td>27</td></tr>
+<tr><td>Technical Assistant, Panchayat Raj Engineering</td><td>21</td></tr>
+<tr><td>Technical Assistant, Public Health and Municipal Engineering</td><td>6</td></tr>
+<tr><td>Technical Assistant, Mission Bhagiratha</td><td>6</td></tr>
+<tr><td>Surveyor, Town and Country Planning</td><td>18</td></tr>
+<tr><td>Assistant Architectural Draughtsman, Town and Country Planning</td><td>12</td></tr>
+<tr><td>Sub-Overseer, Town and Country Planning</td><td>1</td></tr>
+<tr><td>Tracer, Ground Water</td><td>9</td></tr>
+<tr><td>Tracer, Tribal Welfare Engineering</td><td>4</td></tr>
+<tr><td>Assistant Driller, Ground Water</td><td>4</td></tr>
+<tr><td><strong>Total</strong></td><td><strong>235</strong></td></tr>
+</table>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You have an ITI certificate in Draughtsman (Civil) and you are a local candidate in Telangana. The seven Technical Assistant codes alone have 187 posts.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You are from another state. Only 12 posts are open to everyone on one statewide merit list. For the other 223, 95% of the posts are kept for local candidates of the zone or district.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Which Certificate Fits Which Post</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>What the notice asks for</th></tr>
+<tr><td>Technical Assistant (all departments)</td><td>ITI trade certificate in Draughtsman (Civil)</td></tr>
+<tr><td>Tracer</td><td>ITI Draughtsman (Civil); the statewide Ground Water post also names SSC</td></tr>
+<tr><td>Assistant Architectural Draughtsman</td><td>10th with a Diploma in Civil Engineering, or one of the other routes given in the notice</td></tr>
+<tr><td>Surveyor and Sub-Overseer</td><td>More than one route; read section 3.2 of the notice for your post code</td></tr>
+<tr><td>Assistant Driller</td><td>ITI in Motor Mechanic or Diesel Mechanic</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">You must already hold the qualification on the date of the notification, 21 December 2026. A result that comes later does not count.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age Limit and Relaxation</h2>
+<p style="font-size:20px;line-height:1.9;">Age is counted on 1 July 2026. You should not be born before 2 July 1982 or after 1 July 2008.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>Extra years</th></tr>
+<tr><td>SC, ST, BC and EWS</td><td>5</td></tr>
+<tr><td>Persons with disabilities</td><td>10</td></tr>
+<tr><td>Telangana government employees</td><td>Up to 5, according to regular service</td></tr>
+<tr><td>Ex-servicemen and NCC instructors</td><td>3, plus the length of service</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Pay</h2>
+<p style="font-size:20px;line-height:1.9;">The notice lists four pay scales for this group of posts. The lowest starts at Rs. 24,280 and the highest goes up to Rs. 96,890. Check the scale printed against your own post code, because it is not the same for every department.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Local or Non-local: Count Your Real Chances</h2>
+<p style="font-size:20px;line-height:1.9;">This is the part many people skip. TGPSC divides the 235 posts into three groups:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>Posts</th><th>Who competes</th></tr>
+<tr><td>State level (codes 1, 8, 10, 11, 13)</td><td>12</td><td>One merit list, no local reservation</td></tr>
+<tr><td>Zone level (codes 2 to 7, 9, 12, 16)</td><td>211</td><td>95% for local candidates of the zone</td></tr>
+<tr><td>District level (codes 14, 15)</td><td>12</td><td>95% for local candidates of the district</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Take the biggest group as an example. Irrigation and CAD has 95 zonal posts. If 95% go to local candidates, about 90 are for locals and only about 5 are left open. The exact number depends on the zone-wise table in the notice. So a candidate from outside Telangana should look at the state-level posts first and compare them with the fee before applying.</p>
+
+<p style="font-size:20px;line-height:1.9;">Being local is decided by where you studied or lived during the years given in the notice, not by where you live today. Keep your school study certificates ready.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Selection</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>There is one objective exam. It can be on an OMR sheet or on a computer; TGPSC will announce this later.</li>
+<li>Minimum marks: 40% for OC, EWS and sportspersons, 35% for BC, and 30% for SC, ST and persons with disabilities.</li>
+<li>If the computer test runs in several sessions, the marks are normalised.</li>
+<li>Final allotment uses your marks and the order of posts you choose in the web options, followed by document verification.</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">The number of papers and the syllabus are in the annexure of the notice. Read it before you buy any book.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open tgpsc.gov.in and complete One Time Registration (OTR) if you do not have a TGPSC ID. OTR alone is not an application.</li>
+<li>Log in with your TGPSC ID, date of birth and the OTP.</li>
+<li>Check the details that come from OTR. TGPSC says it will not change them after you submit.</li>
+<li>Take the live photograph and choose an exam centre: Hyderabad, Karimnagar, Khammam, Warangal or Nizamabad.</li>
+<li>Pay online and save the PDF with the reference ID.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents to Keep Ready</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>ITI or diploma certificate and mark sheets</li>
+<li>10th certificate for date of birth</li>
+<li>Study certificates that prove local status</li>
+<li>Community certificate; BC candidates also need the non-creamy-layer certificate</li>
+<li>EWS or disability certificate, where it applies. A temporary disability certificate is not accepted.</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online</td><td><a href="https://www.tgpsc.gov.in" target="_blank" rel="nofollow noopener">Open Official Page</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://websitenew.tgpsc.gov.in/directRecruitment" target="_blank" rel="nofollow noopener">Open Notice</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://www.tgpsc.gov.in" target="_blank" rel="nofollow noopener">tgpsc.gov.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. Can candidates from other states apply?</h3>
+<p style="font-size:20px;line-height:1.9;">The statewide posts have no local reservation, and a small share of the zone and district posts is also open. Read section 5 of the notice before you pay.</p>
+<h3 style="font-size:22px;">2. Who does not pay the Rs. 80 exam fee?</h3>
+<p style="font-size:20px;line-height:1.9;">Unemployed applicants are exempt. The processing fee is separate.</p>
+<h3 style="font-size:22px;">3. When will the hall ticket come?</h3>
+<p style="font-size:20px;line-height:1.9;">It can be downloaded from 7 days before the exam.</p>
+<h3 style="font-size:22px;">4. Is the exam date final?</h3>
+<p style="font-size:20px;line-height:1.9;">No. April 2027 is tentative.</p>
+<h3 style="font-size:22px;">5. Is there a helpline?</h3>
+<p style="font-size:20px;line-height:1.9;">Yes: 040-23120301 or 040-23120302, 10:30 AM to 5 PM on working days, and helpdesk@tgpsc.gov.in.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notice as available on 23 December 2026. Please match dates, fee and eligibility with the <a href="https://websitenew.tgpsc.gov.in/directRecruitment" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
+JOB_CONTENT["csir-cbri-technician-recruitment-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-23">Published: 23 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">The Central Building Research Institute (CSIR-CBRI) at Roorkee needs <strong>49 Technicians in 17 trades</strong>, from COPA and mason to lab technician, library and photography. It is a Group C post in Pay Level 2.</p>
+
+<p style="font-size:20px;line-height:1.9;">Not every candidate needs an ITI certificate, and only two of the three papers decide the merit list. Both points are explained below. The form closes on <strong>14 January 2027 at 5:30 PM</strong>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Organisation</th><td>CSIR Central Building Research Institute, Roorkee</td></tr>
+<tr><th>Advertisement No.</th><td>CSIR-CBRI-04/2026</td></tr>
+<tr><th>Post</th><td>Technician (1), Group C</td></tr>
+<tr><th>Total Posts</th><td>49</td></tr>
+<tr><th>Form Opened</th><td>15 December 2026</td></tr>
+<tr><th>Last Date</th><td><strong>14 January 2027 (5:30 PM)</strong></td></tr>
+<tr><th>Qualification</th><td>10th with science (55%) and ITI, or experience in the trade</td></tr>
+<tr><th>Age</th><td>18 to 28 years on the closing date</td></tr>
+<tr><th>Fee</th><td>Rs. 500; nil for women, SC, ST, PwBD and ex-servicemen</td></tr>
+<tr><th>Pay</th><td>Level 2, Rs. 19,900 to Rs. 63,200</td></tr>
+<tr><th>Official Website</th><td><a href="https://www.cbri.res.in/" target="_blank" rel="nofollow noopener">cbri.res.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Trade-wise Vacancies</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Code</th><th>Trade</th><th>Posts</th><th>Open to</th></tr>
+<tr><td>2601</td><td>Draughtsman (Civil or Architecture)</td><td>9</td><td>UR 4, OBC 2, SC 2, EWS 1</td></tr>
+<tr><td>2602</td><td>Mason</td><td>6</td><td>UR 1, OBC 2, SC 2, EWS 1</td></tr>
+<tr><td>2603</td><td>Electrician</td><td>3</td><td>UR 1, ST 1, EWS 1</td></tr>
+<tr><td>2604</td><td>Instrumentation</td><td>5</td><td>UR 3, OBC 1, SC 1</td></tr>
+<tr><td>2605</td><td>Machinist</td><td>1</td><td>UR</td></tr>
+<tr><td>2606</td><td>Laboratory Assistant in Chemical Plant</td><td>2</td><td>UR 1, EWS 1</td></tr>
+<tr><td>2607</td><td>Welder</td><td>1</td><td>UR</td></tr>
+<tr><td>2608</td><td>Fitter</td><td>1</td><td>UR</td></tr>
+<tr><td>2609</td><td>COPA (computer operator)</td><td>10</td><td>UR 4, OBC 2, SC 3, EWS 1</td></tr>
+<tr><td>2610</td><td>Carpenter</td><td>1</td><td>UR</td></tr>
+<tr><td>2611</td><td>Digital Photographer or Videographer</td><td>2</td><td>UR 1, OBC 1</td></tr>
+<tr><td>2612</td><td>Horticulture</td><td>1</td><td>UR</td></tr>
+<tr><td>2613</td><td>Library and Information Science</td><td>1</td><td>UR, kept for PwBD</td></tr>
+<tr><td>2614</td><td>Catering and Hospitality Assistant</td><td>2</td><td>UR 1, SC 1</td></tr>
+<tr><td>2615</td><td>Medical Lab Technician</td><td>2</td><td>UR 1, ST 1</td></tr>
+<tr><td>2616</td><td>Staff Nurse</td><td>1</td><td>UR</td></tr>
+<tr><td>2617</td><td>Plumber</td><td>1</td><td>UR</td></tr>
+<tr><td></td><td><strong>Total</strong></td><td><strong>49</strong></td><td>UR 25, SC 9, OBC 8, EWS 5, ST 2</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Within these 49, 13 posts are set aside for ex-servicemen and 4 for persons with disabilities.</p>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You have 55% in 10th with science subjects, and an ITI in one of these trades. COPA (10 posts) and Draughtsman (9) are the largest.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> Your 10th marks are below 55%, or you did not have science in 10th. The ITI certificate does not make up for that.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Three Ways to Be Eligible</h2>
+<p style="font-size:20px;line-height:1.9;">Everyone needs 10th with science subjects and at least 55% marks. With it you need <strong>any one</strong> of these:</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>An ITI certificate, or a national or state trade certificate, in the trade</li>
+<li>Two years of experience as an apprentice in the trade</li>
+<li>Three years of work experience in the trade in a government body, as described in the notice</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">Experience counts only from the day you had the minimum qualification. Part-time, daily-wage, visiting and guest work is not counted.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age Relaxation</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>Extra years</th></tr>
+<tr><td>SC and ST (reserved posts)</td><td>5</td></tr>
+<tr><td>OBC Non-Creamy Layer (reserved posts)</td><td>3</td></tr>
+<tr><td>PwBD</td><td>10</td></tr>
+<tr><td>Ex-servicemen</td><td>3, after deducting military service</td></tr>
+<tr><td>Government employees with 3 years of service</td><td>5</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Widows and divorced women who have not married again can apply up to 35 years, and up to 40 if they are SC or ST. If you apply for an unreserved post as an SC, ST or OBC candidate, you do not get the age relaxation.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Selection: Trade Test and Three Papers</h2>
+<p style="font-size:20px;line-height:1.9;">First comes a trade test, which you only have to pass. After that there is a written exam:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Paper</th><th>Questions</th><th>Marks</th><th>Time</th><th>Wrong answer</th></tr>
+<tr><td>Paper I: Mental ability</td><td>50</td><td>100</td><td>1 hour</td><td>No deduction</td></tr>
+<tr><td>Paper II: General awareness and English</td><td>50</td><td>75</td><td>30 minutes</td><td>1 mark cut</td></tr>
+<tr><td>Paper III: Your trade</td><td>50</td><td>150</td><td>1 hour</td><td>1 mark cut</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Questions are in Hindi and English, except in the English part. The merit list uses <strong>only Paper II and Paper III</strong>, which is 225 marks.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Should You Guess? The Marks Give the Answer</h2>
+<p style="font-size:20px;line-height:1.9;">The same 1 mark is cut in both merit papers, but a right answer is not worth the same:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Paper</th><th>Right answer</th><th>Wrong answer</th><th>Guess only if you are at least</th></tr>
+<tr><td>Paper II</td><td>+1.5</td><td>-1</td><td>40% sure</td></tr>
+<tr><td>Paper III</td><td>+3</td><td>-1</td><td>25% sure</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">An example: you are unsure about 10 questions in Paper III and get 4 right and 6 wrong. You gain 12 and lose 6, so you are 6 marks ahead. The same 4 right and 6 wrong in Paper II gives 6 minus 6, which is zero. So be careful in Paper II and braver in your trade paper. In Paper I nothing is cut, so do not leave any question empty.</p>
+
+<p style="font-size:20px;line-height:1.9;">The trade paper alone is 150 of the 225 merit marks, or two thirds. Your ITI theory book should get most of your study time.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open cbri.res.in and go to the recruitment section.</li>
+<li>Read the post code of your trade and fill in the online form. Name and date of birth must match your 10th certificate.</li>
+<li>Pay Rs. 500 through SBI Collect if you are not exempt.</li>
+<li>Upload your 10th papers, trade or experience certificate, and category certificate.</li>
+<li>Submit before 5:30 PM on 14 January 2027 and save a copy. CBRI has not kept any extension.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">You may apply for more than one trade, but every trade needs its own application and its own fee. Two trades cost a General candidate Rs. 1,000.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Mistakes That Lead to Rejection</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>No fee, when you are not in an exempt group</li>
+<li>A reservation claim without the certificate</li>
+<li>An income certificate issued after the closing date</li>
+<li>Missing or incomplete certificates</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online</td><td><a href="https://www.cbri.res.in/" target="_blank" rel="nofollow noopener">Open Official Page</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://cbri.res.in/wp-content/uploads/2026/12/Technician-advt.-F.pdf" target="_blank" rel="nofollow noopener">Open Notice</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://www.cbri.res.in/" target="_blank" rel="nofollow noopener">cbri.res.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. Can I apply without ITI?</h3>
+<p style="font-size:20px;line-height:1.9;">Yes, if you have the apprentice or work experience described in the notice, along with 55% in 10th with science.</p>
+<h3 style="font-size:22px;">2. Do Paper I marks count?</h3>
+<p style="font-size:20px;line-height:1.9;">They are not added to the final merit, but you still have to take the paper.</p>
+<h3 style="font-size:22px;">3. Do women pay a fee?</h3>
+<p style="font-size:20px;line-height:1.9;">No. Women of every category are exempt.</p>
+<h3 style="font-size:22px;">4. What if two candidates have equal marks?</h3>
+<p style="font-size:20px;line-height:1.9;">The higher mark in the trade paper is seen first, then the number of wrong answers, and then the older candidate.</p>
+<h3 style="font-size:22px;">5. Where will the exam be?</h3>
+<p style="font-size:20px;line-height:1.9;">We could not confirm the exam centre and date. Watch the CBRI website.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notice as available on 23 December 2026. Please match dates, fee and eligibility with the <a href="https://cbri.res.in/wp-content/uploads/2026/12/Technician-advt.-F.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
+JOB_CONTENT["nhpc-apprentice-recruitment-2026-27"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-23">Published: 23 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">NHPC, the central hydropower company, has <strong>136 one-year apprentice seats</strong> at its corporate office in Faridabad. The seats are not only for engineers. Commerce, law, HR, Hindi, library and ITI computer operator candidates all have a place.</p>
+
+<p style="font-size:20px;line-height:1.9;">There is no interview and the notice does not mention a written test. Your marks decide. The form closes on <strong>5 January 2027 at 5 PM</strong>, and you must first register on another government portal, so do not start on the last day.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Organisation</th><td>NHPC Limited</td></tr>
+<tr><th>Advertisement No.</th><td>NH/Rectt./06/2026</td></tr>
+<tr><th>Total Seats</th><td>136 (provisional)</td></tr>
+<tr><th>Form Opened</th><td>15 December 2026</td></tr>
+<tr><th>Last Date</th><td><strong>5 January 2027 (5:00 PM)</strong></td></tr>
+<tr><th>Qualification</th><td>Degree, diploma or ITI, according to the trade</td></tr>
+<tr><th>Age</th><td>18 to 30 years</td></tr>
+<tr><th>Application Fee</th><td>Not mentioned in the notice</td></tr>
+<tr><th>Training Period</th><td>1 year</td></tr>
+<tr><th>Place</th><td>Sector 33, Faridabad, Haryana</td></tr>
+<tr><th>Official Website</th><td><a href="https://www.nhpcindia.com" target="_blank" rel="nofollow noopener">nhpcindia.com</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Seats and Qualification</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Trade</th><th>Seats</th><th>Qualification</th></tr>
+<tr><td>HR Executive</td><td>15</td><td>MBA or PGDM in HR and related subjects, or MSW</td></tr>
+<tr><td>Finance Executive</td><td>10</td><td>B.Com</td></tr>
+<tr><td>Civil</td><td>10</td><td>Engineering degree in Civil</td></tr>
+<tr><td>Computer Science</td><td>10</td><td>Engineering degree in CS or IT</td></tr>
+<tr><td>Electrical</td><td>6</td><td>Engineering degree in Electrical</td></tr>
+<tr><td>Mechanical</td><td>6</td><td>Engineering degree in Mechanical</td></tr>
+<tr><td>Law Executive</td><td>5</td><td>LLB (3 years) or integrated LLB (5 years)</td></tr>
+<tr><td>Rajbhasha Assistant</td><td>4</td><td>MA in Hindi with good English, or MA in English with good Hindi</td></tr>
+<tr><td>CSR Executive</td><td>3</td><td>Degree with Social Work, Rural Development or similar</td></tr>
+<tr><td>Electronics and Communication</td><td>2</td><td>Engineering degree in E&amp;C</td></tr>
+<tr><td>PR Executive</td><td>1</td><td>Degree with Journalism or Mass Communication</td></tr>
+<tr><td>Nursing Assistant</td><td>1</td><td>B.Sc Nursing</td></tr>
+<tr><td>Physiotherapy Assistant</td><td>1</td><td>BPT</td></tr>
+<tr><td>Library Executive</td><td>1</td><td>Bachelor of Library Science</td></tr>
+<tr><td>Diploma: Library Assistant</td><td>2</td><td>Diploma in Library Science</td></tr>
+<tr><td>Diploma: Nursing</td><td>1</td><td>GNM</td></tr>
+<tr><td>Diploma: Pharmacy</td><td>1</td><td>Diploma in Pharmacy</td></tr>
+<tr><td>ITI: Computer Operator</td><td>25</td><td>ITI COPA</td></tr>
+<tr><td>ITI: Draughtsman (Civil)</td><td>15</td><td>ITI in the trade</td></tr>
+<tr><td>ITI: Draughtsman (Mechanical)</td><td>10</td><td>ITI in the trade</td></tr>
+<tr><td>ITI: Stenographer</td><td>5</td><td>ITI Stenographer and Secretarial Assistant (Hindi)</td></tr>
+<tr><td>ITI: Machinist</td><td>2</td><td>ITI in the trade</td></tr>
+<tr><td><strong>Total</strong></td><td><strong>136</strong></td><td>75 graduate, 4 diploma, 57 ITI</td></tr>
+</table>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You live in or near Faridabad, or elsewhere in Haryana, and you have good marks from 10th onwards. ITI COPA has the most seats of all: 25.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You want a permanent job now. NHPC says clearly that an apprentice has no claim to a job or to longer training.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Monthly Stipend</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Type</th><th>Stipend</th><th>If NHPC gives no room</th></tr>
+<tr><td>Graduate</td><td>Rs. 15,000</td><td>Rs. 17,500</td></tr>
+<tr><td>Diploma</td><td>Rs. 13,500</td><td>Rs. 16,000</td></tr>
+<tr><td>ITI</td><td>Rs. 12,000</td><td>Rs. 14,500</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">NHPC may give shared accommodation. If it does not, it adds Rs. 2,500 a month. The stipend already includes the part that the government sends to your bank account.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Who Cannot Apply</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Anyone who has already done an apprenticeship</li>
+<li>Anyone whose final result is still awaited</li>
+<li>Degree and diploma holders who passed more than 5 years before the last date. In simple words, a pass-out from 2021 or before is too old for this notice.</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">The notice does not give a passing-year limit for ITI holders.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Work Out Your Merit Score</h2>
+<p style="font-size:20px;line-height:1.9;">NHPC does not look at your last degree alone. Your 10th marks count too:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Type</th><th>10th</th><th>12th or diploma</th><th>Final course</th></tr>
+<tr><td>Graduate</td><td>20%</td><td>20% (the higher one)</td><td>60% degree</td></tr>
+<tr><td>Diploma</td><td>30%</td><td>Not counted</td><td>70% diploma</td></tr>
+<tr><td>ITI</td><td>30%</td><td>Not counted</td><td>70% ITI</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Example 1, B.Com:</strong> 80% in 10th, 70% in 12th and 65% in the degree. The score is 16 + 14 + 39 = <strong>69</strong>.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Example 2, ITI COPA:</strong> 62% in 10th and 80% in ITI. The score is 18.6 + 56 = <strong>74.6</strong>.</p>
+
+<p style="font-size:20px;line-height:1.9;">Then comes the place. Candidates from the district of the office are preferred first, then the rest of the state, and then other states. This office is in Faridabad, so a candidate from Haryana has an advantage over someone from far away with a similar score.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply: Two Portals, in This Order</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li><strong>ITI trades:</strong> register on <a href="https://apprenticeshipindia.gov.in" target="_blank" rel="nofollow noopener">apprenticeshipindia.gov.in</a> (NAPS). <strong>Graduate and diploma trades:</strong> register on <a href="https://nats.education.gov.in" target="_blank" rel="nofollow noopener">nats.education.gov.in</a> (NATS).</li>
+<li>Complete the profile, upload your papers and note the registration number.</li>
+<li>Open nhpcindia.com, then Career, then Engagement of Apprentice, then Apply Now.</li>
+<li>Fill in the registration number, marks and trade, and upload the files.</li>
+<li>Submit before 5 PM on 5 January 2027 and keep a copy.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">A registration on NAPS or NATS alone is not an application to NHPC. Both steps are needed.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Completed NATS or NAPS enrolment form</li>
+<li>10th certificate as proof of age</li>
+<li>All mark sheets and certificates. If they show CGPA, get a percentage conversion letter from your institute.</li>
+<li>SC, ST or OBC Non-Creamy Layer certificate in the government format. Without it you are treated as General.</li>
+<li>Aadhaar, a recent colour photo and signature</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online</td><td><a href="https://www.nhpcindia.com" target="_blank" rel="nofollow noopener">Open Official Page</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://www.nhpcindia.com/assests/pzi_public/job/details_1797244390_5187.pdf" target="_blank" rel="nofollow noopener">Open Notice</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://www.nhpcindia.com" target="_blank" rel="nofollow noopener">nhpcindia.com</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. Is there an exam or interview?</h3>
+<p style="font-size:20px;line-height:1.9;">There is no interview. Selection is by the marks formula above, and the notice does not mention a written test.</p>
+<h3 style="font-size:22px;">2. Can candidates from other states apply?</h3>
+<p style="font-size:20px;line-height:1.9;">Yes, on merit, after the preference for the district and the state.</p>
+<h3 style="font-size:22px;">3. How much leave is given?</h3>
+<p style="font-size:20px;line-height:1.9;">One casual leave for each completed month, up to 12, and 15 days of medical leave.</p>
+<h3 style="font-size:22px;">4. Where will the selected list come?</h3>
+<p style="font-size:20px;line-height:1.9;">On nhpcindia.com. Selected candidates then accept the contract by email and on the apprentice portal.</p>
+<h3 style="font-size:22px;">5. Whom can I ask?</h3>
+<p style="font-size:20px;line-height:1.9;">Write to recttcell2023@nhpc.in.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notice as available on 23 December 2026. Please match dates, fee and eligibility with the <a href="https://www.nhpcindia.com/assests/pzi_public/job/details_1797244390_5187.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
 JOB_CONTENT["rrc-er-act-apprentice-recruitment-2026-27"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-23">Published: 23 December 2026</time>
