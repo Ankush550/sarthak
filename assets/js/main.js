@@ -15,8 +15,8 @@ function renderHeader(activeNav) {
     ['Result', 'Results', 'pages/results.html'],
     ['Answer Key', 'Answer Key', 'pages/results.html#answer'],
     ['Form Help', 'Form Help', 'pages/form-help.html'],
-    ['AI Taiyari', 'Study with AI', 'pages/ai-taiyari.html'],
-    ['Sarkari App', 'Govt Apps', 'pages/sarkari-app.html', 1],
+    ['Study with AI', 'Study with AI', 'pages/ai-taiyari.html'],
+    ['Govt Apps', 'Govt Apps', 'pages/sarkari-app.html', 1],
     ['Schemes', 'Schemes', 'pages/schemes.html'],
     ['Job Finder', 'Job Finder', 'pages/job-finder.html', 1],
     ['Search', 'Search', 'pages/search.html', 1]
