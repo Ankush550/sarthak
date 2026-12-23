@@ -8,15 +8,12 @@ const line = (type, x) => `<a href="${itemUrl(type, x.id)}">${x.title}</a>`;
 const guideLines = sec => GUIDES_DATA.filter(g => g.sec === sec).map(g => line('guide', g)).join('');
 const openJobs = bySoon(JOBS_DATA.filter(j => resolveJobStatus(j) !== 'expired'));
 
-// the board, with qualification buttons
-const LEVELS = { '10वीं': /10th/i, '12वीं': /12th|10\+2/i, 'ITI': /\bITI\b/, 'डिप्लोमा': /diploma/i, 'ग्रेजुएट': /graduate|degree|\bB\.|\bM\.|MBA|LLB|\bPG|master|\bCA\b/i };
-function pickLevel(name) {
-  put('levels', ['सभी', ...Object.keys(LEVELS)].map(n => `<button type="button" aria-pressed="${n === name}" onclick="pickLevel('${n}')">${n}</button>`).join(''));
-  const list = LEVELS[name] ? openJobs.filter(j => LEVELS[name].test(j.qualification || '')) : openJobs.slice(0, 10);
-  put('homeJobs', list.map(j => jobRow(j)).join('') || '<p class="empty">अभी इस योग्यता की कोई खुली भर्ती नहीं है।</p>');
-}
-pickLevel('सभी');
-put('allJobs', `सभी ${openJobs.length} नौकरियाँ देखें`);
+// four jobs with a drawing, each of a different kind, then the ones that close first
+const kinds = ['railway', 'bank', 'police', 'navy', 'medical', 'factory', 'science', 'office', 'law', 'farm'];
+const top4 = kinds.map(k => { const m = openJobs.filter(j => jobPic(j) === k && j.totalPosts); return m.find(j => j.title.toLowerCase().includes(k)) || m[0]; }).filter(Boolean).slice(0, 4);
+put('homeCards', top4.map(j => `<a href="${itemUrl('job', j.id)}">${picSvg(jobPic(j))}<span><strong>${shortName(j)}</strong><small>${j.needHindi || j.qualification || ''}</small><i><b>${postsOf(j)} पद</b><em>${dateOf(j)}</em></i></span></a>`).join(''));
+put('homeJobs', openJobs.filter(j => !top4.includes(j)).slice(0, 8).map(j => `<a href="${itemUrl('job', j.id)}"><span><strong>${shortName(j)}</strong><small>${[postsOf(j) && postsOf(j) + ' पद', j.needHindi].filter(Boolean).join(', ')}</small></span><em>${dateOf(j)}</em></a>`).join(''));
+put('allJobs', `सभी ${openJobs.length} नौकरियाँ`);
 
 put('homeAdmit', ADMIT_CARDS_DATA.slice(0, 5).map(x => line('admit', x)).join(''));
 put('homeResult', RESULTS_DATA.slice(0, 5).map(x => line('result', x)).join(''));

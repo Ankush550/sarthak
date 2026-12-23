@@ -84,7 +84,7 @@ const ALL = {
 };
 
 const TYPE_LABELS = {
-  result: { label:'Result', color:'#174ea6', icon:'📊', viewAll:'results.html', dlLabel:'Check Result', sec:'All Results 2026' },
+  result: { label:'Result', color:'#0f5f57', icon:'📊', viewAll:'results.html', dlLabel:'Check Result', sec:'All Results 2026' },
   admit:  { label:'Admit Card', color:'#1a5276', icon:'🪪', viewAll:'results.html#admit', dlLabel:'Download Admit Card', sec:'All Admit Cards 2026' },
   answer: { label:'Answer Key', color:'#1a7a3a', icon:'🗝️', viewAll:'results.html#answer', dlLabel:'Download Answer Key', sec:'All Answer Keys 2026' }
 };
@@ -96,7 +96,7 @@ renderHeader(meta ? meta.label : '');
 renderTicker();
 
 if (!dataset || !meta) {
-  document.getElementById('mainContent').innerHTML = '<h1 style="color:#174ea6;">Page Not Found</h1><p style="padding:10px 0 30px;text-align:center;color:#174ea6;">Invalid page request. <a href="/">Go Home</a></p>';
+  document.getElementById('mainContent').innerHTML = '<h1 style="color:#0f5f57;">Page Not Found</h1><p style="padding:10px 0 30px;text-align:center;color:#0f5f57;">Invalid page request. <a href="/">Go Home</a></p>';
   var adWrap0 = document.getElementById('adBannerWrap');
   if (adWrap0) adWrap0.style.display = 'none';
   // ✅ CORRECT: Only mark truly invalid pages as noindex
@@ -113,7 +113,7 @@ if (!dataset || !meta) {
   const item = dataset.find(x => x.id === id);
 
   if (!item) {
-    document.getElementById('mainContent').innerHTML = '<h1 style="color:#174ea6;">Item Not Found</h1><p style="padding:10px 0 30px;text-align:center;color:#174ea6;">Sorry, we could not find this item. It may have been moved or the link is incorrect. <a href="results.html">Browse All</a></p>';
+    document.getElementById('mainContent').innerHTML = '<h1 style="color:#0f5f57;">Item Not Found</h1><p style="padding:10px 0 30px;text-align:center;color:#0f5f57;">Sorry, we could not find this item. It may have been moved or the link is incorrect. <a href="results.html">Browse All</a></p>';
     var adWrap1 = document.getElementById('adBannerWrap');
     if (adWrap1) adWrap1.style.display = 'none';
     // ✅ CORRECT: Only mark truly invalid pages as noindex
@@ -152,7 +152,7 @@ if (!dataset || !meta) {
     if (item.postName) rows.push([meta.label + ' For', item.postName]);
     rows.push([meta.label + ' Date', item.declaredDate || item.date || '—']);
     if (item.examDate)         rows.push(['Exam Date', item.examDate]);
-    if (item.objectionDeadline) rows.push(['Objection Last Date', `<strong style="color:#174ea6;">${item.objectionDeadline}</strong>`]);
+    if (item.objectionDeadline) rows.push(['Objection Last Date', `<strong style="color:#0f5f57;">${item.objectionDeadline}</strong>`]);
 
     // How-to steps
     const rawSteps = item.howToCheck || item.howToDownload || '';

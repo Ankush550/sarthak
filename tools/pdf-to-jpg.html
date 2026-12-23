@@ -8,11 +8,11 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
 <link rel="stylesheet" href="/assets/style.css">
 <style>
-  :root{--blue:#17191d;--blue-dark:#17191d;--green:#17191d;--red:#b3261e;--bg:#fff;--card:#eef0f3;--text:#17191d;--muted:#50565f;--border:#8b929c;}
+  :root{--blue:#1c2b30;--blue-dark:#1c2b30;--green:#b2341c;--red:#b2341c;--bg:#eff6f4;--card:#fff;--text:#1c2b30;--muted:#4b5a60;--border:#8fa5a1;}
   *{box-sizing:border-box;}
-  header{background:var(--blue);padding:20px 20px 34px;text-align:center;}
-  header h1{color:#ffd43b;font-size:clamp(29px,4.2vw,44px);}
-  header p{color:#dfe3e8;margin:6px 0 0;font-size:18px;}
+  header{background:#cdeeea;padding:14px 20px 34px;text-align:center;border-bottom:10px solid #f2b84b;box-shadow:inset 0 -4px 0 #26323a;}
+  header h1{color:#1c2b30;font-size:clamp(29px,4.2vw,44px);}
+  header p{color:#1c2b30;margin:6px 0 0;font-size:18px;}
   .wrap{max-width:820px;margin:22px auto;padding:0 14px 40px;}
   .card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:22px;margin-bottom:20px;}
   .dropzone{border:2px dashed var(--blue);border-radius:10px;padding:30px 16px;text-align:center;cursor:pointer;background:#fff;}
@@ -24,8 +24,8 @@
   .field{flex:1;min-width:150px;}
   .field label{display:block;font-size:16px;color:var(--muted);margin-bottom:5px;font-weight:600;}
   .field select, .field input[type=number]{width:100%;padding:10px;border:1px solid var(--border);border-radius:8px;font-size:15px;}
-  .btn{display:inline-block;background:var(--green);color:#ffd43b;border:none;padding:13px 26px;border-radius:8px;font-size:16px;font-weight:600;cursor:pointer;margin-top:18px;width:100%;}
-  .btn:disabled{background:#6b7280;color:#fff;cursor:not-allowed;}
+  .btn{display:inline-block;background:var(--green);color:#fff;border:none;padding:13px 26px;border-radius:8px;font-size:16px;font-weight:600;cursor:pointer;margin-top:18px;width:100%;}
+  .btn:disabled{background:#66757a;color:#fff;cursor:not-allowed;}
   .btn.secondary{background:var(--blue);}
   .status{margin-top:14px;font-size:16px;color:var(--muted);text-align:center;min-height:18px;}
   .pages{display:grid;grid-template-columns:repeat(auto-fill, minmax(140px, 1fr));gap:14px;margin-top:18px;}
@@ -48,7 +48,7 @@
 <div id="site-header"><!--auto--><div class="bar">
     <a class="brand" href="/">SarthakYojana</a>
     <button class="menu" type="button" aria-label="मेनू" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('site-nav').classList.toggle('on'))"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M3 7h20M3 13h20M3 19h20"></path></svg></button>
-    <nav id="site-nav" aria-label="मुख्य मेनू"><a href="/pages/jobs.html">नौकरी</a><a href="/pages/results.html#admit">एडमिट कार्ड</a><a href="/pages/results.html">रिज़ल्ट</a><a href="/pages/results.html#answer" class="more">आंसर की</a><a href="/pages/form-help.html">Form Help</a><a href="/pages/ai-taiyari.html">AI तैयारी</a><a href="/pages/sarkari-app.html">सरकारी ऐप</a><a href="/pages/schemes.html">योजनाएँ</a><a href="/pages/job-finder.html" class="more">Job Finder</a><a href="/pages/search.html" class="more">खोजें</a></nav>
+    <nav id="site-nav" aria-label="मुख्य मेनू"><a href="/pages/jobs.html">नौकरी</a><a href="/pages/results.html#admit">एडमिट कार्ड</a><a href="/pages/results.html">रिज़ल्ट</a><a href="/pages/results.html#answer">आंसर की</a><a href="/pages/form-help.html">Form Help</a><a href="/pages/ai-taiyari.html">AI तैयारी</a><a href="/pages/sarkari-app.html" class="more">सरकारी ऐप</a><a href="/pages/schemes.html">योजनाएँ</a><a href="/pages/job-finder.html" class="more">Job Finder</a><a href="/pages/search.html" class="more">खोजें</a></nav>
   </div><!--/auto--></div>
 
 <header>

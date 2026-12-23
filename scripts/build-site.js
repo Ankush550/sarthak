@@ -120,7 +120,7 @@ function detailPage(t, x) {
 <meta name="twitter:card" content="summary_large_image">
 <meta name="google-adsense-account" content="ca-pub-8602963796651751">
 <link rel="stylesheet" href="/assets/style.css">
-<link rel="preload" href="/assets/fonts/khand-latin-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/hind-latin-700.woff2" as="font" type="font/woff2" crossorigin>
 ${schema.map(s => `<script type="application/ld+json">${JSON.stringify(s).replace(/</g, '\\u003c')}</script>`).join('\n')}
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8602963796651751" crossorigin="anonymous"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-HG8H9C38KD"></script>
@@ -150,7 +150,7 @@ ${article}
 </main>
 <aside lang="hi">
 <div class="tip"><h2>${t === 'job' ? 'इस फॉर्म में मदद' : 'काम की गाइड'}</h2>${helpFor(t, x).map(g => `<a href="${G.itemUrl('guide', g.id)}">${esc(g.title)}</a>`).join('')}</div>
-<div class="list"><h2><span>${{ job: 'और नौकरियाँ', result: 'और रिज़ल्ट', admit: 'और एडमिट कार्ड', answer: 'और आंसर की' }[t]}</span></h2>${related(t, x).map(y => `<a href="${G.itemUrl(t, y.id)}">${t === 'job' ? `<strong>${esc(G.shortName(y))}</strong><small>${sideLine(y)}</small>` : esc(y.title)}</a>`).join('')}<a class="all" href="${K.list}">सभी देखें</a></div>
+<div class="list"><h2>${{ job: 'और नौकरियाँ', result: 'और रिज़ल्ट', admit: 'और एडमिट कार्ड', answer: 'और आंसर की' }[t]}</h2>${related(t, x).map(y => `<a href="${G.itemUrl(t, y.id)}">${t === 'job' ? `<strong>${esc(G.shortName(y))}</strong><small>${sideLine(y)}</small>` : esc(y.title)}</a>`).join('')}<a class="all" href="${K.list}">सभी देखें</a></div>
 </aside>
 </div>
 <div id="site-footer">${C.footer}</div>
@@ -182,7 +182,7 @@ const shell = (o) => `<!DOCTYPE html>
 <meta property="og:image" content="${DOMAIN}/assets/images/logo.png">
 <meta name="google-adsense-account" content="ca-pub-8602963796651751">
 <link rel="stylesheet" href="/assets/style.css">
-<link rel="preload" href="/assets/fonts/khand-latin-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/hind-latin-700.woff2" as="font" type="font/woff2" crossorigin>
 ${(o.schema || []).map(s => `<script type="application/ld+json">${JSON.stringify(s).replace(/</g, '\\u003c')}</script>`).join('\n')}
 ${o.noads ? ADHEAD.replace(/^.*\n/, '') : ADHEAD}
 </head>
@@ -218,7 +218,7 @@ ${g.faq.map(f => `<h3>${f[0]}</h3><p>${f[1]}</p>`).join('\n')}
 ${g.src.length ? `<h2>आधिकारिक लिंक</h2><ul>${g.src.map(s => `<li>${link(s[1], esc(s[0]))}</li>`).join('')}</ul>` : ''}
 </article></main>
 <aside><div class="tip"><h2>मुफ्त टूल</h2><a href="/tools/image-resizer.html">फोटो छोटा करें</a><a href="/tools/signature-resizer.html">सिग्नेचर साइज़</a><a href="/tools/jpg-to-pdf.html">JPG से PDF</a></div>
-<div class="list"><h2><span>और गाइड</span></h2>${[...G.guides.filter(x => x.sec === g.sec && x.id !== g.id), ...G.guides.filter(x => x.sec !== g.sec)].slice(0, 6).map(y => `<a href="${G.itemUrl('guide', y.id)}">${esc(y.title)}</a>`).join('')}</div></aside></div>` }));
+<div class="list"><h2>और गाइड</h2>${[...G.guides.filter(x => x.sec === g.sec && x.id !== g.id), ...G.guides.filter(x => x.sec !== g.sec)].slice(0, 6).map(y => `<a href="${G.itemUrl('guide', y.id)}">${esc(y.title)}</a>`).join('')}</div></aside></div>` }));
 }
 for (const [k, S] of Object.entries(G.sections)) {
   const url = '/pages/' + S.page;
