@@ -87,6 +87,33 @@ JOB_CONTENT["rrc-er-act-apprentice-recruitment-2026-27"] = `
 <tr><td>Official Website</td><td><a href="https://www.rrcer.org" target="_blank" rel="nofollow noopener">rrcer.org</a></td></tr>
 </table>
 
+<h2 style="font-size:36px;margin-top:40px;">How the Merit Marks Are Worked Out</h2>
+<p style="font-size:20px;line-height:1.9;">Because there is no exam, it helps to know your own merit figure before you apply. Add your 10th percentage and your ITI percentage, then divide by two.</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Candidate</th><th>10th</th><th>ITI</th><th>Merit Figure</th></tr>
+<tr><td>A</td><td>72%</td><td>80%</td><td>76%</td></tr>
+<tr><td>B</td><td>88%</td><td>70%</td><td>79%</td></tr>
+<tr><td>C</td><td>55%</td><td>90%</td><td>72.5%</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">In this example candidate B is ahead of A, even with a lower ITI score. So a strong 10th result counts as much as a strong ITI result. These are only sample figures. The notice does not give any expected cut-off.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Which Unit Has the Most Seats in Popular Trades</h2>
+<p style="font-size:20px;line-height:1.9;">Trade seats are not spread evenly. Fitters have 240 slots at Liluah Workshop alone. Electricians have 220 slots in Howrah Division, and Welders (Gas and Electric) have 204 at Liluah. Before you fill in the form, open the trade table in the PDF and see which unit has the most seats for your trade.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents Required</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Colour photo not older than three months (JPG)</li>
+<li>Signature (JPG)</li>
+<li>10th mark sheet (PDF)</li>
+<li>ITI certificate issued by NCVT or SCVT (PDF)</li>
+<li>Caste, EWS or PwBD certificate, if you claim it</li>
+<li>Medical certificate in the given format, at the time of document verification</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">Carpenter candidates for Howrah can also use a trade certificate in Wood Work Technician.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">After You Apply</h2>
+<p style="font-size:20px;line-height:1.9;">Keep the application number and a PDF of the form. The merit list date has not been announced, so check the Notice Board on rrcer.org after the form closes. Candidates on the list are called for document verification first and the medical check after that. If a certificate does not match the form at that stage, the seat can go to the next person.</p>
+
 <h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
 <h3 style="font-size:22px;">1. Is there a written exam?</h3>
 <p style="font-size:20px;line-height:1.9;">No. The merit list uses the average of 10th and ITI percentage.</p>
@@ -94,6 +121,10 @@ JOB_CONTENT["rrc-er-act-apprentice-recruitment-2026-27"] = `
 <p style="font-size:20px;line-height:1.9;">No. A National Trade Certificate from NCVT or SCVT in the notified trade is required.</p>
 <h3 style="font-size:22px;">3. Do women have to pay the fee?</h3>
 <p style="font-size:20px;line-height:1.9;">No. Women, SC, ST and PwBD candidates pay nothing.</p>
+<h3 style="font-size:22px;">4. Is 48% in 10th enough?</h3>
+<p style="font-size:20px;line-height:1.9;">No. The notice asks for at least 50% in aggregate.</p>
+<h3 style="font-size:22px;">5. Will I get a railway job after training?</h3>
+<p style="font-size:20px;line-height:1.9;">The training does not promise a job. It gives you a railway apprenticeship record.</p>
 
 <p style="font-size:15px;color:#555;">Details on this page are based on the recruitment notice and public listings available on 23 December 2026. Please match dates, fee and eligibility with the <a href="https://rrcer.org/Notification%20of%20Act%20Apprentices%202026-27_Final.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
 `;
@@ -189,6 +220,37 @@ JOB_CONTENT["nlc-graduate-technician-apprentice-2026"] = `
 <tr><td>Official Website</td><td><a href="https://www.nlcindia.in" target="_blank" rel="nofollow noopener">nlcindia.in</a></td></tr>
 </table>
 
+<h2 style="font-size:36px;margin-top:40px;">What the Stipend Is Made Of</h2>
+<p style="font-size:20px;line-height:1.9;">The monthly amount comes in two parts. The government share is sent straight to your bank account through DBT, and NLC pays the rest.</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Type</th><th>Government Share</th><th>NLC Share</th><th>Total</th></tr>
+<tr><td>Graduate</td><td>Rs. 6,150</td><td>Rs. 10,528</td><td>Rs. 16,678</td></tr>
+<tr><td>Technician</td><td>Rs. 5,450</td><td>Rs. 8,524</td><td>Rs. 13,974</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">Your bank account should therefore be linked to Aadhaar before joining, so that the DBT part is not delayed.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Who Has the Better Chance</h2>
+<p style="font-size:20px;line-height:1.9;">Mechanical has 135 seats and Electrical has 130. Together they are 265 of 544 seats, or about 49%. Mining is worth a look too: it has 62 seats, and far fewer colleges teach it. In IT and Chemical the seats are only for degree holders. Diploma holders have no seat in those two branches.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents and File Sizes</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>File</th><th>Limit</th></tr>
+<tr><td>Photo (3.5 x 4.5 cm) and signature, JPEG</td><td>50 KB each</td></tr>
+<tr><td>Transfer Certificate</td><td>50 KB</td></tr>
+<tr><td>Aadhaar, SSLC and HSC mark sheets</td><td>250 KB each</td></tr>
+<tr><td>Degree or diploma with mark sheets, merged</td><td>250 KB</td></tr>
+<tr><td>CGPA conversion, caste, disability or ex-serviceman certificate</td><td>250 KB each</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">The limits are small, so scan in grey and at a lower resolution. A 2026 pass-out who does not have the provisional certificate yet can use the temporary certificate format given by NLC, signed and sealed by the Principal.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Things That Lead to Rejection</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Applying from a state outside the listed region</li>
+<li>A part-time or distance degree: only regular full-time courses count</li>
+<li>An earlier NAPS, NATS or PM Internship that the notice does not allow</li>
+<li>A missing category certificate: you are then treated as General</li>
+</ul>
+
 <h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
 <h3 style="font-size:22px;">1. How are candidates selected?</h3>
 <p style="font-size:20px;line-height:1.9;">By merit on marks in the degree or diploma. In a tie the older candidate is placed first.</p>
@@ -196,6 +258,10 @@ JOB_CONTENT["nlc-graduate-technician-apprentice-2026"] = `
 <p style="font-size:20px;line-height:1.9;">No. The listed passing years are 2022 to 2026.</p>
 <h3 style="font-size:22px;">3. How long is the training?</h3>
 <p style="font-size:20px;line-height:1.9;">One year.</p>
+<h3 style="font-size:22px;">4. Is there a helpline?</h3>
+<p style="font-size:20px;line-height:1.9;">Yes, 04142-215062.</p>
+<h3 style="font-size:22px;">5. Is there an interview?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice describes a merit list on marks. It does not mention an interview.</p>
 
 <p style="font-size:15px;color:#555;">Details on this page are based on the recruitment notice and public listings available on 23 December 2026. Please match dates, fee and eligibility with the <a href="https://www.nlcindia.in/nlcilapi/cmp/static/downloadfile/100925" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
 `;
@@ -312,6 +378,44 @@ JOB_CONTENT["crpf-paramedical-staff-recruitment-2027"] = `
 <tr><td>Official Website</td><td><a href="https://rect.crpf.gov.in" target="_blank" rel="nofollow noopener">rect.crpf.gov.in</a></td></tr>
 </table>
 
+<h2 style="font-size:36px;margin-top:40px;">Qualification for Each Post</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Qualification</th></tr>
+<tr><td>Inspector (Dietician)</td><td>B.Sc Home Science or Nutrition with a dietetics diploma, or Master's in Home Science</td></tr>
+<tr><td>SI (Staff Nurse)</td><td>12th, GNM diploma and nursing council registration</td></tr>
+<tr><td>SI (Radiographer)</td><td>12th Science and a 2-year radio diagnosis course</td></tr>
+<tr><td>ASI (Physiotherapist)</td><td>12th Science and a degree or 3-year diploma in physiotherapy</td></tr>
+<tr><td>ASI (Lab Technician)</td><td>10th with Science and a medical lab technology course</td></tr>
+<tr><td>ASI (Dental Technician)</td><td>10th with Science and a 2-year dental hygienist course</td></tr>
+<tr><td>ASI (OT Technician)</td><td>10th with Science and an OT assistant certificate</td></tr>
+<tr><td>HC (Physiotherapy Assistant)</td><td>12th and a 2-year physiotherapy course</td></tr>
+<tr><td>HC (X-Ray Assistant)</td><td>10th with Science and a 2-year radio diagnosis course</td></tr>
+<tr><td>HC (Lab Assistant)</td><td>10th with Science and a lab assistant certificate</td></tr>
+<tr><td>HC (Veterinary)</td><td>12th with PCB and a one-year veterinary course</td></tr>
+<tr><td>HC (Electrician)</td><td>10th and an electrician trade course</td></tr>
+<tr><td>HC (Radiographer, Veterinary)</td><td>12th with PCB and a veterinary radiography course</td></tr>
+<tr><td>HC (Steward)</td><td>10th and a food and beverage diploma</td></tr>
+<tr><td>Constable (Kitchen Service)</td><td>10th and one year as a cook</td></tr>
+<tr><td>Constable (Washerman)</td><td>10th and one year of washerman work</td></tr>
+<tr><td>Constable (Ward Boy/Girl)</td><td>10th and a First Aid certificate</td></tr>
+<tr><td>Constable (Safai Karamchari)</td><td>10th pass</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Age Relaxation</h2>
+<p style="font-size:20px;line-height:1.9;">SC and ST candidates get five extra years and OBC candidates get three. UR and EWS candidates get none. For Kitchen Service and Steward the limit is 18 to 23 years, which is lower than many candidates expect. Staff Nurse and Radiographer (SI) go up to 30 years.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Use the Days Before 1 January</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Get your 10th certificate, caste certificate and course certificate scanned.</li>
+<li>Staff Nurse candidates should check that their council registration is still valid.</li>
+<li>Ward Boy/Girl candidates without a First Aid certificate should book the course now.</li>
+<li>Start with slow runs four days a week, and add the timed mile or 800 m in the second week.</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">The running test comes before the written test. A candidate who fails the run does not reach the exam, so do not leave it for later.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Which Post Should You Choose?</h2>
+<p style="font-size:20px;line-height:1.9;">You can send only one application, so match the post to your exact certificate first and look at the seat count after that. For example, a 12th pass candidate with a two-year physiotherapy course can look at Physiotherapy Assistant, which has 79 posts. The Physiotherapist (ASI) post pays more, but it has only one seat.</p>
+
 <h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
 <h3 style="font-size:22px;">1. When does the form open?</h3>
 <p style="font-size:20px;line-height:1.9;">On 1 January 2027.</p>
@@ -319,6 +423,10 @@ JOB_CONTENT["crpf-paramedical-staff-recruitment-2027"] = `
 <p style="font-size:20px;line-height:1.9;">118 posts of Sub Inspector (Staff Nurse).</p>
 <h3 style="font-size:22px;">3. Is there a fee for women?</h3>
 <p style="font-size:20px;line-height:1.9;">No.</p>
+<h3 style="font-size:22px;">4. Can a 10th pass candidate apply?</h3>
+<p style="font-size:20px;line-height:1.9;">Yes, for Constable posts and for technical posts with the right certificate.</p>
+<h3 style="font-size:22px;">5. Is the vacancy number final?</h3>
+<p style="font-size:20px;line-height:1.9;">No. CRPF has marked the numbers as tentative.</p>
 
 <p style="font-size:15px;color:#555;">Details on this page are based on the recruitment notice and public listings available on 23 December 2026. Please match dates, fee and eligibility with the <a href="https://rect.crpf.gov.in/Upload/Recruitment/NOTICE_FOR_RECRUITMENT_OF_PARA_MEDICAL_STAFF_IN_CRPF_340122026-630.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
 `;
@@ -420,6 +528,35 @@ JOB_CONTENT["bank-of-maharashtra-generalist-officer-2026"] = `
 <tr><td>Official Website</td><td><a href="https://bankofmaharashtra.bank.in" target="_blank" rel="nofollow noopener">bankofmaharashtra.bank.in</a></td></tr>
 </table>
 
+<h2 style="font-size:36px;margin-top:40px;">How Marks Work in the Exam</h2>
+<p style="font-size:20px;line-height:1.9;">Each question carries one mark, and a wrong answer costs one-fourth of a mark. Suppose you mark 120 answers and 100 are right. You get 100 minus 5, which is 95 out of 150. If you had left those 20 blank, you would have 100. So a blind guess hurts you here.</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Section</th><th>Time per Question</th></tr>
+<tr><td>Professional Knowledge</td><td>40 seconds</td></tr>
+<tr><td>English, Quant and Reasoning</td><td>60 seconds each</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">Professional Knowledge gives you the least time per question and has 60% of the marks. Practise it with a timer.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What Counts as Experience</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Permanent, full-time work as an officer in a scheduled commercial bank</li>
+<li>Service completed on or before 31 October 2026</li>
+<li>Three years after you got your qualification</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">Contract work does not count. The notice speaks of officer-level service, so time spent in a clerk post should not be added to make up three years. If you were promoted from clerk to officer, count from the promotion date.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Reservation and PwBD Seats</h2>
+<p style="font-size:20px;line-height:1.9;">Of the 500 posts, 20 are set aside for PwBD candidates: five each for OC, VI, HI and ID/MD. These sit inside the total and are not extra. OBC candidates need a non-creamy layer certificate to use the three-year age relaxation.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Eight-Day Plan Before the Last Date</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Day 1: read the PDF and check your age on 31 October 2026.</li>
+<li>Day 2: ask HR for a service certificate that shows grade and joining date.</li>
+<li>Day 3: scan all papers.</li>
+<li>Day 4: fill in the form and pay. Do not wait for 31 December, because editing also closes on that day.</li>
+<li>After that: start with banking awareness, credit and KYC topics.</li>
+</ul>
+
 <h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
 <h3 style="font-size:22px;">1. Can freshers apply?</h3>
 <p style="font-size:20px;line-height:1.9;">No. Three years of permanent officer experience in a bank is compulsory.</p>
@@ -427,6 +564,10 @@ JOB_CONTENT["bank-of-maharashtra-generalist-officer-2026"] = `
 <p style="font-size:20px;line-height:1.9;">Yes, one-fourth of a mark for each wrong answer.</p>
 <h3 style="font-size:22px;">3. What is the last date?</h3>
 <p style="font-size:20px;line-height:1.9;">31 December 2026.</p>
+<h3 style="font-size:22px;">4. How many are called for the interview?</h3>
+<p style="font-size:20px;line-height:1.9;">About three candidates for each vacancy.</p>
+<h3 style="font-size:22px;">5. What if I leave before two years?</h3>
+<p style="font-size:20px;line-height:1.9;">The bond of Rs. 3 lakh applies. Read its terms in the notice.</p>
 
 <p style="font-size:15px;color:#555;">Details on this page are based on the recruitment notice and public listings available on 23 December 2026. Please match dates, fee and eligibility with the <a href="https://bankofmaharashtra.bank.in/writereaddata/documentlibrary/fab52346-67ac-440d-9e30-d841432bd9bd.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
 `;
@@ -512,6 +653,33 @@ JOB_CONTENT["ippb-assistant-manager-junior-associate-2026"] = `
 <tr><td>Official Website</td><td><a href="https://ippbonline.bank.in" target="_blank" rel="nofollow noopener">ippbonline.bank.in</a></td></tr>
 </table>
 
+<h2 style="font-size:36px;margin-top:40px;">Two-Minute Eligibility Check</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Question</th><th>If Your Answer Is No</th></tr>
+<tr><td>Are you a regular employee of a government body, PSU or autonomous body?</td><td>You cannot apply</td></tr>
+<tr><td>Do you have a degree in any subject?</td><td>You cannot apply</td></tr>
+<tr><td>Is your pay level on the list for the post?</td><td>You cannot apply for that post</td></tr>
+<tr><td>Can your office give an NOC?</td><td>Solve this before paying the fee</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">Many readers ask if a Gramin Dak Sevak can apply. The listing we used does not state a GDS rule. It does say that Department of Posts employees are not eligible for Assistant Manager. GDS candidates should read the PDF or ask IPPB before paying.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What Deputation Means</h2>
+<p style="font-size:20px;line-height:1.9;">On deputation you stay an employee of your own department and work at IPPB for a fixed time. Your seniority and service remain with the parent office. The first term is three years and the total cannot cross five. After that there is a two-year cooling-off period before another deputation. It suits people who want banking experience without leaving a secure job.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Papers for the Form and the Interview</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Photo, signature and left thumb impression</li>
+<li>Handwritten declaration in the wording given on the portal</li>
+<li>Degree certificate</li>
+<li>Proof of pay level and years of service</li>
+<li>NOC from the parent office, at the interview</li>
+<li>Vigilance Clearance Certificate</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">Government offices can take weeks to issue an NOC. Give a written request now and keep a stamped copy.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Preparing for the Interview</h2>
+<p style="font-size:20px;line-height:1.9;">The interview carries 100 marks and there is no written test in the notice, so your record and your answers decide the result. Be ready to explain your present work, how India Post Payments Bank differs from a normal bank, and how doorstep banking reaches villages. A payments bank can take deposits but cannot give loans on its own.</p>
+
 <h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
 <h3 style="font-size:22px;">1. Can a private employee apply?</h3>
 <p style="font-size:20px;line-height:1.9;">No. The posts are for regular government, PSU and autonomous body employees.</p>
@@ -519,6 +687,10 @@ JOB_CONTENT["ippb-assistant-manager-junior-associate-2026"] = `
 <p style="font-size:20px;line-height:1.9;">Three years at first, up to five years in total.</p>
 <h3 style="font-size:22px;">3. What is the fee?</h3>
 <p style="font-size:20px;line-height:1.9;">Rs. 750 for every candidate.</p>
+<h3 style="font-size:22px;">4. Is the fee lower for SC and ST?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice gives one fee, Rs. 750, for all.</p>
+<h3 style="font-size:22px;">5. Can I ask for a transfer during deputation?</h3>
+<p style="font-size:20px;line-height:1.9;">No. Transfer requests will not be considered.</p>
 
 <p style="font-size:15px;color:#555;">Details on this page are based on the recruitment notice and public listings available on 23 December 2026. Please match dates, fee and eligibility with the <a href="https://ippbonline.bank.in/documents/20133/133019/1797669188153.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
 `;
@@ -611,6 +783,35 @@ JOB_CONTENT["mazagon-dock-graduate-diploma-apprentice-2026-27"] = `
 <tr><td>Official Website</td><td><a href="https://mazagondock.in" target="_blank" rel="nofollow noopener">mazagondock.in</a></td></tr>
 </table>
 
+<h2 style="font-size:36px;margin-top:40px;">How the Final Merit Works</h2>
+<p style="font-size:20px;line-height:1.9;">Marks in your degree or diploma carry 80% weight. The interview carries 20%. Here is a simple example.</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Candidate</th><th>Course Marks</th><th>Interview (out of 100)</th><th>Final</th></tr>
+<tr><td>A</td><td>70%</td><td>80</td><td>56 + 16 = 72</td></tr>
+<tr><td>B</td><td>78%</td><td>50</td><td>62.4 + 10 = 72.4</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">Candidate B stays just ahead with better course marks, even after a weak interview. The interview matters most when marks are close.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age Relaxation</h2>
+<p style="font-size:20px;line-height:1.9;">The basic limit is 18 to 27 years on 1 March 2027. SC and ST candidates get five extra years, OBC (non-creamy layer) candidates get three, and PwD candidates get ten.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Where the Money Comes From</h2>
+<p style="font-size:20px;line-height:1.9;">Mazagon Dock pays half of the stipend and the government pays the other half through DBT. For a graduate that is Rs. 6,150 from each side. For a diploma holder it is Rs. 5,450 from each side. Rent near the Mumbai docks is high, so ask about shared rooms before you accept the offer.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents Required</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>NATS 2.0 registration number</li>
+<li>Photo and signature</li>
+<li>Degree or diploma with all mark sheets</li>
+<li>CGPA to percentage proof from the university</li>
+<li>Caste or PwD certificate, if you claim it</li>
+<li>Aadhaar, PAN, Voter ID or driving licence</li>
+<li>Medical fitness certificate from a government hospital, before joining</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Is It Useful for a Commerce or Arts Graduate?</h2>
+<p style="font-size:20px;line-height:1.9;">Yes, if you want your first office experience in a large PSU. The year goes on your NATS certificate, and private companies understand it. It is not a back door to a permanent PSU post. You would still have to clear a regular recruitment later.</p>
+
 <h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
 <h3 style="font-size:22px;">1. Is there an application fee?</h3>
 <p style="font-size:20px;line-height:1.9;">No, it is free for all categories.</p>
@@ -618,6 +819,12 @@ JOB_CONTENT["mazagon-dock-graduate-diploma-apprentice-2026-27"] = `
 <p style="font-size:20px;line-height:1.9;">Yes, under the 60 general stream seats.</p>
 <h3 style="font-size:22px;">3. How long is the training?</h3>
 <p style="font-size:20px;line-height:1.9;">One year.</p>
+<h3 style="font-size:22px;">4. Can I apply if I did an apprenticeship before?</h3>
+<p style="font-size:20px;line-height:1.9;">No. Past and present apprentices are not eligible.</p>
+<h3 style="font-size:22px;">5. When will interviews start?</h3>
+<p style="font-size:20px;line-height:1.9;">The tentative date is 27 January 2027.</p>
+<h3 style="font-size:22px;">6. Is there a contact number?</h3>
+<p style="font-size:20px;line-height:1.9;">Yes, 022-2376-4155.</p>
 
 <p style="font-size:15px;color:#555;">Details on this page are based on the recruitment notice and public listings available on 23 December 2026. Please match dates, fee and eligibility with the <a href="https://mazagondock.in/app/writereaddata/career/MDL_ATS_Rules_Regulations_BOAT_Batch_2026_27_1216202651228PM.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
 `;
@@ -712,6 +919,38 @@ JOB_CONTENT["nabard-grade-a-assistant-manager-2026"] = `
 <tr><td>Official Website</td><td><a href="https://www.nabard.org" target="_blank" rel="nofollow noopener">nabard.org</a></td></tr>
 </table>
 
+<h2 style="font-size:36px;margin-top:40px;">Mains Pattern in the Previous Cycle</h2>
+<p style="font-size:20px;line-height:1.9;">The mains exam had two papers last time. We share this only so that you can plan. The new notice may change it.</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Paper</th><th>Type</th><th>Marks</th><th>Time</th></tr>
+<tr><td>General English</td><td>Descriptive</td><td>100</td><td>90 minutes</td></tr>
+<tr><td>ESI, ARD or stream subject</td><td>Objective</td><td>50</td><td>30 minutes</td></tr>
+<tr><td>ESI, ARD or stream subject</td><td>Descriptive</td><td>50</td><td>90 minutes</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">Half of the mains marks came from English writing. Candidates who prepare only for objective questions often lose here.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">A Starting Plan Until the Detailed Notice</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Week 1: read NCERT Class 11 and 12 economics, and one chapter a day on Indian agriculture.</li>
+<li>Week 2: follow government farm schemes, such as PM-KISAN, KCC and FPOs, and write short notes.</li>
+<li>Week 3: write one 200-word answer in English every day.</li>
+<li>Every day: 30 minutes for reasoning and quant, because prelims still has them.</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">Do not buy a long course before the detailed notice comes. The syllabus may be the same, but the stream list and age rule decide whether you can apply at all.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">RDBS, Rajbhasha or Protocol: Which One Is for You?</h2>
+<p style="font-size:20px;line-height:1.9;">RDBS is the main service, with 150 seats, and most graduates should look there. It has a general stream and specialist streams. Rajbhasha needs Hindi and English at degree level and has four seats. Protocol and Security, also with four seats, is meant for people with commissioned officer service in the armed forces.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Papers to Keep Ready</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Class 10 certificate for date of birth</li>
+<li>Degree and mark sheets</li>
+<li>Photo and signature</li>
+<li>Caste, EWS or PwBD certificate</li>
+<li>Service certificate for specialist posts</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">In the last cycle the age range for RDBS was 21 to 30 years. Treat that as a guide until the new notice confirms it.</p>
+
 <h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
 <h3 style="font-size:22px;">1. How many RDBS posts are there?</h3>
 <p style="font-size:20px;line-height:1.9;">150 of the 158 posts.</p>
@@ -719,6 +958,10 @@ JOB_CONTENT["nabard-grade-a-assistant-manager-2026"] = `
 <p style="font-size:20px;line-height:1.9;">Not in the short notice.</p>
 <h3 style="font-size:22px;">3. Where is the form?</h3>
 <p style="font-size:20px;line-height:1.9;">On nabard.org, under Career Notices.</p>
+<h3 style="font-size:22px;">4. What was the prelims time last year?</h3>
+<p style="font-size:20px;line-height:1.9;">120 minutes for 200 marks, with one-fourth negative marking.</p>
+<h3 style="font-size:22px;">5. Can final-year students apply?</h3>
+<p style="font-size:20px;line-height:1.9;">The short notice does not say. Check the detailed notice.</p>
 
 <p style="font-size:15px;color:#555;">Details on this page are based on the recruitment notice and public listings available on 23 December 2026. Please match dates, fee and eligibility with the <a href="https://www.nabard.org" target="_blank" rel="nofollow noopener">official website</a> before you apply.</p>
 `;
@@ -816,6 +1059,41 @@ JOB_CONTENT["up-police-si-confidential-asi-clerk-2026"] = `
 <tr><td>Official Website</td><td><a href="https://uppbpb.gov.in" target="_blank" rel="nofollow noopener">uppbpb.gov.in</a></td></tr>
 </table>
 
+<h2 style="font-size:36px;margin-top:40px;">Understand the Pass Marks</h2>
+<p style="font-size:20px;line-height:1.9;">Each of the four sections has 50 questions for 100 marks. You need 35 marks in every section and 160 marks in total. Look at what that means.</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Case</th><th>Section Marks</th><th>Total</th><th>Result</th></tr>
+<tr><td>1</td><td>35, 35, 35, 35</td><td>140</td><td>Fail: below 160</td></tr>
+<tr><td>2</td><td>90, 80, 70, 30</td><td>270</td><td>Fail: one section below 35</td></tr>
+<tr><td>3</td><td>45, 40, 40, 38</td><td>163</td><td>Clears the minimum</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">So one weak section can end your chance even if the total is high. Find your weakest section first and bring it to a safe level. Clearing the minimum is also not selection: the merit list decides that.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What to Prepare Along With the Exam</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Typing: practise Hindi in Inscript with a Unicode font for 30 minutes a day.</li>
+<li>Accuracy: you need 85%. Slow and correct is better than fast with errors.</li>
+<li>Shorthand: only for SI (Confidential), Hindi at 80 words a minute.</li>
+<li>O Level: keep the certificate and the mark sheet ready.</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">The typing test is only qualifying, but people do fail it. Remington users need a few weeks to get used to the Inscript layout.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents Required</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Graduation certificate and mark sheets</li>
+<li>NIELIT O Level or equal certificate</li>
+<li>Caste certificate in the UP format</li>
+<li>EWS certificate valid for 2026-27, issued by the last date</li>
+<li>UP domicile certificate</li>
+<li>Ex-serviceman or state employee certificate, if you claim it</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">SI Confidential or ASI Clerk?</h2>
+<p style="font-size:20px;line-height:1.9;">SI (Confidential) pays more and has a higher rank, but it has only 29 posts and asks for shorthand. ASI (Clerk) has 104 posts and no shorthand. If you do not know shorthand today, ASI (Clerk) is the practical first choice. ASI (Accounts) is open to commerce graduates and holders of a PG Diploma in Accountancy.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">A Point to Verify</h2>
+<p style="font-size:20px;line-height:1.9;">The listing we used shows two different dates for fee adjustment: 17 January and 20 January 2027. Pay by 17 January to be safe.</p>
+
 <h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
 <h3 style="font-size:22px;">1. Is O Level compulsory?</h3>
 <p style="font-size:20px;line-height:1.9;">Yes, NIELIT O Level or an equal qualification.</p>
@@ -823,6 +1101,10 @@ JOB_CONTENT["up-police-si-confidential-asi-clerk-2026"] = `
 <p style="font-size:20px;line-height:1.9;">A physical standard test is listed. A running test is not mentioned.</p>
 <h3 style="font-size:22px;">3. Is OTR needed?</h3>
 <p style="font-size:20px;line-height:1.9;">Yes, before you fill in the form.</p>
+<h3 style="font-size:22px;">4. How long is the written exam?</h3>
+<p style="font-size:20px;line-height:1.9;">150 minutes for 200 questions.</p>
+<h3 style="font-size:22px;">5. Can candidates from other states apply?</h3>
+<p style="font-size:20px;line-height:1.9;">The relaxation is only for UP domicile. Other-state candidates should read the eligibility part of the PDF.</p>
 
 <p style="font-size:15px;color:#555;">Details on this page are based on the recruitment notice and public listings available on 23 December 2026. Please match dates, fee and eligibility with the <a href="https://uppbpb.gov.in/FilesUploaded/Notice/vig_17122026468041f3-100b-42af-b723-4af0beba2241.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
 `;
@@ -905,6 +1187,40 @@ JOB_CONTENT["ed-legal-consultant-recruitment-2026"] = `
 <tr><td>Official Website</td><td><a href="https://enforcementdirectorate.gov.in" target="_blank" rel="nofollow noopener">enforcementdirectorate.gov.in</a></td></tr>
 </table>
 
+<h2 style="font-size:36px;margin-top:40px;">Who Gets Extra Weight in Shortlisting</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>An LLM with three years of experience</li>
+<li>Domicile in the states listed in the notice. These include Telangana, Tamil Nadu, Kerala, Karnataka, Andhra Pradesh, Jammu and Kashmir, and several North-Eastern states</li>
+<li>An LLB from your own place of domicile</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">This does not close the door for others. If you belong to one of these states, attach the domicile proof, because the claim is not counted without it.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Build the Application PDF</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Order</th><th>Paper</th></tr>
+<tr><td>1</td><td>Proforma-A, filled in and signed with the declaration</td></tr>
+<tr><td>2</td><td>LLB degree and mark sheets, and LLM if you have it</td></tr>
+<tr><td>3</td><td>Bar Association experience certificate</td></tr>
+<tr><td>4</td><td>Bar Council enrolment</td></tr>
+<tr><td>5</td><td>Domicile proof, if you claim a listed state</td></tr>
+<tr><td>6</td><td>Short list of cases handled, with court and your role</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">The last item is our suggestion, not a rule in the notice. A one-page case list helps the reader see your PMLA, tax or criminal work quickly.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What to Read Before the Interview</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>PMLA: Section 3 (offence), Section 5 (attachment), Section 19 (arrest) and Section 45 (bail)</li>
+<li>How a scheduled offence connects to a money laundering case</li>
+<li>FEMA basics, since ED handles that law as well</li>
+<li>Two or three recent Supreme Court rulings on PMLA</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Is the Contract Worth It?</h2>
+<p style="font-size:20px;line-height:1.9;">A fixed Rs. 80,000 a month is steady income for a young advocate, and the case exposure is rare. On the other side, either party can end the contract with one month of notice, and you may be posted far from your home court. Ask yourself how you will handle your running private cases before you accept.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Contact for Doubts</h2>
+<p style="font-size:20px;line-height:1.9;">Room No. 133, A-Block, Pravartan Bhawan, Dr. A.P.J. Abdul Kalam Road, New Delhi 110011. Phone: 011-23339144.</p>
+
 <h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
 <h3 style="font-size:22px;">1. Can a fresh law graduate apply?</h3>
 <p style="font-size:20px;line-height:1.9;">No. Three years of practice is required.</p>
@@ -912,6 +1228,10 @@ JOB_CONTENT["ed-legal-consultant-recruitment-2026"] = `
 <p style="font-size:20px;line-height:1.9;">No exam is mentioned. Candidates are shortlisted and interviewed.</p>
 <h3 style="font-size:22px;">3. What is the monthly fee?</h3>
 <p style="font-size:20px;line-height:1.9;">A consolidated Rs. 80,000.</p>
+<h3 style="font-size:22px;">4. Is the age relaxed for SC and ST?</h3>
+<p style="font-size:20px;line-height:1.9;">The listing does not mention any relaxation. The limit is 35 years on the last date.</p>
+<h3 style="font-size:22px;">5. How will I know the interview date?</h3>
+<p style="font-size:20px;line-height:1.9;">Shortlisted candidates are informed by email.</p>
 
 <p style="font-size:15px;color:#555;">Details on this page are based on the recruitment notice and public listings available on 23 December 2026. Please match dates, fee and eligibility with the <a href="https://enforcementdirectorate.gov.in/media/vacancy-documents/da8b065c-15af-4e79-9b7e-2ea33787cdbd_Notice%20for%20hiring%20the%20additional%20124%20LCs.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
 `;
@@ -1004,6 +1324,33 @@ JOB_CONTENT["indian-navy-10-2-btech-cadet-entry-july-2027"] = `
 <tr><td>Official Website</td><td><a href="https://www.joinindiannavy.gov.in" target="_blank" rel="nofollow noopener">joinindiannavy.gov.in</a></td></tr>
 </table>
 
+<h2 style="font-size:36px;margin-top:40px;">Check Your Age and Marks First</h2>
+<p style="font-size:20px;line-height:1.9;">Your date of birth must fall between 2 January 2008 and 1 July 2010, with both days included. For marks, take only Physics, Chemistry and Maths from Class 12. For example, 72, 68 and 74 give 214 out of 300, which is 71.3%, so you qualify. With 70, 65 and 72 you get 69%, and you do not. English needs 50% in either Class 10 or Class 12.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What Happens at the SSB</h2>
+<p style="font-size:20px;line-height:1.9;">The SSB interview usually lasts about five days and has two stages. Stage one has reasoning tests and a picture story with a group discussion. Those who clear it stay for stage two, which has psychology tests, group tasks and a personal interview.</p>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Read a newspaper daily and form an opinion on two topics.</li>
+<li>Speak in a group every week, even with friends.</li>
+<li>Know your own form well, because interview questions come from it.</li>
+<li>Run and do push-ups, as the outdoor tasks need basic fitness.</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Mechanical or Electronics?</h2>
+<p style="font-size:20px;line-height:1.9;">Both branches have 30 seats. Mechanical leads toward engines, propulsion and ship systems. Electronics and Communication leads toward radar, sonar, weapons control and communication. The Navy decides the final branch, so both choices should be acceptable to you.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents Required</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Class 10 certificate for date of birth, and mark sheet</li>
+<li>Class 12 mark sheet and certificate</li>
+<li>JEE Main 2026 scorecard with the All India Common Rank</li>
+<li>Recent passport-size photo</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">Scan each paper in colour and check that every number can be read. Blurred scans are a common reason for rejection.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">If You Are Not Selected</h2>
+<p style="font-size:20px;line-height:1.9;">The Navy brings this entry again from time to time, but the age window moves. Keep NDA, the technical entries of the Army and normal engineering admission open alongside. A candidate already declared medically fit for the NDA/INA course of June 2027 does not need a second medical for this entry.</p>
+
 <h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
 <h3 style="font-size:22px;">1. Can girls apply?</h3>
 <p style="font-size:20px;line-height:1.9;">Yes. Up to 8 seats, four in each branch.</p>
@@ -1011,6 +1358,10 @@ JOB_CONTENT["indian-navy-10-2-btech-cadet-entry-july-2027"] = `
 <p style="font-size:20px;line-height:1.9;">No. JEE Main 2026 rank is used for shortlisting.</p>
 <h3 style="font-size:22px;">3. Who gives the degree?</h3>
 <p style="font-size:20px;line-height:1.9;">Jawaharlal Nehru University (JNU).</p>
+<h3 style="font-size:22px;">4. Is there a JEE cut-off?</h3>
+<p style="font-size:20px;line-height:1.9;">No fixed cut-off is published. Naval HQ sets it for each branch.</p>
+<h3 style="font-size:22px;">5. Can a married candidate apply?</h3>
+<p style="font-size:20px;line-height:1.9;">No. Candidates must be unmarried.</p>
 
 <p style="font-size:15px;color:#555;">Details on this page are based on the recruitment notice and public listings available on 23 December 2026. Please match dates, fee and eligibility with the <a href="https://www.joinindiannavy.gov.in/files/10+2_B.Tech_Jul_27_Notification.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
 `;
@@ -1107,6 +1458,33 @@ JOB_CONTENT["barc-oces-dgfs-scientific-officer-2027"] = `
 <tr><td>Official Website</td><td><a href="https://www.barc.gov.in" target="_blank" rel="nofollow noopener">barc.gov.in</a></td></tr>
 </table>
 
+<h2 style="font-size:36px;margin-top:40px;">Three Ways to Reach the Interview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Route</th><th>What You Do</th><th>Good For</th></tr>
+<tr><td>BARC test</td><td>Take the computer test on 13 or 14 March 2027</td><td>Candidates without a GATE score</td></tr>
+<tr><td>GATE score</td><td>Use GATE 2025, 2026 or 2027</td><td>Candidates with a strong score</td></tr>
+<tr><td>Both</td><td>Take the test and upload GATE 2027</td><td>Anyone who wants two chances</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">BARC fixes the GATE cut-off only after its own test. A middle-range GATE score is not a sure ticket, so sit for the BARC test as well.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Why the Interview Decides Everything</h2>
+<p style="font-size:20px;line-height:1.9;">The test and GATE only bring you to the interview room. After that your old score is set aside, and the final list uses interview marks. The panel goes deep into basics. Pick three or four subjects from your degree that you know really well, and prepare them down to derivations and practical examples.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Degrees That Are Not Accepted</h2>
+<p style="font-size:20px;line-height:1.9;">Some titles that sound close are not on the list, for example IT, Aerospace, MCA and Medical Physics. Match the exact words on your degree with the table in the PDF. You also need 60% marks. If your university has no conversion rule, 6.0 on a 10-point scale is the minimum.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Money and Service Bond</h2>
+<p style="font-size:20px;line-height:1.9;">The stipend is Rs. 74,000 a month in both programmes. After training, the total monthly pay in Mumbai is about Rs. 1,37,000 with allowances, as per the notice estimate with three increments. In return you sign a bond for at least three years. If you leave early, you have to repay money.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Dates to Mark</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Venue booking and admit card: 29 January to 4 February 2027</li>
+<li>Interview slot booking: 21 to 26 April 2027</li>
+<li>DGFS list: second week of July 2027</li>
+<li>Training begins: July 2027 for DGFS and August 2027 for OCES</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">All of these are tentative. Check the exam site once a week from January.</p>
+
 <h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
 <h3 style="font-size:22px;">1. Is GATE compulsory?</h3>
 <p style="font-size:20px;line-height:1.9;">No. You can use the BARC test, a GATE score, or both.</p>
@@ -1114,6 +1492,12 @@ JOB_CONTENT["barc-oces-dgfs-scientific-officer-2027"] = `
 <p style="font-size:20px;line-height:1.9;">OCES is one year. DGFS is two years and includes an M.Tech.</p>
 <h3 style="font-size:22px;">3. Do women pay a fee?</h3>
 <p style="font-size:20px;line-height:1.9;">No.</p>
+<h3 style="font-size:22px;">4. What is the age limit for SC and ST?</h3>
+<p style="font-size:20px;line-height:1.9;">31 years on 1 August 2027.</p>
+<h3 style="font-size:22px;">5. Can a final-year student apply?</h3>
+<p style="font-size:20px;line-height:1.9;">Yes, if the course is complete before 31 July 2027.</p>
+<h3 style="font-size:22px;">6. Where are interviews held?</h3>
+<p style="font-size:20px;line-height:1.9;">In Mumbai. Geology interviews are in Hyderabad.</p>
 
 <p style="font-size:15px;color:#555;">Details on this page are based on the recruitment notice and public listings available on 23 December 2026. Please match dates, fee and eligibility with the <a href="https://www.barc.gov.in/careers/vacancy30.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
 `;
@@ -1123,13 +1507,13 @@ JOB_CONTENT["itpo-junior-assistant-steno-recruitment-2026"] = `
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-23">Published: 23 December 2026</time>
 </div>
 
-<p style="font-size:20px;line-height:1.9;">India Trade Promotion Organisation has <strong>46 regular posts</strong> in New Delhi. The date was extended, and the form now closes on <strong>29 December 2026</strong>.</p>
+<p style="font-size:20px;line-height:1.9;">India Trade Promotion Organisation has <strong>46 posts</strong>. The date was extended, and the form now closes on <strong>29 December 2026</strong>.</p>
 
 <p style="font-size:20px;line-height:1.9;">ITPO will not hold its own written exam. The merit list is based on your <strong>SSC exam marks and rank, or your GATE score</strong>. If you have neither, applying will not help.</p>
 
 <section lang="hi">
 <h2 style="font-size:36px;margin-top:40px;">हिंदी में जानकारी</h2>
-<p style="font-size:20px;line-height:1.9;">नई दिल्ली के भारत मंडपम वाली संस्था ITPO में <strong>46 नियमित पद</strong> हैं। सबसे ज़्यादा 19 पद जूनियर असिस्टेंट के हैं। तारीख बढ़ाई गई थी और अब अंतिम तिथि <strong>29 दिसंबर 2026</strong> है।</p>
+<p style="font-size:20px;line-height:1.9;">नई दिल्ली के भारत मंडपम वाली संस्था ITPO में <strong>46 पद</strong> हैं। सबसे ज़्यादा 19 पद जूनियर असिस्टेंट के हैं। तारीख बढ़ाई गई थी और अब अंतिम तिथि <strong>29 दिसंबर 2026</strong> है।</p>
 <p style="font-size:20px;line-height:1.9;">यहाँ अलग से लिखित परीक्षा नहीं बताई गई है। मेरिट आपके <strong>SSC परीक्षा के अंक या GATE स्कोर</strong> से बनेगी। दोनों में से कुछ नहीं है तो आवेदन का फायदा नहीं होगा। जूनियर असिस्टेंट और अकाउंट्स पद के लिए 2 साल का अनुभव भी चाहिए। SC, ST, दिव्यांग और पूर्व सैनिकों के लिए फीस नहीं है।</p>
 </section>
 
@@ -1161,7 +1545,7 @@ JOB_CONTENT["itpo-junior-assistant-steno-recruitment-2026"] = `
 
 <div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
 <h3 style="font-size:22px;color:#1e7a46;margin-top:0;">🎯 Kya Yeh Aapke Liye Sahi Hai?</h3>
-<p style="font-size:18px;line-height:1.8;"><strong>Apply karein agar:</strong> Aapne SSC ka exam diya hai aur score achha hai, par final selection nahi hua. Aise candidates ke liye bina naye exam ke Delhi mein sthayi post ka mauka hai.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply karein agar:</strong> Aapne SSC ka exam diya hai aur score achha hai, par final selection nahi hua. Aise candidates ke liye bina naye exam ke ek mauka hai.</p>
 <p style="font-size:18px;line-height:1.8;"><strong>Pehle soch lein:</strong> Junior Assistant aur Accounts dono ke liye 2 saal ka anubhav chahiye. Freshers Junior Steno ya degree wali Senior Assistant post dekhein.</p>
 </div>
 
@@ -1200,6 +1584,44 @@ JOB_CONTENT["itpo-junior-assistant-steno-recruitment-2026"] = `
 <tr><td>Official Website</td><td><a href="https://www.itpo.gov.in" target="_blank" rel="nofollow noopener">itpo.gov.in</a></td></tr>
 </table>
 
+<h2 style="font-size:36px;margin-top:40px;">Category-wise Seats</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>UR</th><th>OBC</th><th>SC</th><th>ST</th><th>EWS</th></tr>
+<tr><td>Junior Assistant</td><td>9</td><td>5</td><td>2</td><td>1</td><td>2</td></tr>
+<tr><td>Assistant (Accounts)</td><td>5</td><td>2</td><td>1</td><td>1</td><td>1</td></tr>
+<tr><td>Senior Assistant (Civil)</td><td>2</td><td>2</td><td>1</td><td>1</td><td>1</td></tr>
+<tr><td>Junior Stenographer</td><td>2</td><td>1</td><td>1</td><td>0</td><td>1</td></tr>
+<tr><td>Senior Assistant (Electrical)</td><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td></tr>
+<tr><td>Senior Assistant (Architecture)</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">The Architecture post is only for OBC, and Junior Stenographer has no ST seat. See your own category row before paying the fee.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Does Your SSC Score Fit?</h2>
+<p style="font-size:20px;line-height:1.9;">ITPO will rank candidates on SSC marks or GATE scores. See in the advertisement which exam and which year are accepted for your post. Keep your SSC scorecard open while you fill in the form, and type the roll number and marks exactly as shown. If your exam or year is not in the list, the form will not help you.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Experience Rules in Simple Words</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Junior Assistant: two years after graduation, in office work with files and data entry.</li>
+<li>Assistant (Accounts): two years in finance or accounts, with B.Com in second division.</li>
+<li>Senior Assistant: degree holders need no experience; diploma holders need one year.</li>
+<li>Junior Stenographer: no experience is mentioned, but shorthand speed must be 80 words a minute.</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">Get the experience letter on letterhead, with dates and duties. A salary slip alone does not show what work you did.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents Required</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Photo and signature</li>
+<li>Date of birth proof</li>
+<li>Degree or diploma and mark sheets</li>
+<li>SSC mark sheet or GATE scorecard</li>
+<li>Experience certificate</li>
+<li>Category certificate</li>
+<li>NOC, if you work in a government or autonomous body</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Why This Vacancy Is Different</h2>
+<p style="font-size:20px;line-height:1.9;">Most central posts make you sit for a new exam and wait for a year. Here an old score can work for you. The pay scales are on the IDA pattern used by PSUs. The number is small though, at 46, so apply for your exam cycle as well and do not depend on this one form.</p>
+
 <h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
 <h3 style="font-size:22px;">1. Is there a new exam?</h3>
 <p style="font-size:20px;line-height:1.9;">No written exam is mentioned. SSC marks or GATE scores are used.</p>
@@ -1207,6 +1629,10 @@ JOB_CONTENT["itpo-junior-assistant-steno-recruitment-2026"] = `
 <p style="font-size:20px;line-height:1.9;">28 years for Senior Assistant and Accounts, 27 years for Junior Assistant and Steno.</p>
 <h3 style="font-size:22px;">3. Where is the posting?</h3>
 <p style="font-size:20px;line-height:1.9;">ITPO works from Bharat Mandapam, New Delhi.</p>
+<h3 style="font-size:22px;">4. What was changed in the dates?</h3>
+<p style="font-size:20px;line-height:1.9;">The last date was extended to 29 December 2026.</p>
+<h3 style="font-size:22px;">5. Is typing needed for Junior Assistant?</h3>
+<p style="font-size:20px;line-height:1.9;">Yes, 35 words a minute in English or 30 in Hindi.</p>
 
 <p style="font-size:15px;color:#555;">Details on this page are based on the recruitment notice and public listings available on 23 December 2026. Please match dates, fee and eligibility with the <a href="https://jobapply.in/itpo2026/Adv_Eng.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
 `;
@@ -1306,6 +1732,40 @@ JOB_CONTENT["rpcau-subject-matter-specialist-kvk-2026"] = `
 <tr><td>Official Website</td><td><a href="https://www.rpcau.ac.in" target="_blank" rel="nofollow noopener">rpcau.ac.in</a></td></tr>
 </table>
 
+<h2 style="font-size:36px;margin-top:40px;">What a Subject Matter Specialist Does</h2>
+<p style="font-size:20px;line-height:1.9;">A Krishi Vigyan Kendra is a farm science centre for one district. The specialist tests new seeds and methods on farmers' fields, runs training for farmers and rural youth, answers questions during crop disease or animal illness, and writes reports. Expect village visits in most weeks. People who want only lab or classroom work may not enjoy it.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">PwBD Seats</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Subject</th><th>Seats</th><th>Type</th></tr>
+<tr><td>Plant Pathology</td><td>1</td><td>Deaf or hard of hearing</td></tr>
+<tr><td>Fruit Science</td><td>2</td><td>Deaf or hard of hearing; multiple disabilities</td></tr>
+<tr><td>Vegetable Science</td><td>2</td><td>Deaf or hard of hearing; multiple disabilities</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">The university can raise or lower the number of posts, so treat the seat table as the present position.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Two Different Deadlines</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Who You Are</th><th>What to Send</th><th>By</th></tr>
+<tr><td>Fresh candidate</td><td>Online form and one signed PDF by email</td><td>18 January 2027</td></tr>
+<tr><td>Already in service</td><td>Online form</td><td>18 January 2027</td></tr>
+<tr><td>Already in service</td><td>Hard copy with NOC and vigilance clearance</td><td>17 February 2027, 5 PM</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">The hard copy goes by registered or speed post to the Deputy Registrar (Recruitment), RPCAU, Pusa, Samastipur 848125, Bihar.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents Required</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Matric certificate for date of birth</li>
+<li>Degree certificates and mark sheets in PDF</li>
+<li>CGPA to percentage proof</li>
+<li>Experience certificate, if you have one</li>
+<li>Caste, EWS or PwBD certificate in the Government of India format</li>
+<li>Photo less than six months old, and signature</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Make Your Form Stronger</h2>
+<p style="font-size:20px;line-height:1.9;">A Master's degree is the basic need. The notice also lists some desirable points: two to three years of work in the subject, computer knowledge and a Ph.D. If you have worked in a project, NGO or farm company, get a certificate that names the crop or animal and the district. In the interview, talk about one real farm problem that you solved.</p>
+
 <h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
 <h3 style="font-size:22px;">1. Is NET required?</h3>
 <p style="font-size:20px;line-height:1.9;">No.</p>
@@ -1313,6 +1773,10 @@ JOB_CONTENT["rpcau-subject-matter-specialist-kvk-2026"] = `
 <p style="font-size:20px;line-height:1.9;">Eleven.</p>
 <h3 style="font-size:22px;">3. Is there a fee for women?</h3>
 <p style="font-size:20px;line-height:1.9;">No.</p>
+<h3 style="font-size:22px;">4. Is the age limit fixed at 35?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice says preferably below 35 years on 18 January 2027, with relaxation as per rules.</p>
+<h3 style="font-size:22px;">5. Can I apply for two subjects?</h3>
+<p style="font-size:20px;line-height:1.9;">Yes, with a separate form and fee for each.</p>
 
 <p style="font-size:15px;color:#555;">Details on this page are based on the recruitment notice and public listings available on 23 December 2026. Please match dates, fee and eligibility with the <a href="https://rpcau.ac.in/wp-content/uploads/2026/12/Detailed-advertisement-along-with-General-instructions-and-qualifications.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
 `;
@@ -1408,6 +1872,42 @@ JOB_CONTENT["ecil-manager-deputy-manager-advt-13-2026"] = `
 <tr><td>Official Website</td><td><a href="https://www.ecil.co.in" target="_blank" rel="nofollow noopener">ecil.co.in</a></td></tr>
 </table>
 
+<h2 style="font-size:36px;margin-top:40px;">Qualification by Department</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Department</th><th>Qualification</th></tr>
+<tr><td>HR</td><td>2-year full-time MBA or PG in HR, first class with 60%</td></tr>
+<tr><td>Finance</td><td>Chartered Accountant or Cost Accountant</td></tr>
+<tr><td>Law</td><td>3-year or 5-year law degree, first class with 60%</td></tr>
+<tr><td>Corporate Purchase</td><td>2-year MBA in operations, materials or supply chain, 60%</td></tr>
+<tr><td>Corporate Communications</td><td>2-year PG in journalism, mass communication or PR, 60%</td></tr>
+<tr><td>Technical</td><td>4-year engineering degree in electronics or a related field, 60%</td></tr>
+<tr><td>Company Secretary</td><td>Qualified CS</td></tr>
+<tr><td>Rajbhasha</td><td>Master's with Hindi and English as listed, 60%</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">Only full-time or regular courses count. An executive or distance MBA will not meet the rule.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age Limit and Relaxation</h2>
+<p style="font-size:20px;line-height:1.9;">Age is counted on 30 November 2026. The upper limit starts at 32 years for Deputy Manager and goes up to 50 years for Additional GM. SC and ST candidates get five more years, OBC three and PwD ten. After relaxation no one can be older than 58.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Hard Copy Checklist</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Printed and signed application</li>
+<li>10th and 12th certificates</li>
+<li>Degree, mark sheets and CGPA conversion</li>
+<li>Appointment and experience letters from every employer</li>
+<li>Last three months' pay slips and company ID</li>
+<li>NOC, or application through proper channel, for PSU and government staff</li>
+<li>A pen picture, which is a short note on your career</li>
+<li>Category certificate and fee receipt</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">Send it by speed post, registered post or courier. Do it by 10 January if you live far from Hyderabad, so that a postal delay does not cost you the chance.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Write the Pen Picture</h2>
+<p style="font-size:20px;line-height:1.9;">Keep it to one page. Start with your present post and team size. Then give three results with numbers, for example a dispute settled, a cost reduced or a system introduced. Close with why your work fits the ECIL post. Selection is by interview, so this page often sets the first question.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Regular and Backlog Posts</h2>
+<p style="font-size:20px;line-height:1.9;">Of the 20 posts, 13 are regular and seven are backlog posts for reserved categories. All of the Senior Manager (Technical), Senior Manager (Law), Corporate Purchase, Corporate Communications and Additional GM (Finance) seats are backlog seats. General candidates should check the PDF before paying Rs. 1,000 for these.</p>
+
 <h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
 <h3 style="font-size:22px;">1. Can freshers apply?</h3>
 <p style="font-size:20px;line-height:1.9;">No. The minimum experience is four years.</p>
@@ -1415,6 +1915,10 @@ JOB_CONTENT["ecil-manager-deputy-manager-advt-13-2026"] = `
 <p style="font-size:20px;line-height:1.9;">The notice mentions shortlisting and a personal interview.</p>
 <h3 style="font-size:22px;">3. Is the hard copy compulsory?</h3>
 <p style="font-size:20px;line-height:1.9;">Yes, by 2 PM on 15 January 2027.</p>
+<h3 style="font-size:22px;">4. Does teaching experience count?</h3>
+<p style="font-size:20px;line-height:1.9;">No. Teaching, research and non-profit work are not counted.</p>
+<h3 style="font-size:22px;">5. Can I hand over the form in person?</h3>
+<p style="font-size:20px;line-height:1.9;">No. Hand delivery is not accepted.</p>
 
 <p style="font-size:15px;color:#555;">Details on this page are based on the recruitment notice and public listings available on 23 December 2026. Please match dates, fee and eligibility with the <a href="https://www.ecil.co.in/jobs/Advt_13_2026.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
 `;
@@ -1500,6 +2004,41 @@ JOB_CONTENT["sbi-market-research-process-analyst-2026"] = `
 <tr><td>Official Website</td><td><a href="https://sbi.bank.in" target="_blank" rel="nofollow noopener">sbi.bank.in</a></td></tr>
 </table>
 
+<h2 style="font-size:36px;margin-top:40px;">What Rs. 25 Lakh Really Means</h2>
+<p style="font-size:20px;line-height:1.9;">The figure is the highest possible yearly cost to the company, and it has two parts. At the top of the range, 80% is fixed, which is Rs. 20 lakh. The other 20%, or Rs. 5 lakh, is variable and depends on performance. The bank discusses the final figure with each selected person, so many offers will be lower. Bring your present salary slips to that talk.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What Each Role Does</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Role</th><th>Typical Work</th></tr>
+<tr><td>Market Research Analyst</td><td>Customer surveys, comparing SBI products with other banks, service quality reports</td></tr>
+<tr><td>Process Analyst</td><td>Mapping how a branch or loan process works, finding delays, suggesting changes</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">The first role suits people who like customers and data. The second suits people from operations, quality or business analysis.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Prepare for the Interview</h2>
+<p style="font-size:20px;line-height:1.9;">There is no written exam. The interview has 100 marks and only its marks go into the merit list. Prepare two projects in detail.</p>
+<ul style="font-size:18px;line-height:1.8;">
+<li>What was the problem?</li>
+<li>What data did you use, and how did you collect it?</li>
+<li>What did you suggest, and what changed after that?</li>
+<li>What would you do differently at a bank as large as SBI?</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">For the research post, revise sampling and survey design. For the process post, revise flow charts and root cause analysis.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents Required</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Resume with month and year for each job</li>
+<li>Photo, signature and ID proof</li>
+<li>Date of birth proof</li>
+<li>PG degree and mark sheets that show 60%</li>
+<li>Experience letters, last three months' salary slips and Form-16</li>
+<li>Certificates such as Six Sigma or CBAP, if you have them</li>
+<li>The signed biodata form from the SBI portal</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Reservation</h2>
+<p style="font-size:20px;line-height:1.9;">All four posts are in the UR category. One post in each role is marked for a PwBD candidate with low vision. SC, ST and OBC candidates can apply against UR posts under the general conditions. SC, ST and PwBD candidates pay no fee.</p>
+
 <h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
 <h3 style="font-size:22px;">1. Is this a permanent job?</h3>
 <p style="font-size:20px;line-height:1.9;">No. It is a three-year contract that can be extended by two years.</p>
@@ -1507,6 +2046,10 @@ JOB_CONTENT["sbi-market-research-process-analyst-2026"] = `
 <p style="font-size:20px;line-height:1.9;">No written exam is mentioned.</p>
 <h3 style="font-size:22px;">3. Where is the posting?</h3>
 <p style="font-size:20px;line-height:1.9;">Mumbai, or another place the bank decides.</p>
+<h3 style="font-size:22px;">4. Can a fresher with an MBA apply?</h3>
+<p style="font-size:20px;line-height:1.9;">No. Three years of experience after the qualification is needed.</p>
+<h3 style="font-size:22px;">5. Can the contract go beyond five years?</h3>
+<p style="font-size:20px;line-height:1.9;">No. It is three years with an extension of up to two.</p>
 
 <p style="font-size:15px;color:#555;">Details on this page are based on the recruitment notice and public listings available on 23 December 2026. Please match dates, fee and eligibility with the <a href="https://sbi.bank.in/documents/77530/57941334/22122026_DRAFT+ADVT+_SCO+_37.pdf/56b7f3dc-3371-9845-cd5b-1315ed4ba13b?t=1797933817281" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
 `;

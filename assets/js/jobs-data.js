@@ -339,7 +339,7 @@ const JOBS_DATA = [
     "qualification": "Graduate / B.Com / Engineering Degree or Diploma",
     "ageLimit": "Up to 28 Years (Post Wise)",
     "fee": "Rs. 1,000 | SC/ST/PwBD/Ex-Servicemen: Nil",
-    "description": "ITPO, which runs Bharat Mandapam in New Delhi, has 46 regular posts. Selection uses SSC exam marks or GATE scores. The extended last date is 29 December 2026.",
+    "description": "ITPO, which runs Bharat Mandapam in New Delhi, has 46 posts. Selection uses SSC exam marks or GATE scores. The extended last date is 29 December 2026.",
     "category": "Central Government Jobs",
     "advertisementNo": "4-ITPO(3)/E-I/2026",
     "applicationStartDate": "2026-10-17",
