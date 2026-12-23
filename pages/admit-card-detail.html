@@ -11,7 +11,7 @@
   (function(){
     var id = new URLSearchParams(window.location.search).get('id');
     if(id) document.getElementById('canonicalTag').href =
-      'https://sarthakyojana.in/pages/admit-card-detail.html?id=' + id;
+      'https://sarthakyojana.in/admit-card/' + encodeURIComponent(id) + '.html';
   })();
 </script>
 <link rel="stylesheet" href="../assets/style.css">
@@ -177,7 +177,7 @@
 <div id="ticker-wrap"></div>
 <div class="breadcrumb">
   <div class="breadcrumb-inner" id="bc">
-    <a href="../index.html">Home</a> &rsaquo; <a href="results.html#admit">Admit Cards</a> &rsaquo; Admit Card Detail
+    <a href="/">Home</a> &rsaquo; <a href="results.html#admit">Admit Cards</a> &rsaquo; Admit Card Detail
   </div>
 </div>
 
@@ -191,20 +191,6 @@
 
   <!-- Quick Info Card -->
   <div id="quickCard"></div>
-
-  <!-- Ad Banner -->
-  <div class="ad-banner-wrap" id="adBannerWrap">
-    <span class="ad-banner-label">Advertisements</span>
-    <div class="ad-banner">
-      <ins class="adsbygoogle"
-           style="display:block;width:100%;min-height:90px;"
-           data-ad-client="ca-pub-8602963796651751"
-           data-ad-slot="1013901637"
-           data-ad-format="auto"
-           data-full-width-responsive="true"></ins>
-      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-    </div>
-  </div>
 
   <!-- Full Article Content -->
   <div class="content-article" id="fullContent"></div>
@@ -246,7 +232,7 @@ renderCookieConsent();
 const id = new URLSearchParams(window.location.search).get('id') || '';
 if (!id) { window.location.replace('results.html#admit'); }
 document.getElementById('canonicalTag').href =
-  'https://sarthakyojana.in/pages/admit-card-detail.html?id=' + id;
+  'https://sarthakyojana.in/admit-card/' + encodeURIComponent(id) + '.html';
 
 // Safe data access
 const _admitData = typeof ADMIT_CARDS_DATA !== 'undefined' ? ADMIT_CARDS_DATA : [];
@@ -278,13 +264,13 @@ if (!card) {
     title:       card.title + ' – Download Hall Ticket | SarthakYojana.in',
     description: card.title + ' – Download your admit card / hall ticket. Exam Date: ' + (card.examDate || 'Check official site') + '. Organization: ' + card.organization + '.',
     keywords:    card.title + ', ' + card.organization + ', admit card download, hall ticket 2026',
-    path:        'pages/admit-card-detail.html?id=' + card.id,
+    path:        'admit-card/' + card.id + '.html',
     type:        'Article',
     image:       card.image ? ('assets/images/' + card.image) : undefined,
     breadcrumbs: [
       { name: 'Home', path: '' },
       { name: 'Admit Cards', path: 'pages/results.html#admit' },
-      { name: card.title, path: 'pages/admit-card-detail.html?id=' + card.id }
+      { name: card.title, path: 'admit-card/' + card.id + '.html' }
     ]
   });
 
@@ -294,12 +280,12 @@ if (!card) {
   if (bannerImg && card.image) {
     bannerImg.src = '../assets/images/' + card.image;
     bannerImg.alt = card.title;
-    if (bannerWrap) bannerWrap.style.display = 'block';
+    bannerImg.onload = () => { if (bannerWrap) bannerWrap.style.display = 'block'; };
   }
 
   // Page title & meta — handled by applySEO() above
   document.getElementById('bc').innerHTML =
-    `<a href="../index.html">Home</a> &rsaquo; <a href="results.html#admit">Admit Cards</a> &rsaquo; ${card.title}`;
+    `<a href="/">Home</a> &rsaquo; <a href="results.html#admit">Admit Cards</a> &rsaquo; ${card.title}`;
 
   // Status badge
   // Case-insensitive + tolerant of variants like "Hall Ticket Released" —
@@ -325,7 +311,7 @@ if (!card) {
           ${card.admitCardDate ? `<tr><td>Admit Card Date</td><td><strong style="color:#1565c0;">${card.admitCardDate}</strong></td></tr>` : ''}
           ${card.examDate ? `<tr><td>Exam Date</td><td><strong style="color:#c0392b;">${card.examDate}</strong></td></tr>` : ''}
           <tr><td>Status</td><td>${statusBadge}</td></tr>
-          ${card.officialLink ? `<tr><td>Official Website</td><td><a href="${card.officialLink}" target="_blank" rel="nofollow noopener" style="color:#1565c0;font-weight:600;">${card.officialLink} &rarr;</a></td></tr>` : ''}
+          ${(card.officialLink||card.admitCardLink||card.officialWebsite) ? `<tr><td>Official Website</td><td><a href="${(card.officialLink||card.admitCardLink||card.officialWebsite)}" target="_blank" rel="nofollow noopener" style="color:#1565c0;font-weight:600;">${(card.officialLink||card.admitCardLink||card.officialWebsite)} &rarr;</a></td></tr>` : ''}
         </table>
       </div>
     </div>`;
@@ -334,14 +320,14 @@ if (!card) {
   const _content = typeof ADMIT_CARD_CONTENT !== 'undefined' ? ADMIT_CARD_CONTENT : {};
   const articleHTML = _content[id];
   if (articleHTML) {
-    document.getElementById('fullContent').innerHTML = articleHTML;
+    document.getElementById('fullContent').innerHTML = cleanArticle(articleHTML);
   } else {
     document.getElementById('fullContent').innerHTML = `
       <h2>About ${card.title}</h2>
       <p>${card.organization} has released the ${card.title}. Candidates who applied for this exam can download their admit card / hall ticket from the official website.</p>
       <h2>How to Download Admit Card</h2>
       <ol>
-        <li>Visit the official website: <a href="${card.officialLink || '#'}" target="_blank" rel="nofollow noopener">${card.officialLink || 'Official Website'}</a></li>
+        <li>Visit the official website: <a href="${(card.officialLink||card.admitCardLink||card.officialWebsite) || '#'}" target="_blank" rel="nofollow noopener">${(card.officialLink||card.admitCardLink||card.officialWebsite) || 'Official Website'}</a></li>
         <li>Click on the Admit Card / Hall Ticket download link</li>
         <li>Enter your Registration Number and Date of Birth / Password</li>
         <li>Your admit card will appear on screen</li>
@@ -363,8 +349,8 @@ if (!card) {
   document.getElementById('downloadMeta').innerHTML =
     (card.examDate ? 'Exam Date: <strong style="color:#c0392b;">' + card.examDate + '</strong> &nbsp;|&nbsp; ' : '') +
     'Status: <strong>' + (isReleased ? '✔ Released' : '🕐 Upcoming') + '</strong>';
-  document.getElementById('downloadLinks').innerHTML = card.officialLink
-    ? `<a href="${card.officialLink}" class="download-btn" target="_blank" rel="nofollow noopener">
+  document.getElementById('downloadLinks').innerHTML = (card.officialLink||card.admitCardLink||card.officialWebsite)
+    ? `<a href="${(card.officialLink||card.admitCardLink||card.officialWebsite)}" class="download-btn" target="_blank" rel="nofollow noopener">
         📥 Download Admit Card &rarr;
        </a>`
     : '<p style="color:#888;font-size:13px;">Download link will be available once released. Bookmark this page.</p>';
@@ -372,7 +358,7 @@ if (!card) {
   // More Admit Cards (excluding current)
   const more = _admitData.filter(a => a.id !== id).slice(0, 10);
   document.getElementById('moreAdmitCards').innerHTML = more.map(a =>
-    `<li><a href="admit-card-detail.html?id=${a.id}">${a.title}${a.isNew ? '<span class="new-tag">NEW</span>' : ''}</a></li>`
+    `<li><a href="${itemUrl('admit',a.id)}">${a.title}${a.isNew ? '<span class="new-tag">NEW</span>' : ''}</a></li>`
   ).join('');
 }
 </script>

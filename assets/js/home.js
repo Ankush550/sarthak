@@ -9,7 +9,7 @@ renderTicker();
 renderFooter();
 renderCookieConsent();
 
-const R = "./";
+const R = "/";
 
 // ===============================
 // Quick Links
@@ -23,7 +23,7 @@ const qColors = [
 
 document.getElementById("quickGrid").innerHTML =
 (JOBS_DATA || []).slice(0,12).map((j,i)=>`
-<a href="./pages/job-detail.html?id=${j.id}" class="qlink ${qColors[i]}">
+<a href="${itemUrl('job',j.id)}" class="qlink ${qColors[i]}">
 ${j.title}
 </a>
 `).join("");
@@ -39,7 +39,7 @@ secBox(
 "Results",
 (RESULTS_DATA || []).map(r=>({
   label:r.title,
-  href:R+"pages/item-detail.html?type=result&id="+r.id,
+  href:itemUrl("result",r.id),
   isNew:r.isNew
 })),
 R+"pages/results.html"
@@ -51,7 +51,7 @@ secBox(
 "Admit Cards",
 (ADMIT_CARDS_DATA || []).map(a=>({
   label:a.title,
-  href:R+"pages/admit-card-detail.html?id="+a.id,   // ✅ FIXED
+  href:itemUrl("admit",a.id),   // ✅ FIXED
   isNew:a.isNew
 })),
 R+"pages/results.html#admit"
@@ -62,8 +62,8 @@ R+"pages/results.html#admit"
 secBox(
 "Latest Jobs",
 (JOBS_DATA || []).map(j=>({
-  label:j.title+" — "+(j.totalPosts||j.totalVacancies||"N/A")+" Posts",
-  href:R+"pages/job-detail.html?id="+j.id,
+  label:j.title+" — "+(j.totalPosts?j.totalPosts+" Posts":"See details"),
+  href:itemUrl("job",j.id),
   isNew:j.isNew
 })),
 R+"pages/jobs.html"
@@ -75,47 +75,11 @@ secBox(
 "Answer Key",
 (ANSWER_KEYS_DATA || []).map(a=>({
   label:a.title,
-  href:R+"pages/item-detail.html?type=answer&id="+a.id,
+  href:itemUrl("answer",a.id),
   isNew:a.isNew
 })),
 R+"pages/results.html#answer"
 );
-
-
-// ===============================
-// ROW 2
-// ===============================
-
-document.getElementById("row3").innerHTML =
-
-secBox("📋 Syllabus",[
-
-
-],"#")
-
-+
-
-secBox("📝 Previous Papers",[
-
-],"#")
-
-+
-
-secBox(
-"📚 Admit Cards",
-(ADMIT_CARDS_DATA || []).map(a=>({
-  label:a.title,
-  href:R+"pages/admit-card-detail.html?id="+a.id,   // ✅ FIXED
-  isNew:a.isNew
-})),
-R+"pages/results.html#admit"
-)
-
-+
-
-secBox("🗓️ Exam Calendar",[
-
-],"#");
 
 
 // ===============================
@@ -142,7 +106,7 @@ secBox(
 "💰 Scholarship",
 (SCHOLARSHIPS_DATA || []).map(s=>({
   label:s.title,
-  href:R+"pages/scholarship-detail.html?id="+s.id,
+  href:itemUrl("scholarship",s.id),
   isNew:s.isNew
 })),
 R+"pages/scholarships.html"
@@ -150,25 +114,18 @@ R+"pages/scholarships.html"
 
 +
 
-secBox("🌐 State Jobs",[
-{label:"UP Govt Jobs 2026",href:"#",isNew:true},
-{label:"Rajasthan Govt Jobs 2026",href:"#",isNew:true},
-{label:"Bihar Govt Jobs 2026",href:"#"},
-{label:"MP Govt Jobs 2026",href:"#"},
-{label:"Haryana Govt Jobs 2026",href:"#"},
-{label:"Gujarat Govt Jobs 2026",href:"#"}
-],"#")
+secBox("🌐 State Jobs",
+  ["Uttar Pradesh","Rajasthan","Bihar","Maharashtra","Punjab","Gujarat","Jharkhand","Chhattisgarh","Karnataka","Assam","West Bengal"]
+  .filter(st=>JOBS_DATA.some(j=>matchState(j,st)))
+  .map(st=>({label:st+" Govt Jobs",href:R+"pages/jobs.html?state="+encodeURIComponent(st)})),
+R+"pages/jobs.html")
 
 +
 
-secBox("🏢 PSU Jobs",[
-{label:"ONGC Recruitment 2026",href:"#",isNew:true},
-{label:"BHEL Recruitment 2026",href:"#",isNew:true},
-{label:"NTPC Vacancy 2026",href:"#"},
-{label:"SAIL Recruitment 2026",href:"#"},
-{label:"GAIL Recruitment 2026",href:"#"},
-{label:"HAL Vacancy 2026",href:"#"}
-],"#");
+secBox("🏢 PSU Jobs",
+  JOBS_DATA.filter(j=>matchCategory(j,"PSU"))
+  .map(j=>({label:j.title,href:itemUrl("job",j.id),isNew:j.isNew})),
+R+"pages/jobs.html?cat=PSU");
 
 // ===============================
 // FREE ONLINE TOOLS

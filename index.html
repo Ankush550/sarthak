@@ -50,10 +50,15 @@
     </head>
   <body>
 
-  <div id="site-header"></div>
+  <div id="site-header"><!--auto--><div class="hdr-inner">
+<div class="hdr-title"><a href="/" style="color:#fff;text-decoration:none;">SarthakYojana.in</a></div>
+<p class="hdr-sub">Ab Har Sarkari Yojana Hogi Aasan</p>
+</div>
+<nav id="site-nav"><div class="nav-inner"><a href="/" class="active">Home</a><a href="/pages/jobs.html" class="">Latest Job</a><a href="/pages/results.html#admit" class="">Admit Card</a><a href="/pages/results.html" class="">Result</a><a href="/pages/results.html#answer" class="">Answer Key</a><a href="/pages/schemes.html" class="">Schemes</a><a href="/pages/private-jobs.html" class="">Private Jobs</a><a href="/pages/job-finder.html" class="">Job Finder</a><a href="/pages/sitemap.html" class="">Sitemap</a></div></nav>
+<div class="tagline-bar"><b>SarthakYojana</b> — Independent information website for Sarkari Naukri, Results, Admit Cards &amp; Schemes. Not a government website.</div><!--/auto--></div>
 
   <style>
-    .home-layout{
+   .home-layout{
       display:flex;
       gap:16px;
       align-items:flex-start;
@@ -63,22 +68,22 @@
       padding:0 12px;
       box-sizing:border-box;
     }
-    .home-layout #left-sidebar{ width:220px; flex-shrink:0; }
-    .home-layout #right-sidebar{ width:280px; flex-shrink:0; }
-    .home-layout .home-main{ flex:1; min-width:0; max-width:1000px; }
+   .home-layout #left-sidebar{ width:220px; flex-shrink:0; }
+   .home-layout #right-sidebar{ width:280px; flex-shrink:0; }
+   .home-layout.home-main{ flex:1; min-width:0; max-width:1000px; }
 
     /* ── Mobile: stack everything in one column, sidebars go below content ── */
     @media (max-width:900px){
-      .home-layout{
+     .home-layout{
         display:block;
         padding:0 10px;
       }
-      .home-layout #left-sidebar,
-      .home-layout #right-sidebar{
+     .home-layout #left-sidebar,
+     .home-layout #right-sidebar{
         width:100%;
         margin-top:14px;
       }
-      .home-layout .home-main{
+     .home-layout.home-main{
         max-width:100%;
       }
     }
@@ -87,7 +92,7 @@
   <div class="center home-layout">
 
     <!-- ════════ LEFT SIDEBAR (SEO + Navigation) ════════ -->
-    <aside id="left-sidebar"></aside>
+    <aside id="left-sidebar"><!--auto--><div class="sidebar-widget" style="background:#fff;border:1px solid #dde3f0;border-radius:10px;margin-bottom:14px;overflow:hidden;"><div style="background:linear-gradient(135deg,#1a237e,#1565c0);padding:10px 14px;"><h3 style="margin:0;color:#fff;font-size:14px;">🔗 Quick Links</h3></div><div style="padding:6px 0;"><a href="/pages/jobs.html" style="display:block;padding:8px 14px;font-size:12.5px;color:#1565c0;font-weight:600;text-decoration:none;border-bottom:1px solid #f5f6fa;">💼 Latest Jobs</a><a href="/pages/results.html" style="display:block;padding:8px 14px;font-size:12.5px;color:#1565c0;font-weight:600;text-decoration:none;border-bottom:1px solid #f5f6fa;">🏆 Sarkari Result</a><a href="/pages/results.html#admit" style="display:block;padding:8px 14px;font-size:12.5px;color:#1565c0;font-weight:600;text-decoration:none;border-bottom:1px solid #f5f6fa;">📋 Admit Card</a><a href="/pages/results.html#answer" style="display:block;padding:8px 14px;font-size:12.5px;color:#1565c0;font-weight:600;text-decoration:none;border-bottom:1px solid #f5f6fa;">📝 Answer Key</a><a href="/pages/schemes.html" style="display:block;padding:8px 14px;font-size:12.5px;color:#1565c0;font-weight:600;text-decoration:none;border-bottom:1px solid #f5f6fa;">🏛️ Sarkari Yojana</a></div></div><div class="sidebar-widget" style="background:#fff;border:1px solid #dde3f0;border-radius:10px;margin-bottom:14px;overflow:hidden;"><div style="background:linear-gradient(135deg,#27ae60,#2ecc71);padding:10px 14px;"><h3 style="margin:0;color:#fff;font-size:14px;">🎓 Jobs by Education</h3></div><div style="padding:10px;display:flex;flex-wrap:wrap;gap:6px;"><a href="/pages/jobs.html?qual=10th" style="font-size:11px;background:#e8f5e9;color:#1b5e20;padding:5px 10px;border-radius:14px;text-decoration:none;font-weight:600;">10th (24)</a><a href="/pages/jobs.html?qual=12th" style="font-size:11px;background:#e8f5e9;color:#1b5e20;padding:5px 10px;border-radius:14px;text-decoration:none;font-weight:600;">12th (18)</a><a href="/pages/jobs.html?qual=ITI" style="font-size:11px;background:#e8f5e9;color:#1b5e20;padding:5px 10px;border-radius:14px;text-decoration:none;font-weight:600;">ITI (16)</a><a href="/pages/jobs.html?qual=Diploma" style="font-size:11px;background:#e8f5e9;color:#1b5e20;padding:5px 10px;border-radius:14px;text-decoration:none;font-weight:600;">Diploma (30)</a><a href="/pages/jobs.html?qual=Graduate" style="font-size:11px;background:#e8f5e9;color:#1b5e20;padding:5px 10px;border-radius:14px;text-decoration:none;font-weight:600;">Graduate (16)</a><a href="/pages/jobs.html?qual=Engineering" style="font-size:11px;background:#e8f5e9;color:#1b5e20;padding:5px 10px;border-radius:14px;text-decoration:none;font-weight:600;">Engineering (14)</a><a href="/pages/jobs.html?qual=Postgraduate" style="font-size:11px;background:#e8f5e9;color:#1b5e20;padding:5px 10px;border-radius:14px;text-decoration:none;font-weight:600;">Postgraduate (2)</a></div></div><div class="sidebar-widget" style="background:#fff;border:1px solid #dde3f0;border-radius:10px;margin-bottom:14px;overflow:hidden;"><div style="background:linear-gradient(135deg,#6a1b9a,#8e24aa);padding:10px 14px;"><h3 style="margin:0;color:#fff;font-size:14px;">📍 Jobs by State</h3></div><div style="padding:10px;display:flex;flex-wrap:wrap;gap:6px;"><a href="/pages/jobs.html?state=Uttar%20Pradesh" style="font-size:11px;background:#f3e5f5;color:#4a148c;padding:5px 10px;border-radius:14px;text-decoration:none;font-weight:600;">Uttar Pradesh (15)</a><a href="/pages/jobs.html?state=Rajasthan" style="font-size:11px;background:#f3e5f5;color:#4a148c;padding:5px 10px;border-radius:14px;text-decoration:none;font-weight:600;">Rajasthan (1)</a><a href="/pages/jobs.html?state=Bihar" style="font-size:11px;background:#f3e5f5;color:#4a148c;padding:5px 10px;border-radius:14px;text-decoration:none;font-weight:600;">Bihar (3)</a><a href="/pages/jobs.html?state=Madhya%20Pradesh" style="font-size:11px;background:#f3e5f5;color:#4a148c;padding:5px 10px;border-radius:14px;text-decoration:none;font-weight:600;">Madhya Pradesh (2)</a><a href="/pages/jobs.html?state=Haryana" style="font-size:11px;background:#f3e5f5;color:#4a148c;padding:5px 10px;border-radius:14px;text-decoration:none;font-weight:600;">Haryana (1)</a><a href="/pages/jobs.html?state=Delhi" style="font-size:11px;background:#f3e5f5;color:#4a148c;padding:5px 10px;border-radius:14px;text-decoration:none;font-weight:600;">Delhi (20)</a></div></div><!--/auto--></aside>
 
     <!-- ════════ MAIN CONTENT ════════ -->
     <div class="home-main">
@@ -102,70 +107,94 @@
       <a href="https://whatsapp.com/channel/0029Vb8H18cCHDydoevviH1f" class="wa-btn" rel="nofollow noopener" target="_blank">&#128242; Join WhatsApp for Instant Job Alerts</a>
 
       <!-- Quick Links Grid -->
-      <div class="quick-grid" id="quickGrid"></div>
+      <div class="quick-grid" id="quickGrid"><!--auto--><a href="/jobs/mpsc-group-c-recruitment-2026.html" class="qlink ql-red">
+MPSC Group C Online Form 2026
+</a>
+<a href="/jobs/belagavi-dcc-bank-recruitment-2026.html" class="qlink ql-green">
+Belagavi DCC Bank Vacancy 2026
+</a>
+<a href="/jobs/hal-executive-recruitment-2026.html" class="qlink ql-purple">
+HAL Executive Vacancy 2026 Notification Out
+</a>
+<a href="/jobs/bmc-cooper-hospital-recruitment-2026.html" class="qlink ql-navy">
+BMC Cooper Hospital Vacancy 2026
+</a>
+<a href="/jobs/aai-manager-junior-executive-recruitment-2026.html" class="qlink ql-teal">
+AAI Manager & Junior Executive Vacancy 2026
+</a>
+<a href="/jobs/jssc-jtaacce-para-teacher-recruitment-2026.html" class="qlink ql-orange">
+JSSC JTAACCE Para Teacher Vacancy 2026
+</a>
+<a href="/jobs/cmho-raipur-nhm-recruitment-2026.html" class="qlink ql-olive">
+CMHO Raipur Vacancy 2026
+</a>
+<a href="/jobs/nicl-assistant-recruitment-2026.html" class="qlink ql-maroon">
+NICL Assistant Vacancy 2026
+</a>
+<a href="/jobs/apsc-junior-manager-recruitment-2026.html" class="qlink ql-pink">
+APSC Junior Manager Vacancy 2026
+</a>
+<a href="/jobs/aiims-bilaspur-senior-resident-recruitment-2026.html" class="qlink ql-darkblue">
+AIIMS Bilaspur Senior Resident Vacancy 2026
+</a>
+<a href="/jobs/upsrtc-meerut-conductor-recruitment-2026.html" class="qlink ql-brown">
+UPSRTC Meerut Conductor Vacancy 2026
+</a>
+<a href="/jobs/calcutta-university-agricultural-labour-recruitment-2026.html" class="qlink ql-darkgreen">
+Calcutta University Agricultural Labour Vacancy 2026
+</a><!--/auto--></div>
       <!-- Free Online Tools -->
 <h2 style="font-size:16px;color:#c0392b;margin:14px 0 8px;">🛠️ Free Online Tools</h2>
-<div class="quick-grid" id="toolsGrid"></div>
-
-      <!-- Ad Banner Top -->
-      <div class="ad-banner-wrap">
-        <span class="ad-banner-label">Advertisements</span>
-        <div class="ad-banner">
-          <ins class="adsbygoogle"
-              style="display:block;width:100%;min-height:90px;"
-              data-ad-client="ca-pub-8602963796651751"
-              data-ad-slot="1013901637"
-              data-ad-format="horizontal"
-              data-full-width-responsive="true"></ins>
-          <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-        </div>
-      </div>
+<div class="quick-grid" id="toolsGrid"><!--auto--><a href="/tools/image-resizer.html" class="qlink ql-teal">Image Resizer</a>
+<a href="/tools/jpg-to-pdf.html" class="qlink ql-purple">JPG to PDF</a>
+<a href="/tools/pdf-to-jpg.html" class="qlink ql-orange">PDF to JPG</a>
+<a href="/tools/signature-resizer.html" class="qlink ql-darkblue">Signature Resizer</a><!--/auto--></div>
 
       <!-- Row 1: Results | Admit Cards | Latest Jobs -->
-      <div class="three-col" id="row1"></div>
-
-      <!-- Ad Banner Middle -->
-      <div class="ad-banner-wrap">
-        <span class="ad-banner-label">Advertisements</span>
-        <div class="ad-banner">
-          <ins class="adsbygoogle"
-              style="display:block;width:100%;min-height:90px;"
-              data-ad-client="ca-pub-8602963796651751"
-              data-ad-slot="1013901637"
-              data-ad-format="horizontal"
-              data-full-width-responsive="true"></ins>
-          <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-        </div>
-      </div>
+      <div class="three-col" id="row1"><!--auto--><div class="sec-box">
+<div class="sec-hdr"><h2>Results</h2></div>
+<ul class="sec-list"><li><a href="/result/oicl-ao-final-result-2026.html">Oriental Insurance OICL AO Final Result 2026</a></li><li><a href="/result/mppsc-mining-inspector-final-result-2026.html">MPPSC Mining Inspector Final Result 2026</a></li><li><a href="/result/hc-calcutta-translator-result-2026.html">High Court Calcutta Translator Result 2026</a></li><li><a href="/result/punjab-sind-bank-so-security-manager-result-2026.html">Punjab and Sind Bank SO Security Manager Result 2026</a></li><li><a href="/result/ssc-je-engineer-final-result-2026.html">SSC JE Engineer Final Result 2026</a></li><li><a href="/result/rssb-hostel-superintendent-grade-2-result-2026.html">RSSB Hostel Superintendent Grade II Final Result 2026</a></li><li><a href="/result/mppsc-ophthalmologist-specialist-result-2026.html">MPPSC Ophthalmologist Specialist Result 2026</a></li><li><a href="/result/gpsc-deputy-section-officer-provisional-list-2026.html">GPSC Deputy Section Officer Provisional List 2026</a></li><li><a href="/result/jpsc-acf-fro-mains-result-2026.html">JPSC ACF Mains Result 2026</a></li><li><a href="/result/mpesb-police-si-subedar-final-result-2026.html">MPESB MP Police SI, Subedar Final Result 2026</a></li></ul>
+<a href="/pages/results.html" class="view-more">View More &raquo;</a>
+</div><div class="sec-box">
+<div class="sec-hdr"><h2>Admit Cards</h2></div>
+<ul class="sec-list"><li><a href="/admit-card/rrb-group-d-application-status-2026.html">RRB Group D Application Status 2026</a></li><li><a href="/admit-card/bpsc-prosecution-officer-admit-card-2026.html">BPSC Prosecution Officer Admit Card 2026</a></li><li><a href="/admit-card/rpsc-senior-teacher-tgt-admit-card-2026.html">RPSC Senior Teacher II TGT Admit Card 2026</a></li><li><a href="/admit-card/cbse-group-abc-skill-test-admit-card-2026.html">CBSE Group A, B, C Skill Test Admit Card 2026</a></li><li><a href="/admit-card/nta-csir-ugc-net-june-exam-city-2026.html">NTA CSIR UGC NET June Exam City Details 2026</a></li><li><a href="/admit-card/upsssc-teacher-cadre-jtc-admit-card-2026.html">UPSSSC Teacher Cadre JTC Admit Card 2026</a></li><li><a href="/admit-card/upsssc-assistant-boring-technician-admit-card-2026.html">UPSSSC Assistant Boring Technician Admit Card 2026</a></li><li><a href="/admit-card/opsc-assistant-professor-admit-card-2026.html">OPSC Assistant Professor Admit Card 2026</a></li><li><a href="/admit-card/jkpsc-prosecuting-officer-mains-admit-card-2026.html">JKPSC Prosecuting Officer Mains Admit Card 2026</a></li><li><a href="/admit-card/mp-apex-bank-admit-card-2026.html">MP Apex Bank Admit Card 2026</a></li></ul>
+<a href="/pages/results.html#admit" class="view-more">View More &raquo;</a>
+</div><div class="sec-box">
+<div class="sec-hdr"><h2>Latest Jobs</h2></div>
+<ul class="sec-list"><li><a href="/jobs/mpsc-group-c-recruitment-2026.html">MPSC Group C Online Form 2026 — 5707 Posts</a></li><li><a href="/jobs/belagavi-dcc-bank-recruitment-2026.html">Belagavi DCC Bank Vacancy 2026 — 104 Posts</a></li><li><a href="/jobs/hal-executive-recruitment-2026.html">HAL Executive Vacancy 2026 Notification Out — 30 Posts</a></li><li><a href="/jobs/bmc-cooper-hospital-recruitment-2026.html">BMC Cooper Hospital Vacancy 2026 — 115 Posts</a></li><li><a href="/jobs/aai-manager-junior-executive-recruitment-2026.html">AAI Manager & Junior Executive Vacancy 2026 — 395 Posts</a></li><li><a href="/jobs/jssc-jtaacce-para-teacher-recruitment-2026.html">JSSC JTAACCE Para Teacher Vacancy 2026 — 7299 Posts</a></li><li><a href="/jobs/cmho-raipur-nhm-recruitment-2026.html">CMHO Raipur Vacancy 2026 — 206 Posts</a></li><li><a href="/jobs/nicl-assistant-recruitment-2026.html">NICL Assistant Vacancy 2026 — 500 Posts</a></li><li><a href="/jobs/apsc-junior-manager-recruitment-2026.html">APSC Junior Manager Vacancy 2026 — 31 Posts</a></li><li><a href="/jobs/aiims-bilaspur-senior-resident-recruitment-2026.html">AIIMS Bilaspur Senior Resident Vacancy 2026 — 70 Posts</a></li></ul>
+<a href="/pages/jobs.html" class="view-more">View More &raquo;</a>
+</div><div class="sec-box">
+<div class="sec-hdr"><h2>Answer Key</h2></div>
+<ul class="sec-list"><li><a href="/answer-key/uptet-answer-key-2026.html">UPESSC UPTET 2026 Answer Key</a></li><li><a href="/answer-key/hpsc-ada-answer-key-2026.html">HPSC ADA Answer Key 2026</a></li><li><a href="/answer-key/bpsc-stenographer-answer-key-2026.html">BPSC Stenographer Answer Key 2026</a></li><li><a href="/answer-key/bpsc-aes-answer-key-2026.html">BPSC AES Assistant Environmental Scientist Answer Key 2026</a></li><li><a href="/answer-key/mpsc-group-b-prelims-final-answer-key-2026.html">MPSC Group B Prelims Final Answer Key 2026</a></li><li><a href="/answer-key/rrb-ntpc-ug-answer-key-2026.html">RRB NTPC Undergraduate Answer Key 2026 Out – CEN 07/2025 CBT 1</a></li></ul>
+<a href="/pages/results.html#answer" class="view-more">View More &raquo;</a>
+</div><!--/auto--></div>
 
       <!-- Row 2: Answer Key | Documents/Schemes | Admission -->
-      <div class="three-col" id="row2"></div>
-
-      <!-- Row 2: Syllabus | Previous Papers | Admit Cards | Exam Calendar -->
-      <div class="three-col" id="row3"></div>
+      
 
       <!-- Row 3: Govt Schemes | Scholarship | State Jobs | PSU Jobs -->
-      <div class="three-col" id="row4"></div>
-   
-
-      <!-- Ad Banner Bottom -->
-      <div class="ad-banner-wrap">
-        <span class="ad-banner-label">Advertisements</span>
-        <div class="ad-banner">
-          <ins class="adsbygoogle"
-              style="display:block;width:100%;min-height:90px;"
-              data-ad-client="ca-pub-8602963796651751"
-              data-ad-slot="1013901637"
-              data-ad-format="horizontal"
-              data-full-width-responsive="true"></ins>
-          <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-        </div>
-      </div>
+      <div class="three-col" id="row4"><!--auto--><div class="sec-box">
+<div class="sec-hdr"><h2>🏥 Govt Schemes</h2></div>
+<ul class="sec-list"><li><a href="/pages/schemes.html#scheme-pm-kisan">PM Kisan Samman Nidhi Yojana</a></li><li><a href="/pages/schemes.html#scheme-pm-awas">PM Awas Yojana – Urban (PMAY-U)</a></li><li><a href="/pages/schemes.html#scheme-sukanya-samriddhi">Sukanya Samriddhi Yojana (SSY)</a></li><li><a href="/pages/schemes.html#scheme-ayushman-bharat">Ayushman Bharat PM-JAY</a></li><li><a href="/pages/schemes.html#scheme-pm-mudra">Pradhan Mantri MUDRA Yojana (PMMY)</a></li></ul>
+<a href="/pages/schemes.html" class="view-more">View More &raquo;</a>
+</div><div class="sec-box">
+<div class="sec-hdr"><h2>💰 Scholarship</h2></div>
+<ul class="sec-list"><li><a href="/scholarship/vg-gopal-scholarship-2026.html">VG Gopal Scholarship 2026<span class="new-tag">NEW</span></a></li><li><a href="/scholarship/nsp-pre-matric-scholarship-2026.html">NSP Pre Matric Scholarship 2026<span class="new-tag">NEW</span></a></li><li><a href="/scholarship/prabal-kanya-scholarship-2026.html">Prabal Kanya Scholarship 2026<span class="new-tag">NEW</span></a></li></ul>
+<a href="/pages/scholarships.html" class="view-more">View More &raquo;</a>
+</div><div class="sec-box">
+<div class="sec-hdr"><h2>🌐 State Jobs</h2></div>
+<ul class="sec-list"><li><a href="/pages/jobs.html?state=Uttar%20Pradesh">Uttar Pradesh Govt Jobs</a></li><li><a href="/pages/jobs.html?state=Rajasthan">Rajasthan Govt Jobs</a></li><li><a href="/pages/jobs.html?state=Bihar">Bihar Govt Jobs</a></li><li><a href="/pages/jobs.html?state=Maharashtra">Maharashtra Govt Jobs</a></li><li><a href="/pages/jobs.html?state=Punjab">Punjab Govt Jobs</a></li><li><a href="/pages/jobs.html?state=Gujarat">Gujarat Govt Jobs</a></li><li><a href="/pages/jobs.html?state=Jharkhand">Jharkhand Govt Jobs</a></li><li><a href="/pages/jobs.html?state=Chhattisgarh">Chhattisgarh Govt Jobs</a></li><li><a href="/pages/jobs.html?state=Karnataka">Karnataka Govt Jobs</a></li><li><a href="/pages/jobs.html?state=Assam">Assam Govt Jobs</a></li></ul>
+<a href="/pages/jobs.html" class="view-more">View More &raquo;</a>
+</div><div class="sec-box">
+<div class="sec-hdr"><h2>🏢 PSU Jobs</h2></div>
+<ul class="sec-list"><li><a href="/jobs/hal-executive-recruitment-2026.html">HAL Executive Vacancy 2026 Notification Out</a></li><li><a href="/jobs/aai-manager-junior-executive-recruitment-2026.html">AAI Manager & Junior Executive Vacancy 2026</a></li><li><a href="/jobs/hpcl-graduate-apprentice-recruitment-2026.html">HPCL Graduate Apprentice Vacancy 2026</a></li><li><a href="/jobs/avnl-executive-non-executive-recruitment-2026.html">AVNL Vacancy 2026 Notification Out</a></li><li><a href="/jobs/ntpc-green-energy-recruitment-2026.html">NTPC Green Energy Vacancy 2026</a></li><li><a href="/jobs/bel-havildar-security-recruitment-2026.html">BEL Havildar Vacancy 2026</a></li><li><a href="/jobs/ncl-mining-sirdar-surveyor-recruitment-2026.html">Northern Coalfields Limited Vacancy 2026</a></li><li><a href="/jobs/hal-barrackpore-iti-apprentice-recruitment-2026.html">HAL Barrackpore ITI Apprentice Vacancy 2026</a></li><li><a href="/jobs/cci-management-trainee-junior-assistant-recruitment-2026.html">CCI Recruitment 2026 (Management Trainee, Junior Assistant & More)</a></li><li><a href="/jobs/csc-aadhaar-supervisor-recruitment-2026.html">CSC Aadhaar Supervisor Vacancy 2026</a></li></ul>
+<a href="/pages/jobs.html?cat=PSU" class="view-more">View More &raquo;</a>
+</div><!--/auto--></div>
 
       <!-- SEO Content Section – required for AdSense -->
       <div class="content-section">
         <h2>Latest Sarkari Naukri 2026 – Government Jobs India</h2>
-        <p>SarthakYojana.in is your one-stop destination for all <strong>Sarkari Naukri 2026</strong> notifications across India. We publish the latest central government jobs, state government jobs, PSU recruitment, defence jobs, banking jobs, railway recruitment, SSC notifications, UPSC jobs and more — all updated daily.</p>
+        <p>SarthakYojana.in is an independent website that lists <strong>Sarkari Naukri 2026</strong> notifications across India. We publish the latest central government jobs, state government jobs, PSU recruitment, defence jobs, banking jobs, railway recruitment, SSC notifications, UPSC jobs and more.</p>
         <p>From 10th pass jobs to postgraduate level positions, we cover every qualification level. Whether you are looking for <strong>Group A, B, C or D government jobs</strong>, you will find all active recruitment notifications here with direct links to official websites.</p>
         <h3>Why Choose SarthakYojana?</h3>
         <ul>
@@ -193,11 +222,59 @@
     <!-- ════════ END MAIN CONTENT ════════ -->
 
     <!-- ════════ RIGHT SIDEBAR (Earning + Engagement) ════════ -->
-    <aside id="right-sidebar"></aside>
+    <aside id="right-sidebar"><!--auto--><div class="sidebar-widget" style="background:#fff;border:1px solid #dde3f0;border-radius:10px;margin-bottom:14px;overflow:hidden;"><div style="background:linear-gradient(135deg,#e65100,#ff6f00);padding:10px 14px;"><h3 style="margin:0;color:#fff;font-size:14px;">🔥 Trending Jobs</h3></div><div style="padding:8px;"><a href="/jobs/mpsc-group-c-recruitment-2026.html" style="display:flex;align-items:flex-start;gap:8px;padding:7px 6px;border-bottom:1px solid #f5f6fa;text-decoration:none;"><span style="background:#fff3e0;color:#e65100;font-size:11px;font-weight:700;border-radius:4px;padding:2px 7px;flex-shrink:0;">#1</span><span style="font-size:12px;color:#222;font-weight:600;line-height:1.4;">MPSC Group C Online Form 2026</span></a><a href="/jobs/belagavi-dcc-bank-recruitment-2026.html" style="display:flex;align-items:flex-start;gap:8px;padding:7px 6px;border-bottom:1px solid #f5f6fa;text-decoration:none;"><span style="background:#fff3e0;color:#e65100;font-size:11px;font-weight:700;border-radius:4px;padding:2px 7px;flex-shrink:0;">#2</span><span style="font-size:12px;color:#222;font-weight:600;line-height:1.4;">Belagavi DCC Bank Vacancy 2026</span></a><a href="/jobs/hal-executive-recruitment-2026.html" style="display:flex;align-items:flex-start;gap:8px;padding:7px 6px;border-bottom:1px solid #f5f6fa;text-decoration:none;"><span style="background:#fff3e0;color:#e65100;font-size:11px;font-weight:700;border-radius:4px;padding:2px 7px;flex-shrink:0;">#3</span><span style="font-size:12px;color:#222;font-weight:600;line-height:1.4;">HAL Executive Vacancy 2026 Notification Out</span></a><a href="/jobs/bmc-cooper-hospital-recruitment-2026.html" style="display:flex;align-items:flex-start;gap:8px;padding:7px 6px;border-bottom:1px solid #f5f6fa;text-decoration:none;"><span style="background:#fff3e0;color:#e65100;font-size:11px;font-weight:700;border-radius:4px;padding:2px 7px;flex-shrink:0;">#4</span><span style="font-size:12px;color:#222;font-weight:600;line-height:1.4;">BMC Cooper Hospital Vacancy 2026</span></a><a href="/jobs/aai-manager-junior-executive-recruitment-2026.html" style="display:flex;align-items:flex-start;gap:8px;padding:7px 6px;border-bottom:1px solid #f5f6fa;text-decoration:none;"><span style="background:#fff3e0;color:#e65100;font-size:11px;font-weight:700;border-radius:4px;padding:2px 7px;flex-shrink:0;">#5</span><span style="font-size:12px;color:#222;font-weight:600;line-height:1.4;">AAI Manager & Junior Executive Vacancy 2026</span></a><a href="/jobs/jssc-jtaacce-para-teacher-recruitment-2026.html" style="display:flex;align-items:flex-start;gap:8px;padding:7px 6px;border-bottom:1px solid #f5f6fa;text-decoration:none;"><span style="background:#fff3e0;color:#e65100;font-size:11px;font-weight:700;border-radius:4px;padding:2px 7px;flex-shrink:0;">#6</span><span style="font-size:12px;color:#222;font-weight:600;line-height:1.4;">JSSC JTAACCE Para Teacher Vacancy 2026</span></a></div></div><div class="sidebar-widget" style="background:linear-gradient(135deg,#25D366,#128C7E);border-radius:10px;padding:16px;text-align:center;"><div style="font-size:28px;margin-bottom:6px;">📲</div><h3 style="color:#fff;font-size:14px;margin:0 0 6px;">Never Miss a Job Alert!</h3><p style="color:rgba(255,255,255,0.9);font-size:11px;margin:0 0 12px;">Join our WhatsApp channel for instant updates</p><a href="https://whatsapp.com/channel/0029Vb8H18cCHDydoevviH1f" target="_blank" rel="nofollow noopener" style="display:block;background:#fff;color:#128C7E;font-weight:700;font-size:12.5px;padding:9px;border-radius:6px;text-decoration:none;">💬 Join WhatsApp</a></div><!--/auto--></aside>
 
   </div>
 
-  <div id="site-footer"></div>
+  <div id="site-footer"><!--auto--><div class="footer-main">
+<div class="footer-col">
+<h3>SarthakYojana.in</h3>
+<p style="font-size:11.5px;color:#777;line-height:1.6;">Independent information website. We are not affiliated with any government body. Always check details on the official website before applying.</p>
+</div>
+<div class="footer-col">
+<h3>Govt Jobs</h3>
+<ul>
+<li><a href="/pages/jobs.html">Latest Jobs</a></li>
+<li><a href="/pages/jobs.html?cat=Defence">Defence Jobs</a></li>
+<li><a href="/pages/jobs.html?cat=Railway">Railway Jobs</a></li>
+<li><a href="/pages/jobs.html?cat=Banking">Banking Jobs</a></li>
+<li><a href="/pages/jobs.html?cat=SSC">SSC Jobs</a></li>
+</ul>
+</div>
+<div class="footer-col">
+<h3>Results</h3>
+<ul>
+<li><a href="/pages/results.html">Latest Results</a></li>
+<li><a href="/pages/results.html#admit">Admit Cards</a></li>
+<li><a href="/pages/results.html#answer">Answer Keys</a></li>
+</ul>
+</div>
+<div class="footer-col">
+<h3>Quick Links</h3>
+<ul>
+<li><a href="/pages/job-finder.html">Job Finder</a></li>
+<li><a href="/pages/private-jobs.html">Private Jobs</a></li>
+<li><a href="/pages/search.html">Search Jobs</a></li>
+<li><a href="/pages/about-us.html">About Us</a></li>
+<li><a href="/pages/contact.html">Contact Us</a></li>
+<li><a href="/pages/privacy-policy.html">Privacy Policy</a></li>
+<li><a href="/pages/disclaimer.html">Disclaimer</a></li>
+<li><a href="/pages/terms-conditions.html">Terms &amp; Conditions</a></li>
+<li><a href="/pages/sitemap.html">Sitemap</a></li>
+</ul>
+</div>
+</div>
+<div class="footer-bottom">
+<a href="/">Home</a>
+<a href="/pages/about-us.html">About Us</a>
+<a href="/pages/sitemap.html">Sitemap</a>
+<a href="/pages/contact.html">Contact Us</a>
+<a href="/pages/disclaimer.html">Disclaimer</a>
+<a href="/pages/privacy-policy.html">Privacy Policy</a>
+<a href="/pages/terms-conditions.html">Terms &amp; Conditions</a>
+<br style="margin-bottom:6px;">
+&copy; 2026 SarthakYojana.in — All Rights Reserved | Sarkari Naukri | Sarkari Result | Sarkari Yojana
+</div><!--/auto--></div>
   <!-- Data -->
   <script src="./assets/js/jobs-data.js"></script>
   <script src="./assets/js/result-data.js"></script>
@@ -211,13 +288,6 @@
   <script src="./assets/js/scholarships-data.js"></script>
   <script src="./assets/js/scholarship-content.js"></script>
   <script src="./assets/js/home.js"></script>
-
-  <script>
-    // Sidebars render hone ke baad call karo (home.js already
-    // JOBS_DATA/ADMIT_CARDS_DATA use kar leta hai render karne ke liye)
-    renderLeftSidebar();
-    renderRightSidebar();
-  </script>
 
   </body>
   </html>

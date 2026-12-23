@@ -45,36 +45,19 @@ function parseFlexibleDate(str) {
   return null;
 }
 
-// ── Resolve a job/item's display status without wrongly showing
-//    "Expired" just because a date failed to parse or is stale.
-//    Priority: explicit non-ambiguous "closed/expired" status wins.
-//    Otherwise a valid parsed date drives open/closing_soon/expired.
-//    If the date can't be parsed OR is stale but the editor explicitly
-//    marked it open, we trust the editor rather than silently hiding
-//    a live job listing. ──────────────────────────────────────────
+// ── Status of a job, decided by its last date ────────────────────
+// expired: last date has passed | closing_soon: 0-7 days left | open
+// upcoming / unknown: no usable date in the data
 function resolveJobStatus(j) {
-  var explicit = (j.status || '').toString().trim().toLowerCase();
-  var isExplicitClosed = explicit === 'closed' || explicit === 'expired';
-  if (isExplicitClosed) return 'expired';
-
-  var raw = j.lastDate || j.lastDateDisplay;
-  var d = parseFlexibleDate(raw);
-
+  var explicit = String(j.status || '').trim().toLowerCase();
+  if (explicit === 'closed' || explicit === 'expired') return 'expired';
+  var d = parseFlexibleDate(j.lastDate) || parseFlexibleDate(String(j.lastDateDisplay || '').replace(/\s*\(.*$/, ''));
   if (d) {
     var today = new Date(); today.setHours(0, 0, 0, 0);
-    var diff = Math.ceil((d - today) / 86400000);
-    if (diff > 7) return 'open';
-    if (diff >= 0) return 'closing_soon';
-    // Date has passed — but if the editor explicitly says it's still
-    // open, trust that instead of silently marking it Expired.
-    if (explicit === 'open' || explicit === 'closing_soon') return 'closing_soon';
-    return 'expired';
+    var diff = Math.round((d - today) / 86400000);
+    return diff < 0 ? 'expired' : diff <= 7 ? 'closing_soon' : 'open';
   }
-
-  // Date unparseable — fall back fully to explicit status if usable,
-  // otherwise default to "open" rather than incorrectly showing Closed.
-  if (explicit === 'open' || explicit === 'closing_soon') return explicit;
-  return 'open';
+  return explicit === 'upcoming' ? 'upcoming' : 'unknown';
 }
 
 // ── Mobile menu toggle ──────────────────────────────
@@ -103,8 +86,7 @@ function searchFrom(inputId) {
   if (!el) return;
   var q = el.value.trim();
   if (!q) { el.focus(); return; }
-  var isSubPage = window.location.pathname.indexOf('/pages/') !== -1;
-  var url = isSubPage ? 'search.html?q=' : 'pages/search.html?q=';
+  var url = '/pages/search.html?q=';
   window.location.href = url + encodeURIComponent(q);
 }
 

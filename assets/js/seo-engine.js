@@ -31,11 +31,10 @@
 const SEO = {
   domain:    'https://sarthakyojana.in',
   siteName:  'SarthakYojana.in',
-  defaultOgImage: 'https://sarthakyojana.in/assets/og-default.jpg',
+  defaultOgImage: 'https://sarthakyojana.in/assets/images/logo.png',
   twitterHandle:  '@sarthakyojana',
-  orgLogo:   'https://sarthakyojana.in/assets/logo.png',
+  orgLogo:   'https://sarthakyojana.in/assets/images/logo.png',
   orgDescription: 'Free Sarkari Naukri portal for Government Jobs, Results, Admit Cards and Sarkari Yojana',
-  orgFoundingDate: '2022',
   orgAreaServed: 'India',
   orgContactEmail: 'Ankush.Jain70146@gmail.com',
   locale:    'hi_IN',
@@ -138,7 +137,6 @@ function applySEO(cfg) {
     "url": SEO.domain,
     "logo": SEO.orgLogo,
     "description": SEO.orgDescription,
-    "foundingDate": SEO.orgFoundingDate,
     "areaServed": SEO.orgAreaServed,
     "contactPoint": SEO.orgContactEmail ? {
       "@type": "ContactPoint",
@@ -167,7 +165,7 @@ function applySEO(cfg) {
   }
 
   // ── 10. Page-type-specific schema ───────────────────────────
-  if (cfg.type === 'JobPosting' && cfg.job) {
+  if (cfg.type === 'JobPosting' && cfg.job && /open|closing_soon/.test(cfg.job.status) && cfg.job.datePosted) {
     _setSchema('seo-jobposting-schema', _buildJobPostingSchema(cfg.job, url));
   } else if (cfg.type === 'CollectionPage') {
     _setSchema('seo-collectionpage-schema', {
@@ -243,8 +241,7 @@ function _buildJobPostingSchema(job, url) {
     "hiringOrganization": {
       "@type": "Organization",
       "name": job.organization,
-      "sameAs": job.orgWebsite || job.officialNotification || SEO.domain,
-      "logo": { "@type": "ImageObject", "url": SEO.orgLogo }
+      "sameAs": job.officialWebsite || job.orgWebsite || job.officialNotification
     },
     "jobLocation": {
       "@type": "Place",

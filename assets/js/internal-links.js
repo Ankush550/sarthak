@@ -39,15 +39,15 @@ function renderInternalLinks(currentId, currentCategory) {
   var crossLinks = [];
   if (allAdmits.length) {
     var ac = allAdmits[Math.floor(Math.random() * allAdmits.length)];
-    crossLinks.push({label: ac.title, href: 'admit-card-detail.html?id=' + ac.id, type: '📋 Admit Card'});
+    crossLinks.push({label: ac.title, href: itemUrl('admit', ac.id), type: '📋 Admit Card'});
   }
   if (allResults.length) {
     var rs = allResults[Math.floor(Math.random() * allResults.length)];
-    crossLinks.push({label: rs.title, href: 'item-detail.html?type=result&id=' + rs.id, type: '🏆 Result'});
+    crossLinks.push({label: rs.title, href: itemUrl('result', rs.id), type: '🏆 Result'});
   }
   if (allAnswers.length) {
     var ak = allAnswers[Math.floor(Math.random() * allAnswers.length)];
-    crossLinks.push({label: ak.title, href: 'item-detail.html?type=answer&id=' + ak.id, type: '📝 Answer Key'});
+    crossLinks.push({label: ak.title, href: itemUrl('answer', ak.id), type: '📝 Answer Key'});
   }
 
   if (!related.length && !crossLinks.length) return;
@@ -60,7 +60,7 @@ function renderInternalLinks(currentId, currentCategory) {
     html += '<ul style="list-style:none;padding:0;margin:0 0 18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:8px;">';
     related.forEach(function(j) {
       html += '<li style="background:#f7f9ff;border:1px solid #e4e9f7;border-radius:6px;padding:9px 12px;">' +
-        '<a href="job-detail.html?id=' + j.id + '" style="color:#1565c0;font-weight:600;text-decoration:none;font-size:13px;line-height:1.4;display:block;">' +
+        '<a href="' + itemUrl('job', j.id) + '" style="color:#1565c0;font-weight:600;text-decoration:none;font-size:13px;line-height:1.4;display:block;">' +
         j.title +
         '</a></li>';
     });

@@ -12,7 +12,7 @@
     var id = new URLSearchParams(window.location.search).get('id');
     if(id) {
       document.getElementById('canonicalTag').href =
-        'https://sarthakyojana.in/pages/scholarship-detail.html?id=' + id;
+        'https://sarthakyojana.in/scholarship/' + encodeURIComponent(id) + '.html';
     }
   })();
 </script>
@@ -88,7 +88,7 @@
 <body>
 <div id="site-header"></div>
 <div id="ticker-wrap"></div>
-<div class="breadcrumb"><div class="breadcrumb-inner" id="bc"><a href="../index.html">Home</a> &rsaquo; Scholarship Detail</div></div>
+<div class="breadcrumb"><div class="breadcrumb-inner" id="bc"><a href="/">Home</a> &rsaquo; Scholarship Detail</div></div>
 
 <div class="center">
   <div class="job-banner" id="bannerWrap" style="display:none;">
@@ -100,36 +100,8 @@
   <!-- Quick Info Card -->
   <div id="quickCard"></div>
 
-  <!-- Advertisements -->
-  <div class="ad-banner-wrap" id="adBannerWrap">
-    <span class="ad-banner-label">Advertisements</span>
-    <div class="ad-banner">
-      <ins class="adsbygoogle"
-           style="display:block;width:100%;min-height:90px;"
-           data-ad-client="ca-pub-8602963796651751"
-           data-ad-slot="1013901637"
-           data-ad-format="auto"
-           data-full-width-responsive="true"></ins>
-      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-    </div>
-  </div>
-
   <!-- Full Article Content -->
   <div class="content-article" id="fullContent"></div>
-
-  <!-- Ad Banner Middle -->
-  <div class="ad-banner-wrap">
-    <span class="ad-banner-label">Advertisements</span>
-    <div class="ad-banner">
-      <ins class="adsbygoogle"
-           style="display:block;width:100%;min-height:90px;"
-           data-ad-client="ca-pub-8602963796651751"
-           data-ad-slot="1013901637"
-           data-ad-format="auto"
-           data-full-width-responsive="true"></ins>
-      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-    </div>
-  </div>
 
   <!-- Apply Box -->
   <div class="apply-box" id="applyBox" style="display:none;">
@@ -163,7 +135,7 @@ renderCookieConsent();
 
 const id = new URLSearchParams(window.location.search).get('id') || '';
 if (!id) { window.location.replace('scholarships.html'); }
-document.getElementById('canonicalTag').href = 'https://sarthakyojana.in/pages/scholarship-detail.html?id=' + id;
+document.getElementById('canonicalTag').href = 'https://sarthakyojana.in/scholarship/' + encodeURIComponent(id) + '.html';
 
 const sch = (typeof SCHOLARSHIPS_DATA !== 'undefined' ? SCHOLARSHIPS_DATA : []).find(s => s.id === id);
 
@@ -183,7 +155,7 @@ if (!sch) {
   notFoundRobotsTag.content = 'noindex, follow';
   document.getElementById('canonicalTag').href = 'https://sarthakyojana.in/pages/scholarships.html';
 } else {
-  document.getElementById('bc').innerHTML = `<a href="../index.html">Home</a> &rsaquo; <a href="scholarships.html">Scholarships</a> &rsaquo; ${sch.title}`;
+  document.getElementById('bc').innerHTML = `<a href="/">Home</a> &rsaquo; <a href="scholarships.html">Scholarships</a> &rsaquo; ${sch.title}`;
 
   // Banner image (if provided in data)
   if (sch.image) {
@@ -201,12 +173,12 @@ if (!sch) {
     title:       sch.title + ' – ' + sch.provider + ' | Eligibility, Amount & Apply | SarthakYojana.in',
     description: (sch.shortDescription || sch.title) + ' Check eligibility, amount, documents and apply online at SarthakYojana.in.',
     keywords:    sch.title + ', ' + sch.provider + ', scholarship 2026, sarkari scholarship 2026, student scholarship',
-    path:        'pages/scholarship-detail.html?id=' + sch.id,
+    path:        'scholarship/' + sch.id + '.html',
     type:        'Article',
     breadcrumbs: [
       { name: 'Home', path: '' },
       { name: 'Scholarship 2026', path: 'pages/scholarships.html' },
-      { name: sch.title, path: 'pages/scholarship-detail.html?id=' + sch.id }
+      { name: sch.title, path: 'scholarship/' + sch.id + '.html' }
     ]
   });
 
@@ -235,7 +207,7 @@ if (!sch) {
   // Full article content from SCHOLARSHIP_CONTENT
   const articleContent = (typeof SCHOLARSHIP_CONTENT !== 'undefined') ? SCHOLARSHIP_CONTENT[id] : null;
   if (articleContent) {
-    document.getElementById('fullContent').innerHTML = articleContent;
+    document.getElementById('fullContent').innerHTML = cleanArticle(articleContent);
   } else {
     document.getElementById('fullContent').innerHTML = `
       <h2>About ${sch.title}</h2>
@@ -256,7 +228,7 @@ if (!sch) {
   // Similar scholarships
   const sim = SCHOLARSHIPS_DATA.filter(s => s.id !== id).slice(0, 10);
   document.getElementById('similarScholarships').innerHTML = sim.map(s =>
-    `<li><a href="scholarship-detail.html?id=${s.id}">${s.title} – ${s.provider}</a></li>`
+    `<li><a href="${itemUrl('scholarship',s.id)}">${s.title} – ${s.provider}</a></li>`
   ).join('');
 }
 </script>

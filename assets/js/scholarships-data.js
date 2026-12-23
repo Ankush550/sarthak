@@ -21,7 +21,7 @@ const SCHOLARSHIPS_DATA = [
     startDate: "June 2026 (Tentative)",
     lastDate: "End of July 2026 (Tentative)",
     shortDescription: "Financial assistance of ₹7,200–₹12,000/year for dependent children of Tata Steel employees pursuing engineering, medical, diploma, UG, PG or other professional courses.",
-    image: "VG-Gopal.jpeg",
+    image: "VG.jpeg",
     officialLink: "https://www.tatasteel.com/", // TODO: replace with exact official scholarship/HR page link
     applyLink: ""  // leave blank if application is offline-only through HR
   },

@@ -41,7 +41,7 @@ function renderLeftSidebar() {
     closingSoon.forEach(function(x) {
       var dayLabel = x.days === 0 ? 'Today' : x.days === 1 ? 'Tomorrow' : x.days + ' days left';
       var color = x.days <= 2 ? '#c0392b' : '#e65100';
-      html += '<a href="' + R + 'pages/job-detail.html?id=' + x.job.id + '" style="display:block;padding:8px 10px;border-bottom:1px solid #f0f2f8;text-decoration:none;">' +
+      html += '<a href="' + itemUrl('job', x.job.id) + '" style="display:block;padding:8px 10px;border-bottom:1px solid #f0f2f8;text-decoration:none;">' +
         '<div style="font-size:12px;color:#222;font-weight:600;line-height:1.4;margin-bottom:3px;">' + x.job.title + '</div>' +
         '<span style="font-size:10.5px;color:' + color + ';font-weight:700;">⚡ ' + dayLabel + '</span>' +
         '</a>';
@@ -80,9 +80,9 @@ function renderLeftSidebar() {
   html += '<div class="sidebar-widget" style="background:#fff;border:1px solid #dde3f0;border-radius:10px;margin-bottom:14px;overflow:hidden;">';
   html += '<div style="background:linear-gradient(135deg,#6a1b9a,#8e24aa);padding:10px 14px;"><h3 style="margin:0;color:#fff;font-size:14px;">📍 Jobs by State</h3></div>';
   html += '<div style="padding:10px;display:flex;flex-wrap:wrap;gap:6px;">';
-  var states = ['Uttar Pradesh','Rajasthan','Bihar','Madhya Pradesh','Haryana','Delhi','Pan India'];
+  var states = ['Uttar Pradesh','Rajasthan','Bihar','Madhya Pradesh','Haryana','Delhi'];
   states.forEach(function(s) {
-    var count = jobs.filter(function(j){ return j.location === s; }).length;
+    var count = jobs.filter(function(j){ return matchState(j, s); }).length;
     html += '<a href="' + R + 'pages/jobs.html?state=' + encodeURIComponent(s) + '" style="font-size:11px;background:#f3e5f5;color:#4a148c;padding:5px 10px;border-radius:14px;text-decoration:none;font-weight:600;">' + s + (count ? ' (' + count + ')' : '') + '</a>';
   });
   html += '</div></div>';
@@ -102,14 +102,6 @@ function renderRightSidebar() {
 
   var html = '';
 
-  // ── Widget 1: Sticky AdSense Ad ─────────────────────────────
-  html += '<div id="sticky-ad-wrap" style="position:sticky;top:90px;margin-bottom:14px;">';
-  html += '<p style="font-size:10px;color:#999;text-align:center;margin:0 0 4px;">Advertisement</p>';
-  html += '<ins class="adsbygoogle" style="display:block;width:300px;height:600px;margin:0 auto;" ' +
-          'data-ad-client="ca-pub-8602963796651751" data-ad-slot="5544753179" data-ad-format="auto"></ins>';
-  html += '<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>';
-  html += '</div>';
-
   // ── Widget 2: Trending / Recent Jobs ────────────────────────
   var trending = jobs.slice(0, 6);
   if (trending.length) {
@@ -117,7 +109,7 @@ function renderRightSidebar() {
     html += '<div style="background:linear-gradient(135deg,#e65100,#ff6f00);padding:10px 14px;"><h3 style="margin:0;color:#fff;font-size:14px;">🔥 Trending Jobs</h3></div>';
     html += '<div style="padding:8px;">';
     trending.forEach(function(j, i) {
-      html += '<a href="' + R + 'pages/job-detail.html?id=' + j.id + '" style="display:flex;align-items:flex-start;gap:8px;padding:7px 6px;border-bottom:1px solid #f5f6fa;text-decoration:none;">' +
+      html += '<a href="' + itemUrl('job', j.id) + '" style="display:flex;align-items:flex-start;gap:8px;padding:7px 6px;border-bottom:1px solid #f5f6fa;text-decoration:none;">' +
         '<span style="background:#fff3e0;color:#e65100;font-size:11px;font-weight:700;border-radius:4px;padding:2px 7px;flex-shrink:0;">#' + (i+1) + '</span>' +
         '<span style="font-size:12px;color:#222;font-weight:600;line-height:1.4;">' + j.title + '</span>' +
         '</a>';

@@ -15,413 +15,14 @@
       // ✅ FIX: Use encodeURIComponent to properly encode the ID in the canonical URL
       // This prevents duplicate content issues when IDs contain special characters
       document.getElementById('canonicalTag').href = 
-        'https://sarthakyojana.in/pages/job-detail.html?id=' + encodeURIComponent(id);
+        'https://sarthakyojana.in/jobs/' + encodeURIComponent(id) + '.html';
     }
   })();
 </script>
 <link rel="stylesheet" href="../assets/style.css">
 <link rel="stylesheet" href="../assets/css/common-content.css">
 <script src="../assets/js/seo-engine.js"></script>
-<style>
-  
-
-/* ============================================================
-   QUICK INFO CARD — jd-box
-   ============================================================ */
-   
-.jd-box {
-  background: #fff;
-  border: 0.5px solid #dde3f0;
-  border-radius: 12px;
-  overflow: hidden;
-  margin-bottom: 14px;
-  box-shadow: 0 2px 10px rgba(21,101,192,0.08);
-}
-
-.jd-title-bar {
-  background: linear-gradient(135deg, #1a237e 0%, #1565c0 100%);
-  padding: 14px 18px;
-}
-
-.jd-title-bar h1 {
-  color: #fff;
-  font-size: 20.5px;
-  font-weight: 700;
-  line-height: 1.45;
-  margin: 0;
-}
-
-.jd-meta {
-  width: 100%;
-  border-collapse: collapse;
-}
-
-.jd-meta tr {
-  border-bottom: 0.5px solid #f0f2f8;
-  transition: background 0.15s;
-}
-
-.jd-meta tr:last-child {
-  border-bottom: none;
-}
-
-.jd-meta tr:hover {
-  background: #f4f7ff;
-}
-
-.jd-meta td:first-child {
-  width: 38%;
-  padding: 9px 16px;
-  font-size: 18.5px;
-  color: #2d4ea2;
-  font-weight: 800;
-  background: #f7f7f7;
-  border-right: .5px solid #eef0f8;
-  vertical-align: middle;
-}
-
-.jd-meta td:last-child {
-  padding: 9px 16px;
-  font-size: 18px;
-  color: #101018;
-  vertical-align: middle;
-}
-
-/* ============================================================
-   STATUS BADGES
-   ============================================================ */
-.badge-open {
-  display: inline-block;
-  background: #e8f5e9;
-  color: #000000;
-  font-size: 16.5px;
-  font-weight: 800;
-  padding: 3px 12px;
-  border-radius: 20px;
-  border: 1px solid #86f400;
-  letter-spacing: 0.2px;
-}
-
-.badge-soon {
-  display: inline-block;
-  background: #fff8e1;
-  color: #e65100;
-  font-size: 11.5px;
-  font-weight: 700;
-  padding: 3px 12px;
-  border-radius: 20px;
-  border: 1px solid #ffcc02;
-  letter-spacing: 0.2px;
-}
-
-.badge-closed {
-  display: inline-block;
-  background: #fce4ec;
-  color: #b71c1c;
-  font-size: 11.5px;
-  font-weight: 700;
-  padding: 3px 12px;
-  border-radius: 20px;
-  border: 1px solid #ef9a9a;
-  letter-spacing: 0.2px;
-}
-
-/* ============================================================
-   ARTICLE WRAPPER
-   ============================================================ */
-.content-article {
-  background: #fff;
-  border: 0.5px solid #dde3f0;
-  border-radius: 12px;
-  padding: 18px 20px;
-  margin-bottom: 12px;
-  font-size: 13px;
-  color: #333;
-  line-height: 1.8;
-  box-shadow: 0 1px 6px rgba(21,101,192,0.05);
-}
-
-/* ============================================================
-   ARTICLE HEADINGS
-   ============================================================ */
-.content-article h2 {
-  font-size: 20.5px;
-  color: #2600fe;
-  font-weight: 800;
-  margin: 22px 0 10px;
-  padding: 8px 12px 8px 14px;
-  background: #f0f4ff;
-  border-left: 4px solid #1565c0;
-  border-radius: 0 6px 6px 0;
-  line-height: 1.4;
-}
-
-.content-article h2:first-child {
-  margin-top: 10;
-}
-.content-article h3 {
-  font-size: 20px;
-  color: #1565c0;
-  font-weight: 700;
-  margin: 14px 0 7px;
-  padding-left: 10px;
-  border-left: 3px solid #90caf9;
-}
-
-.content-article p {
-  margin-bottom: 10px;
-}
-
-.content-article ul,
-.content-article ol {
-  padding-left: 200px;
-  margin-bottom: 10px;
-}
-
-.content-article ul li,
-.content-article ol li {
-  margin-bottom: 5px;
-}
-
-.content-article strong {
-  color: #1a1a2e;
-}
-
-/* ============================================================
-   TABLES — .detail-table (used in job-content.js articles)
-   ============================================================ */
-.detail-table,
-.content-article table {
-  width: 100%;
-  border-collapse: collapse;
-  margin: 12px 0 18px;
-  font-size: 12.5px;
-  border-radius: 8px;
-  overflow: hidden;
-}
-
-.detail-table thead th,
-.content-article table thead th {
-  background: linear-gradient(135deg, #1a237e 0%, #1565c0 100%);
-  color: #fff;
-  font-weight: 800;
-  padding: 12px;
-  text-align: left;
-}
-
-.detail-table tbody td,
-.content-article table tbody td {
-  padding: 10px 12px;
-  border-bottom: 0.5px solid #f0f2f8;
-}
-
-.detail-table tbody tr:last-child td,
-.content-article table tbody tr:last-child td {
-  border-bottom: none;
-}
-
-.detail-table tbody tr:nth-child(even),
-.content-article table tbody tr:nth-child(even) {
-  background: #f9fbff;
-}
-
-.detail-table tbody tr:hover,
-.content-article table tbody tr:hover {
-  background: #eef4ff;
-}
-
-/* ============================================================
-   APPLY BOX
-   ============================================================ */
-.apply-sec {
-  background: #fff;
-  border: 0.5px solid #dde3f0;
-  border-radius: 12px;
-  padding: 18px 20px;
-  margin-bottom: 12px;
-  box-shadow: 0 1px 6px rgba(21,101,192,0.05);
-}
-
-.apply-sec h2 {
-  font-size: 20px;
-  color: #2600fe;
-  font-weight: 800;
-  margin: 0 0 10px;
-  padding: 0;
-  background: none;
-  border: none;
-}
-
-.apply-meta {
-  font-size: 12.5px;
-  color: #666;
-  margin-bottom: 14px;
-  padding: 8px 0;
-}
-
-.apply-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-
-.apply-btn-main {
-  display: inline-block;
-  background: linear-gradient(135deg, #1a237e 0%, #1565c0 100%);
-  color: #fff;
-  padding: 12px 28px;
-  border-radius: 6px;
-  text-decoration: none;
-  font-weight: 700;
-  font-size: 14px;
-  transition: transform 0.1s, box-shadow 0.2s;
-}
-
-.apply-btn-main:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(21,101,192,0.25);
-  text-decoration: none;
-  color: #fff;
-}
-
-/* ============================================================
-   NRI / INTERNATIONAL SECTION
-   ============================================================ */
-#nriBox, #timezoneBox {
-  display: none;
-  background: #fff;
-  border: 0.5px solid #dde3f0;
-  border-radius: 12px;
-  padding: 18px 20px;
-  margin-bottom: 12px;
-  box-shadow: 0 1px 6px rgba(21,101,192,0.05);
-}
-
-#nriBox h2,
-#timezoneBox h2 {
-  font-size: 18px;
-  color: #2600fe;
-  font-weight: 800;
-  margin: 0 0 14px;
-  padding: 0;
-}
-
-#currencyGrid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
-  gap: 12px;
-  margin-bottom: 16px;
-}
-
-/* ============================================================
-   SIMILAR JOBS SECTION
-   ============================================================ */
-.sec-box {
-  background: #fff;
-  border: 0.5px solid #dde3f0;
-  border-radius: 12px;
-  overflow: hidden;
-  margin-bottom: 12px;
-  box-shadow: 0 1px 6px rgba(21,101,192,0.05);
-}
-
-.sec-hdr {
-  background: linear-gradient(135deg, #1a237e 0%, #1565c0 100%);
-  padding: 14px 18px;
-}
-
-.sec-hdr h2 {
-  color: #fff;
-  font-size: 18px;
-  font-weight: 700;
-  margin: 0;
-}
-
-.sec-list {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-}
-
-.sec-list li {
-  border-bottom: 0.5px solid #f0f2f8;
-  padding: 0;
-}
-
-.sec-list li:last-child {
-  border-bottom: none;
-}
-
-.sec-list a {
-  display: block;
-  padding: 12px 18px;
-  color: #1565c0;
-  text-decoration: none;
-  font-size: 13px;
-  line-height: 1.6;
-  transition: background 0.15s;
-}
-
-.sec-list a:hover {
-  background: #f4f7ff;
-  color: #0d47a1;
-  text-decoration: none;
-}
-
-.new-tag {
-  display: inline-block;
-  background: #c0392b;
-  color: #fff;
-  font-size: 10px;
-  font-weight: 700;
-  padding: 1px 6px;
-  border-radius: 3px;
-  margin-left: 8px;
-}
-
-.view-more {
-  display: block;
-  text-align: center;
-  padding: 12px 18px;
-  color: #1565c0;
-  text-decoration: none;
-  font-weight: 600;
-  font-size: 13px;
-  border-top: 0.5px solid #f0f2f8;
-  transition: background 0.15s;
-}
-
-.view-more:hover {
-  background: #f4f7ff;
-  text-decoration: none;
-}
-
-/* ============================================================
-   RESPONSIVE
-   ============================================================ */
-@media (max-width: 600px) {
-  .jd-meta td:first-child {
-    font-size: 14.5px;
-  }
-  .jd-meta td:last-child {
-    font-size: 14px;
-  }
-  .apply-links {
-    flex-direction: column;
-  }
-  .apply-btn-main {
-    width: 100%;
-    text-align: center;
-  }
-  #currencyGrid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-  .content-article ul,
-  .content-article ol {
-    padding-left: 20px;
-  }
-}
-</style>
+<link rel="stylesheet" href="../assets/css/detail.css">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8602963796651751" crossorigin="anonymous"></script>
   <!-- Google Analytics GA4 – G-HG8H9C38KD -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-HG8H9C38KD"></script>
@@ -439,7 +40,7 @@
 <div id="site-header"></div>
 <div id="ticker-wrap"></div>
 <div class="breadcrumb"><div class="breadcrumb-inner" id="bc">
-  <a href="../index.html">Home</a> &rsaquo; Latest Job
+  <a href="/">Home</a> &rsaquo; Latest Job
 </div></div>
 
 <div class="center">
@@ -449,16 +50,6 @@
     <div class="apply-meta" id="applyMeta"></div>
     <div class="apply-links" id="applyLinks"></div>
   </div>
-
-  <!-- NRI / International Salary Section -->
-  <div id="nriBox">
-    <h2>📍 International Salary Equivalent</h2>
-    <p style="font-size:12px;color:#666;margin-bottom:12px;">Approximate monthly salary in other countries (exchange rates may vary):</p>
-    <div id="currencyGrid"></div>
-  </div>
-
-  <!-- Timezone Section -->
-  <div id="timezoneBox"></div>
 
   <!-- Full Article Content -->
   <div class="content-article" id="fullContent"></div>
@@ -471,24 +62,11 @@
   </div>
 </div>
 
-  <!-- AdSense Banner -->
-  <div style="margin:10px 0;" id="adBannerWrap">
-    <p style="font-size:11px;color:#888;text-align:center;margin:0 0 3px;">Advertisements</p>
-    <ins class="adsbygoogle"
-         style="display:block;width:100%;min-height:90px;"
-         data-ad-client="ca-pub-8602963796651751"
-         data-ad-slot="1013901637"
-         data-ad-format="auto"
-         data-full-width-responsive="true"></ins>
-    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-  </div>
-
 <div id="site-footer"></div>
-<script src="../assets/js/job-data.js"></script>
+<script src="../assets/js/jobs-data.js"></script>
 <script src="../assets/js/job-content.js"></script>
-<script src="../assets/js/common-render.js"></script>
+<script src="../assets/js/common.js"></script>
 <script src="../assets/js/main.js"></script>
-<script src="../assets/js/job-detail.js"></script>
 <script src="../assets/js/internal-links.js"></script>
 <script src="../assets/js/sidebar-widgets.js"></script>
 <script>
@@ -501,7 +79,7 @@ const id = new URLSearchParams(window.location.search).get('id') || '';
 if (!id) { window.location.replace('jobs.html'); }
 
 // ✅ FIX: Use encodeURIComponent for proper canonical URL encoding
-document.getElementById('canonicalTag').href = 'https://sarthakyojana.in/pages/job-detail.html?id=' + encodeURIComponent(id);
+document.getElementById('canonicalTag').href = 'https://sarthakyojana.in/jobs/' + encodeURIComponent(id) + '.html';
 
 const _jobs   = typeof JOBS_DATA        !== 'undefined' ? JOBS_DATA        : [];
 const _pvt    = typeof PRIVATE_JOBS_DATA !== 'undefined' ? PRIVATE_JOBS_DATA : [];
@@ -522,8 +100,6 @@ if (job) {
 
 if (!job) {
   document.getElementById('quickCard').innerHTML = '<div class="content-article"><h1 style="font-size:20px;color:#1a237e;">Job Not Found</h1><p style="text-align:center;color:#c0392b;padding:20px;">Sorry, we could not find this job listing. It may have been moved or the link is incorrect. <a href="jobs.html">Browse All Jobs</a></p></div>';
-  var adWrap = document.getElementById('adBannerWrap');
-  if (adWrap) adWrap.style.display = 'none';
   // ✅ CORRECT: Only mark truly invalid pages as noindex
   // (Default in <head> is now "index, follow" since almost all requests have a valid ?id=)
   let notFoundRobotsTag = document.querySelector('meta[name="robots"]');
@@ -543,7 +119,7 @@ if (!job) {
   }
   
   // Page title & meta
-  document.getElementById('bc').innerHTML = `<a href="../index.html">Home</a> &rsaquo; <a href="jobs.html">Govt Jobs</a> &rsaquo; ${job.title}`;
+  document.getElementById('bc').innerHTML = `<a href="/">Home</a> &rsaquo; <a href="jobs.html">Govt Jobs</a> &rsaquo; ${job.title}`;
 
   // Valid job confirmed — page is already index,follow by default (see <head>).
 
@@ -552,23 +128,19 @@ if (!job) {
     title:       job.title + ' – ' + job.organization + ' Recruitment 2026 | SarthakYojana.in',
     description: (job.description || job.title) + ' Check eligibility, vacancies, salary, last date and apply online at SarthakYojana.in.',
     keywords:    job.title + ', ' + job.organization + ', sarkari naukri 2026, govt jobs 2026, ' + (job.qualification || ''),
-    path:        'pages/job-detail.html?id=' + encodeURIComponent(job.id),
+    path:        'jobs/' + encodeURIComponent(job.id) + '.html',
     type:        'JobPosting',
     job:         job,
     image:       job.image ? ('assets/images/' + job.image) : undefined,
     breadcrumbs: [
       { name: 'Home', path: '' },
       { name: 'Government Jobs 2026', path: 'pages/jobs.html' },
-      { name: job.title, path: 'pages/job-detail.html?id=' + encodeURIComponent(job.id) }
+      { name: job.title, path: 'jobs/' + encodeURIComponent(job.id) + '.html' }
     ]
   });
 
   // Quick info card
-  const statusLabel = job.status === 'open'
-    ? '<span class="badge-open">✔ Open Now</span>'
-    : job.status === 'closing_soon'
-    ? '<span class="badge-soon">⚡ Closing Soon</span>'
-    : '<span class="badge-closed">✖ Closed</span>';
+  const statusLabel = statusBadge(job.status);
 
   document.getElementById('quickCard').innerHTML = `
     <div class="jd-box">
@@ -597,7 +169,7 @@ if (!job) {
   // Full article content from JOB_CONTENT
   const articleContent = JOB_CONTENT[id];
   if (articleContent) {
-    document.getElementById('fullContent').innerHTML = articleContent;
+    document.getElementById('fullContent').innerHTML = cleanArticle(articleContent, {expired: job.status === 'expired'});
     renderInternalLinks(job.id, job.category);
     addContextualLinks();
   } else {
@@ -611,78 +183,18 @@ if (!job) {
   // Apply box
   const applyBox = document.getElementById('applyBox');
   applyBox.style.display = 'block';
-  document.getElementById('applyTitle').textContent = 'Apply Online – ' + job.title;
-  document.getElementById('applyMeta').innerHTML = 'Last Date: <strong style="color:#c0392b;">' + (job.lastDateDisplay || job.lastDate || 'Check Official Site') + '</strong> &nbsp;|&nbsp; Status: <strong>' + (job.status === 'open' ? 'Open Now' : job.status === 'closing_soon' ? 'Closing Soon' : 'Check Official Site') + '</strong>';
+  document.getElementById('applyTitle').textContent = (job.status === 'expired' ? 'Official Links – ' : 'Apply Online – ') + job.title;
+  document.getElementById('applyMeta').innerHTML = 'Last Date: <strong style="color:#c0392b;">' + (job.lastDateDisplay || job.lastDate || 'Check Official Site') + '</strong> &nbsp;|&nbsp; Status: <strong>' + statusBadge(job.status) + '</strong>';
   document.getElementById('applyLinks').innerHTML = job.applyLink ?
-    `<a href="${job.applyLink}" class="apply-btn-main" target="_blank" rel="nofollow noopener">Apply Online &rarr;</a>
+    `<a href="${job.applyLink}" class="apply-btn-main" target="_blank" rel="nofollow noopener">${job.status === 'expired' ? 'Official Website' : 'Apply Online'} &rarr;</a>
      &nbsp;&nbsp;
      <a href="${job.officialNotification || job.applyLink}" target="_blank" rel="nofollow noopener" style="font-size:12.5px;color:#555;">Official Notification PDF</a>` :
     '<p style="color:#888;font-size:12.5px;">Application link will be available soon. Bookmark this page.</p>';
 
-  // ===== NRI Section: Currency + Timezone =====
-  if (job.salaryMin) {
-    document.getElementById('nriBox').style.display = 'block';
-    const salMin = job.salaryMin;
-    const salMax = job.salaryMax || salMin;
-    const currencies = [
-      {code:'USD', symbol:'$', rate:0.0119, flag:'🇺🇸', country:'USA'},
-      {code:'GBP', symbol:'£', rate:0.0094, flag:'🇬🇧', country:'UK'},
-      {code:'AED', symbol:'AED', rate:0.0437, flag:'🇦🇪', country:'UAE/Dubai'},
-      {code:'CAD', symbol:'C$', rate:0.0161, flag:'🇨🇦', country:'Canada'},
-      {code:'AUD', symbol:'A$', rate:0.0181, flag:'🇦🇺', country:'Australia'},
-      {code:'SGD', symbol:'S$', rate:0.0160, flag:'🇸🇬', country:'Singapore'},
-    ];
-    document.getElementById('currencyGrid').innerHTML = currencies.map(c => `
-      <div style="background:#fff;border:1px solid #e0e8f0;border-radius:6px;padding:10px;text-align:center;">
-        <div style="font-size:18px;">${c.flag}</div>
-        <div style="font-size:11px;color:#888;margin:2px 0;">${c.country}</div>
-        <div style="font-size:13px;font-weight:800;color:#0f3460;">
-          ${c.symbol}${Math.round(salMin*c.rate).toLocaleString()} –
-          ${c.symbol}${Math.round(salMax*c.rate).toLocaleString()}
-        </div>
-        <div style="font-size:10px;color:#aaa;">/month</div>
-      </div>`).join('');
-  }
-
-  if (job.lastDate || job.lastDateDisplay) {
-    const lastDateStr = job.lastDate || '';
-    let lastDateObj = lastDateStr ? new Date(lastDateStr + 'T23:59:00+05:30') : null;
-    if (lastDateObj && !isNaN(lastDateObj)) {
-      const timezones = [
-        {name:'🇮🇳 India (IST)', tz:'Asia/Kolkata'},
-        {name:'🇺🇸 New York (EDT)', tz:'America/New_York'},
-        {name:'🇺🇸 California (PDT)', tz:'America/Los_Angeles'},
-        {name:'🇬🇧 London (BST)', tz:'Europe/London'},
-        {name:'🇦🇪 Dubai (GST)', tz:'Asia/Dubai'},
-        {name:'🇨🇦 Toronto (EDT)', tz:'America/Toronto'},
-        {name:'🇦🇺 Sydney (AEST)', tz:'Australia/Sydney'},
-        {name:'🇸🇬 Singapore (SGT)', tz:'Asia/Singapore'},
-      ];
-      document.getElementById('timezoneBox').innerHTML = 
-        '<h2>⏰ Last Date in Your Timezone</h2>' +
-        '<table style="width:100%;border-collapse:collapse;font-size:12.5px;">' +
-        timezones.map((tz,i) => {
-          try {
-            const formatted = lastDateObj.toLocaleString('en-IN', {
-              timeZone: tz.tz,
-              day:'2-digit', month:'short', year:'numeric',
-              hour:'2-digit', minute:'2-digit', hour12:true
-            });
-            return `<tr style="background:${i%2===0?'#f9fbff':'#fff'}">
-              <td style="padding:7px 10px;color:#555;font-weight:600;">${tz.name}</td>
-              <td style="padding:7px 10px;color:#0f3460;font-weight:700;text-align:right;">${formatted}</td>
-            </tr>`;
-          } catch(e) { return ''; }
-        }).join('') + '</table>' +
-        '<p style="font-size:11px;color:#aaa;margin-top:8px;padding:0 4px;">Times are approximate. IST = Indian Standard Time (UTC+5:30). Last date is at 11:59 PM IST.</p>';
-      document.getElementById('timezoneBox').style.display = 'block';
-    }
-  }
-
   // Similar jobs
   const sim = _jobs.filter(j => j.id !== id).slice(0, 10);
   document.getElementById('similarJobs').innerHTML = sim.map(j =>
-    `<li><a href="job-detail.html?id=${encodeURIComponent(j.id)}">${j.title} – ${j.organization} (${j.totalPosts || j.totalVacancies || 'N/A'} Posts)</a></li>`
+    `<li><a href="${itemUrl('job',j.id)}">${j.title} – ${j.organization} (${j.totalPosts || j.totalVacancies || 'N/A'} Posts)</a></li>`
   ).join('');
 }
 </script>

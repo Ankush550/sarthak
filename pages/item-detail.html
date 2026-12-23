@@ -16,7 +16,7 @@
       // ✅ FIX: Use encodeURIComponent to properly encode type and id in the canonical URL
       // This prevents duplicate content issues when parameters contain special characters
       document.getElementById('canonicalTag').href = 
-        'https://sarthakyojana.in/pages/item-detail.html?type=' + encodeURIComponent(type||'') + '&id=' + encodeURIComponent(id);
+        'https://sarthakyojana.in/' + ({result:'result',admit:'admit-card',answer:'answer-key'}[type]||'result') + '/' + encodeURIComponent(id) + '.html';
     }
   })();
 </script>
@@ -66,7 +66,7 @@
 <div id="site-header"></div>
 <div id="ticker-wrap"></div>
 <div class="breadcrumb"><div class="breadcrumb-inner" id="bc">
-  <a href="../index.html">Home</a> &rsaquo; Detail
+  <a href="/">Home</a> &rsaquo; Detail
 </div></div>
 
 <div class="center">
@@ -80,18 +80,6 @@
   </div>
 </div>
 
-  <!-- AdSense Banner -->
-  <div style="margin:10px 0;" id="adBannerWrap">
-    <p style="font-size:11px;color:#888;text-align:center;margin:0 0 3px;">Advertisements</p>
-    <ins class="adsbygoogle"
-         style="display:block;width:100%;min-height:90px;"
-         data-ad-client="ca-pub-8602963796651751"
-         data-ad-slot="1013901637"
-         data-ad-format="auto"
-         data-full-width-responsive="true"></ins>
-    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-  </div>
-
 <div id="site-footer"></div>
 <script src="../assets/js/admit-card-data.js"></script>
 <script src="../assets/js/admit-card-content.js"></script>
@@ -99,7 +87,7 @@
 <script src="../assets/js/result-content.js"></script>
 <script src="../assets/js/answerkey-data.js"></script>
 <script src="../assets/js/answerkey-content.js"></script>
-<script src="../assets/js/common-render.js"></script>
+<script src="../assets/js/common.js"></script>
 <script src="../assets/js/main.js"></script>
 <script src="../assets/js/sidebar-widgets.js"></script>
 <script>
@@ -107,8 +95,9 @@
 renderCookieConsent();
 
 const params = new URLSearchParams(window.location.search);
-const type = params.get('type');
+const type = ({answerkey:'answer',admitcard:'admit','admit-card':'admit'})[params.get('type')] || params.get('type');
 const id   = params.get('id');
+if (type === 'job' && id) { window.location.replace(itemUrl('job', id)); }
 if (!type || !id) { window.location.replace('results.html'); }
 
 // ✅ FIX: Build a clean canonical from type+id only with proper URL encoding
@@ -116,7 +105,7 @@ if (!type || !id) { window.location.replace('results.html'); }
 // Do NOT use window.location.href, which picks up tracking params (utm_*, fbclid, gclid, ref, etc.)
 // Mismatched canonicals cause "Duplicate, Google chose different canonical than user" in Search Console
 document.getElementById('canonicalTag').href =
-  'https://sarthakyojana.in/pages/item-detail.html?type=' + encodeURIComponent(type || '') + '&id=' + encodeURIComponent(id || '');
+  'https://sarthakyojana.in/' + ({result:'result',admit:'admit-card',answer:'answer-key'}[type]||'result') + '/' + encodeURIComponent(id || '') + '.html';
 
 const ALL = {
   result: typeof RESULTS_DATA !== 'undefined' ? RESULTS_DATA : [],
@@ -137,7 +126,7 @@ renderHeader(meta ? meta.label : '');
 renderTicker();
 
 if (!dataset || !meta) {
-  document.getElementById('mainContent').innerHTML = '<h1 style="font-size:20px;color:#1a237e;">Page Not Found</h1><p style="padding:10px 0 30px;text-align:center;color:#c0392b;">Invalid page request. <a href="../index.html">Go Home</a></p>';
+  document.getElementById('mainContent').innerHTML = '<h1 style="font-size:20px;color:#1a237e;">Page Not Found</h1><p style="padding:10px 0 30px;text-align:center;color:#c0392b;">Invalid page request. <a href="/">Go Home</a></p>';
   var adWrap0 = document.getElementById('adBannerWrap');
   if (adWrap0) adWrap0.style.display = 'none';
   // ✅ CORRECT: Only mark truly invalid pages as noindex
@@ -175,17 +164,17 @@ if (!dataset || !meta) {
       title:       item.title + ' | SarthakYojana.in',
       description: item.description || item.title + ' – Download from official website. Check complete details on SarthakYojana.in',
       keywords:    item.title + ', ' + (item.organization || '') + ', ' + schemaType + ' 2026, Sarkari Result',
-      path:        'pages/item-detail.html?type=' + encodeURIComponent(type) + '&id=' + encodeURIComponent(item.id),
+      path:        ({result:'result',admit:'admit-card',answer:'answer-key'}[type]||'result') + '/' + encodeURIComponent(item.id) + '.html',
       type:        'Article',
       datePublished: item.declaredDate || item.date,
       image:       item.image ? ('assets/images/' + item.image) : undefined,
       breadcrumbs: [
         { name: 'Home', path: '' },
         { name: meta.sec, path: 'pages/results.html' },
-        { name: item.title, path: 'pages/item-detail.html?type=' + encodeURIComponent(type) + '&id=' + encodeURIComponent(item.id) }
+        { name: item.title, path: ({result:'result',admit:'admit-card',answer:'answer-key'}[type]||'result') + '/' + encodeURIComponent(item.id) + '.html' }
       ]
     });
-    document.getElementById('bc').innerHTML = `<a href="../index.html">Home</a> &rsaquo; <a href="results.html">${meta.sec}</a> &rsaquo; ${item.title}`;
+    document.getElementById('bc').innerHTML = `<a href="/">Home</a> &rsaquo; <a href="results.html">${meta.sec}</a> &rsaquo; ${item.title}`;
 
     // Build rows
     const rows = [];
@@ -249,15 +238,13 @@ if (!dataset || !meta) {
 
 <h1>${item.title}</h1>
 
-<img src="../assets/images/${item.image}" 
-alt="${item.title}" 
-style="width:100%;border-radius:10px;margin-bottom:20px;">
+${item.image ? `<img src="../assets/images/${item.image}" alt="" onerror="this.remove()" style="width:100%;border-radius:10px;margin-bottom:20px;">` : ''}
 
 <div class="download-box">
 ${ctaHTML}
 </div>
 
-${articleContent}
+${cleanArticle(articleContent)}
 
 </div>
 
@@ -268,7 +255,7 @@ ${articleContent}
     document.getElementById('relatedTitle').textContent = 'More ' + meta.sec;
     document.getElementById('viewAllLink').href = meta.viewAll;
     document.getElementById('relatedList').innerHTML = related.map(r =>
-      `<li><a href="item-detail.html?type=${encodeURIComponent(type)}&id=${encodeURIComponent(r.id)}">${r.title}${r.isNew ? '<span class="new-tag">NEW</span>' : ''}</a></li>`
+      `<li><a href="${itemUrl(type,r.id)}">${r.title}${r.isNew ? '<span class="new-tag">NEW</span>' : ''}</a></li>`
     ).join('');
   }
 }
