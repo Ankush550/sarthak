@@ -1150,6 +1150,7 @@ function renderTable(data) {
 }
 
 let urlState = new URLSearchParams(window.location.search).get('state') || '';
+let urlQual = new URLSearchParams(window.location.search).get('qual') || '';
 
 function applyFilter() {
   const cat = document.getElementById('fCat').value;
@@ -1159,6 +1160,7 @@ function applyFilter() {
   renderTable(JOBS_DATA.filter(j => {
     if (cat && !matchCategory(j, cat)) return false;
     if (urlState && !matchState(j, urlState)) return false;
+    if (urlQual && !String(j.qualification||'').toLowerCase().includes(urlQual.toLowerCase())) return false;
     if (qual && !(j.qualification||'').includes(qual)) return false;
     if (status && getStatus(j) !== status) return false;
     if (kw && !j.title.toLowerCase().includes(kw) && !j.organization.toLowerCase().includes(kw)) return false;
@@ -1169,13 +1171,13 @@ function applyFilter() {
 function resetFilter() {
   ['fCat','fQual','fStatus'].forEach(id=>document.getElementById(id).value='');
   document.getElementById('fKw').value='';
-  urlState='';
+  urlState=''; urlQual='';
   renderTable(JOBS_DATA);
 }
 
 const urlCat = new URLSearchParams(window.location.search).get('cat');
 if (urlCat) document.getElementById('fCat').value=urlCat;
-if (urlCat || urlState) applyFilter();
+if (urlCat || urlState || urlQual) applyFilter();
 else renderTable(JOBS_DATA);
 </script>
 </body>
