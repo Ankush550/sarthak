@@ -8,7 +8,7 @@ ROOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..')
 PIC=json.loads(re.search(r'^const PICS = (\{.*\});$',open(ROOT+'/assets/js/main.js',encoding='utf-8').read(),re.M)[1])
 T=json.load(open(ROOT+'/data/social-text.json',encoding='utf-8'))
 F=''.join(f"@font-face{{font-family:Hind;font-weight:{w};src:url(data:font/woff2;base64,{base64.b64encode(open(ROOT+f'/assets/fonts/hind-latin-{w}.woff2','rb').read()).decode()})}}" for w in (400,600,700))
-R=[('navy','navy|dock|army'),('medical','medical|nurs'),('railway','railway|rrb|rrc'),('bank','bank|nabard|ippb|ibps|sbi'),('police','police|crpf'),('law','legal|law'),('farm','agri|kvk'),('science','barc|scientific'),('factory','nlc|ecil|apprentice')]
+R=[('navy','navy|dock|army'),('medical','medical|nurs'),('railway','railway|rrb|rrc'),('bank','bank|nabard|ippb|ibps|sbi'),('police','police|crpf|farzi'),('law','legal|law'),('farm','agri|kvk'),('science','barc|scientific'),('factory','nlc|ecil|apprentice')]
 G={'navy':'#1f7fa8','farm':'#5b7f2b'}; H={'navy':24,'farm':14,'railway':20}
 e=html.escape
 def pic(k,h):
