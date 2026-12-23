@@ -39,7 +39,7 @@ if (fresh.length) {
   const d = s => new Date(s + 'T00:00:00+05:30').toLocaleDateString('en-IN', { day: 'numeric', month: 'short' });
   const open = `${SITE}/pages/new-jobs.html`, parts = [`🗓 ${fresh.length} new government job${fresh.length > 1 ? 's' : ''} | ${d(dj.today())}\n`];
   fresh.forEach((x, i) => {
-    const t = `\n${i + 1}. ${x.title}${x.posts ? ` (${x.posts.toLocaleString('en-IN')} posts)` : ''}\n🎓 ${x.need}\n📍 ${x.state} | ⏳ ${x.opens && x.opens > dj.today() ? `opens ${d(x.opens)}, ` : ''}last date ${d(x.last)}\n`;
+    const t = `\n${i + 1}. ${x.title}${x.posts ? ` (${x.posts.toLocaleString('en-IN')} post${x.posts > 1 ? 's' : ''})` : ''}\n🎓 ${x.need}\n📍 ${x.state} | ⏳ ${x.opens && x.opens > dj.today() ? `opens ${d(x.opens)}, ` : ''}last date ${d(x.last)}\n`;
     if ((parts[parts.length - 1] + t).length > 3500) parts.push('');
     parts[parts.length - 1] += t;
   });
