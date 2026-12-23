@@ -245,6 +245,22 @@ for (const t of Object.keys(KIND)) {
   for (const f of fs.readdirSync(dir)) if (f.endsWith('.html') && !keep.has(f)) fs.unlinkSync(path.join(dir, f));
 }
 
+// ---- every new government job in one short list (data/daily-jobs.json). No ads on this page: it is a list of links.
+const daily = require('./daily-jobs.js').load();
+daily.bad.forEach(x => console.log('daily job left out:', x));
+{
+  const short = d => new Date(d + 'T00:00:00+05:30').toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
+  const opt = (k, all) => `<select data-k="${k}" aria-label="${all}"><option value="">${all}</option>${[...new Set(daily.list.map(x => x[k]))].sort((a, b) => (k === 'level' ? require('./daily-jobs.js').LEVELS.indexOf(a) - require('./daily-jobs.js').LEVELS.indexOf(b) : a < b ? -1 : 1)).map(v => `<option value="${esc(v)}">${esc(v)}</option>`).join('')}</select>`;
+  const row = x => `<div class="dj" data-level="${esc(x.level)}" data-state="${esc(x.state)}"><div><strong>${esc(x.title)}</strong><small>${esc(x.org)}</small><small>${esc(x.need)} | ${esc(x.state)}</small></div><div class="n">${x.posts ? `<b>${x.posts.toLocaleString('en-IN')}</b> posts` : 'Posts: see notice'}<em>${x.opens && x.opens > require('./daily-jobs.js').today() ? `Opens ${short(x.opens)}<br>` : ''}Last date ${short(x.last)}</em></div><div class="go">${x.page && exists(x.page) ? `<a href="${x.page}">Full details</a>` : ''}${link(x.link, 'Official site')}</div></div>`;
+  const days = [...new Set(daily.list.map(x => x.added))], url = '/pages/new-jobs.html';
+  write(url.slice(1), shell({ url, title: 'All New Government Jobs Today', desc: 'Every new government job we find across India, with number of posts, qualification, last date and the official link. Updated every morning.', noads: true, C: chrome('Latest Job'), crumb: '<a href="/pages/jobs.html">Jobs</a>',
+    body: `<div class="page-title-box"><h1>All new government jobs</h1><p>New jobs from central and state departments, banks, railways, PSUs and universities all over India. Updated every morning.</p></div>
+${daily.list.length ? `<div class="filter-row djf">${opt('level', 'All qualifications')}${opt('state', 'All states')}</div>
+<div id="djl">${days.map(d => `<section><h2>Added on ${hiDate(d)}</h2><div class="rows">${daily.list.filter(x => x.added === d).map(row).join('')}</div></section>`).join('')}</div><p id="dj0" hidden>No job matches these filters.</p>` : '<div class="content-section"><p>The list is being prepared. See the <a href="/pages/jobs.html">jobs with full details</a>.</p></div>'}
+<div class="content-section"><h2>How to use this list</h2><p>This is a short list. We add a job after finding its notice on an official website, and we remove it when its last date is over. We may miss some jobs. Dates can change, so read the official notification before you apply. Jobs with a complete explanation are on the <a href="/pages/jobs.html">jobs page</a>.</p></div>
+<script>(function(){var f=document.querySelectorAll('.djf select');function go(){var any=0;document.querySelectorAll('#djl section').forEach(function(s){var n=0;s.querySelectorAll('.dj').forEach(function(r){var ok=[].every.call(f,function(q){return !q.value||r.getAttribute('data-'+q.getAttribute('data-k'))===q.value;});r.hidden=!ok;if(ok)n++;});s.hidden=!n;any+=n;});document.getElementById('dj0').hidden=!!any;}f.forEach(function(q){q.onchange=go;});})();</script>` }));
+}
+
 // ---- 404 page: a brand-new entry whose page is not built yet still opens
 const C404 = chrome('');
 write('404.html', `<!DOCTYPE html>
@@ -276,7 +292,7 @@ write('404.html', `<!DOCTYPE html>
 
 // ---- fill the lists, header and footer of the normal pages
 const S = '<!--auto-->', E = '<!--/auto-->';
-const normal = ['index.html', ...fs.readdirSync(path.join(ROOT, 'pages')).filter(f => f.endsWith('.html') && !/-detail\.html$|^(terms|alerts|scholarships|private-jobs|private-jobs-list|form-help|ai-taiyari|sarkari-app)\.html$/.test(f)).map(f => 'pages/' + f)];
+const normal = ['index.html', ...fs.readdirSync(path.join(ROOT, 'pages')).filter(f => f.endsWith('.html') && !/-detail\.html$|^(terms|alerts|scholarships|private-jobs|private-jobs-list|form-help|ai-taiyari|sarkari-app|new-jobs)\.html$/.test(f)).map(f => 'pages/' + f)];
 const tools = fs.readdirSync(path.join(ROOT, 'tools')).filter(f => f.endsWith('.html')).map(f => 'tools/' + f);
 for (const f of tools) {
   const C = chrome('');
@@ -311,8 +327,8 @@ for (const f of ['index.html', '404.html', ...['pages', 'tools', 'guide', ...Obj
 
 // ---- sitemaps and feed
 const newest = pages.map(p => p.date).sort().pop() || '';
-const fixed = ['/', ...normal.filter(f => f !== 'index.html' && !/content="noindex/.test(read(f))).map(f => '/' + f), ...Object.values(G.sections).map(x => '/pages/' + x.page), ...fs.readdirSync(path.join(ROOT, 'tools')).filter(f => f.endsWith('.html')).map(f => '/tools/' + f)]
-  .map(url => ({ url, date: /^\/$|jobs\.html$|results\.html$/.test(url) ? newest : '' }));
+const fixed = ['/', ...normal.filter(f => f !== 'index.html' && !/content="noindex/.test(read(f))).map(f => '/' + f), ...(daily.list.length ? ['/pages/new-jobs.html'] : []), ...Object.values(G.sections).map(x => '/pages/' + x.page), ...fs.readdirSync(path.join(ROOT, 'tools')).filter(f => f.endsWith('.html')).map(f => '/tools/' + f)]
+  .map(url => ({ url, date: /^\/$|jobs\.html$|results\.html$/.test(url) ? (/new-jobs/.test(url) ? daily.list[0].added : newest) : '' }));
 const xml = list => `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${list.map(p => `<url><loc>${esc(DOMAIN + p.url)}</loc>${p.date ? `<lastmod>${p.date}</lastmod>` : ''}</url>`).join('\n')}\n</urlset>\n`;
 write('sitemap.xml', xml([...fixed, ...pages]));
 for (const [name, list] of [['pages', fixed], ['jobs', pages.filter(p => p.t === 'job')], ['results', pages.filter(p => p.t === 'result')], ['admitcards', pages.filter(p => p.t === 'admit')], ['answerkeys', pages.filter(p => p.t === 'answer')], ['schemes', [{ url: '/pages/schemes.html' }]], ['guides', pages.filter(p => p.t === 'guide')]]) write(`sitemaps/sitemap-${name}.xml`, xml(list));

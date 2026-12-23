@@ -32,6 +32,21 @@ const list = [
 
 // an entry with its own text and picture (data/social-text.json, assets/social/<id>.jpg) uses them instead
 const own = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/social-text.json'), 'utf8'));
+// the morning list of all new jobs (data/daily-jobs.json): a text message on Telegram, once a day, before everything else
+const dj = require('./daily-jobs.js'), fresh = dj.load().list.filter(x => x.added === dj.today());
+let digest = null;
+if (fresh.length) {
+  const d = s => new Date(s + 'T00:00:00+05:30').toLocaleDateString('en-IN', { day: 'numeric', month: 'short' });
+  const open = `${SITE}/pages/new-jobs.html`, parts = [`🗓 ${fresh.length} new government job${fresh.length > 1 ? 's' : ''} | ${d(dj.today())}\n`];
+  fresh.forEach((x, i) => {
+    const t = `\n${i + 1}. ${x.title}${x.posts ? ` (${x.posts.toLocaleString('en-IN')} posts)` : ''}\n🎓 ${x.need}\n📍 ${x.state} | ⏳ ${x.opens && x.opens > dj.today() ? `opens ${d(x.opens)}, ` : ''}last date ${d(x.last)}\n`;
+    if ((parts[parts.length - 1] + t).length > 3500) parts.push('');
+    parts[parts.length - 1] += t;
+  });
+  parts[parts.length - 1] += `\n👉 Official link of every job:\n${open}\n\nNot a government website. Read the official notification before you apply.\n\n#GovtJobs${dj.today().slice(0, 4)} #SarkariNaukri #NewJobs #SarthakYojana`;
+  digest = { key: 'daily/' + dj.today(), url: open, parts };
+}
+
 // tips and guides with their own text ("guide/<id>") go first, once
 for (const k of Object.keys(own).filter(k => k.startsWith('guide/') && fs.existsSync(path.join(ROOT, k + '.html'))).reverse()) list.unshift({ key: k, url: `${SITE}/${k}.html`, text: own[k].head, tag: '#SarthakYojana' });
 for (const p of list) {
@@ -51,7 +66,10 @@ async function call(url, body) {
 const withInvite = t => { const x = t + '\n\n🔔 Share with a friend: https://t.me/sarthakyojana'; return x.length <= 1024 ? x : t; };
 const NOTE = 'This is not a government website. Read the official notification before you apply.';
 const CHANNELS = {
-  telegram: { max: 3, keys: ['BOT_TOKEN', 'CHANNEL_ID'], send: p => call(`${TG}/bot${env.BOT_TOKEN}/sendPhoto`, { chat_id: env.CHANNEL_ID, photo: p.photo, caption: p.tg && p.tg.length <= 1024 ? withInvite(p.tg) : `${p.text}\n\n👉 Full details and official link:\n${p.url}\n\n${NOTE}\n\n🔔 Share with a friend: https://t.me/sarthakyojana` }) },
+  telegram: { max: 3, keys: ['BOT_TOKEN', 'CHANNEL_ID'], send: async p => {
+    if (p.parts) { for (const text of p.parts) await call(`${TG}/bot${env.BOT_TOKEN}/sendMessage`, { chat_id: env.CHANNEL_ID, text, disable_web_page_preview: true }); return; }
+    return call(`${TG}/bot${env.BOT_TOKEN}/sendPhoto`, { chat_id: env.CHANNEL_ID, photo: p.photo, caption: p.tg && p.tg.length <= 1024 ? withInvite(p.tg) : `${p.text}\n\n👉 Full details and official link:\n${p.url}\n\n${NOTE}\n\n🔔 Share with a friend: https://t.me/sarthakyojana` });
+  } },
   facebook: { max: 1, keys: ['FB_PAGE_ID', 'FB_PAGE_ACCESS_TOKEN'], send: p => call(`${FB}/${env.FB_PAGE_ID}/photos`, { url: p.photo, message: p.own || `${p.text}\n\n👉 Full details and official link:\n${p.url}\n\n${NOTE}`, access_token: env.FB_PAGE_ACCESS_TOKEN }) },
   instagram: { max: 1, keys: ['IG_USER_ID', 'FB_PAGE_ACCESS_TOKEN'], async send(p) {
     const t = env.FB_PAGE_ACCESS_TOKEN;
@@ -73,14 +91,15 @@ const safe = s => ['BOT_TOKEN', 'FB_PAGE_ACCESS_TOKEN'].reduce((t, k) => (env[k]
   let failed = false;
   for (const [name, ch] of Object.entries(CHANNELS)) {
     const missing = ch.keys.filter(k => !env[k]);
-    const todo = list.filter(p => !(done[name] || {})[p.key]).slice(0, ch.max);
+    const todo = [...(digest && name === 'telegram' ? [digest] : []), ...list].filter(p => !(done[name] || {})[p.key]).slice(0, ch.max);
     if (!DRY && missing.length) { console.log(`${name}: skipped, secret not set: ${missing.join(', ')}`); continue; }
     if (!todo.length) { console.log(`${name}: nothing new`); continue; }
     for (const next of todo) {
       next.photo = next.pic || `${SITE}/assets/images/${encodeURIComponent(next.image || 'logo.png')}`;
+      if (DRY && next.parts) { console.log(`--- ${name}: ${next.key}\n${next.parts.join('\n=== next message ===\n')}`); continue; }
       if (DRY) { console.log(`--- ${name}: ${next.key}\n${next.photo}\n${next.own || next.text}\n${next.url}`); continue; }
       try {
-        if (!env.SKIP_LIVE_CHECK) for (const u of [next.url, next.photo]) { const r = await fetch(u, { method: 'HEAD' }); if (!r.ok) throw new Error(`not live yet (${r.status}): ${u}`); }
+        if (!env.SKIP_LIVE_CHECK) for (const u of next.parts ? [next.url] : [next.url, next.photo]) { const r = await fetch(u, { method: 'HEAD' }); if (!r.ok) throw new Error(`not live yet (${r.status}): ${u}`); }
         await ch.send(next);
         (done[name] = done[name] || {})[next.key] = new Date().toISOString().slice(0, 16);
         fs.mkdirSync(path.dirname(STATE), { recursive: true });

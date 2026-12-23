@@ -262,6 +262,15 @@ body>.content-section{max-width:1180px;margin:0 auto;padding:8px 20px 40px}
   .hero .btns a{flex:1 1 100%}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* Short list of all new jobs */
+.djf{display:flex;flex-wrap:wrap;gap:10px}.djf select{flex:0 1 260px;min-height:48px;padding:6px 14px 3px;border:1px solid #8aa;border-radius:10px;background:#fff;font:inherit}
+#djl section{margin-top:26px}
+.dj{display:grid;grid-template-columns:1fr 190px 150px;gap:8px 20px;align-items:center;padding:14px 0 11px;border-bottom:1px solid var(--line)}
+.dj[hidden]{display:none}.rows>.dj:last-child{border:0}
+.dj strong{display:block;font-size:19px;line-height:1.35}.dj small{display:block;font-size:16px;color:var(--grey);line-height:1.4}
+.dj .n b{font-size:20px}.dj em{display:block;font-style:normal;font-weight:700;color:var(--red);font-size:16px;line-height:1.4}
+.dj .go{text-align:right}.dj .go a{display:inline-block;font-weight:700;padding:8px 0 5px;color:var(--link)}.dj .go a+a{margin-left:16px}
+@media(max-width:700px){.dj{grid-template-columns:1fr auto;gap:4px 14px}.dj>div:first-child{grid-column:1/3}}
 /* Language button and box */
 .bar .lang{order:3;min-height:40px;padding:5px 14px 2px;border:2px solid var(--ink);border-radius:99px;background:none;color:var(--ink);font-weight:700;cursor:pointer}
 @media(max-width:960px){.bar .lang{order:0;margin-left:auto}}

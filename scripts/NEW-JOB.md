@@ -14,3 +14,10 @@ Everything on the website is in simple English, for readers in all of India.
 7. **Build**: `node scripts/build-site.js`. Look at the new page at 390 px and 1280 px, and check that every link opens.
 8. **Publish** to `master` only after Ankush has read the draft and said yes. AdSense does not allow ads on automatically made content that nobody has reviewed.
 9. `scripts/social-post.js` then posts it to Telegram, Facebook and Instagram by itself. Never write a key or token into any file.
+
+## The short list of all new jobs (every morning)
+
+- `data/daily-jobs.json`: one entry for every new government job (fields are explained at the top of `scripts/daily-jobs.js`). `added` is the day it was put on the list. `link` must be the official site or official PDF. If a job later gets its own page, add `"page": "/jobs/<id>.html"`.
+- Check with `node scripts/daily-jobs.js`, then `node scripts/build-site.js`. It makes `pages/new-jobs.html` (no ads on it) and drops jobs whose last date is over.
+- `scripts/social-post.js` sends the jobs added today to Telegram as one message.
+- This list may go live without a separate yes from Ankush (he asked for it on 23 December 2026). Full job pages still need his yes.
