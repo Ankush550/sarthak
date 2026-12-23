@@ -32,19 +32,21 @@ const list = [
 
 // an entry with its own text and picture (data/social-text.json, assets/social/<id>.jpg) uses them instead
 const own = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/social-text.json'), 'utf8'));
-// the morning list of all new jobs (data/daily-jobs.json): a text message on Telegram, once a day, before everything else
-const dj = require('./daily-jobs.js'), fresh = dj.load().list.filter(x => x.added === dj.today());
+// the morning list of all new jobs (data/daily-jobs.json): a text message on Telegram before everything else.
+// Every job is sent once ("list/<id>" in the state file), so jobs added later on the same day go out in a second message.
+const dj = require('./daily-jobs.js'), sent = ((fs.existsSync(STATE) ? JSON.parse(fs.readFileSync(STATE, 'utf8')) : {}).telegram) || {};
+const fresh = dj.load().list.filter(x => x.added >= dj.yesterday() && !sent['list/' + x.id]);
 let digest = null;
 if (fresh.length) {
   const d = s => new Date(s + 'T00:00:00+05:30').toLocaleDateString('en-IN', { day: 'numeric', month: 'short' });
-  const open = `${SITE}/pages/new-jobs.html`, parts = [`🗓 ${fresh.length} new government job${fresh.length > 1 ? 's' : ''} | ${d(dj.today())}\n`];
+  const open = `${SITE}/pages/new-jobs.html`, parts = [`🗓 ${fresh.length} ${sent['daily/' + dj.today()] ? 'more ' : ''}new government job${fresh.length > 1 ? 's' : ''} | ${d(dj.today())}\n`];
   fresh.forEach((x, i) => {
     const t = `\n${i + 1}. ${x.title}${x.posts ? ` (${x.posts.toLocaleString('en-IN')} post${x.posts > 1 ? 's' : ''})` : ''}\n🎓 ${x.need}\n📍 ${x.state} | ⏳ ${x.opens && x.opens > dj.today() ? `opens ${d(x.opens)}, ` : ''}last date ${d(x.last)}\n`;
     if ((parts[parts.length - 1] + t).length > 3500) parts.push('');
     parts[parts.length - 1] += t;
   });
   parts[parts.length - 1] += `\n👉 Official link of every job:\n${open}\n\nNot a government website. Read the official notification before you apply.\n\n#GovtJobs${dj.today().slice(0, 4)} #SarkariNaukri #NewJobs #SarthakYojana`;
-  digest = { key: 'daily/' + dj.today(), url: open, parts };
+  digest = { key: 'daily/' + dj.today(), url: open, parts, ids: fresh.map(x => 'list/' + x.id) };
 }
 
 // tips and guides with their own text ("guide/<id>") go first, once
@@ -91,7 +93,7 @@ const safe = s => ['BOT_TOKEN', 'FB_PAGE_ACCESS_TOKEN'].reduce((t, k) => (env[k]
   let failed = false;
   for (const [name, ch] of Object.entries(CHANNELS)) {
     const missing = ch.keys.filter(k => !env[k]);
-    const todo = [...(digest && name === 'telegram' ? [digest] : []), ...list].filter(p => !(done[name] || {})[p.key]).slice(0, ch.max);
+    const todo = [...(digest && name === 'telegram' ? [digest] : []), ...list].filter(p => p.ids || !(done[name] || {})[p.key]).slice(0, ch.max);
     if (!DRY && missing.length) { console.log(`${name}: skipped, secret not set: ${missing.join(', ')}`); continue; }
     if (!todo.length) { console.log(`${name}: nothing new`); continue; }
     for (const next of todo) {
@@ -101,7 +103,7 @@ const safe = s => ['BOT_TOKEN', 'FB_PAGE_ACCESS_TOKEN'].reduce((t, k) => (env[k]
       try {
         if (!env.SKIP_LIVE_CHECK) for (const u of next.parts ? [next.url] : [next.url, next.photo]) { const r = await fetch(u, { method: 'HEAD' }); if (!r.ok) throw new Error(`not live yet (${r.status}): ${u}`); }
         await ch.send(next);
-        (done[name] = done[name] || {})[next.key] = new Date().toISOString().slice(0, 16);
+        for (const k of [next.key, ...(next.ids || [])]) (done[name] = done[name] || {})[k] = new Date().toISOString().slice(0, 16);
         fs.mkdirSync(path.dirname(STATE), { recursive: true });
         fs.writeFileSync(STATE, JSON.stringify(done, null, 1) + '\n');
         console.log(`${name}: posted ${next.key}`);

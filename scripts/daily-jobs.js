@@ -12,7 +12,7 @@ const OFFICIAL = /(\.gov\.in|\.nic\.in|\.bank\.in|\.ac\.in|\.edu\.in|\.res\.in|\
 const OTHER = /freejobalert|sarkari|jobalert|adda247|testbook|jagranjosh|careerpower|naukri|indgovtjobs|govtjob|shiksha|careers360|byjus|linkedin|indeed|t\.me|telegram|whatsapp|youtube|facebook|bit\.ly|tinyurl/i;
 const LEVELS = ['10th', '12th', 'ITI', 'Diploma', 'Graduate', 'PG', 'Other'];
 const day = s => /^20\d\d-\d\d-\d\d$/.test(s || '') && !isNaN(new Date(s));
-const today = () => new Date(Date.now() + 5.5 * 3600e3).toISOString().slice(0, 10);
+const ist = n => new Date(Date.now() + 5.5 * 3600e3 - n * 864e5).toISOString().slice(0, 10), today = () => ist(0), yesterday = () => ist(1);
 
 function problem(x) {
   for (const k of ['id', 'title', 'org', 'need', 'state', 'link']) if (!x[k] || typeof x[k] !== 'string') return 'missing ' + k;
@@ -35,7 +35,7 @@ function load() {
   const t = today();
   return { bad, list: ok.filter(x => x.last >= t).sort((a, b) => (a.added !== b.added ? (a.added < b.added ? 1 : -1) : a.last < b.last ? -1 : 1)), all: ok };
 }
-module.exports = { load, today, LEVELS };
+module.exports = { load, today, yesterday, LEVELS };
 if (require.main === module) {
   const r = load();
   console.log(`${r.list.length} open, ${r.all.length - r.list.length} closed, ${r.list.filter(x => x.added === today()).length} added today`);
