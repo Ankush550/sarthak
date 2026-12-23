@@ -3,7 +3,7 @@ name: Social auto post
 # GitHub starts timed workflows only from the default branch (main), so the same
 # file is kept on main and on master. The work is always done on master.
 
-# One new job or admit card to each channel, five times a day (India time 8:13, 11:13, 14:13, 17:13, 20:13).
+# Up to 3 new jobs or admit cards to Telegram, five times a day (India time 8:13, 11:13, 14:13, 17:13, 20:13).
 # Keys: Settings > Secrets and variables > Actions.
 #   Telegram:  TELEGRAM_BOT_TOKEN, TELEGRAM_CHANNEL_ID
 #   Facebook:  FB_PAGE_ID, FB_PAGE_ACCESS_TOKEN
