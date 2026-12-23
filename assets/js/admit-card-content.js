@@ -8,6 +8,12 @@ ADMIT_CARD_CONTENT["rrb-ntpc-graduate-cbt-1-admit-card-2026"] = `
 
 <p style="font-size:20px;line-height:1.9;">The city slip and the admit card are two different papers. The <strong>city slip</strong> only tells you the exam city and date so that you can plan travel. You need the <strong>admit card</strong> to enter the centre.</p>
 
+<section lang="hi">
+<h2 style="font-size:36px;margin-top:40px;">हिंदी में जानकारी</h2>
+<p style="font-size:20px;line-height:1.9;">RRB NTPC ग्रेजुएट लेवल (CEN 06/2026) की पहली कंप्यूटर परीक्षा <strong>23, 24, 28, 29, 30 और 31 दिसंबर 2026</strong> को है। सिटी स्लिप में सिर्फ शहर और तारीख होती है। केंद्र में प्रवेश के लिए एडमिट कार्ड ज़रूरी है।</p>
+<p style="font-size:20px;line-height:1.9;">एडमिट कार्ड आपकी परीक्षा से लगभग 4 दिन पहले खुलता है। पंजीकरण संख्या और जन्मतिथि से लॉगिन करें। केंद्र पर आधार से बायोमेट्रिक जाँच होगी, इसलिए आधार का बायोमेट्रिक लॉक हो तो पहले खोल लें। असली आधार और एडमिट कार्ड का प्रिंट साथ रखें।</p>
+</section>
+
 <h2 style="font-size:36px;margin-top:40px;">Exam Details</h2>
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
 <tr><th>Point</th><th>Detail</th></tr>
@@ -72,6 +78,12 @@ ADMIT_CARD_CONTENT["ibps-clerk-mains-admit-card-2026"] = `
 <p style="font-size:20px;line-height:1.9;">IBPS has put out the <strong>mains call letter for CRP CSA XVI</strong>, the clerk recruitment now called Customer Service Associate. Only candidates who cleared the prelims can download it.</p>
 
 <p style="font-size:20px;line-height:1.9;">Download it early so that you have time to fix a printing or login problem. Read the date, time and centre on your own letter, because they can differ from one candidate to another.</p>
+
+<section lang="hi">
+<h2 style="font-size:36px;margin-top:40px;">हिंदी में जानकारी</h2>
+<p style="font-size:20px;line-height:1.9;">IBPS ने क्लर्क (CRP CSA XVI) की <strong>मुख्य परीक्षा का कॉल लेटर</strong> जारी कर दिया है। इसे सिर्फ वही उम्मीदवार डाउनलोड कर सकते हैं जो प्रारंभिक परीक्षा में पास हुए हैं।</p>
+<p style="font-size:20px;line-height:1.9;">ibps.in पर लॉगिन करके पूरा PDF डाउनलोड करें और सभी पन्नों का प्रिंट लें। परीक्षा की तारीख, समय और केंद्र अपने ही कॉल लेटर पर देखें। नाम आपकी फोटो पहचान पत्र से मिलना चाहिए। केंद्र प्रारंभिक परीक्षा से अलग हो सकता है, इसलिए रास्ता एक दिन पहले देख लें।</p>
+</section>
 
 <h2 style="font-size:36px;margin-top:40px;">Quick Details</h2>
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
@@ -138,6 +150,12 @@ ADMIT_CARD_CONTENT["ssc-chsl-tier-1-admit-card-2026"] = `
 <p style="font-size:20px;line-height:1.9;">The <strong>SSC CHSL 2026 Tier 1</strong> exam started on 3 December and runs on selected days until <strong>31 December 2026</strong>. It is for 2,536 posts of LDC, JSA and Data Entry Operator.</p>
 
 <p style="font-size:20px;line-height:1.9;">If your exam falls in the last week of December, do not worry that the card is not visible yet. SSC opens it about <strong>two to three days before your own date</strong>. The city slip has been available since 23 November.</p>
+
+<section lang="hi">
+<h2 style="font-size:36px;margin-top:40px;">हिंदी में जानकारी</h2>
+<p style="font-size:20px;line-height:1.9;">SSC CHSL 2026 की टियर 1 परीक्षा <strong>31 दिसंबर 2026</strong> तक चुनी हुई तारीखों पर चल रही है। यह LDC, JSA और डाटा एंट्री ऑपरेटर के 2,536 पदों के लिए है।</p>
+<p style="font-size:20px;line-height:1.9;">एडमिट कार्ड हर उम्मीदवार की परीक्षा से 2 से 3 दिन पहले ssc.gov.in पर खुलता है। अभी नहीं दिख रहा तो घबराएँ नहीं, पहले सिटी स्लिप में अपनी तारीख देखें। परीक्षा में 100 सवाल, 200 अंक और 60 मिनट हैं। पासवर्ड भूल गए हों तो आज ही रीसेट कर लें।</p>
+</section>
 
 <h2 style="font-size:36px;margin-top:40px;">Tier 1 Pattern</h2>
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">

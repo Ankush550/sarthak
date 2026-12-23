@@ -9,6 +9,12 @@ JOB_CONTENT["rrc-er-act-apprentice-recruitment-2026-27"] = `
 
 <p style="font-size:20px;line-height:1.9;">The big point here is the selection method. There is no written test. The railway takes the average of your 10th percentage and your ITI percentage, makes a merit list, and then checks documents and medical fitness.</p>
 
+<section lang="hi">
+<h2 style="font-size:36px;margin-top:40px;">हिंदी में जानकारी</h2>
+<p style="font-size:20px;line-height:1.9;">पूर्वी रेलवे (Eastern Railway) ने एक्ट अप्रेंटिस के <strong>3,304 पदों</strong> के लिए ऑनलाइन आवेदन शुरू कर दिए हैं। इसमें कोई लिखित परीक्षा नहीं है। 10वीं और ITI के प्रतिशत का औसत निकालकर मेरिट लिस्ट बनेगी, फिर दस्तावेज़ और मेडिकल जाँच होगी।</p>
+<p style="font-size:20px;line-height:1.9;">आवेदन के लिए 10वीं में कम से कम 50% अंक और NCVT या SCVT का ITI प्रमाणपत्र चाहिए। उम्र 15 से 24 साल के बीच हो। SC/ST को 5 साल और OBC को 3 साल की छूट है। फॉर्म <strong>21 जनवरी 2027 की शाम 6 बजे</strong> तक rrcer.org पर भरा जाएगा। याद रखें, यह प्रशिक्षण है, पक्की नौकरी नहीं।</p>
+</section>
+
 <h2 style="font-size:36px;margin-top:40px;">Overview</h2>
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
 <tr><th>Organisation</th><td>Railway Recruitment Cell (RRC), Eastern Railway</td></tr>
@@ -100,6 +106,12 @@ JOB_CONTENT["nlc-graduate-technician-apprentice-2026"] = `
 <p style="font-size:20px;line-height:1.9;">NLC India Limited, the coal and power PSU at Neyveli, has announced <strong>544 one-year apprentice seats</strong>: 394 for engineering graduates and 150 for diploma holders. The online form opened on 23 December 2026 at 10 AM.</p>
 
 <p style="font-size:20px;line-height:1.9;">Read the state rule first. The seats are only for candidates from <strong>Tamil Nadu, Andhra Pradesh, Telangana, Karnataka, Kerala and Puducherry</strong>. Candidates from other states are not eligible.</p>
+
+<section lang="hi">
+<h2 style="font-size:36px;margin-top:40px;">हिंदी में जानकारी</h2>
+<p style="font-size:20px;line-height:1.9;">NLC इंडिया, नेवेली में एक साल की अप्रेंटिसशिप के लिए <strong>544 सीटें</strong> निकली हैं। इनमें 394 सीटें इंजीनियरिंग डिग्री वालों की और 150 सीटें डिप्लोमा वालों की हैं। चयन डिग्री या डिप्लोमा के अंकों से होगा।</p>
+<p style="font-size:20px;line-height:1.9;">ध्यान दें, सिर्फ तमिलनाडु, आंध्र प्रदेश, तेलंगाना, कर्नाटक, केरल और पुदुचेरी के उम्मीदवार आवेदन कर सकते हैं। डिग्री वालों को हर महीने 16,678 रुपये और डिप्लोमा वालों को 13,974 रुपये मिलेंगे। अंतिम तिथि <strong>6 जनवरी 2027, शाम 5 बजे</strong> है।</p>
+</section>
 
 <h2 style="font-size:36px;margin-top:40px;">Overview</h2>
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
@@ -196,6 +208,12 @@ JOB_CONTENT["crpf-paramedical-staff-recruitment-2027"] = `
 <p style="font-size:20px;line-height:1.9;">CRPF has notified <strong>502 paramedical and hospital support posts</strong>. They range from Staff Nurse and Lab Technician to Ward Boy and Kitchen Service, so both 10th pass and diploma holders can find a post.</p>
 
 <p style="font-size:20px;line-height:1.9;">The form is <strong>not open yet</strong>. It starts on 1 January 2027 on rect.crpf.gov.in and closes on 30 January 2027. Use the time before that to collect your certificates and to practise the running test.</p>
+
+<section lang="hi">
+<h2 style="font-size:36px;margin-top:40px;">हिंदी में जानकारी</h2>
+<p style="font-size:20px;line-height:1.9;">CRPF में पैरामेडिकल और सहायक स्टाफ के <strong>502 पद</strong> निकले हैं। सबसे ज़्यादा 118 पद स्टाफ नर्स के हैं। 10वीं पास उम्मीदवार सफाई कर्मचारी, किचन सर्विस और वार्ड बॉय/गर्ल के पदों को देख सकते हैं।</p>
+<p style="font-size:20px;line-height:1.9;">फॉर्म <strong>1 जनवरी 2027</strong> से खुलेगा और <strong>30 जनवरी 2027</strong> तक भरा जाएगा। एक उम्मीदवार एक ही फॉर्म भर सकता है। पुरुषों को 7.5 मिनट में 1 मील और महिलाओं को 6 मिनट में 800 मीटर दौड़ना होगा, इसलिए दौड़ का अभ्यास अभी से शुरू करें। महिलाओं और SC/ST के लिए फीस नहीं है।</p>
+</section>
 
 <h2 style="font-size:36px;margin-top:40px;">Overview</h2>
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
@@ -314,6 +332,12 @@ JOB_CONTENT["bank-of-maharashtra-generalist-officer-2026"] = `
 
 <p style="font-size:20px;line-height:1.9;">Time is short: the form, edits and fee payment all close on <strong>31 December 2026</strong>. Contract service is not counted as experience.</p>
 
+<section lang="hi">
+<h2 style="font-size:36px;margin-top:40px;">हिंदी में जानकारी</h2>
+<p style="font-size:20px;line-height:1.9;">बैंक ऑफ महाराष्ट्र जनरलिस्ट ऑफिसर (स्केल II) के <strong>500 पद</strong> भर रहा है। यह भर्ती नए ग्रेजुएट के लिए नहीं है। आपके पास किसी अनुसूचित बैंक में <strong>स्थायी अधिकारी के रूप में 3 साल</strong> का अनुभव होना ज़रूरी है।</p>
+<p style="font-size:20px;line-height:1.9;">31 अक्टूबर 2026 को उम्र 22 से 35 साल के बीच होनी चाहिए। ऑनलाइन परीक्षा में 150 सवाल होंगे, जिनमें 90 बैंकिंग के व्यावसायिक ज्ञान के हैं। चयन के बाद 2 साल की सेवा के लिए 3 लाख रुपये का बॉन्ड है। आवेदन और फीस की अंतिम तिथि <strong>31 दिसंबर 2026</strong> है।</p>
+</section>
+
 <h2 style="font-size:36px;margin-top:40px;">Overview</h2>
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
 <tr><th>Organisation</th><td>Bank of Maharashtra</td></tr>
@@ -416,6 +440,12 @@ JOB_CONTENT["ippb-assistant-manager-junior-associate-2026"] = `
 
 <p style="font-size:20px;line-height:1.9;">If you are a student or work in the private sector, this vacancy is not for you, and the Rs. 750 fee would be wasted. Please check this point before you open the form.</p>
 
+<section lang="hi">
+<h2 style="font-size:36px;margin-top:40px;">हिंदी में जानकारी</h2>
+<p style="font-size:20px;line-height:1.9;">इंडिया पोस्ट पेमेंट्स बैंक में असिस्टेंट मैनेजर के 109 और जूनियर एसोसिएट के 176, यानी कुल <strong>285 पद</strong> हैं। ये सभी <strong>प्रतिनियुक्ति (deputation)</strong> के पद हैं।</p>
+<p style="font-size:20px;line-height:1.9;">मतलब साफ है: केवल वही लोग आवेदन करें जो पहले से केंद्र या राज्य सरकार, सरकारी कंपनी या स्वायत्त संस्था में नियमित कर्मचारी हैं। छात्र और प्राइवेट कर्मचारी 750 रुपये की फीस न भरें। अवधि 3 साल की है, जो 5 साल तक बढ़ सकती है। चयन इंटरव्यू से होगा और उस दिन विभाग का NOC दिखाना होगा। अंतिम तिथि <strong>10 जनवरी 2027</strong> है।</p>
+</section>
+
 <h2 style="font-size:36px;margin-top:40px;">Overview</h2>
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
 <tr><th>Organisation</th><td>India Post Payments Bank (IPPB)</td></tr>
@@ -501,6 +531,12 @@ JOB_CONTENT["mazagon-dock-graduate-diploma-apprentice-2026-27"] = `
 <p style="font-size:20px;line-height:1.9;">Mazagon Dock Shipbuilders, the Mumbai shipyard that builds warships and submarines, has <strong>200 apprentice seats</strong> for 2026-27. There is <strong>no application fee</strong>.</p>
 
 <p style="font-size:20px;line-height:1.9;">What makes this notice useful is the 60 seats for general graduates. B.Com, BBA, BCA, BSW and Event Management graduates can apply along with engineers.</p>
+
+<section lang="hi">
+<h2 style="font-size:36px;margin-top:40px;">हिंदी में जानकारी</h2>
+<p style="font-size:20px;line-height:1.9;">मुंबई की जहाज़ बनाने वाली सरकारी कंपनी मझगांव डॉक में <strong>200 अप्रेंटिस सीटें</strong> हैं। इनमें 60 सीटें B.Com, BBA, BCA और BSW जैसे सामान्य ग्रेजुएट के लिए हैं। आवेदन की कोई फीस नहीं है।</p>
+<p style="font-size:20px;line-height:1.9;">कोर्स 1 अप्रैल 2022 या उसके बाद पास किया हो और 1 मार्च 2027 को उम्र 18 से 27 साल हो। फॉर्म से पहले NATS 2.0 पोर्टल पर पंजीकरण करना होगा। ग्रेजुएट को 12,300 रुपये और डिप्लोमा वालों को 10,900 रुपये महीना मिलेंगे। अंतिम सूची में 80% वज़न अंकों का और 20% इंटरव्यू का है। अंतिम तिथि <strong>6 जनवरी 2027</strong> है।</p>
+</section>
 
 <h2 style="font-size:36px;margin-top:40px;">Overview</h2>
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
@@ -594,6 +630,12 @@ JOB_CONTENT["nabard-grade-a-assistant-manager-2026"] = `
 <p style="font-size:20px;line-height:1.9;">NABARD has given a short notice for <strong>158 Assistant Manager (Grade A)</strong> posts. The application window is 23 December 2026 to <strong>11 January 2027</strong>.</p>
 
 <p style="font-size:20px;line-height:1.9;">When this page was written, only the short notice was out. The detailed notice will fix the age limit, fee, discipline-wise seats and exam dates. We have left those items blank instead of guessing.</p>
+
+<section lang="hi">
+<h2 style="font-size:36px;margin-top:40px;">हिंदी में जानकारी</h2>
+<p style="font-size:20px;line-height:1.9;">नाबार्ड ने असिस्टेंट मैनेजर (ग्रेड A) के <strong>158 पदों</strong> की छोटी सूचना जारी की है। इनमें 150 पद ग्रामीण विकास बैंकिंग सेवा (RDBS) के हैं। राजभाषा और प्रोटोकॉल एवं सुरक्षा सेवा में 4-4 पद हैं।</p>
+<p style="font-size:20px;line-height:1.9;">आवेदन 23 दिसंबर 2026 से <strong>11 जनवरी 2027</strong> तक nabard.org पर होंगे। उम्र, फीस और परीक्षा की तारीख विस्तृत अधिसूचना में आएगी, इसलिए उसे पढ़े बिना फीस न भरें। तैयारी अभी शुरू करनी हो तो आर्थिक-सामाजिक मुद्दे और कृषि-ग्रामीण विकास से शुरू करें। पिछले पैटर्न में इन दोनों से 80 सवाल थे।</p>
+</section>
 
 <h2 style="font-size:36px;margin-top:40px;">Overview</h2>
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
@@ -689,6 +731,12 @@ JOB_CONTENT["up-police-si-confidential-asi-clerk-2026"] = `
 <p style="font-size:20px;line-height:1.9;">The UP Police board has opened <strong>151 ministerial posts</strong>. These are office jobs inside the police: confidential work, clerical work and accounts.</p>
 
 <p style="font-size:20px;line-height:1.9;">A degree alone is not enough. All three posts need <strong>NIELIT O Level or an equal qualification</strong>, and all have a typing test. One Time Registration (OTR) must be done before the form.</p>
+
+<section lang="hi">
+<h2 style="font-size:36px;margin-top:40px;">हिंदी में जानकारी</h2>
+<p style="font-size:20px;line-height:1.9;">उत्तर प्रदेश पुलिस में दफ्तर के काम वाले <strong>151 पद</strong> निकले हैं: SI (गोपनीय) 29, ASI (लिपिक) 104 और ASI (लेखा) 18। ग्रेजुएशन के साथ <strong>O लेवल या उसके बराबर योग्यता</strong> अनिवार्य है।</p>
+<p style="font-size:20px;line-height:1.9;">1 जुलाई 2026 को उम्र 21 से 28 साल होनी चाहिए। लिपिक पद के लिए हिंदी टाइपिंग 25 और अंग्रेज़ी 30 शब्द प्रति मिनट चाहिए। लेखा पद के लिए सिर्फ हिंदी टाइपिंग 15 शब्द प्रति मिनट है। पहले uppbpb.gov.in पर OTR पूरा करें, फिर फॉर्म भरें। आवेदन और फीस की अंतिम तिथि <strong>17 जनवरी 2027</strong> है।</p>
+</section>
 
 <h2 style="font-size:36px;margin-top:40px;">Overview</h2>
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
@@ -788,6 +836,12 @@ JOB_CONTENT["ed-legal-consultant-recruitment-2026"] = `
 
 <p style="font-size:20px;line-height:1.9;">You need a law degree and at least three years at the Bar or in court with criminal and fiscal law matters. A Bar Association certificate has to support that experience.</p>
 
+<section lang="hi">
+<h2 style="font-size:36px;margin-top:40px;">हिंदी में जानकारी</h2>
+<p style="font-size:20px;line-height:1.9;">प्रवर्तन निदेशालय (ED) पूरे देश के अपने दफ्तरों के लिए <strong>124 लीगल कंसल्टेंट</strong> रख रहा है। मासिक शुल्क 80,000 रुपये तय है। यह अनुबंध का काम है, स्थायी सरकारी नौकरी नहीं।</p>
+<p style="font-size:20px;line-height:1.9;">LLB के साथ बार या अदालत में कम से कम 3 साल का अनुभव चाहिए और उम्र 35 साल से ज़्यादा न हो। आवेदन के दो हिस्से हैं: भरा हुआ प्रोफॉर्मा-A और सभी दस्तावेज़ एक PDF में ईमेल करना, और नोटिस में दिया गया Google Form भरना। दोनों काम सूचना छपने के 30 दिन के भीतर, यानी करीब <strong>20 जनवरी 2027</strong> तक पूरे करें।</p>
+</section>
+
 <h2 style="font-size:36px;margin-top:40px;">Overview</h2>
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
 <tr><th>Organisation</th><td>Directorate of Enforcement (ED)</td></tr>
@@ -870,6 +924,12 @@ JOB_CONTENT["indian-navy-10-2-btech-cadet-entry-july-2027"] = `
 <p style="font-size:20px;line-height:1.9;">The Navy has opened the <strong>10+2 (B.Tech) Cadet Entry</strong> for July 2027 with 60 seats. Selected cadets study B.Tech for four years at the Indian Naval Academy, Ezhimala, and then become permanent officers.</p>
 
 <p style="font-size:20px;line-height:1.9;">The Navy pays for training, books, clothing and food. There is no separate written exam, but you must have appeared in <strong>JEE Main 2026</strong>, because shortlisting uses its All India rank.</p>
+
+<section lang="hi">
+<h2 style="font-size:36px;margin-top:40px;">हिंदी में जानकारी</h2>
+<p style="font-size:20px;line-height:1.9;">12वीं के बाद भारतीय नौसेना में अधिकारी बनने का रास्ता खुला है। 10+2 B.Tech एंट्री में <strong>60 सीटें</strong> हैं, जिनमें लड़कियों के लिए अधिकतम 8 सीटें हैं। चार साल की पढ़ाई एझिमाला (केरल) में होगी और उसका खर्च नौसेना उठाएगी।</p>
+<p style="font-size:20px;line-height:1.9;">12वीं में PCM में 70% और अंग्रेज़ी में 50% अंक चाहिए। <strong>JEE Main 2026</strong> देना ज़रूरी है, क्योंकि उसी की रैंक से SSB के लिए बुलाया जाएगा। जन्म 2 जनवरी 2008 से 1 जुलाई 2010 के बीच हुआ हो। अंतिम तिथि <strong>11 जनवरी 2027</strong> है।</p>
+</section>
 
 <h2 style="font-size:36px;margin-top:40px;">Overview</h2>
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
@@ -963,6 +1023,12 @@ JOB_CONTENT["barc-oces-dgfs-scientific-officer-2027"] = `
 <p style="font-size:20px;line-height:1.9;">BARC selects its future Scientific Officers through two training routes. <strong>OCES</strong> is a one-year course, and <strong>DGFS</strong> is a two-year fellowship with M.Tech. Trainees get a stipend of <strong>Rs. 74,000 per month</strong>.</p>
 
 <p style="font-size:20px;line-height:1.9;">After training, officers join at Level 10 with a starting basic pay of Rs. 56,100. The number of seats is not given in the notice. All dates are marked tentative.</p>
+
+<section lang="hi">
+<h2 style="font-size:36px;margin-top:40px;">हिंदी में जानकारी</h2>
+<p style="font-size:20px;line-height:1.9;">भाभा परमाणु अनुसंधान केंद्र (BARC) में वैज्ञानिक अधिकारी बनने के लिए OCES और DGFS 2027 के आवेदन चल रहे हैं। प्रशिक्षण के दौरान <strong>74,000 रुपये महीना</strong> मिलते हैं। OCES एक साल का और DGFS दो साल का कार्यक्रम है।</p>
+<p style="font-size:20px;line-height:1.9;">B.E./B.Tech या M.Sc में 60% अंक चाहिए। GATE अनिवार्य नहीं है। आप BARC की अपनी परीक्षा या GATE स्कोर, किसी से भी इंटरव्यू तक पहुँच सकते हैं। सामान्य वर्ग की अधिकतम उम्र 1 अगस्त 2027 को 26 साल है। अंतिम तिथि <strong>12 जनवरी 2027</strong> बताई गई है, पर सभी तारीखें अस्थायी हैं।</p>
+</section>
 
 <h2 style="font-size:36px;margin-top:40px;">Overview</h2>
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
@@ -1061,6 +1127,12 @@ JOB_CONTENT["itpo-junior-assistant-steno-recruitment-2026"] = `
 
 <p style="font-size:20px;line-height:1.9;">ITPO will not hold its own written exam. The merit list is based on your <strong>SSC exam marks and rank, or your GATE score</strong>. If you have neither, applying will not help.</p>
 
+<section lang="hi">
+<h2 style="font-size:36px;margin-top:40px;">हिंदी में जानकारी</h2>
+<p style="font-size:20px;line-height:1.9;">नई दिल्ली के भारत मंडपम वाली संस्था ITPO में <strong>46 नियमित पद</strong> हैं। सबसे ज़्यादा 19 पद जूनियर असिस्टेंट के हैं। तारीख बढ़ाई गई थी और अब अंतिम तिथि <strong>29 दिसंबर 2026</strong> है।</p>
+<p style="font-size:20px;line-height:1.9;">यहाँ अलग से लिखित परीक्षा नहीं बताई गई है। मेरिट आपके <strong>SSC परीक्षा के अंक या GATE स्कोर</strong> से बनेगी। दोनों में से कुछ नहीं है तो आवेदन का फायदा नहीं होगा। जूनियर असिस्टेंट और अकाउंट्स पद के लिए 2 साल का अनुभव भी चाहिए। SC, ST, दिव्यांग और पूर्व सैनिकों के लिए फीस नहीं है।</p>
+</section>
+
 <h2 style="font-size:36px;margin-top:40px;">Overview</h2>
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
 <tr><th>Organisation</th><td>India Trade Promotion Organisation (ITPO)</td></tr>
@@ -1147,6 +1219,12 @@ JOB_CONTENT["rpcau-subject-matter-specialist-kvk-2026"] = `
 <p style="font-size:20px;line-height:1.9;">The central agricultural university at Pusa, Bihar, has <strong>42 Subject Matter Specialist (T-6)</strong> posts. These specialists work in Krishi Vigyan Kendras, where they train farmers and test new methods in the field.</p>
 
 <p style="font-size:20px;line-height:1.9;">A Master's degree in the subject is enough. <strong>NET is not required</strong>, which opens the door for many M.Sc (Agriculture) candidates.</p>
+
+<section lang="hi">
+<h2 style="font-size:36px;margin-top:40px;">हिंदी में जानकारी</h2>
+<p style="font-size:20px;line-height:1.9;">बिहार के पूसा स्थित डॉ. राजेंद्र प्रसाद केंद्रीय कृषि विश्वविद्यालय में विषय वस्तु विशेषज्ञ के <strong>42 पद</strong> हैं। ये विशेषज्ञ कृषि विज्ञान केंद्रों में किसानों को प्रशिक्षण देते हैं। मत्स्य पालन और कृषि प्रसार में सबसे ज़्यादा 6-6 पद हैं।</p>
+<p style="font-size:20px;line-height:1.9;">संबंधित विषय में मास्टर डिग्री चाहिए, <strong>NET ज़रूरी नहीं</strong> है। उम्र 35 साल से कम हो तो बेहतर माना जाएगा। हर विषय का फॉर्म और फीस अलग है। पद परियोजना से जुड़े हैं, इसलिए परियोजना खत्म होने पर पद भी खत्म होगा। ऑनलाइन आवेदन की अंतिम तिथि <strong>18 जनवरी 2027</strong> है।</p>
+</section>
 
 <h2 style="font-size:36px;margin-top:40px;">Overview</h2>
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
@@ -1248,6 +1326,12 @@ JOB_CONTENT["ecil-manager-deputy-manager-advt-13-2026"] = `
 
 <p style="font-size:20px;line-height:1.9;">Even the lowest post, Deputy Manager, needs <strong>four years of experience</strong>. This notice has two deadlines: the online form by 8 January 2027 at 2 PM, and the printed form by 15 January 2027 at 2 PM.</p>
 
+<section lang="hi">
+<h2 style="font-size:36px;margin-top:40px;">हिंदी में जानकारी</h2>
+<p style="font-size:20px;line-height:1.9;">हैदराबाद की सरकारी कंपनी ECIL ने मैनेजर स्तर के <strong>20 पद</strong> निकाले हैं। HR, वित्त, कानून, खरीद और तकनीकी विभागों में अनुभवी लोगों की ज़रूरत है। सबसे छोटे पद, डिप्टी मैनेजर, के लिए भी 4 साल का अनुभव चाहिए।</p>
+<p style="font-size:20px;line-height:1.9;">इस भर्ती में दो तारीखें याद रखें। ऑनलाइन फॉर्म <strong>8 जनवरी 2027, दोपहर 2 बजे</strong> तक भरना है। उसका प्रिंट और दस्तावेज़ डाक या कूरियर से <strong>15 जनवरी 2027</strong> तक हैदराबाद पहुँचने चाहिए। हाथ से जमा किए गए फॉर्म नहीं लिए जाएँगे। शॉर्टलिस्ट के बाद इंटरव्यू होगा।</p>
+</section>
+
 <h2 style="font-size:36px;margin-top:40px;">Overview</h2>
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
 <tr><th>Organisation</th><td>Electronics Corporation of India Limited (ECIL)</td></tr>
@@ -1343,6 +1427,12 @@ JOB_CONTENT["sbi-market-research-process-analyst-2026"] = `
 <p style="font-size:20px;line-height:1.9;">SBI has opened <strong>four specialist posts</strong>: two Market Research Analysts and two Process Analysts. Pay is negotiable up to <strong>Rs. 25 lakh a year</strong>, with 80% fixed and 20% variable.</p>
 
 <p style="font-size:20px;line-height:1.9;">This is a contract role for people who already do this work. Both posts need 60% marks in a postgraduate degree and three years of experience as on 30 November 2026.</p>
+
+<section lang="hi">
+<h2 style="font-size:36px;margin-top:40px;">हिंदी में जानकारी</h2>
+<p style="font-size:20px;line-height:1.9;">भारतीय स्टेट बैंक में मार्केट रिसर्च एनालिस्ट और प्रोसेस एनालिस्ट के <strong>2-2 पद</strong> हैं। सालाना पैकेज 25 लाख रुपये तक जा सकता है। यह 3 साल का अनुबंध है, जिसे 2 साल और बढ़ाया जा सकता है।</p>
+<p style="font-size:20px;line-height:1.9;">पोस्ट ग्रेजुएशन में 60% अंक और 3 साल का संबंधित अनुभव चाहिए। 30 नवंबर 2026 को उम्र 27 से 35 साल के बीच हो। चयन 100 अंकों के इंटरव्यू से होगा। सामान्य, EWS और OBC के लिए फीस 750 रुपये है। आवेदन <strong>11 जनवरी 2027</strong> तक SBI की करियर वेबसाइट पर करें।</p>
+</section>
 
 <h2 style="font-size:36px;margin-top:40px;">Overview</h2>
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
