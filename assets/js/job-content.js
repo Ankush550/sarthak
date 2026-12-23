@@ -9,12 +9,6 @@ JOB_CONTENT["rrc-er-act-apprentice-recruitment-2026-27"] = `
 
 <p style="font-size:20px;line-height:1.9;">The big point here is the selection method. There is no written test. The railway takes the average of your 10th percentage and your ITI percentage, makes a merit list, and then checks documents and medical fitness.</p>
 
-<section lang="hi">
-<h2 style="font-size:36px;margin-top:40px;">हिंदी में जानकारी</h2>
-<p style="font-size:20px;line-height:1.9;">पूर्वी रेलवे (Eastern Railway) ने एक्ट अप्रेंटिस के <strong>3,304 पदों</strong> के लिए ऑनलाइन आवेदन शुरू कर दिए हैं। इसमें कोई लिखित परीक्षा नहीं है। 10वीं और ITI के प्रतिशत का औसत निकालकर मेरिट लिस्ट बनेगी, फिर दस्तावेज़ और मेडिकल जाँच होगी।</p>
-<p style="font-size:20px;line-height:1.9;">आवेदन के लिए 10वीं में कम से कम 50% अंक और NCVT या SCVT का ITI प्रमाणपत्र चाहिए। उम्र 15 से 24 साल के बीच हो। SC/ST को 5 साल और OBC को 3 साल की छूट है। फॉर्म <strong>21 जनवरी 2027 की शाम 6 बजे</strong> तक rrcer.org पर भरा जाएगा। याद रखें, यह प्रशिक्षण है, पक्की नौकरी नहीं।</p>
-</section>
-
 <h2 style="font-size:36px;margin-top:40px;">Overview</h2>
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
 <tr><th>Organisation</th><td>Railway Recruitment Cell (RRC), Eastern Railway</td></tr>
@@ -45,9 +39,9 @@ JOB_CONTENT["rrc-er-act-apprentice-recruitment-2026-27"] = `
 </table>
 
 <div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
-<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">🎯 Kya Yeh Aapke Liye Sahi Hai?</h3>
-<p style="font-size:18px;line-height:1.8;"><strong>Apply karein agar:</strong> Aapke paas NCVT/SCVT ka ITI certificate hai aur 10th mein 50% ya zyada marks hain. Exam nahi hai, isliye achhe 10th aur ITI marks walon ka chance behtar hai. Bade number Jamalpur, Howrah aur Liluah mein hain.</p>
-<p style="font-size:18px;line-height:1.8;"><strong>Pehle soch lein:</strong> Yeh permanent railway job nahi hai, ek training hai. Training poori hone par naukri ki guarantee nahi milti. Unreserved slot par age relaxation bhi nahi milta.</p>
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You have an ITI certificate from NCVT or SCVT and at least 50% in 10th. There is no exam, so good 10th and ITI marks give you a better chance. The largest numbers are at Jamalpur, Howrah and Liluah.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> This is training, not a permanent railway job. A job is not guaranteed when it ends, and there is no age relaxation on an unreserved slot.</p>
 </div>
 
 <h2 style="font-size:36px;margin-top:40px;">Age Relaxation</h2>
@@ -62,11 +56,11 @@ JOB_CONTENT["rrc-er-act-apprentice-recruitment-2026-27"] = `
 <p style="font-size:20px;line-height:1.9;">A stipend is paid at the rate fixed under the apprenticeship rules. The notification does not print an amount.</p>
 
 <div style="background:#fff4f0;border-left:4px solid #c0392b;padding:18px 20px;margin:30px 0;border-radius:6px;">
-<h3 style="font-size:22px;color:#a93226;margin-top:0;">⚠️ Form Bharte Samay Dhyan Rakhein</h3>
+<h3 style="font-size:22px;color:#a93226;margin-top:0;">Keep in Mind While Filling the Form</h3>
 <ul style="font-size:18px;line-height:1.8;">
-<li>Photo 3 mahine se purani na ho.</li>
-<li>10th marksheet aur ITI certificate PDF mein taiyaar rakhein, photo aur signature JPG mein.</li>
-<li>ITI trade ka naam wahi bharein jo aapke certificate par likha hai.</li>
+<li>The photo must not be older than 3 months.</li>
+<li>Keep the 10th mark sheet and ITI certificate ready as PDF, and the photo and signature as JPG.</li>
+<li>Write the name of your ITI trade exactly as it is on the certificate.</li>
 </ul>
 </div>
 
@@ -138,12 +132,6 @@ JOB_CONTENT["nlc-graduate-technician-apprentice-2026"] = `
 
 <p style="font-size:20px;line-height:1.9;">Read the state rule first. The seats are only for candidates from <strong>Tamil Nadu, Andhra Pradesh, Telangana, Karnataka, Kerala and Puducherry</strong>. Candidates from other states are not eligible.</p>
 
-<section lang="hi">
-<h2 style="font-size:36px;margin-top:40px;">हिंदी में जानकारी</h2>
-<p style="font-size:20px;line-height:1.9;">NLC इंडिया, नेवेली में एक साल की अप्रेंटिसशिप के लिए <strong>544 सीटें</strong> निकली हैं। इनमें 394 सीटें इंजीनियरिंग डिग्री वालों की और 150 सीटें डिप्लोमा वालों की हैं। चयन डिग्री या डिप्लोमा के अंकों से होगा।</p>
-<p style="font-size:20px;line-height:1.9;">ध्यान दें, सिर्फ तमिलनाडु, आंध्र प्रदेश, तेलंगाना, कर्नाटक, केरल और पुदुचेरी के उम्मीदवार आवेदन कर सकते हैं। डिग्री वालों को हर महीने 16,678 रुपये और डिप्लोमा वालों को 13,974 रुपये मिलेंगे। अंतिम तिथि <strong>6 जनवरी 2027, शाम 5 बजे</strong> है।</p>
-</section>
-
 <h2 style="font-size:36px;margin-top:40px;">Overview</h2>
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
 <tr><th>Organisation</th><td>NLC India Limited</td></tr>
@@ -175,9 +163,9 @@ JOB_CONTENT["nlc-graduate-technician-apprentice-2026"] = `
 </table>
 
 <div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
-<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">🎯 Kya Yeh Aapke Liye Sahi Hai?</h3>
-<p style="font-size:18px;line-height:1.8;"><strong>Apply karein agar:</strong> Aap in paanch rajya ya Puducherry se hain, aur degree ya diploma 2022 se 2026 ke beech pass kiya hai. Mechanical aur Electrical mein milakar 265 seats hain, yaani lagbhag aadhi.</p>
-<p style="font-size:18px;line-height:1.8;"><strong>Pehle soch lein:</strong> Apprenticeship ke baad NLC mein naukri ka haq nahi banta. Jo log pehle NAPS, NATS ya PM Internship kar chuke hain, woh notification ki shart zaroor padhein.</p>
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You belong to one of the five southern states or Puducherry, and you passed your degree or diploma between 2022 and 2026. Mechanical and Electrical together have 265 seats, which is about half.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> The apprenticeship does not give you a right to a job at NLC. If you have already done NAPS, NATS or the PM Internship, read that condition in the notification.</p>
 </div>
 
 <h2 style="font-size:36px;margin-top:40px;">Monthly Stipend</h2>
@@ -195,11 +183,11 @@ JOB_CONTENT["nlc-graduate-technician-apprentice-2026"] = `
 </table>
 
 <div style="background:#fff4f0;border-left:4px solid #c0392b;padding:18px 20px;margin:30px 0;border-radius:6px;">
-<h3 style="font-size:22px;color:#a93226;margin-top:0;">⚠️ Form Bharte Samay Dhyan Rakhein</h3>
+<h3 style="font-size:22px;color:#a93226;margin-top:0;">Keep in Mind While Filling the Form</h3>
 <ul style="font-size:18px;line-height:1.8;">
-<li>CGPA ko percentage mein badalne ka certificate lagayein. Conversion rule na ho to CGPA ko 10 se guna kiya jayega.</li>
-<li>OBC-NCL certificate 1 April 2026 se 31 March 2027 ki avadhi ka hona chahiye.</li>
-<li>Photo aur signature 50 KB ke andar rakhein.</li>
+<li>Attach a certificate that converts your CGPA to a percentage. If there is no conversion rule, the CGPA is multiplied by 10.</li>
+<li>The OBC-NCL certificate must be for the period 1 April 2026 to 31 March 2027.</li>
+<li>Keep the photo and signature under 50 KB.</li>
 </ul>
 </div>
 
@@ -275,12 +263,6 @@ JOB_CONTENT["crpf-paramedical-staff-recruitment-2027"] = `
 
 <p style="font-size:20px;line-height:1.9;">The form is <strong>not open yet</strong>. It starts on 1 January 2027 on rect.crpf.gov.in and closes on 30 January 2027. Use the time before that to collect your certificates and to practise the running test.</p>
 
-<section lang="hi">
-<h2 style="font-size:36px;margin-top:40px;">हिंदी में जानकारी</h2>
-<p style="font-size:20px;line-height:1.9;">CRPF में पैरामेडिकल और सहायक स्टाफ के <strong>502 पद</strong> निकले हैं। सबसे ज़्यादा 118 पद स्टाफ नर्स के हैं। 10वीं पास उम्मीदवार सफाई कर्मचारी, किचन सर्विस और वार्ड बॉय/गर्ल के पदों को देख सकते हैं।</p>
-<p style="font-size:20px;line-height:1.9;">फॉर्म <strong>1 जनवरी 2027</strong> से खुलेगा और <strong>30 जनवरी 2027</strong> तक भरा जाएगा। एक उम्मीदवार एक ही फॉर्म भर सकता है। पुरुषों को 7.5 मिनट में 1 मील और महिलाओं को 6 मिनट में 800 मीटर दौड़ना होगा, इसलिए दौड़ का अभ्यास अभी से शुरू करें। महिलाओं और SC/ST के लिए फीस नहीं है।</p>
-</section>
-
 <h2 style="font-size:36px;margin-top:40px;">Overview</h2>
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
 <tr><th>Organisation</th><td>Central Reserve Police Force (CRPF)</td></tr>
@@ -320,9 +302,9 @@ JOB_CONTENT["crpf-paramedical-staff-recruitment-2027"] = `
 </table>
 
 <div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
-<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">🎯 Kya Yeh Aapke Liye Sahi Hai?</h3>
-<p style="font-size:18px;line-height:1.8;"><strong>Apply karein agar:</strong> GNM pass aur nursing council mein registered candidates ke liye sabse zyada 118 post hain. 10th pass walon ke liye Safai Karamchari, Kitchen Service aur Ward Boy/Girl ki post hain.</p>
-<p style="font-size:18px;line-height:1.8;"><strong>Pehle soch lein:</strong> Yeh force ki naukri hai, isliye daud aur height ka test hoga. Kitchen Service ke liye daud ka samay alag hai: male 10 minute, female 12 minute mein 1 mile.</p>
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You have passed GNM and are registered with a nursing council: these candidates have the most posts, 118. For 10th pass candidates there are Safai Karamchari, Kitchen Service and Ward Boy/Girl posts.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> This is a job in a force, so there is a running and height test. Kitchen Service has its own running time: 1 mile in 10 minutes for men and 12 minutes for women.</p>
 </div>
 
 <h2 style="font-size:36px;margin-top:40px;">Category-wise Vacancy</h2>
@@ -353,11 +335,11 @@ JOB_CONTENT["crpf-paramedical-staff-recruitment-2027"] = `
 <p style="font-size:20px;line-height:1.9;">Selection has a physical test, a written or computer test of 100 questions (100 marks, 120 minutes), a trade test, document verification and a medical exam. The physical and trade tests are qualifying only.</p>
 
 <div style="background:#fff4f0;border-left:4px solid #c0392b;padding:18px 20px;margin:30px 0;border-radius:6px;">
-<h3 style="font-size:22px;color:#a93226;margin-top:0;">⚠️ Form Bharte Samay Dhyan Rakhein</h3>
+<h3 style="font-size:22px;color:#a93226;margin-top:0;">Keep in Mind While Filling the Form</h3>
 <ul style="font-size:18px;line-height:1.8;">
-<li>Ek candidate sirf ek form bhar sakta hai, isliye post soch kar chunein.</li>
-<li>Ward Boy/Girl ke liye St. John Ambulance ya Red Cross ka First Aid certificate chahiye.</li>
-<li>Age ki cut-off date har post ke liye alag hai. Notification mein apni post dekh lein.</li>
+<li>One candidate can fill in only one form, so choose the post with care.</li>
+<li>Ward Boy/Girl needs a First Aid certificate from St. John Ambulance or the Red Cross.</li>
+<li>The cut-off date for age is different for each post. Check yours in the notification.</li>
 </ul>
 </div>
 
@@ -440,12 +422,6 @@ JOB_CONTENT["bank-of-maharashtra-generalist-officer-2026"] = `
 
 <p style="font-size:20px;line-height:1.9;">Time is short: the form, edits and fee payment all close on <strong>31 December 2026</strong>. Contract service is not counted as experience.</p>
 
-<section lang="hi">
-<h2 style="font-size:36px;margin-top:40px;">हिंदी में जानकारी</h2>
-<p style="font-size:20px;line-height:1.9;">बैंक ऑफ महाराष्ट्र जनरलिस्ट ऑफिसर (स्केल II) के <strong>500 पद</strong> भर रहा है। यह भर्ती नए ग्रेजुएट के लिए नहीं है। आपके पास किसी अनुसूचित बैंक में <strong>स्थायी अधिकारी के रूप में 3 साल</strong> का अनुभव होना ज़रूरी है।</p>
-<p style="font-size:20px;line-height:1.9;">31 अक्टूबर 2026 को उम्र 22 से 35 साल के बीच होनी चाहिए। ऑनलाइन परीक्षा में 150 सवाल होंगे, जिनमें 90 बैंकिंग के व्यावसायिक ज्ञान के हैं। चयन के बाद 2 साल की सेवा के लिए 3 लाख रुपये का बॉन्ड है। आवेदन और फीस की अंतिम तिथि <strong>31 दिसंबर 2026</strong> है।</p>
-</section>
-
 <h2 style="font-size:36px;margin-top:40px;">Overview</h2>
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
 <tr><th>Organisation</th><td>Bank of Maharashtra</td></tr>
@@ -472,9 +448,9 @@ JOB_CONTENT["bank-of-maharashtra-generalist-officer-2026"] = `
 </table>
 
 <div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
-<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">🎯 Kya Yeh Aapke Liye Sahi Hai?</h3>
-<p style="font-size:18px;line-height:1.8;"><strong>Apply karein agar:</strong> Aap kisi bank mein Scale I officer hain aur Scale II mein jana chahte hain. 150 mein se 90 sawaal Professional Knowledge ke hain, isliye roz ka banking kaam jaanne walon ko fayda hai.</p>
-<p style="font-size:18px;line-height:1.8;"><strong>Pehle soch lein:</strong> Do saal ki service ke liye Rs. 3 lakh ka bond hai. Naukri badalne ka mann ho to pehle bond ki shart samajh lein.</p>
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You are a Scale I officer in a bank and want to move to Scale II. Of the 150 questions, 90 are on professional knowledge, so people who do banking work every day have an advantage.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> There is a bond of Rs. 3 lakh for two years of service. If you may change jobs, understand the bond first.</p>
 </div>
 
 <h2 style="font-size:36px;margin-top:40px;">Online Exam Pattern</h2>
@@ -503,11 +479,11 @@ JOB_CONTENT["bank-of-maharashtra-generalist-officer-2026"] = `
 <p style="font-size:20px;line-height:1.9;">The online exam carries 75% weight and the interview 25%. You need 50% to qualify (45% for SC, ST, OBC and PwBD). The bank will announce the exam date separately.</p>
 
 <div style="background:#fff4f0;border-left:4px solid #c0392b;padding:18px 20px;margin:30px 0;border-radius:6px;">
-<h3 style="font-size:22px;color:#a93226;margin-top:0;">⚠️ Form Bharte Samay Dhyan Rakhein</h3>
+<h3 style="font-size:22px;color:#a93226;margin-top:0;">Keep in Mind While Filling the Form</h3>
 <ul style="font-size:18px;line-height:1.8;">
-<li>Experience letter par "permanent" aur officer grade saaf likha ho.</li>
-<li>Galat jawab par 1/4 mark katta hai, isliye andaaze se jawab na dein.</li>
-<li>Form ka print 15 January 2027 tak nikal lein.</li>
+<li>The experience letter must clearly say "permanent" and show your officer grade.</li>
+<li>A wrong answer costs 1/4 mark, so do not guess.</li>
+<li>Print the form by 15 January 2027.</li>
 </ul>
 </div>
 
@@ -581,12 +557,6 @@ JOB_CONTENT["ippb-assistant-manager-junior-associate-2026"] = `
 
 <p style="font-size:20px;line-height:1.9;">If you are a student or work in the private sector, this vacancy is not for you, and the Rs. 750 fee would be wasted. Please check this point before you open the form.</p>
 
-<section lang="hi">
-<h2 style="font-size:36px;margin-top:40px;">हिंदी में जानकारी</h2>
-<p style="font-size:20px;line-height:1.9;">इंडिया पोस्ट पेमेंट्स बैंक में असिस्टेंट मैनेजर के 109 और जूनियर एसोसिएट के 176, यानी कुल <strong>285 पद</strong> हैं। ये सभी <strong>प्रतिनियुक्ति (deputation)</strong> के पद हैं।</p>
-<p style="font-size:20px;line-height:1.9;">मतलब साफ है: केवल वही लोग आवेदन करें जो पहले से केंद्र या राज्य सरकार, सरकारी कंपनी या स्वायत्त संस्था में नियमित कर्मचारी हैं। छात्र और प्राइवेट कर्मचारी 750 रुपये की फीस न भरें। अवधि 3 साल की है, जो 5 साल तक बढ़ सकती है। चयन इंटरव्यू से होगा और उस दिन विभाग का NOC दिखाना होगा। अंतिम तिथि <strong>10 जनवरी 2027</strong> है।</p>
-</section>
-
 <h2 style="font-size:36px;margin-top:40px;">Overview</h2>
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
 <tr><th>Organisation</th><td>India Post Payments Bank (IPPB)</td></tr>
@@ -609,9 +579,9 @@ JOB_CONTENT["ippb-assistant-manager-junior-associate-2026"] = `
 </table>
 
 <div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
-<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">🎯 Kya Yeh Aapke Liye Sahi Hai?</h3>
-<p style="font-size:18px;line-height:1.8;"><strong>Apply karein agar:</strong> Aap sarkari vibhag ya PSU mein regular hain, graduate hain aur banking ka anubhav lena chahte hain. Deputation 3 saal ka hai, jo 5 saal tak badh sakta hai.</p>
-<p style="font-size:18px;line-height:1.8;"><strong>Pehle soch lein:</strong> Department of Posts ke karmchari Assistant Manager post ke liye apply nahi kar sakte. Deputation ke dauraan transfer ki request bhi nahi maani jayegi.</p>
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You are a regular employee of a government department or PSU, you are a graduate and you want banking experience. The deputation is for 3 years and can go up to 5.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> Employees of the Department of Posts cannot apply for the Assistant Manager post. Transfer requests during the deputation are not accepted either.</p>
 </div>
 
 <h2 style="font-size:36px;margin-top:40px;">Service Grade Needed</h2>
@@ -628,11 +598,11 @@ JOB_CONTENT["ippb-assistant-manager-junior-associate-2026"] = `
 <p style="font-size:20px;line-height:1.9;">IPPB will screen applications on qualification and experience and then hold a personal interview of 100 marks. No written exam is mentioned.</p>
 
 <div style="background:#fff4f0;border-left:4px solid #c0392b;padding:18px 20px;margin:30px 0;border-radius:6px;">
-<h3 style="font-size:22px;color:#a93226;margin-top:0;">⚠️ Form Bharte Samay Dhyan Rakhein</h3>
+<h3 style="font-size:22px;color:#a93226;margin-top:0;">Keep in Mind While Filling the Form</h3>
 <ul style="font-size:18px;line-height:1.8;">
-<li>Apne vibhag se NOC ka kaam abhi shuru karein. Interview ke din NOC dikhana hoga.</li>
-<li>Vigilance Clearance Certificate bhi maanga gaya hai.</li>
-<li>Ek candidate ek hi form bhare.</li>
+<li>Start the NOC from your department now. You must show it on the day of the interview.</li>
+<li>A Vigilance Clearance Certificate is also required.</li>
+<li>One candidate should fill in only one form.</li>
 </ul>
 </div>
 
@@ -704,12 +674,6 @@ JOB_CONTENT["mazagon-dock-graduate-diploma-apprentice-2026-27"] = `
 
 <p style="font-size:20px;line-height:1.9;">What makes this notice useful is the 60 seats for general graduates. B.Com, BBA, BCA, BSW and Event Management graduates can apply along with engineers.</p>
 
-<section lang="hi">
-<h2 style="font-size:36px;margin-top:40px;">हिंदी में जानकारी</h2>
-<p style="font-size:20px;line-height:1.9;">मुंबई की जहाज़ बनाने वाली सरकारी कंपनी मझगांव डॉक में <strong>200 अप्रेंटिस सीटें</strong> हैं। इनमें 60 सीटें B.Com, BBA, BCA और BSW जैसे सामान्य ग्रेजुएट के लिए हैं। आवेदन की कोई फीस नहीं है।</p>
-<p style="font-size:20px;line-height:1.9;">कोर्स 1 अप्रैल 2022 या उसके बाद पास किया हो और 1 मार्च 2027 को उम्र 18 से 27 साल हो। फॉर्म से पहले NATS 2.0 पोर्टल पर पंजीकरण करना होगा। ग्रेजुएट को 12,300 रुपये और डिप्लोमा वालों को 10,900 रुपये महीना मिलेंगे। अंतिम सूची में 80% वज़न अंकों का और 20% इंटरव्यू का है। अंतिम तिथि <strong>6 जनवरी 2027</strong> है।</p>
-</section>
-
 <h2 style="font-size:36px;margin-top:40px;">Overview</h2>
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
 <tr><th>Organisation</th><td>Mazagon Dock Shipbuilders Limited (MDL)</td></tr>
@@ -733,9 +697,9 @@ JOB_CONTENT["mazagon-dock-graduate-diploma-apprentice-2026-27"] = `
 </table>
 
 <div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
-<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">🎯 Kya Yeh Aapke Liye Sahi Hai?</h3>
-<p style="font-size:18px;line-height:1.8;"><strong>Apply karein agar:</strong> Aapne course 1 April 2022 ya uske baad pass kiya hai aur Mumbai mein ek saal reh sakte hain. General graduates ke liye PSU mein aisi training kam nikalti hai.</p>
-<p style="font-size:18px;line-height:1.8;"><strong>Pehle soch lein:</strong> Stipend mein Mumbai ka kiraya aur khana nikalna mushkil ho sakta hai. Rehne ka intezaam pehle soch lein. Jo pehle apprenticeship kar chuke hain, woh eligible nahi hain.</p>
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You passed your course on or after 1 April 2022 and can live in Mumbai for a year. Such training in a PSU is rare for general graduates.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> It may be hard to cover rent and food in Mumbai from the stipend, so plan where you will stay. People who have already done an apprenticeship are not eligible.</p>
 </div>
 
 <h2 style="font-size:36px;margin-top:40px;">Branches Covered</h2>
@@ -758,11 +722,11 @@ JOB_CONTENT["mazagon-dock-graduate-diploma-apprentice-2026-27"] = `
 <p style="font-size:20px;line-height:1.9;">Candidates are shortlisted on marks and called for documents and an interview. The final list gives 80% weight to marks and 20% to the interview.</p>
 
 <div style="background:#fff4f0;border-left:4px solid #c0392b;padding:18px 20px;margin:30px 0;border-radius:6px;">
-<h3 style="font-size:22px;color:#a93226;margin-top:0;">⚠️ Form Bharte Samay Dhyan Rakhein</h3>
+<h3 style="font-size:22px;color:#a93226;margin-top:0;">Keep in Mind While Filling the Form</h3>
 <ul style="font-size:18px;line-height:1.8;">
-<li>Form se pehle NATS 2.0 portal par registration number bana lein.</li>
-<li>Hard copy bhejne ki zaroorat nahi hai, form sirf MDL portal par bharna hai.</li>
-<li>CGPA ka percentage proof taiyaar rakhein.</li>
+<li>Get a registration number on the NATS 2.0 portal before you fill in the form.</li>
+<li>You do not need to send a hard copy. Fill in the form only on the MDL portal.</li>
+<li>Keep the proof of your CGPA in percentage ready.</li>
 </ul>
 </div>
 
@@ -838,12 +802,6 @@ JOB_CONTENT["nabard-grade-a-assistant-manager-2026"] = `
 
 <p style="font-size:20px;line-height:1.9;">When this page was written, only the short notice was out. The detailed notice will fix the age limit, fee, discipline-wise seats and exam dates. We have left those items blank instead of guessing.</p>
 
-<section lang="hi">
-<h2 style="font-size:36px;margin-top:40px;">हिंदी में जानकारी</h2>
-<p style="font-size:20px;line-height:1.9;">नाबार्ड ने असिस्टेंट मैनेजर (ग्रेड A) के <strong>158 पदों</strong> की छोटी सूचना जारी की है। इनमें 150 पद ग्रामीण विकास बैंकिंग सेवा (RDBS) के हैं। राजभाषा और प्रोटोकॉल एवं सुरक्षा सेवा में 4-4 पद हैं।</p>
-<p style="font-size:20px;line-height:1.9;">आवेदन 23 दिसंबर 2026 से <strong>11 जनवरी 2027</strong> तक nabard.org पर होंगे। उम्र, फीस और परीक्षा की तारीख विस्तृत अधिसूचना में आएगी, इसलिए उसे पढ़े बिना फीस न भरें। तैयारी अभी शुरू करनी हो तो आर्थिक-सामाजिक मुद्दे और कृषि-ग्रामीण विकास से शुरू करें। पिछले पैटर्न में इन दोनों से 80 सवाल थे।</p>
-</section>
-
 <h2 style="font-size:36px;margin-top:40px;">Overview</h2>
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
 <tr><th>Organisation</th><td>National Bank for Agriculture and Rural Development (NABARD)</td></tr>
@@ -868,9 +826,9 @@ JOB_CONTENT["nabard-grade-a-assistant-manager-2026"] = `
 </table>
 
 <div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
-<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">🎯 Kya Yeh Aapke Liye Sahi Hai?</h3>
-<p style="font-size:18px;line-height:1.8;"><strong>Apply karein agar:</strong> Aap gaon, kheti aur economy se jude vishayon mein ruchi rakhte hain. Pichhle pattern mein 200 mein se 80 sawaal ESI aur ARD ke the, isliye taiyaari wahin se shuru karein.</p>
-<p style="font-size:18px;line-height:1.8;"><strong>Pehle soch lein:</strong> Protocol and Security ki 4 post fauj ke commissioned officers ke liye hoti hain. Aam graduates ko RDBS dekhna chahiye.</p>
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You are interested in villages, farming and the economy. In the last pattern, 80 of the 200 questions were on ESI and ARD, so start your preparation there.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> The 4 Protocol and Security posts are for commissioned officers of the armed forces. Other graduates should look at RDBS.</p>
 </div>
 
 <h2 style="font-size:36px;margin-top:40px;">Prelims Pattern in the Previous Cycle (not confirmed for 2026-27)</h2>
@@ -894,11 +852,11 @@ JOB_CONTENT["nabard-grade-a-assistant-manager-2026"] = `
 <p style="font-size:20px;line-height:1.9;">In earlier years the RDBS selection had a prelims exam, a main exam, a psychometric test and an interview. Wait for the detailed notice to confirm this year's stages.</p>
 
 <div style="background:#fff4f0;border-left:4px solid #c0392b;padding:18px 20px;margin:30px 0;border-radius:6px;">
-<h3 style="font-size:22px;color:#a93226;margin-top:0;">⚠️ Form Bharte Samay Dhyan Rakhein</h3>
+<h3 style="font-size:22px;color:#a93226;margin-top:0;">Keep in Mind While Filling the Form</h3>
 <ul style="font-size:18px;line-height:1.8;">
-<li>Detailed notification padhe bina fee na bharein.</li>
-<li>Apni discipline ka code form mein sahi chunein.</li>
-<li>Doosri websites ke "NABARD form" links se bachein. Form sirf nabard.org se kholein.</li>
+<li>Do not pay the fee before you read the detailed notification.</li>
+<li>Choose the correct code for your discipline in the form.</li>
+<li>Avoid "NABARD form" links on other websites. Open the form only from nabard.org.</li>
 </ul>
 </div>
 
@@ -975,12 +933,6 @@ JOB_CONTENT["up-police-si-confidential-asi-clerk-2026"] = `
 
 <p style="font-size:20px;line-height:1.9;">A degree alone is not enough. All three posts need <strong>NIELIT O Level or an equal qualification</strong>, and all have a typing test. One Time Registration (OTR) must be done before the form.</p>
 
-<section lang="hi">
-<h2 style="font-size:36px;margin-top:40px;">हिंदी में जानकारी</h2>
-<p style="font-size:20px;line-height:1.9;">उत्तर प्रदेश पुलिस में दफ्तर के काम वाले <strong>151 पद</strong> निकले हैं: SI (गोपनीय) 29, ASI (लिपिक) 104 और ASI (लेखा) 18। ग्रेजुएशन के साथ <strong>O लेवल या उसके बराबर योग्यता</strong> अनिवार्य है।</p>
-<p style="font-size:20px;line-height:1.9;">1 जुलाई 2026 को उम्र 21 से 28 साल होनी चाहिए। लिपिक पद के लिए हिंदी टाइपिंग 25 और अंग्रेज़ी 30 शब्द प्रति मिनट चाहिए। लेखा पद के लिए सिर्फ हिंदी टाइपिंग 15 शब्द प्रति मिनट है। पहले uppbpb.gov.in पर OTR पूरा करें, फिर फॉर्म भरें। आवेदन और फीस की अंतिम तिथि <strong>17 जनवरी 2027</strong> है।</p>
-</section>
-
 <h2 style="font-size:36px;margin-top:40px;">Overview</h2>
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
 <tr><th>Organisation</th><td>Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB)</td></tr>
@@ -1005,9 +957,9 @@ JOB_CONTENT["up-police-si-confidential-asi-clerk-2026"] = `
 </table>
 
 <div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
-<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">🎯 Kya Yeh Aapke Liye Sahi Hai?</h3>
-<p style="font-size:18px;line-height:1.8;"><strong>Apply karein agar:</strong> Aapki Hindi Inscript typing achhi hai aur O Level ho chuka hai. ASI (Clerk) mein sabse zyada 104 post hain. Commerce graduates ke liye ASI (Accounts) mein sirf Hindi typing 15 wpm chahiye.</p>
-<p style="font-size:18px;line-height:1.8;"><strong>Pehle soch lein:</strong> O Level abhi chal raha hai to pehle notification mein dekh lein ki certificate kis tareekh tak chahiye. Age relaxation sirf UP ke niwasi SC, ST, OBC ko milta hai.</p>
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> Your Hindi Inscript typing is good and you have O Level. ASI (Clerk) has the most posts, 104. For commerce graduates, ASI (Accounts) needs only Hindi typing at 15 wpm.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> If your O Level is still going on, check in the notification by which date the certificate is needed. Age relaxation is only for SC, ST and OBC residents of Uttar Pradesh.</p>
 </div>
 
 <h2 style="font-size:36px;margin-top:40px;">Typing and Skill Needed</h2>
@@ -1034,11 +986,11 @@ JOB_CONTENT["up-police-si-confidential-asi-clerk-2026"] = `
 <p style="font-size:20px;line-height:1.9;">The OMR exam has 200 questions for 400 marks in 150 minutes, in four sections. You need 35% in each section and 40% overall. Document check, physical standard, typing and shorthand are qualifying.</p>
 
 <div style="background:#fff4f0;border-left:4px solid #c0392b;padding:18px 20px;margin:30px 0;border-radius:6px;">
-<h3 style="font-size:22px;color:#a93226;margin-top:0;">⚠️ Form Bharte Samay Dhyan Rakhein</h3>
+<h3 style="font-size:22px;color:#a93226;margin-top:0;">Keep in Mind While Filling the Form</h3>
 <ul style="font-size:18px;line-height:1.8;">
-<li>Typing Inscript keyboard par Unicode mein hogi. Remington wale abhi se abhyas badlein.</li>
-<li>EWS certificate financial year 2026-27 ka ho.</li>
-<li>Post ki pasand ka kram soch kar bharein, final list usi se banti hai.</li>
+<li>The typing test is in Unicode on an Inscript keyboard. If you use Remington, start changing now.</li>
+<li>The EWS certificate must be for the financial year 2026-27.</li>
+<li>Think before you set the order of posts, because the final list uses it.</li>
 </ul>
 </div>
 
@@ -1118,12 +1070,6 @@ JOB_CONTENT["ed-legal-consultant-recruitment-2026"] = `
 
 <p style="font-size:20px;line-height:1.9;">You need a law degree and at least three years at the Bar or in court with criminal and fiscal law matters. A Bar Association certificate has to support that experience.</p>
 
-<section lang="hi">
-<h2 style="font-size:36px;margin-top:40px;">हिंदी में जानकारी</h2>
-<p style="font-size:20px;line-height:1.9;">प्रवर्तन निदेशालय (ED) पूरे देश के अपने दफ्तरों के लिए <strong>124 लीगल कंसल्टेंट</strong> रख रहा है। मासिक शुल्क 80,000 रुपये तय है। यह अनुबंध का काम है, स्थायी सरकारी नौकरी नहीं।</p>
-<p style="font-size:20px;line-height:1.9;">LLB के साथ बार या अदालत में कम से कम 3 साल का अनुभव चाहिए और उम्र 35 साल से ज़्यादा न हो। आवेदन के दो हिस्से हैं: भरा हुआ प्रोफॉर्मा-A और सभी दस्तावेज़ एक PDF में ईमेल करना, और नोटिस में दिया गया Google Form भरना। दोनों काम सूचना छपने के 30 दिन के भीतर, यानी करीब <strong>20 जनवरी 2027</strong> तक पूरे करें।</p>
-</section>
-
 <h2 style="font-size:36px;margin-top:40px;">Overview</h2>
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
 <tr><th>Organisation</th><td>Directorate of Enforcement (ED)</td></tr>
@@ -1149,9 +1095,9 @@ JOB_CONTENT["ed-legal-consultant-recruitment-2026"] = `
 </table>
 
 <div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
-<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">🎯 Kya Yeh Aapke Liye Sahi Hai?</h3>
-<p style="font-size:18px;line-height:1.8;"><strong>Apply karein agar:</strong> Aap 35 saal se kam ke advocate hain aur PMLA, tax ya criminal matters mein kaam karte hain. LLM ke saath 3 saal ka anubhav ho to extra weightage milta hai.</p>
-<p style="font-size:18px;line-height:1.8;"><strong>Pehle soch lein:</strong> Yeh permanent sarkari naukri nahi hai. Ek mahine ke notice par contract khatam ho sakta hai, aur posting desh mein kahin bhi ho sakti hai.</p>
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You are an advocate under 35 who works on PMLA, tax or criminal matters. An LLM with 3 years of experience gets extra weight.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> This is not a permanent government job. The contract can end with one month's notice, and you can be posted anywhere in India.</p>
 </div>
 
 <h2 style="font-size:36px;margin-top:40px;">Papers to Keep Ready</h2>
@@ -1162,11 +1108,11 @@ JOB_CONTENT["ed-legal-consultant-recruitment-2026"] = `
 </table>
 
 <div style="background:#fff4f0;border-left:4px solid #c0392b;padding:18px 20px;margin:30px 0;border-radius:6px;">
-<h3 style="font-size:22px;color:#a93226;margin-top:0;">⚠️ Form Bharte Samay Dhyan Rakhein</h3>
+<h3 style="font-size:22px;color:#a93226;margin-top:0;">Keep in Mind While Filling the Form</h3>
 <ul style="font-size:18px;line-height:1.8;">
-<li>Sirf email bhejna kaafi nahi hai. Notice mein diya Google Form bhi bharna hai.</li>
-<li>Saare papers ek hi PDF mein jodein.</li>
-<li>Kam se kam teen station ke naam likhein, adhoora form radd ho jayega.</li>
+<li>Sending the email is not enough. You must also fill in the Google Form given in the notice.</li>
+<li>Join all your papers into one PDF.</li>
+<li>Write the names of at least three stations. An incomplete form will be rejected.</li>
 </ul>
 </div>
 
@@ -1245,12 +1191,6 @@ JOB_CONTENT["indian-navy-10-2-btech-cadet-entry-july-2027"] = `
 
 <p style="font-size:20px;line-height:1.9;">The Navy pays for training, books, clothing and food. There is no separate written exam, but you must have appeared in <strong>JEE Main 2026</strong>, because shortlisting uses its All India rank.</p>
 
-<section lang="hi">
-<h2 style="font-size:36px;margin-top:40px;">हिंदी में जानकारी</h2>
-<p style="font-size:20px;line-height:1.9;">12वीं के बाद भारतीय नौसेना में अधिकारी बनने का रास्ता खुला है। 10+2 B.Tech एंट्री में <strong>60 सीटें</strong> हैं, जिनमें लड़कियों के लिए अधिकतम 8 सीटें हैं। चार साल की पढ़ाई एझिमाला (केरल) में होगी और उसका खर्च नौसेना उठाएगी।</p>
-<p style="font-size:20px;line-height:1.9;">12वीं में PCM में 70% और अंग्रेज़ी में 50% अंक चाहिए। <strong>JEE Main 2026</strong> देना ज़रूरी है, क्योंकि उसी की रैंक से SSB के लिए बुलाया जाएगा। जन्म 2 जनवरी 2008 से 1 जुलाई 2010 के बीच हुआ हो। अंतिम तिथि <strong>11 जनवरी 2027</strong> है।</p>
-</section>
-
 <h2 style="font-size:36px;margin-top:40px;">Overview</h2>
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
 <tr><th>Organisation</th><td>Indian Navy</td></tr>
@@ -1274,9 +1214,9 @@ JOB_CONTENT["indian-navy-10-2-btech-cadet-entry-july-2027"] = `
 </table>
 
 <div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
-<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">🎯 Kya Yeh Aapke Liye Sahi Hai?</h3>
-<p style="font-size:18px;line-height:1.8;"><strong>Apply karein agar:</strong> Aapne JEE Main 2026 diya hai, PCM mein 70% hain aur aap Navy officer banna chahte hain. B.Tech ka poora kharcha Navy uthati hai.</p>
-<p style="font-size:18px;line-height:1.8;"><strong>Pehle soch lein:</strong> 60 mein se har seat ke liye SSB aur medical dono paar karne honge. Medical mein koi chhoot nahi hai, isliye aankhon ki jaanch pehle kara lein.</p>
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You have taken JEE Main 2026, have 70% in PCM and want to become a Navy officer. The Navy pays the full cost of the B.Tech.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> For each of the 60 seats you have to clear both the SSB and the medical. There is no relaxation in the medical, so get your eyes checked first.</p>
 </div>
 
 <h2 style="font-size:36px;margin-top:40px;">Eligibility at a Glance</h2>
@@ -1299,11 +1239,11 @@ JOB_CONTENT["indian-navy-10-2-btech-cadet-entry-july-2027"] = `
 <p style="font-size:20px;line-height:1.9;">The order is JEE rank shortlisting, SSB interview, medical exam, merit list and police verification. Naval HQ sets a separate cut-off for each branch.</p>
 
 <div style="background:#fff4f0;border-left:4px solid #c0392b;padding:18px 20px;margin:30px 0;border-radius:6px;">
-<h3 style="font-size:22px;color:#a93226;margin-top:0;">⚠️ Form Bharte Samay Dhyan Rakhein</h3>
+<h3 style="font-size:22px;color:#a93226;margin-top:0;">Keep in Mind While Filling the Form</h3>
 <ul style="font-size:18px;line-height:1.8;">
-<li>JEE Main 2027 ka score is entry mein nahi chalega.</li>
-<li>JEE rank wahi bharein jo NTA scorecard ke Common Rank List mein hai.</li>
-<li>Marks ko round-off na karein.</li>
+<li>A JEE Main 2027 score does not work for this entry.</li>
+<li>Enter the JEE rank shown in the Common Rank List on your NTA scorecard.</li>
+<li>Do not round off your marks.</li>
 </ul>
 </div>
 
@@ -1375,12 +1315,6 @@ JOB_CONTENT["barc-oces-dgfs-scientific-officer-2027"] = `
 
 <p style="font-size:20px;line-height:1.9;">After training, officers join at Level 10 with a starting basic pay of Rs. 56,100. The number of seats is not given in the notice. All dates are marked tentative.</p>
 
-<section lang="hi">
-<h2 style="font-size:36px;margin-top:40px;">हिंदी में जानकारी</h2>
-<p style="font-size:20px;line-height:1.9;">भाभा परमाणु अनुसंधान केंद्र (BARC) में वैज्ञानिक अधिकारी बनने के लिए OCES और DGFS 2027 के आवेदन चल रहे हैं। प्रशिक्षण के दौरान <strong>74,000 रुपये महीना</strong> मिलते हैं। OCES एक साल का और DGFS दो साल का कार्यक्रम है।</p>
-<p style="font-size:20px;line-height:1.9;">B.E./B.Tech या M.Sc में 60% अंक चाहिए। GATE अनिवार्य नहीं है। आप BARC की अपनी परीक्षा या GATE स्कोर, किसी से भी इंटरव्यू तक पहुँच सकते हैं। सामान्य वर्ग की अधिकतम उम्र 1 अगस्त 2027 को 26 साल है। अंतिम तिथि <strong>12 जनवरी 2027</strong> बताई गई है, पर सभी तारीखें अस्थायी हैं।</p>
-</section>
-
 <h2 style="font-size:36px;margin-top:40px;">Overview</h2>
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
 <tr><th>Organisation</th><td>Bhabha Atomic Research Centre (BARC)</td></tr>
@@ -1403,9 +1337,9 @@ JOB_CONTENT["barc-oces-dgfs-scientific-officer-2027"] = `
 </table>
 
 <div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
-<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">🎯 Kya Yeh Aapke Liye Sahi Hai?</h3>
-<p style="font-size:18px;line-height:1.8;"><strong>Apply karein agar:</strong> Aap final year mein hain ya 60% ke saath pass ho chuke hain, aur research mein career chahte hain. GATE zaroori nahi hai: BARC ka apna test ya GATE 2025, 2026 ya 2027 ka score, dono raaste khule hain.</p>
-<p style="font-size:18px;line-height:1.8;"><strong>Pehle soch lein:</strong> Final selection sirf interview ke marks se hota hai, test ka score wahan nahi judta. IT aur Aerospace jaisi kai degrees eligible nahi hain, list PDF mein dekhein.</p>
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You are in the final year or have passed with 60%, and you want a career in research. GATE is not compulsory: BARC's own test or a GATE 2025, 2026 or 2027 score, both ways are open.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> The final selection uses only interview marks. The test score is not added. Several degrees, such as IT and Aerospace, are not eligible, so check the list in the PDF.</p>
 </div>
 
 <h2 style="font-size:36px;margin-top:40px;">Upper Age Limit on 1 August 2027</h2>
@@ -1433,11 +1367,11 @@ JOB_CONTENT["barc-oces-dgfs-scientific-officer-2027"] = `
 <p style="font-size:20px;line-height:1.9;">Step one is screening by the BARC test or a GATE score. Step two is the interview, held in Mumbai (Hyderabad for Geology). Medical fitness comes last.</p>
 
 <div style="background:#fff4f0;border-left:4px solid #c0392b;padding:18px 20px;margin:30px 0;border-radius:6px;">
-<h3 style="font-size:22px;color:#a93226;margin-top:0;">⚠️ Form Bharte Samay Dhyan Rakhein</h3>
+<h3 style="font-size:22px;color:#a93226;margin-top:0;">Keep in Mind While Filling the Form</h3>
 <ul style="font-size:18px;line-height:1.8;">
-<li>Sirf ek hi discipline mein apply karein.</li>
-<li>Distance ya part-time degree maanya nahi hai.</li>
-<li>Final year walon ko 31 July 2027 se pehle course poora karna hoga.</li>
+<li>Apply in one discipline only.</li>
+<li>A distance or part-time degree is not accepted.</li>
+<li>Final-year students must finish the course before 31 July 2027.</li>
 </ul>
 </div>
 
@@ -1511,12 +1445,6 @@ JOB_CONTENT["itpo-junior-assistant-steno-recruitment-2026"] = `
 
 <p style="font-size:20px;line-height:1.9;">ITPO will not hold its own written exam. The merit list is based on your <strong>SSC exam marks and rank, or your GATE score</strong>. If you have neither, applying will not help.</p>
 
-<section lang="hi">
-<h2 style="font-size:36px;margin-top:40px;">हिंदी में जानकारी</h2>
-<p style="font-size:20px;line-height:1.9;">नई दिल्ली के भारत मंडपम वाली संस्था ITPO में <strong>46 पद</strong> हैं। सबसे ज़्यादा 19 पद जूनियर असिस्टेंट के हैं। तारीख बढ़ाई गई थी और अब अंतिम तिथि <strong>29 दिसंबर 2026</strong> है।</p>
-<p style="font-size:20px;line-height:1.9;">यहाँ अलग से लिखित परीक्षा नहीं बताई गई है। मेरिट आपके <strong>SSC परीक्षा के अंक या GATE स्कोर</strong> से बनेगी। दोनों में से कुछ नहीं है तो आवेदन का फायदा नहीं होगा। जूनियर असिस्टेंट और अकाउंट्स पद के लिए 2 साल का अनुभव भी चाहिए। SC, ST, दिव्यांग और पूर्व सैनिकों के लिए फीस नहीं है।</p>
-</section>
-
 <h2 style="font-size:36px;margin-top:40px;">Overview</h2>
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
 <tr><th>Organisation</th><td>India Trade Promotion Organisation (ITPO)</td></tr>
@@ -1544,9 +1472,9 @@ JOB_CONTENT["itpo-junior-assistant-steno-recruitment-2026"] = `
 </table>
 
 <div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
-<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">🎯 Kya Yeh Aapke Liye Sahi Hai?</h3>
-<p style="font-size:18px;line-height:1.8;"><strong>Apply karein agar:</strong> Aapne SSC ka exam diya hai aur score achha hai, par final selection nahi hua. Aise candidates ke liye bina naye exam ke ek mauka hai.</p>
-<p style="font-size:18px;line-height:1.8;"><strong>Pehle soch lein:</strong> Junior Assistant aur Accounts dono ke liye 2 saal ka anubhav chahiye. Freshers Junior Steno ya degree wali Senior Assistant post dekhein.</p>
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You have taken an SSC exam and scored well but were not selected in the end. For you this is a chance without another exam.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> Both Junior Assistant and Accounts need 2 years of experience. Freshers should look at Junior Steno, or at Senior Assistant if they have the degree.</p>
 </div>
 
 <h2 style="font-size:36px;margin-top:40px;">Qualification and Experience</h2>
@@ -1559,11 +1487,11 @@ JOB_CONTENT["itpo-junior-assistant-steno-recruitment-2026"] = `
 </table>
 
 <div style="background:#fff4f0;border-left:4px solid #c0392b;padding:18px 20px;margin:30px 0;border-radius:6px;">
-<h3 style="font-size:22px;color:#a93226;margin-top:0;">⚠️ Form Bharte Samay Dhyan Rakhein</h3>
+<h3 style="font-size:22px;color:#a93226;margin-top:0;">Keep in Mind While Filling the Form</h3>
 <ul style="font-size:18px;line-height:1.8;">
-<li>Aakhri din ka intezaar na karein, form mein kuch hi din bache hain.</li>
-<li>SSC marksheet ya GATE scorecard zaroor upload karein.</li>
-<li>Sarkari vibhag mein kaam karte hain to NOC lagayein.</li>
+<li>Do not wait for the last day. Only a few days are left for the form.</li>
+<li>Upload the SSC mark sheet or the GATE scorecard.</li>
+<li>If you work in a government department, attach the NOC.</li>
 </ul>
 </div>
 
@@ -1646,12 +1574,6 @@ JOB_CONTENT["rpcau-subject-matter-specialist-kvk-2026"] = `
 
 <p style="font-size:20px;line-height:1.9;">A Master's degree in the subject is enough. <strong>NET is not required</strong>, which opens the door for many M.Sc (Agriculture) candidates.</p>
 
-<section lang="hi">
-<h2 style="font-size:36px;margin-top:40px;">हिंदी में जानकारी</h2>
-<p style="font-size:20px;line-height:1.9;">बिहार के पूसा स्थित डॉ. राजेंद्र प्रसाद केंद्रीय कृषि विश्वविद्यालय में विषय वस्तु विशेषज्ञ के <strong>42 पद</strong> हैं। ये विशेषज्ञ कृषि विज्ञान केंद्रों में किसानों को प्रशिक्षण देते हैं। मत्स्य पालन और कृषि प्रसार में सबसे ज़्यादा 6-6 पद हैं।</p>
-<p style="font-size:20px;line-height:1.9;">संबंधित विषय में मास्टर डिग्री चाहिए, <strong>NET ज़रूरी नहीं</strong> है। उम्र 35 साल से कम हो तो बेहतर माना जाएगा। हर विषय का फॉर्म और फीस अलग है। पद परियोजना से जुड़े हैं, इसलिए परियोजना खत्म होने पर पद भी खत्म होगा। ऑनलाइन आवेदन की अंतिम तिथि <strong>18 जनवरी 2027</strong> है।</p>
-</section>
-
 <h2 style="font-size:36px;margin-top:40px;">Overview</h2>
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
 <tr><th>Organisation</th><td>Dr. Rajendra Prasad Central Agricultural University, Pusa</td></tr>
@@ -1684,9 +1606,9 @@ JOB_CONTENT["rpcau-subject-matter-specialist-kvk-2026"] = `
 </table>
 
 <div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
-<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">🎯 Kya Yeh Aapke Liye Sahi Hai?</h3>
-<p style="font-size:18px;line-height:1.8;"><strong>Apply karein agar:</strong> Aapne agriculture, fisheries ya animal science mein Master's kiya hai aur kisanon ke saath field mein kaam karna pasand hai. Women, SC, ST aur PwBD ke liye fee nahi hai.</p>
-<p style="font-size:18px;line-height:1.8;"><strong>Pehle soch lein:</strong> Post "co-terminus with the project" hai, yaani project band hua to post bhi khatam. Yeh baat permanent naukri se alag hai.</p>
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You have a Master's in agriculture, fisheries or animal science and like working with farmers in the field. Women, SC, ST and PwBD candidates pay no fee.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> The post is "co-terminus with the project", which means it ends when the project ends. That makes it different from a permanent job.</p>
 </div>
 
 <h2 style="font-size:36px;margin-top:40px;">Category-wise Vacancy</h2>
@@ -1707,11 +1629,11 @@ JOB_CONTENT["rpcau-subject-matter-specialist-kvk-2026"] = `
 <p style="font-size:20px;line-height:1.9;">The university can hold a qualifying test or an interview, and will set its own shortlisting rules. Lists and dates will come only on rpcau.ac.in.</p>
 
 <div style="background:#fff4f0;border-left:4px solid #c0392b;padding:18px 20px;margin:30px 0;border-radius:6px;">
-<h3 style="font-size:22px;color:#a93226;margin-top:0;">⚠️ Form Bharte Samay Dhyan Rakhein</h3>
+<h3 style="font-size:22px;color:#a93226;margin-top:0;">Keep in Mind While Filling the Form</h3>
 <ul style="font-size:18px;line-height:1.8;">
-<li>Har subject ke liye alag form aur alag fee hai.</li>
-<li>CGPA ko percentage mein badal kar likhein.</li>
-<li>Online form ke saath signed PDF email karna bhi zaroori hai.</li>
+<li>Each subject needs a separate form and a separate fee.</li>
+<li>Write your CGPA as a percentage.</li>
+<li>Along with the online form, you must also email the signed PDF.</li>
 </ul>
 </div>
 
@@ -1790,12 +1712,6 @@ JOB_CONTENT["ecil-manager-deputy-manager-advt-13-2026"] = `
 
 <p style="font-size:20px;line-height:1.9;">Even the lowest post, Deputy Manager, needs <strong>four years of experience</strong>. This notice has two deadlines: the online form by 8 January 2027 at 2 PM, and the printed form by 15 January 2027 at 2 PM.</p>
 
-<section lang="hi">
-<h2 style="font-size:36px;margin-top:40px;">हिंदी में जानकारी</h2>
-<p style="font-size:20px;line-height:1.9;">हैदराबाद की सरकारी कंपनी ECIL ने मैनेजर स्तर के <strong>20 पद</strong> निकाले हैं। HR, वित्त, कानून, खरीद और तकनीकी विभागों में अनुभवी लोगों की ज़रूरत है। सबसे छोटे पद, डिप्टी मैनेजर, के लिए भी 4 साल का अनुभव चाहिए।</p>
-<p style="font-size:20px;line-height:1.9;">इस भर्ती में दो तारीखें याद रखें। ऑनलाइन फॉर्म <strong>8 जनवरी 2027, दोपहर 2 बजे</strong> तक भरना है। उसका प्रिंट और दस्तावेज़ डाक या कूरियर से <strong>15 जनवरी 2027</strong> तक हैदराबाद पहुँचने चाहिए। हाथ से जमा किए गए फॉर्म नहीं लिए जाएँगे। शॉर्टलिस्ट के बाद इंटरव्यू होगा।</p>
-</section>
-
 <h2 style="font-size:36px;margin-top:40px;">Overview</h2>
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
 <tr><th>Organisation</th><td>Electronics Corporation of India Limited (ECIL)</td></tr>
@@ -1830,9 +1746,9 @@ JOB_CONTENT["ecil-manager-deputy-manager-advt-13-2026"] = `
 </table>
 
 <div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
-<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">🎯 Kya Yeh Aapke Liye Sahi Hai?</h3>
-<p style="font-size:18px;line-height:1.8;"><strong>Apply karein agar:</strong> Aapke paas full-time degree mein 60% marks aur post ke hisaab se poora anubhav hai. Written exam ka zikr nahi hai, shortlist ke baad seedha interview hai.</p>
-<p style="font-size:18px;line-height:1.8;"><strong>Pehle soch lein:</strong> Teaching, research aur non-profit ka anubhav yahan nahi gina jata. 20 mein se 7 backlog post hain, inki category PDF mein dekh lein.</p>
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You have 60% in a full-time degree and the full experience for the post. No written exam is mentioned: after shortlisting there is an interview.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> Experience in teaching, research and non-profit work does not count here. Of the 20 posts, 7 are backlog posts. Check their categories in the PDF.</p>
 </div>
 
 <h2 style="font-size:36px;margin-top:40px;">Pay Scale</h2>
@@ -1847,11 +1763,11 @@ JOB_CONTENT["ecil-manager-deputy-manager-advt-13-2026"] = `
 </table>
 
 <div style="background:#fff4f0;border-left:4px solid #c0392b;padding:18px 20px;margin:30px 0;border-radius:6px;">
-<h3 style="font-size:22px;color:#a93226;margin-top:0;">⚠️ Form Bharte Samay Dhyan Rakhein</h3>
+<h3 style="font-size:22px;color:#a93226;margin-top:0;">Keep in Mind While Filling the Form</h3>
 <ul style="font-size:18px;line-height:1.8;">
-<li>Sirf online form kaafi nahi hai, hard copy bhi pahunchni chahiye.</li>
-<li>Haath se form jama nahi hoga, post ya courier se bhejein.</li>
-<li>Pichhle 3 mahine ki pay slip aur offer letter lagayein.</li>
+<li>The online form alone is not enough. The hard copy must reach them too.</li>
+<li>The form cannot be handed in personally. Send it by post or courier.</li>
+<li>Attach the pay slips of the last 3 months and the offer letter.</li>
 </ul>
 </div>
 
@@ -1932,12 +1848,6 @@ JOB_CONTENT["sbi-market-research-process-analyst-2026"] = `
 
 <p style="font-size:20px;line-height:1.9;">This is a contract role for people who already do this work. Both posts need 60% marks in a postgraduate degree and three years of experience as on 30 November 2026.</p>
 
-<section lang="hi">
-<h2 style="font-size:36px;margin-top:40px;">हिंदी में जानकारी</h2>
-<p style="font-size:20px;line-height:1.9;">भारतीय स्टेट बैंक में मार्केट रिसर्च एनालिस्ट और प्रोसेस एनालिस्ट के <strong>2-2 पद</strong> हैं। सालाना पैकेज 25 लाख रुपये तक जा सकता है। यह 3 साल का अनुबंध है, जिसे 2 साल और बढ़ाया जा सकता है।</p>
-<p style="font-size:20px;line-height:1.9;">पोस्ट ग्रेजुएशन में 60% अंक और 3 साल का संबंधित अनुभव चाहिए। 30 नवंबर 2026 को उम्र 27 से 35 साल के बीच हो। चयन 100 अंकों के इंटरव्यू से होगा। सामान्य, EWS और OBC के लिए फीस 750 रुपये है। आवेदन <strong>11 जनवरी 2027</strong> तक SBI की करियर वेबसाइट पर करें।</p>
-</section>
-
 <h2 style="font-size:36px;margin-top:40px;">Overview</h2>
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
 <tr><th>Organisation</th><td>State Bank of India (SBI)</td></tr>
@@ -1962,9 +1872,9 @@ JOB_CONTENT["sbi-market-research-process-analyst-2026"] = `
 </table>
 
 <div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
-<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">🎯 Kya Yeh Aapke Liye Sahi Hai?</h3>
-<p style="font-size:18px;line-height:1.8;"><strong>Apply karein agar:</strong> Aap BFSI mein customer research ya process improvement ka kaam karte hain. Six Sigma ya CBAP certificate ho to Process Analyst mein fayda milega.</p>
-<p style="font-size:18px;line-height:1.8;"><strong>Pehle soch lein:</strong> Sirf 4 post hain aur dono UR hain, isliye muqabla kadha hoga. Eligible hone ka matlab interview call pakki nahi hai.</p>
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You work in customer research or process improvement in banking, finance or insurance. A Six Sigma or CBAP certificate helps for Process Analyst.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> There are only 4 posts and all are UR, so the competition will be hard. Being eligible does not guarantee an interview call.</p>
 </div>
 
 <h2 style="font-size:36px;margin-top:40px;">Contract Terms</h2>
@@ -1979,11 +1889,11 @@ JOB_CONTENT["sbi-market-research-process-analyst-2026"] = `
 <p style="font-size:20px;line-height:1.9;">SBI shortlists candidates, holds a 100-mark interview and then discusses the CTC. The merit list uses interview marks only.</p>
 
 <div style="background:#fff4f0;border-left:4px solid #c0392b;padding:18px 20px;margin:30px 0;border-radius:6px;">
-<h3 style="font-size:22px;color:#a93226;margin-top:0;">⚠️ Form Bharte Samay Dhyan Rakhein</h3>
+<h3 style="font-size:22px;color:#a93226;margin-top:0;">Keep in Mind While Filling the Form</h3>
 <ul style="font-size:18px;line-height:1.8;">
-<li>Resume mein project ka asar number mein likhein, jaise turnaround time kitna ghata.</li>
-<li>3 mahine ki salary slip aur Form-16 upload karein.</li>
-<li>PSU ya sarkari bank mein hain to interview par NOC lana hoga.</li>
+<li>Show the effect of your projects in numbers, such as how much the turnaround time fell.</li>
+<li>Upload 3 months of salary slips and Form 16.</li>
+<li>If you work in a PSU or a government bank, you must bring an NOC to the interview.</li>
 </ul>
 </div>
 

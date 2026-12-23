@@ -5,7 +5,7 @@
 //
 //   node scripts/social-post.js --dry    shows what would be posted, sends nothing
 //
-// Rules: one post for each channel in one run, only entries that are at most
+// Rules: up to 3 posts on Telegram and 1 on the others in one run, only entries that are at most
 // 14 days old and still open, and only after the page is live on the website.
 // ============================================================
 process.env.TZ = 'Asia/Kolkata';
@@ -25,9 +25,9 @@ const posts = n => (/^\d+$/.test(String(n)) ? Number(n).toLocaleString('en-IN') 
 const lines = a => a.filter(x => x === '' || x).join('\n');
 const list = [
   ...D.admits.filter(x => age(x) <= 14).map(x => ({ key: 'admit/' + x.id, image: x.image, url: `${SITE}/admit-card/${x.id}.html`,
-    text: lines(['🎫 ADMIT CARD UPDATE 🎫', '', '📌 ' + x.title, x.examDate && '📅 Exam: ' + x.examDate]), tag: '#AdmitCard' })),
+    text: lines(['🎫 ADMIT CARD UPDATE 🎫', '', '📌 ' + x.title, x.examDate && (/\d/.test(x.examDate) ? '📅 Exam: ' + x.examDate : '📅 Exam date: see your admit card')]), tag: '#AdmitCard' })),
   ...D.jobs.filter(j => age(j) <= 14 && ['open', 'closing_soon'].includes(D.status(j))).sort((a, b) => (day(a) < day(b) ? -1 : 1)).map(j => ({ key: 'job/' + j.id, image: j.image, url: `${SITE}/jobs/${j.id}.html`,
-    text: lines(['🚨 NEW JOB UPDATE 🚨', '', '📌 ' + j.title.replace(/\s+–\s+[\d,]+ Posts?$/, ''), j.totalPosts && '📊 Vacancy: ' + posts(j.totalPosts), j.qualification && '🎓 Qualification: ' + j.qualification, '📅 Last Date: ' + (j.lastDateDisplay || j.lastDate)]), tag: '#SarkariNaukri' }))
+    text: lines(['🚨 NEW JOB UPDATE 🚨', '', '📌 ' + j.title.replace(/\s+–\s+[\d,]+ Posts?$/, ''), j.totalPosts && '📊 Vacancy: ' + posts(j.totalPosts), j.qualification && '🎓 Qualification: ' + j.qualification, '📅 Last Date: ' + (j.lastDateDisplay || j.lastDate)]), tag: '#GovtJobs' }))
 ];
 
 async function call(url, body) {
@@ -37,13 +37,13 @@ async function call(url, body) {
   if (bad) throw new Error(bad);
   return j;
 }
-const NOTE = 'Yeh sarkari website nahi hai. Form se pehle official notification dekhein.';
+const NOTE = 'This is not a government website. Read the official notification before you apply.';
 const CHANNELS = {
-  telegram: { keys: ['BOT_TOKEN', 'CHANNEL_ID'], send: p => call(`${TG}/bot${env.BOT_TOKEN}/sendPhoto`, { chat_id: env.CHANNEL_ID, photo: p.photo, caption: `${p.text}\n\n👉 Poori jaankari aur official link:\n${p.url}` }) },
-  facebook: { keys: ['FB_PAGE_ID', 'FB_PAGE_ACCESS_TOKEN'], send: p => call(`${FB}/${env.FB_PAGE_ID}/photos`, { url: p.photo, message: `${p.text}\n\n👉 Poori jaankari aur official link:\n${p.url}\n\n${NOTE}`, access_token: env.FB_PAGE_ACCESS_TOKEN }) },
-  instagram: { keys: ['IG_USER_ID', 'FB_PAGE_ACCESS_TOKEN'], async send(p) {
+  telegram: { max: 3, keys: ['BOT_TOKEN', 'CHANNEL_ID'], send: p => call(`${TG}/bot${env.BOT_TOKEN}/sendPhoto`, { chat_id: env.CHANNEL_ID, photo: p.photo, caption: `${p.text}\n\n👉 Full details and official link:\n${p.url}\n\n${NOTE}\n\n🔔 Share with a friend: https://t.me/sarthakyojana` }) },
+  facebook: { max: 1, keys: ['FB_PAGE_ID', 'FB_PAGE_ACCESS_TOKEN'], send: p => call(`${FB}/${env.FB_PAGE_ID}/photos`, { url: p.photo, message: `${p.text}\n\n👉 Full details and official link:\n${p.url}\n\n${NOTE}`, access_token: env.FB_PAGE_ACCESS_TOKEN }) },
+  instagram: { max: 1, keys: ['IG_USER_ID', 'FB_PAGE_ACCESS_TOKEN'], async send(p) {
     const t = env.FB_PAGE_ACCESS_TOKEN;
-    const c = await call(`${FB}/${env.IG_USER_ID}/media`, { image_url: p.photo, caption: `${p.text}\n\n👉 Poori jaankari: sarthakyojana.in\n\n${NOTE}\n\n${p.tag} #GovtJobs #SarthakYojana`, access_token: t });
+    const c = await call(`${FB}/${env.IG_USER_ID}/media`, { image_url: p.photo, caption: `${p.text}\n\n👉 Full details: sarthakyojana.in\n\n${NOTE}\n\n${p.tag} #IndiaJobs #SarthakYojana`, access_token: t });
     for (let i = 0; i < 10; i++) {
       const s = await call(`${FB}/${c.id}?fields=status_code&access_token=${encodeURIComponent(t)}`);
       if (s.status_code === 'FINISHED') break;
@@ -61,19 +61,22 @@ const safe = s => ['BOT_TOKEN', 'FB_PAGE_ACCESS_TOKEN'].reduce((t, k) => (env[k]
   let failed = false;
   for (const [name, ch] of Object.entries(CHANNELS)) {
     const missing = ch.keys.filter(k => !env[k]);
-    const next = list.find(p => !(done[name] || {})[p.key]);
+    const todo = list.filter(p => !(done[name] || {})[p.key]).slice(0, ch.max);
     if (!DRY && missing.length) { console.log(`${name}: skipped, secret not set: ${missing.join(', ')}`); continue; }
-    if (!next) { console.log(`${name}: nothing new`); continue; }
-    next.photo = `${SITE}/assets/images/${encodeURIComponent(next.image || 'logo.png')}`;
-    if (DRY) { console.log(`--- ${name}: ${next.key}\n${next.photo}\n${next.text}\n${next.url}`); continue; }
-    try {
-      if (!env.SKIP_LIVE_CHECK) for (const u of [next.url, next.photo]) { const r = await fetch(u, { method: 'HEAD' }); if (!r.ok) throw new Error(`not live yet (${r.status}): ${u}`); }
-      await ch.send(next);
-      (done[name] = done[name] || {})[next.key] = new Date().toISOString().slice(0, 16);
-      fs.mkdirSync(path.dirname(STATE), { recursive: true });
-      fs.writeFileSync(STATE, JSON.stringify(done, null, 1) + '\n');
-      console.log(`${name}: posted ${next.key}`);
-    } catch (e) { failed = true; console.log(`${name}: FAILED ${next.key}: ${safe(e.message)}`); }
+    if (!todo.length) { console.log(`${name}: nothing new`); continue; }
+    for (const next of todo) {
+      next.photo = `${SITE}/assets/images/${encodeURIComponent(next.image || 'logo.png')}`;
+      if (DRY) { console.log(`--- ${name}: ${next.key}\n${next.photo}\n${next.text}\n${next.url}`); continue; }
+      try {
+        if (!env.SKIP_LIVE_CHECK) for (const u of [next.url, next.photo]) { const r = await fetch(u, { method: 'HEAD' }); if (!r.ok) throw new Error(`not live yet (${r.status}): ${u}`); }
+        await ch.send(next);
+        (done[name] = done[name] || {})[next.key] = new Date().toISOString().slice(0, 16);
+        fs.mkdirSync(path.dirname(STATE), { recursive: true });
+        fs.writeFileSync(STATE, JSON.stringify(done, null, 1) + '\n');
+        console.log(`${name}: posted ${next.key}`);
+      } catch (e) { failed = true; console.log(`${name}: FAILED ${next.key}: ${safe(e.message)}`); break; }
+      await new Promise(r => setTimeout(r, env.FAST ? 1 : 4000));
+    }
   }
   if (failed) process.exitCode = 1;
 })();

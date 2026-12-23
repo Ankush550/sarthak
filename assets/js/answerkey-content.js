@@ -272,36 +272,36 @@ ANSWER_KEY_CONTENT["rrb-ntpc-ug-answer-key-2026"] = `
   </tbody>
 </table>
 
-<h2>RRB NTPC UG Answer Key 2026 Download Kaise Karein – Step by Step</h2>
+<h2>How to Download the RRB NTPC UG Answer Key 2026</h2>
 
 <ol>
-  <li>Official portal par jaayein: <a href="https://rrb.digialm.com" target="_blank" rel="nofollow noopener"><strong>rrb.digialm.com</strong></a> ya apne regional RRB website</li>
-  <li><strong>RRB NTPC UG Answer Key 2026 (CEN 07/2025)</strong> link par click karein</li>
-  <li>Apna <strong>Registration Number</strong> aur <strong>Password / Date of Birth</strong> enter karein</li>
-  <li>Captcha verification complete karke <strong>Login</strong> karein</li>
-  <li>Question paper, recorded responses aur provisional answer key screen par dikhegi</li>
-  <li>Har answer ko cross-check karein aur discrepancies note karein</li>
-  <li>PDF download karke save karein future reference ke liye</li>
+  <li>Go to the official portal <a href="https://rrb.digialm.com" target="_blank" rel="nofollow noopener"><strong>rrb.digialm.com</strong></a> or your regional RRB website</li>
+  <li>Click the <strong>RRB NTPC UG Answer Key 2026 (CEN 07/2025)</strong> link</li>
+  <li>Enter your <strong>registration number</strong> and <strong>password or date of birth</strong></li>
+  <li>Complete the captcha and press <strong>Login</strong></li>
+  <li>The question paper, your responses and the provisional answer key appear on the screen</li>
+  <li>Compare every answer and note the differences</li>
+  <li>Save the PDF for later</li>
 </ol>
 
-<h2>Response Sheet mein Kya Hota Hai?</h2>
+<h2>What Is in the Response Sheet?</h2>
 
-<p>RRB NTPC UG Response Sheet mein candidate-specific exam data hota hai. Download karne ke baad ye sab check zaroor karein:</p>
+<p>The response sheet holds your own exam data. After you download it, check all of this:</p>
 
 <ul>
-  <li>Candidate ka Full Name</li>
-  <li>Registration Number aur Roll Number</li>
-  <li>Exam Date aur Shift Timing</li>
-  <li>Exam Centre / City</li>
-  <li>Har question ka Question ID</li>
-  <li>Candidate ka Recorded Response</li>
-  <li>Official Provisional Correct Answer</li>
-  <li>Attempt Status (Attempted / Unattempted)</li>
+  <li>Your full name</li>
+  <li>Registration number and roll number</li>
+  <li>Exam date and shift</li>
+  <li>Exam centre and city</li>
+  <li>The question ID of each question</li>
+  <li>The answer you marked</li>
+  <li>The official provisional answer</li>
+  <li>Whether you attempted the question</li>
 </ul>
 
-<h2>Apna Score Calculate Karein – Marking Scheme</h2>
+<h2>Work Out Your Score</h2>
 
-<p>Answer key download karne ke baad is formula se apna expected CBT 1 score calculate karein:</p>
+<p>Use this marking scheme to work out your expected CBT 1 score:</p>
 
 <table class="detail-table">
   <thead><tr><th>Answer Type</th><th>Marks</th></tr></thead>
@@ -318,7 +318,7 @@ ANSWER_KEY_CONTENT["rrb-ntpc-ug-answer-key-2026"] = `
   <strong>Example:</strong> 80 correct + 15 wrong = (80×1) − (15×0.33) = 80 − 4.95 = <strong>75.05 marks</strong>
 </div>
 
-<h2>Objection Kaise Raise Karein – RRB NTPC UG Answer Key 2026</h2>
+<h2>How Objections Worked – RRB NTPC UG Answer Key 2026</h2>
 
 <table class="detail-table">
   <thead><tr><th>Particulars</th><th>Details</th></tr></thead>
@@ -330,31 +330,31 @@ ANSWER_KEY_CONTENT["rrb-ntpc-ug-answer-key-2026"] = `
   </tbody>
 </table>
 
-<h3>Objection Raise Karne ke Steps:</h3>
+<h3>Steps to raise an objection</h3>
 <ol>
-  <li><a href="https://rrb.digialm.com" target="_blank" rel="nofollow noopener">rrb.digialm.com</a> par jaayein</li>
-  <li>Registration Number aur Password / DOB se login karein</li>
-  <li>Objection section mein jaayein aur question(s) select karein</li>
-  <li>Supporting documents / reference material upload karein</li>
-  <li>Valid explanation likhein</li>
-  <li><strong>₹50 per question</strong> ka fee online pay karein</li>
-  <li>Submit karein aur acknowledgement receipt download karein</li>
+  <li>Go to <a href="https://rrb.digialm.com" target="_blank" rel="nofollow noopener">rrb.digialm.com</a></li>
+  <li>Log in with your registration number and password or date of birth</li>
+  <li>Open the objection section and choose the question</li>
+  <li>Upload a document or reference that supports you</li>
+  <li>Write a clear explanation</li>
+  <li>Pay the fee of <strong>₹50 per question</strong> online</li>
+  <li>Submit and download the acknowledgement</li>
 </ol>
 
 <div style="background:#fce4ec;border-left:4px solid #c0392b;padding:12px 16px;border-radius:6px;margin:16px 0;">
-  <strong>⚠️ Note:</strong> 5 July 2026, 11:55 PM ke baad koi objection accept nahi hoga. RRB ka decision final aur binding hoga.
+  <strong>Note:</strong> The objection window closed on 5 July 2026 at 11:55 PM. The decision of RRB is final.
 </div>
 
-<h2>Answer Key Download ke Baad Kya Karein?</h2>
+<h2>What to Do After Downloading the Answer Key</h2>
 
 <ol>
-  <li><strong>Score estimate karein</strong> — marking scheme se apna expected score calculate karein</li>
-  <li><strong>Objections raise karein</strong> — galat answers ke liye 5 July 2026 se pehle object karein</li>
-  <li><strong>CBT 2 preparation shuru karein</strong> — agar score expected cutoff se upar hai. CBT 2 tentatively <strong>17 September 2026</strong> ko hoga</li>
-  <li><strong>Official site check karte rahein</strong> — Final Answer Key aur CBT 1 Result August 2026 mein aane ki ummeed hai</li>
+  <li><strong>Work out your score</strong> with the marking scheme above</li>
+  <li><strong>Keep a copy</strong> of the response sheet and the answer key</li>
+  <li><strong>Prepare for CBT 2</strong> if your score is above the expected cut-off. The tentative date was <strong>17 September 2026</strong></li>
+  <li><strong>Check the official site</strong> for the final answer key and the CBT 1 result, which were expected in August 2026</li>
 </ol>
 
-<h2>RRB NTPC UG CEN 07/2025 – Posts aur Vacancies</h2>
+<h2>RRB NTPC UG CEN 07/2025 – Posts and Vacancies</h2>
 
 <table class="detail-table">
   <thead><tr><th>Post Name</th><th>Vacancies</th></tr></thead>
@@ -369,22 +369,22 @@ ANSWER_KEY_CONTENT["rrb-ntpc-ug-answer-key-2026"] = `
 
 <h2>RRB NTPC UG Answer Key 2026 – FAQs</h2>
 
-<h3>Q1. RRB NTPC UG Answer Key 2026 kab release hui?</h3>
-<p>RRB NTPC Undergraduate (CEN 07/2025) CBT 1 Provisional Answer Key <strong>27 June 2026 ko 7:00 PM</strong> se official portal par available hai.</p>
+<h3>Q1. When was the RRB NTPC UG Answer Key 2026 released?</h3>
+<p>The provisional answer key for CBT 1 (CEN 07/2025) has been on the official portal since <strong>27 June 2026, 7:00 PM</strong>.</p>
 
-<h3>Q2. Answer Key kahan se download karein?</h3>
-<p><a href="https://rrb.digialm.com" target="_blank" rel="nofollow noopener"><strong>rrb.digialm.com</strong></a> par login karein apne Registration Number aur Password/DOB se. Regional RRB websites par bhi link available hai.</p>
+<h3>Q2. Where can I download it?</h3>
+<p>Log in at <a href="https://rrb.digialm.com" target="_blank" rel="nofollow noopener"><strong>rrb.digialm.com</strong></a> with your registration number and password or date of birth. Regional RRB websites also have the link.</p>
 
-<h3>Q3. Login ke liye kya chahiye?</h3>
-<p>Sirf do cheezein chahiye — <strong>RRB NTPC Registration Number</strong> aur <strong>Password ya Date of Birth</strong>.</p>
+<h3>Q3. What do I need to log in?</h3>
+<p>Only two things: your <strong>RRB NTPC registration number</strong> and your <strong>password or date of birth</strong>.</p>
 
-<h3>Q4. Objection fee kitni hai?</h3>
-<p><strong>₹50 per question</strong> (+ bank charges). Agar objection valid paaya gaya aur RRB ne accept kiya to fee refund ho jaayegi.</p>
+<h3>Q4. How much was the objection fee?</h3>
+<p><strong>₹50 per question</strong>, plus bank charges. The fee is refunded if RRB accepts the objection.</p>
 
-<h3>Q5. Objection raise karne ki last date kya hai?</h3>
-<p><strong>5 July 2026, 11:55 PM</strong>. Is deadline ke baad koi bhi objection accept nahi hoga.</p>
+<h3>Q5. What was the last date for objections?</h3>
+<p><strong>5 July 2026, 11:55 PM</strong>.</p>
 
-<h3>Q6. Final result kab aayega?</h3>
-<p>CBT 1 Result <strong>August 2026</strong> mein expected hai. CBT 2 tentatively <strong>17 September 2026</strong> ko hoga.</p>
+<h3>Q6. When is the result?</h3>
+<p>The CBT 1 result was expected in <strong>August 2026</strong>, and CBT 2 was tentatively planned for <strong>17 September 2026</strong>. See the official RRB website for the current status.</p>
 
 `;

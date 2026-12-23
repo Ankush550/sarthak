@@ -3,7 +3,7 @@ const JOBS_DATA = [
   {
     "id": "rrc-er-act-apprentice-recruitment-2026-27",
     "shortName": "Eastern Railway Apprentice",
-    "needHindi": "10वीं + ITI, परीक्षा नहीं",
+    "needShort": "10th + ITI, no written exam",
     "title": "RRC Eastern Railway Apprentice Recruitment 2026-27",
     "organization": "Railway Recruitment Cell (RRC), Eastern Railway",
     "image": "RRC-ER-Apprentice-2026.jpg",
@@ -33,7 +33,7 @@ const JOBS_DATA = [
   {
     "id": "nlc-graduate-technician-apprentice-2026",
     "shortName": "NLC India Apprentice",
-    "needHindi": "इंजीनियरिंग डिग्री या डिप्लोमा",
+    "needShort": "Engineering degree or diploma",
     "title": "NLC India Apprentice Recruitment 2026 – 544 Posts",
     "organization": "NLC India Limited",
     "image": "NLC-Apprentice-2026.jpg",
@@ -65,7 +65,7 @@ const JOBS_DATA = [
   {
     "id": "crpf-paramedical-staff-recruitment-2027",
     "shortName": "CRPF Paramedical Staff",
-    "needHindi": "10वीं, 12वीं, GNM, डिप्लोमा, डिग्री",
+    "needShort": "10th, 12th, GNM, diploma, degree",
     "title": "CRPF Paramedical Staff Recruitment 2027 – 502 Posts",
     "organization": "Central Reserve Police Force (CRPF)",
     "image": "CRPF-Paramedical-2027.jpg",
@@ -97,7 +97,7 @@ const JOBS_DATA = [
   {
     "id": "bank-of-maharashtra-generalist-officer-2026",
     "shortName": "Bank of Maharashtra Officer",
-    "needHindi": "ग्रेजुएट या CA + 3 साल अनुभव",
+    "needShort": "Graduate or CA + 3 years experience",
     "title": "Bank of Maharashtra Generalist Officer Recruitment 2026 – 500 Posts",
     "organization": "Bank of Maharashtra",
     "image": "Bank-of-Maharashtra-2026.jpg",
@@ -129,7 +129,7 @@ const JOBS_DATA = [
   {
     "id": "ippb-assistant-manager-junior-associate-2026",
     "shortName": "IPPB Assistant Manager",
-    "needHindi": "ग्रेजुएट, सरकारी या PSU कर्मचारी",
+    "needShort": "Graduate, government or PSU employee",
     "title": "IPPB Assistant Manager and Junior Associate Recruitment 2026",
     "organization": "India Post Payments Bank (IPPB)",
     "image": "IPPB-2026.jpg",
@@ -159,7 +159,7 @@ const JOBS_DATA = [
   {
     "id": "mazagon-dock-graduate-diploma-apprentice-2026-27",
     "shortName": "Mazagon Dock Apprentice",
-    "needHindi": "डिग्री, डिप्लोमा, B.Com, BBA, BCA",
+    "needShort": "Degree, diploma, B.Com, BBA, BCA",
     "title": "Mazagon Dock Apprentice Recruitment 2026-27 – 200 Posts",
     "organization": "Mazagon Dock Shipbuilders Limited (MDL)",
     "image": "Mazagon-Dock-2026.jpg",
@@ -192,7 +192,7 @@ const JOBS_DATA = [
   {
     "id": "nabard-grade-a-assistant-manager-2026",
     "shortName": "NABARD Grade A",
-    "needHindi": "ग्रेजुएट, PG या MBA",
+    "needShort": "Graduate, PG or MBA",
     "title": "NABARD Grade A Assistant Manager Recruitment 2026 – 158 Posts",
     "organization": "National Bank for Agriculture and Rural Development (NABARD)",
     "image": "NABARD-Grade-A-2026.jpg",
@@ -221,7 +221,7 @@ const JOBS_DATA = [
   {
     "id": "up-police-si-confidential-asi-clerk-2026",
     "shortName": "UP Police SI, ASI Clerk",
-    "needHindi": "ग्रेजुएट + टाइपिंग + O Level",
+    "needShort": "Graduate + typing + O Level",
     "title": "UP Police SI Confidential, ASI Clerk and Accounts Recruitment 2026",
     "organization": "Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB)",
     "image": "UP-Police-SI-ASI-2026.jpg",
@@ -253,7 +253,7 @@ const JOBS_DATA = [
   {
     "id": "ed-legal-consultant-recruitment-2026",
     "shortName": "ED Legal Consultant",
-    "needHindi": "LLB + 3 साल प्रैक्टिस",
+    "needShort": "LLB + 3 years practice",
     "title": "ED Legal Consultant Recruitment 2026 – 124 Posts",
     "organization": "Directorate of Enforcement (ED)",
     "image": "ED-Legal-Consultant-2026.jpg",
@@ -284,7 +284,7 @@ const JOBS_DATA = [
   {
     "id": "indian-navy-10-2-btech-cadet-entry-july-2027",
     "shortName": "Indian Navy B.Tech Cadet",
-    "needHindi": "12वीं PCM 70% + JEE Main",
+    "needShort": "12th PCM 70% + JEE Main",
     "title": "Indian Navy 10+2 B.Tech Cadet Entry July 2027",
     "organization": "Indian Navy",
     "image": "Indian-Navy-BTech-2027.jpg",
@@ -313,7 +313,7 @@ const JOBS_DATA = [
   {
     "id": "barc-oces-dgfs-scientific-officer-2027",
     "shortName": "BARC Scientific Officer",
-    "needHindi": "B.E., B.Tech या M.Sc, 60% अंक",
+    "needShort": "B.E., B.Tech or M.Sc with 60%",
     "title": "BARC OCES DGFS 2027 Scientific Officer Recruitment",
     "organization": "Bhabha Atomic Research Centre (BARC)",
     "image": "BARC-OCES-2027.jpg",
@@ -343,8 +343,8 @@ const JOBS_DATA = [
   },
   {
     "id": "itpo-junior-assistant-steno-recruitment-2026",
-    "shortName": "ITPO Assistant और Steno",
-    "needHindi": "ग्रेजुएट, B.Com, डिग्री या डिप्लोमा",
+    "shortName": "ITPO Assistant and Steno",
+    "needShort": "Graduate, B.Com, degree or diploma",
     "title": "ITPO Recruitment 2026 – 46 Assistant and Steno Posts",
     "organization": "India Trade Promotion Organisation (ITPO)",
     "image": "ITPO-2026.jpg",
@@ -376,7 +376,7 @@ const JOBS_DATA = [
   {
     "id": "rpcau-subject-matter-specialist-kvk-2026",
     "shortName": "RPCAU Subject Specialist",
-    "needHindi": "संबंधित विषय में मास्टर डिग्री",
+    "needShort": "Master's in the subject",
     "title": "RPCAU Pusa Subject Matter Specialist Recruitment 2026",
     "organization": "Dr. Rajendra Prasad Central Agricultural University, Pusa",
     "image": "RPCAU-SMS-2026.jpg",
@@ -407,7 +407,7 @@ const JOBS_DATA = [
   {
     "id": "ecil-manager-deputy-manager-advt-13-2026",
     "shortName": "ECIL Manager",
-    "needHindi": "MBA, लॉ, CA, CS, इंजीनियरिंग + अनुभव",
+    "needShort": "MBA, law, CA, CS, engineering + experience",
     "title": "ECIL Manager and Deputy Manager Recruitment 2026",
     "organization": "Electronics Corporation of India Limited (ECIL)",
     "image": "ECIL-Manager-2026.jpg",
@@ -439,7 +439,7 @@ const JOBS_DATA = [
   {
     "id": "sbi-market-research-process-analyst-2026",
     "shortName": "SBI Research Analyst",
-    "needHindi": "MBA या PG 60% + 3 साल अनुभव",
+    "needShort": "MBA or PG 60% + 3 years experience",
     "title": "SBI Market Research Analyst and Process Analyst Recruitment 2026",
     "organization": "State Bank of India (SBI)",
     "image": "SBI-Analyst-2026.jpg",

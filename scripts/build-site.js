@@ -36,7 +36,7 @@ const D = sandbox('/');
   .forEach(f => D.run(read(`assets/js/${f}.js`), f + '.js'));
 const G = D.run(`({ job: JOBS_DATA, result: RESULTS_DATA, admit: ADMIT_CARDS_DATA, answer: ANSWER_KEYS_DATA, guides: GUIDES_DATA, sections: GUIDE_SECTIONS,
   content: { job: JOB_CONTENT, result: RESULT_CONTENT, admit: ADMIT_CARD_CONTENT, answer: ANSWER_KEY_CONTENT },
-  itemUrl, shortName, lastDateOf, daysLeft, months: HI_MONTH, cleanArticle, resolveJobStatus, statusBadge, renderHeader, renderFooter, jobSchema: _buildJobPostingSchema })`);
+  itemUrl, shortName, lastDateOf, daysLeft, months: MONTHS, cleanArticle, resolveJobStatus, statusBadge, renderHeader, renderFooter, jobSchema: _buildJobPostingSchema })`);
 const has = Object.fromEntries(['job', 'result', 'admit', 'answer'].map(t => [t, new Set(G[t].map(x => x.id))]));
 const exists = (t, id) => !!has[t] && has[t].has(id);
 
@@ -56,18 +56,18 @@ function rowsFor(t, x) {
   const R = [];
   const add = (k, v) => { v = show(v); if (v && !/^(undefined|null)$/.test(v)) R.push([k, v]); };
   if (t === 'job') {
-    add('संस्था', esc(x.organization)); add('पद', esc(x.postName || x.title));
-    add('कुल पद', esc(/^\d+$/.test(show(x.totalPosts)) ? Number(x.totalPosts).toLocaleString('en-IN') : show(x.totalPosts)));
-    add('योग्यता', esc(show(x.qualification))); add('उम्र', esc(show(x.ageLimit)));
-    add('वेतन', x.salaryMin ? `₹${Number(x.salaryMin).toLocaleString('en-IN')}${x.salaryMax && x.salaryMax !== x.salaryMin ? ' – ₹' + Number(x.salaryMax).toLocaleString('en-IN') : ''} / month` : esc(show(x.salary)));
-    add('जगह', esc(show(x.location))); add('फीस', esc(show(x.fee)));
-    add('आखिरी तारीख', esc(x.lastDateDisplay)); add('परीक्षा की तारीख', esc(show(x.examDate)));
+    add('Organisation', esc(x.organization)); add('Post', esc(x.postName || x.title));
+    add('Total posts', esc(/^\d+$/.test(show(x.totalPosts)) ? Number(x.totalPosts).toLocaleString('en-IN') : show(x.totalPosts)));
+    add('Qualification', esc(show(x.qualification))); add('Age', esc(show(x.ageLimit)));
+    add('Pay', x.salaryMin ? `₹${Number(x.salaryMin).toLocaleString('en-IN')}${x.salaryMax && x.salaryMax !== x.salaryMin ? ' – ₹' + Number(x.salaryMax).toLocaleString('en-IN') : ''} / month` : esc(show(x.salary)));
+    add('Location', esc(show(x.location))); add('Fee', esc(show(x.fee)));
+    add('Last date', esc(x.lastDateDisplay)); add('Exam date', esc(show(x.examDate)));
   } else {
-    add('संस्था', esc(x.organization)); add('पद / परीक्षा', esc(show(x.postName || x.examName)));
-    add('कुल पद', esc(/^\d+$/.test(show(x.totalPosts)) ? Number(x.totalPosts).toLocaleString('en-IN') : show(x.totalPosts))); add('जारी हुआ', esc(show(x.releaseDateDisplay || x.admitCardDate || x.declaredDate)));
-    add('परीक्षा की तारीख', esc(show(x.examDate))); add('आपत्ति की आखिरी तारीख', esc(show(x.objectionDeadline)));
+    add('Organisation', esc(x.organization)); add('Post / Exam', esc(show(x.postName || x.examName)));
+    add('Total posts', esc(/^\d+$/.test(show(x.totalPosts)) ? Number(x.totalPosts).toLocaleString('en-IN') : show(x.totalPosts))); add('Released on', esc(show(x.releaseDateDisplay || x.admitCardDate || x.declaredDate)));
+    add('Exam date', esc(show(x.examDate))); add('Last date for objections', esc(show(x.objectionDeadline)));
   }
-  if (/^https?:/.test(site || '')) R.push(['Official वेबसाइट', link(site, esc(site.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')))]);
+  if (/^https?:/.test(site || '')) R.push(['Official website', link(site, esc(site.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')))]);
   return R;
 }
 
@@ -79,9 +79,9 @@ function related(t, x) {
 }
 
 // the big date on a job page
-const MONTH_FULL = ['जनवरी', 'फ़रवरी', 'मार्च', 'अप्रैल', 'मई', 'जून', 'जुलाई', 'अगस्त', 'सितंबर', 'अक्टूबर', 'नवंबर', 'दिसंबर'];
-const calendar = (x, status) => { const d = G.lastDateOf(x); return d ? `<div class="cal${status === 'expired' ? ' off' : ''}" lang="hi"><b>${MONTH_FULL[d.getMonth()]} ${d.getFullYear()}</b><i>${d.getDate()}</i><span>${status === 'expired' ? 'फॉर्म बंद हो चुका है' : 'फॉर्म की आखिरी तारीख'}</span></div>` : ''; };
-const sideLine = y => { const d = G.lastDateOf(y), n = Number(String(y.totalPosts || '').replace(/,/g, '')); return [n ? n.toLocaleString('en-IN') + ' पद' : '', d ? (G.daysLeft(y) < 0 ? 'फॉर्म बंद' : `${d.getDate()} ${MONTH_FULL[d.getMonth()]} तक`) : ''].filter(Boolean).join(', '); };
+const MONTH_FULL = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+const calendar = (x, status) => { const d = G.lastDateOf(x); return d ? `<div class="cal${status === 'expired' ? ' off' : ''}"><b>${MONTH_FULL[d.getMonth()]} ${d.getFullYear()}</b><i>${d.getDate()}</i><span>${status === 'expired' ? 'Applications are closed' : 'Last date to apply'}</span></div>` : ''; };
+const sideLine = y => { const d = G.lastDateOf(y), n = Number(String(y.totalPosts || '').replace(/,/g, '')); return [n ? n.toLocaleString('en-IN') + ' posts' : '', d ? (G.daysLeft(y) < 0 ? 'closed' : `till ${d.getDate()} ${MONTH_FULL[d.getMonth()]}`) : ''].filter(Boolean).join(', '); };
 
 const pages = [];                 // for sitemap and feed
 function detailPage(t, x) {
@@ -99,7 +99,7 @@ function detailPage(t, x) {
   schema.push(Object.assign({ '@context': 'https://schema.org', '@type': 'Article', headline: x.title.slice(0, 110), description: desc, mainEntityOfPage: DOMAIN + url, author: { '@type': 'Person', name: 'Ankush Jain' }, publisher: { '@type': 'Organization', name: 'SarthakYojana.in', logo: { '@type': 'ImageObject', url: DOMAIN + '/assets/images/logo.png' } } }, img ? { image: DOMAIN + img } : {}, date ? { datePublished: date } : {}));
   if ((status === 'open' || status === 'closing_soon') && date && /^\d{4}-/.test(x.lastDate)) schema.push(G.jobSchema(Object.assign({}, x, { datePosted: date })));
   const main = x.applyLink || x.resultLink || x.admitCardLink || x.answerKeyLink || x.officialLink || x.officialWebsite;
-  const mainText = t === 'job' ? (status === 'expired' ? 'Official वेबसाइट' : 'Official साइट पर आवेदन करें') : { result: 'Official साइट पर रिज़ल्ट देखें', admit: 'Official साइट से एडमिट कार्ड लें', answer: 'Official साइट से आंसर की लें' }[t];
+  const mainText = t === 'job' ? (status === 'expired' ? 'Official website' : 'Apply on the official site') : { result: 'See the result on the official site', admit: 'Get the admit card on the official site', answer: 'Get the answer key on the official site' }[t];
   const pdf = [x.officialNotification, x.notificationPdf, x.resultPdf].find(u => /^https?:/.test(u || '') && u !== main);
   if (index) pages.push({ t, url, title: x.title, desc, date });
   write(url.slice(1), `<!DOCTYPE html>
@@ -133,24 +133,25 @@ ${schema.map(s => `<script type="application/ld+json">${JSON.stringify(s).replac
 <div class="txt">
 <h1>${esc(x.title)}</h1>
 <p>${esc(x.description || x.shortDescription || '')}</p>
-<div class="btns" lang="hi">${/^https?:/.test(main || '') ? `<a href="${esc(main)}" class="btn-y" target="_blank" rel="nofollow noopener">${mainText}</a>` : ''}${pdf ? `<a href="${esc(pdf)}" class="btn-o" target="_blank" rel="nofollow noopener">Notification PDF</a>` : ''}</div>
+<div class="btns">${/^https?:/.test(main || '') ? `<a href="${esc(main)}" class="btn-y" target="_blank" rel="nofollow noopener">${mainText}</a>` : ''}${pdf ? `<a href="${esc(pdf)}" class="btn-o" target="_blank" rel="nofollow noopener">Notification PDF</a>` : ''}</div>
 </div>
 ${t === 'job' ? calendar(x, status) : ''}
 </div></section>
 <div class="in cols" style="padding-bottom:56px">
 <main>
-${status === 'expired' ? `<div class="closed-note"><strong>Applications closed.</strong> The last date was ${esc(x.lastDateDisplay)}. This page is kept for reference. <a href="/pages/jobs.html">See other jobs</a></div>\n` : ''}<h2 lang="hi">एक नज़र में</h2>
+${status === 'expired' ? `<div class="closed-note"><strong>Applications closed.</strong> The last date was ${esc(x.lastDateDisplay)}. This page is kept for reference. <a href="/pages/jobs.html">See other jobs</a></div>\n` : ''}<h2>At a glance</h2>
 <table class="jd-meta"><tbody>
-${rowsFor(t, x).map(([k, v]) => `<tr><td lang="hi">${k}</td><td>${v}</td></tr>`).join('\n')}${status ? `\n<tr><td lang="hi">स्थिति</td><td>${G.statusBadge(status)}</td></tr>` : ''}
+${rowsFor(t, x).map(([k, v]) => `<tr><td>${k}</td><td>${v}</td></tr>`).join('\n')}${status ? `\n<tr><td>Status</td><td>${G.statusBadge(status)}</td></tr>` : ''}
 </tbody></table>
 ${img && (t === 'job' || t === 'admit') ? `<div class="job-banner"><img src="${img}" width="1200" height="675" loading="lazy" alt="${esc(x.title)}"></div>\n` : ''}<article class="content-article">
 ${article}
 </article>
 <p class="source-note">SarthakYojana.in is an independent information website, not ${esc(org) || 'the recruiting body'}. Check dates, fees and eligibility on the official website before you act. Found a mistake? <a href="/pages/contact.html">Tell us</a>.</p>
 </main>
-<aside lang="hi">
-<div class="tip"><h2>${t === 'job' ? 'इस फॉर्म में मदद' : 'काम की गाइड'}</h2>${helpFor(t, x).map(g => `<a href="${G.itemUrl('guide', g.id)}">${esc(g.title)}</a>`).join('')}</div>
-<div class="list"><h2>${{ job: 'और नौकरियाँ', result: 'और रिज़ल्ट', admit: 'और एडमिट कार्ड', answer: 'और आंसर की' }[t]}</h2>${related(t, x).map(y => `<a href="${G.itemUrl(t, y.id)}">${t === 'job' ? `<strong>${esc(G.shortName(y))}</strong><small>${sideLine(y)}</small>` : esc(y.title)}</a>`).join('')}<a class="all" href="${K.list}">सभी देखें</a></div>
+<aside>
+<div class="tip"><h2>${t === 'job' ? 'Help with this form' : 'Useful guides'}</h2>${helpFor(t, x).map(g => `<a href="${G.itemUrl('guide', g.id)}">${esc(g.title)}</a>`).join('')}</div>
+<div class="list"><h2>${{ job: 'More jobs', result: 'More results', admit: 'More admit cards', answer: 'More answer keys' }[t]}</h2>${related(t, x).map(y => `<a href="${G.itemUrl(t, y.id)}">${t === 'job' ? `<strong>${esc(G.shortName(y))}</strong><small>${sideLine(y)}</small>` : esc(y.title)}</a>`).join('')}<a class="all" href="${K.list}">See all</a></div>
+<div class="list"><h2>New jobs on your phone</h2><a href="https://t.me/sarthakyojana" rel="nofollow noopener" target="_blank">Telegram channel</a><a href="https://whatsapp.com/channel/0029Vb8H18cCHDydoevviH1f" rel="nofollow noopener" target="_blank">WhatsApp channel</a></div>
 </aside>
 </div>
 <div id="site-footer">${C.footer}</div>
@@ -166,9 +167,9 @@ ${article}
 const ADHEAD = `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8602963796651751" crossorigin="anonymous"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-HG8H9C38KD"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-HG8H9C38KD');</script>`;
-const COPYJS = `<script>document.querySelectorAll('.guide-copy button').forEach(function(b){b.onclick=function(){var t=b.parentNode.firstChild.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='कॉपी हो गया';},function(){b.textContent='चुनकर कॉपी करें';});};});</script>`;
+const COPYJS = `<script>document.querySelectorAll('.guide-copy button').forEach(function(b){b.onclick=function(){var t=b.parentNode.firstChild.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';},function(){b.textContent='Select and copy';});};});</script>`;
 const shell = (o) => `<!DOCTYPE html>
-<html lang="hi">
+<html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -201,32 +202,32 @@ ${o.copy ? COPYJS : ''}
 `;
 const card = g => `<a class="guide-card" href="${G.itemUrl('guide', g.id)}"><strong>${esc(g.title)}</strong><span>${esc(g.short)}</span></a>`;
 const gTable = t => `<table class="detail-table"><thead><tr>${t[0].map(x => `<th>${x}</th>`).join('')}</tr></thead><tbody>${t[1].map(r => `<tr>${r.map(x => `<td>${x}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
-const block = b => typeof b === 'string' ? `<p>${b}</p>` : b.h ? `<h2>${b.h}</h2>` : b.l ? `<ul>${b.l.map(x => `<li>${x}</li>`).join('')}</ul>` : b.o ? `<ol>${b.o.map(x => `<li>${x}</li>`).join('')}</ol>` : b.t ? gTable(b.t) : b.n ? `<div class="guide-tip">${b.n}</div>` : `<div class="guide-copy"><span>${esc(b.c)}</span><button type="button">कॉपी करें</button></div>`;
-const hiDate = d => new Date(d + 'T00:00:00+05:30').toLocaleDateString('hi-IN-u-nu-latn', { day: 'numeric', month: 'long', year: 'numeric' });
+const block = b => typeof b === 'string' ? `<p>${b}</p>` : b.h ? `<h2>${b.h}</h2>` : b.l ? `<ul>${b.l.map(x => `<li>${x}</li>`).join('')}</ul>` : b.o ? `<ol>${b.o.map(x => `<li>${x}</li>`).join('')}</ol>` : b.t ? gTable(b.t) : b.n ? `<div class="guide-tip">${b.n}</div>` : `<div class="guide-copy"><span>${esc(b.c)}</span><button type="button">Copy</button></div>`;
+const hiDate = d => new Date(d + 'T00:00:00+05:30').toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' });
 for (const g of G.guides) {
   const S = G.sections[g.sec], url = G.itemUrl('guide', g.id);
   pages.push({ t: 'guide', url, title: g.title, desc: g.short, date: g.date });
   write(url.slice(1), shell({ url, title: g.title, desc: g.short, C: chrome(S.nav), copy: g.body.some(b => b.c),
     crumb: `<a href="/pages/${S.page}">${S.nav}</a>`,
-    schema: [{ '@context': 'https://schema.org', '@type': 'Article', headline: g.title, description: g.short, inLanguage: 'hi', datePublished: g.date, dateModified: g.date, mainEntityOfPage: DOMAIN + url, author: { '@type': 'Person', name: 'Ankush Jain' }, publisher: { '@type': 'Organization', name: 'SarthakYojana.in' } }],
+    schema: [{ '@context': 'https://schema.org', '@type': 'Article', headline: g.title, description: g.short, inLanguage: 'en', datePublished: g.date, dateModified: g.date, mainEntityOfPage: DOMAIN + url, author: { '@type': 'Person', name: 'Ankush Jain' }, publisher: { '@type': 'Organization', name: 'SarthakYojana.in' } }],
     body: `<div class="page-title-box"><h1>${esc(g.title)}</h1><p>${esc(g.short)}</p></div>
 <div class="cols" style="padding-top:0"><main><article class="content-article" style="padding-top:0">
-<p class="guide-meta"><strong>Ankush Jain</strong> | जानकारी जाँची गई: ${hiDate(g.date)}</p>
+<p class="guide-meta"><strong>Ankush Jain</strong> | Checked on ${hiDate(g.date)}</p>
 ${g.body.map(block).join('\n')}
-<h2>अक्सर पूछे जाने वाले सवाल</h2>
+<h2>Frequently asked questions</h2>
 ${g.faq.map(f => `<h3>${f[0]}</h3><p>${f[1]}</p>`).join('\n')}
-${g.src.length ? `<h2>आधिकारिक लिंक</h2><ul>${g.src.map(s => `<li>${link(s[1], esc(s[0]))}</li>`).join('')}</ul>` : ''}
+${g.src.length ? `<h2>Official links</h2><ul>${g.src.map(s => `<li>${link(s[1], esc(s[0]))}</li>`).join('')}</ul>` : ''}
 </article></main>
-<aside><div class="tip"><h2>मुफ्त टूल</h2><a href="/tools/image-resizer.html">फोटो छोटा करें</a><a href="/tools/signature-resizer.html">सिग्नेचर साइज़</a><a href="/tools/jpg-to-pdf.html">JPG से PDF</a></div>
-<div class="list"><h2>और गाइड</h2>${[...G.guides.filter(x => x.sec === g.sec && x.id !== g.id), ...G.guides.filter(x => x.sec !== g.sec)].slice(0, 6).map(y => `<a href="${G.itemUrl('guide', y.id)}">${esc(y.title)}</a>`).join('')}</div></aside></div>` }));
+<aside><div class="tip"><h2>Free tools</h2><a href="/tools/image-resizer.html">Photo resizer</a><a href="/tools/signature-resizer.html">Signature resizer</a><a href="/tools/jpg-to-pdf.html">JPG to PDF</a></div>
+<div class="list"><h2>More guides</h2>${[...G.guides.filter(x => x.sec === g.sec && x.id !== g.id), ...G.guides.filter(x => x.sec !== g.sec)].slice(0, 6).map(y => `<a href="${G.itemUrl('guide', y.id)}">${esc(y.title)}</a>`).join('')}</div></aside></div>` }));
 }
 for (const [k, S] of Object.entries(G.sections)) {
   const url = '/pages/' + S.page;
   write(url.slice(1), shell({ url, title: S.title, desc: S.intro, noads: true, C: chrome(S.nav), crumb: S.nav,
     body: `<div class="page-title-box"><h1>${S.title}</h1><p>${S.intro}</p></div>
 <div class="guide-list">${G.guides.filter(g => g.sec === k).map(card).join('')}</div>
-<div class="content-section"><h2>यह गाइड क्यों?</h2><p>${S.why}</p></div>
-<h2 class="sub">दूसरे विषय</h2>
+<div class="content-section"><h2>Why these guides?</h2><p>${S.why}</p></div>
+<h2 class="sub">Other topics</h2>
 <div class="guide-list">${Object.values(G.sections).filter(x => x !== S).map(x => `<a class="guide-card" href="/pages/${x.page}"><strong>${x.title}</strong><span>${x.intro}</span></a>`).join('')}</div>` }));
 }
 { const keep = new Set(G.guides.map(g => g.id + '.html')); for (const f of fs.readdirSync(path.join(ROOT, 'guide'))) if (!keep.has(f)) fs.unlinkSync(path.join(ROOT, 'guide', f)); }

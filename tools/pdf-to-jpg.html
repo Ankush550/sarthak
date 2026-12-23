@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="hi">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>PDF to JPEG Converter - SarthakYojana.in</title>
-<meta name="description" content="Free online PDF to JPEG converter. PDF ke har page ko JPEG image mein convert karein, Sarkari form upload ke liye ready, sirf browser mein.">
+<meta name="description" content="Free online PDF to JPEG converter. Turn every page of a PDF into a JPEG image, inside your browser.">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
 <link rel="stylesheet" href="/assets/style.css?v=6d1f4f96">
 <style>
@@ -47,13 +47,13 @@
 <body>
 <div id="site-header"><!--auto--><div class="bar">
     <a class="brand" href="/">SarthakYojana</a>
-    <button class="menu" type="button" aria-label="मेनू" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('site-nav').classList.toggle('on'))"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M3 7h20M3 13h20M3 19h20"></path></svg></button>
-    <nav id="site-nav" aria-label="मुख्य मेनू"><a href="/pages/jobs.html">नौकरी</a><a href="/pages/results.html#admit">एडमिट कार्ड</a><a href="/pages/results.html">रिज़ल्ट</a><a href="/pages/results.html#answer">आंसर की</a><a href="/pages/form-help.html">Form Help</a><a href="/pages/ai-taiyari.html">AI तैयारी</a><a href="/pages/sarkari-app.html" class="more">सरकारी ऐप</a><a href="/pages/schemes.html">योजनाएँ</a><a href="/pages/job-finder.html" class="more">Job Finder</a><a href="/pages/search.html" class="more">खोजें</a></nav>
+    <button class="menu" type="button" aria-label="Menu" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('site-nav').classList.toggle('on'))"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M3 7h20M3 13h20M3 19h20"></path></svg></button>
+    <nav id="site-nav" aria-label="Main menu"><a href="/pages/jobs.html">Jobs</a><a href="/pages/results.html#admit">Admit Card</a><a href="/pages/results.html">Results</a><a href="/pages/results.html#answer">Answer Key</a><a href="/pages/form-help.html">Form Help</a><a href="/pages/ai-taiyari.html">Study with AI</a><a href="/pages/sarkari-app.html" class="more">Govt Apps</a><a href="/pages/schemes.html">Schemes</a><a href="/pages/job-finder.html" class="more">Job Finder</a><a href="/pages/search.html" class="more">Search</a></nav>
   </div><!--/auto--></div>
 
 <header>
   <h1>PDF to JPEG Converter</h1>
-  <p>PDF ke har page ko JPEG image mein convert karein - Sarkari form ready</p>
+  <p>Turn every page of a PDF into a JPEG image</p>
 </header>
 
 <div class="wrap">
@@ -61,8 +61,8 @@
   <div class="card">
     <div class="dropzone" id="dropzone">
       
-      <strong>PDF file yahan drop karein ya click karein</strong>
-      <p>.pdf file select karein (Max 25MB)</p>
+      <strong>Drop your PDF here or click</strong>
+      <p>Choose a .pdf file (up to 25 MB)</p>
       <input type="file" id="fileInput" accept="application/pdf">
     </div>
 
@@ -77,15 +77,15 @@
       </div>
     </div>
 
-    <button class="btn" id="convertBtn" disabled>PDF ko JPEG mein Convert Karein</button>
+    <button class="btn" id="convertBtn" disabled>Convert PDF to JPEG</button>
     <div class="status" id="status"></div>
     <div class="progress-bar" id="progressBar" style="display:none;"><div class="progress-fill" id="progressFill"></div></div>
 
     <div class="pages" id="pages"></div>
 
-    <button class="btn secondary" id="downloadAllBtn" style="display:none;">Sab Pages ZIP mein Download Karein</button>
+    <button class="btn secondary" id="downloadAllBtn" style="display:none;">Download all pages as ZIP</button>
 
-    <div class="privacy">Aapki PDF kahin upload nahi hoti - sara kaam sirf aapke browser mein hota hai. 100% safe & private.</div>
+    <div class="privacy">Your file is not uploaded anywhere. All the work happens inside your browser.</div>
   </div>
 
   <div class="toollinks">
@@ -96,12 +96,12 @@
 
 </div>
 
-<footer>SarthakYojana.in - Yeh tool sirf aapki suvidha ke liye hai. Kripya apne form ke exact requirement official notification mein check karein.</footer>
+<footer>Check the exact size and format in the official notification of your form.</footer>
 <div id="site-footer"><!--auto--><div class="in"><div class="fcols">
-    <div><strong>SarthakYojana.in</strong><p>यह सरकारी वेबसाइट नहीं है। आवेदन से पहले जानकारी official वेबसाइट पर ज़रूर मिलाएँ।</p><p>Independent information website, not affiliated with any government body.</p></div>
-    <div><strong>नौकरी</strong><a href="/pages/jobs.html">सभी नौकरियाँ</a><br><a href="/pages/jobs.html?cat=Railway">Railway</a><br><a href="/pages/jobs.html?cat=Banking">Banking</a><br><a href="/pages/jobs.html?cat=Defence">Defence</a><br><a href="/pages/jobs.html?cat=PSU">PSU</a><br><a href="/pages/job-finder.html">Job Finder</a><br></div>
-    <div><strong>परीक्षा और मदद</strong><a href="/pages/results.html">रिज़ल्ट</a><br><a href="/pages/results.html#admit">एडमिट कार्ड</a><br><a href="/pages/results.html#answer">आंसर की</a><br><a href="/pages/form-help.html">Form Help</a><br><a href="/pages/ai-taiyari.html">AI से तैयारी</a><br><a href="/pages/sarkari-app.html">सरकारी ऐप गाइड</a><br></div>
-    <div><strong>वेबसाइट</strong><a href="/pages/about-us.html">About Us</a><br><a href="/pages/contact.html">Contact Us</a><br><a href="/pages/privacy-policy.html">Privacy Policy</a><br><a href="/pages/disclaimer.html">Disclaimer</a><br><a href="/pages/terms-conditions.html">Terms &amp; Conditions</a><br><a href="/pages/sitemap.html">Sitemap</a><br></div>
+    <div><strong>SarthakYojana.in</strong><p>This is not a government website. Before you apply, check every detail on the official website.</p><p>Independent information website, not affiliated with any government body.</p><p><a href="https://t.me/sarthakyojana" rel="nofollow noopener" target="_blank">Telegram channel</a></p></div>
+    <div><strong>Jobs</strong><a href="/pages/jobs.html">All jobs</a><br><a href="/pages/jobs.html?cat=Railway">Railway</a><br><a href="/pages/jobs.html?cat=Banking">Banking</a><br><a href="/pages/jobs.html?cat=Defence">Defence</a><br><a href="/pages/jobs.html?cat=PSU">PSU</a><br><a href="/pages/job-finder.html">Job Finder</a><br></div>
+    <div><strong>Exams and help</strong><a href="/pages/results.html">Results</a><br><a href="/pages/results.html#admit">Admit cards</a><br><a href="/pages/results.html#answer">Answer keys</a><br><a href="/pages/form-help.html">Form Help</a><br><a href="/pages/ai-taiyari.html">Study with AI</a><br><a href="/pages/sarkari-app.html">Government apps</a><br></div>
+    <div><strong>Website</strong><a href="/pages/about-us.html">About Us</a><br><a href="/pages/contact.html">Contact Us</a><br><a href="/pages/privacy-policy.html">Privacy Policy</a><br><a href="/pages/disclaimer.html">Disclaimer</a><br><a href="/pages/terms-conditions.html">Terms &amp; Conditions</a><br><a href="/pages/sitemap.html">Sitemap</a><br></div>
   </div><p class="copy">&copy; 2026 SarthakYojana.in</p></div><!--/auto--></div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
@@ -128,7 +128,7 @@ dropzone.addEventListener('drop', e => { if (e.dataTransfer.files[0]) handleFile
 fileInput.addEventListener('change', e => { if (e.target.files[0]) handleFile(e.target.files[0]); });
 
 function handleFile(file) {
-  if (file.type !== 'application/pdf') { statusEl.textContent = 'Kripya valid PDF file select karein.'; return; }
+  if (file.type !== 'application/pdf') { statusEl.textContent = 'Please choose a PDF file.'; return; }
   selectedFile = file;
   convertBtn.disabled = false;
   statusEl.textContent = 'File select ho gayi: ' + file.name;
@@ -148,7 +148,7 @@ convertBtn.addEventListener('click', async () => {
   convertedBlobs = [];
   progressBar.style.display = 'block';
   progressFill.style.width = '0%';
-  statusEl.textContent = 'PDF load ho raha hai...';
+  statusEl.textContent = 'Loading the PDF...';
 
   try {
     const arrayBuffer = await selectedFile.arrayBuffer();
@@ -157,7 +157,7 @@ convertBtn.addEventListener('click', async () => {
     const numPages = pdf.numPages;
 
     for (let i = 1; i <= numPages; i++) {
-      statusEl.textContent = `Page ${i} / ${numPages} convert ho raha hai...`;
+      statusEl.textContent = `Page ${i} / ${numPages} is being converted...`;
       const page = await pdf.getPage(i);
       const viewport = page.getViewport({ scale });
       const canvas = document.createElement('canvas');
@@ -187,7 +187,7 @@ convertBtn.addEventListener('click', async () => {
     statusEl.textContent = `✅ ${numPages} page(s) convert ho gaye!`;
     downloadAllBtn.style.display = numPages > 1 ? 'block' : 'none';
   } catch (err) {
-    statusEl.textContent = 'Kuch error aaya, dobara try karein.';
+    statusEl.textContent = 'Something went wrong. Please try again.';
     console.error(err);
   }
   convertBtn.disabled = false;
@@ -196,7 +196,7 @@ convertBtn.addEventListener('click', async () => {
 downloadAllBtn.addEventListener('click', async () => {
   if (!convertedBlobs.length) return;
   downloadAllBtn.disabled = true;
-  downloadAllBtn.textContent = 'ZIP taiyar ho raha hai...';
+  downloadAllBtn.textContent = 'Making the ZIP...';
   const zip = new JSZip();
   convertedBlobs.forEach(item => zip.file(item.name, item.blob));
   const zipBlob = await zip.generateAsync({ type: 'blob' });
@@ -205,7 +205,7 @@ downloadAllBtn.addEventListener('click', async () => {
   a.download = 'pdf-pages.zip';
   a.click();
   downloadAllBtn.disabled = false;
-  downloadAllBtn.textContent = '⬇ Sab Pages ZIP mein Download Karein';
+  downloadAllBtn.textContent = '⬇ Download all pages as ZIP';
 });
 </script>
 

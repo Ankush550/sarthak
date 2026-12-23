@@ -2611,19 +2611,19 @@ RESULT_CONTENT["ap-high-court-result-2026"] = `
 
 <h2>How to Check AP High Court Result 2026 Online</h2>
 <ol>
-  <li>Upar diye gaye apne post ke <strong>Download PDF</strong> button par click karein</li>
-  <li>PDF open hone par <strong>Ctrl + F</strong> dabaayein</li>
-  <li>Apna <strong>naam ya HT Number</strong> type karke search karein</li>
-  <li>PDF download karke save kar lein — Document Verification mein kaam aayega</li>
+  <li>Click the <strong>Download PDF</strong> button for your post above</li>
+  <li>When the PDF opens, press <strong>Ctrl + F</strong></li>
+  <li>Search for your <strong>name or HT number</strong></li>
+  <li>Save the PDF. You will need it at document verification</li>
 </ol>
 
 <h2>Important Instructions for Provisionally Selected Candidates</h2>
 <ul>
-  <li>Selection <strong>provisional only</strong> hai — final appointment nahi hai</li>
-  <li>Document Verification dates ke liye <a href="https://aphc.gov.in" target="_blank" rel="nofollow noopener">aphc.gov.in</a> regularly check karte rahein — <strong>koi SMS/post nahi aayega</strong></li>
-  <li><strong>Office Subordinate</strong> candidates ke liye original <strong>Transfer Certificate (T.C.)</strong> mandatory hai</li>
-  <li>Office Subordinate candidate ki higher qualification payi gayi to selection <strong>immediately cancel</strong> hogi</li>
-  <li>Jo candidate join nahi karta uski vacancy next notification mein carry forward hogi</li>
+  <li>The selection is <strong>provisional only</strong>. It is not a final appointment</li>
+  <li>Check <a href="https://aphc.gov.in" target="_blank" rel="nofollow noopener">aphc.gov.in</a> regularly for the document verification dates. <strong>No SMS or post will be sent</strong></li>
+  <li><strong>Office Subordinate</strong> candidates must bring the original <strong>Transfer Certificate (T.C.)</strong></li>
+  <li>If an Office Subordinate candidate is found to have a higher qualification, the selection is <strong>cancelled immediately</strong></li>
+  <li>If a candidate does not join, the vacancy is carried forward to the next notification</li>
 </ul>
 
 <h2>AP High Court Recruitment 2026 – Previous Lists Timeline</h2>
@@ -2641,16 +2641,16 @@ RESULT_CONTENT["ap-high-court-result-2026"] = `
 
 <h2>FAQs – AP High Court Result 2026</h2>
 
-<h3>Q1. Result kab release hua?</h3>
-<p><strong>25 June 2026</strong> ko 3rd Provisional Selection List release hui — ROC No. 72/2025-RC ke under.</p>
+<h3>Q1. When was the result released?</h3>
+<p>The 3rd Provisional Selection List was released on <strong>25 June 2026</strong> under ROC No. 72/2025-RC.</p>
 
-<h3>Q2. Provisional list = Final appointment?</h3>
-<p>Nahi. Document Verification successfully complete hone ke baad hi final appointment hogi.</p>
+<h3>Q2. Is the provisional list the final appointment?</h3>
+<p>No. The final appointment comes only after document verification is completed successfully.</p>
 
-<h3>Q3. Document Verification kab hogi?</h3>
-<p>Dates abhi announce nahi hui. aphc.gov.in par check karte rahein — district-wise alag dates aayengi.</p>
+<h3>Q3. When is document verification?</h3>
+<p>The dates had not been announced when this page was written. Keep checking aphc.gov.in, because each district has its own dates.</p>
 
-<h3>Q4. Konse documents chahiye?</h3>
-<p>Educational certificates, community certificate, age proof, photo ID (Aadhaar/PAN). Office Subordinate ke liye original <strong>Transfer Certificate (T.C.)</strong> mandatory.</p>
+<h3>Q4. Which documents are needed?</h3>
+<p>Educational certificates, community certificate, age proof and photo ID (Aadhaar or PAN). For Office Subordinate, the original <strong>Transfer Certificate (T.C.)</strong> is compulsory.</p>
 
 `;

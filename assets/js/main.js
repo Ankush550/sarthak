@@ -10,21 +10,21 @@ const SITE = {
 function renderHeader(activeNav) {
   const R = SITE.root;
   const links = [
-    ['Latest Job', 'नौकरी', 'pages/jobs.html'],
-    ['Admit Card', 'एडमिट कार्ड', 'pages/results.html#admit'],
-    ['Result', 'रिज़ल्ट', 'pages/results.html'],
-    ['Answer Key', 'आंसर की', 'pages/results.html#answer'],
+    ['Latest Job', 'Jobs', 'pages/jobs.html'],
+    ['Admit Card', 'Admit Card', 'pages/results.html#admit'],
+    ['Result', 'Results', 'pages/results.html'],
+    ['Answer Key', 'Answer Key', 'pages/results.html#answer'],
     ['Form Help', 'Form Help', 'pages/form-help.html'],
-    ['AI Taiyari', 'AI तैयारी', 'pages/ai-taiyari.html'],
-    ['Sarkari App', 'सरकारी ऐप', 'pages/sarkari-app.html', 1],
-    ['Schemes', 'योजनाएँ', 'pages/schemes.html'],
+    ['AI Taiyari', 'Study with AI', 'pages/ai-taiyari.html'],
+    ['Sarkari App', 'Govt Apps', 'pages/sarkari-app.html', 1],
+    ['Schemes', 'Schemes', 'pages/schemes.html'],
     ['Job Finder', 'Job Finder', 'pages/job-finder.html', 1],
-    ['Search', 'खोजें', 'pages/search.html', 1]
+    ['Search', 'Search', 'pages/search.html', 1]
   ];
   document.getElementById('site-header').innerHTML = `<div class="bar">
     <a class="brand" href="${R}">SarthakYojana</a>
-    <button class="menu" type="button" aria-label="मेनू" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('site-nav').classList.toggle('on'))"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M3 7h20M3 13h20M3 19h20"></path></svg></button>
-    <nav id="site-nav" aria-label="मुख्य मेनू">${links.map(l =>
+    <button class="menu" type="button" aria-label="Menu" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('site-nav').classList.toggle('on'))"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M3 7h20M3 13h20M3 19h20"></path></svg></button>
+    <nav id="site-nav" aria-label="Main menu">${links.map(l =>
       `<a href="${R}${l[2]}"${l[0] === activeNav ? ' class="active"' : l[3] ? ' class="more"' : ''}>${l[1]}</a>`).join('')}</nav>
   </div>`;
 }
@@ -34,15 +34,15 @@ function renderTicker() {}          // the moving line is not part of this desig
 function renderFooter() {
   const R = SITE.root, a = (u, t) => `<a href="${R}${u}">${t}</a><br>`;
   document.getElementById('site-footer').innerHTML = `<div class="in"><div class="fcols">
-    <div><strong>${SITE.fullName}</strong><p>यह सरकारी वेबसाइट नहीं है। आवेदन से पहले जानकारी official वेबसाइट पर ज़रूर मिलाएँ।</p><p>Independent information website, not affiliated with any government body.</p></div>
-    <div><strong>नौकरी</strong>${a('pages/jobs.html', 'सभी नौकरियाँ')}${a('pages/jobs.html?cat=Railway', 'Railway')}${a('pages/jobs.html?cat=Banking', 'Banking')}${a('pages/jobs.html?cat=Defence', 'Defence')}${a('pages/jobs.html?cat=PSU', 'PSU')}${a('pages/job-finder.html', 'Job Finder')}</div>
-    <div><strong>परीक्षा और मदद</strong>${a('pages/results.html', 'रिज़ल्ट')}${a('pages/results.html#admit', 'एडमिट कार्ड')}${a('pages/results.html#answer', 'आंसर की')}${a('pages/form-help.html', 'Form Help')}${a('pages/ai-taiyari.html', 'AI से तैयारी')}${a('pages/sarkari-app.html', 'सरकारी ऐप गाइड')}</div>
-    <div><strong>वेबसाइट</strong>${a('pages/about-us.html', 'About Us')}${a('pages/contact.html', 'Contact Us')}${a('pages/privacy-policy.html', 'Privacy Policy')}${a('pages/disclaimer.html', 'Disclaimer')}${a('pages/terms-conditions.html', 'Terms &amp; Conditions')}${a('pages/sitemap.html', 'Sitemap')}</div>
+    <div><strong>${SITE.fullName}</strong><p>This is not a government website. Before you apply, check every detail on the official website.</p><p>Independent information website, not affiliated with any government body.</p><p><a href="https://t.me/sarthakyojana" rel="nofollow noopener" target="_blank">Telegram channel</a></p></div>
+    <div><strong>Jobs</strong>${a('pages/jobs.html', 'All jobs')}${a('pages/jobs.html?cat=Railway', 'Railway')}${a('pages/jobs.html?cat=Banking', 'Banking')}${a('pages/jobs.html?cat=Defence', 'Defence')}${a('pages/jobs.html?cat=PSU', 'PSU')}${a('pages/job-finder.html', 'Job Finder')}</div>
+    <div><strong>Exams and help</strong>${a('pages/results.html', 'Results')}${a('pages/results.html#admit', 'Admit cards')}${a('pages/results.html#answer', 'Answer keys')}${a('pages/form-help.html', 'Form Help')}${a('pages/ai-taiyari.html', 'Study with AI')}${a('pages/sarkari-app.html', 'Government apps')}</div>
+    <div><strong>Website</strong>${a('pages/about-us.html', 'About Us')}${a('pages/contact.html', 'Contact Us')}${a('pages/privacy-policy.html', 'Privacy Policy')}${a('pages/disclaimer.html', 'Disclaimer')}${a('pages/terms-conditions.html', 'Terms &amp; Conditions')}${a('pages/sitemap.html', 'Sitemap')}</div>
   </div><p class="copy">&copy; 2026 ${SITE.fullName}</p></div>`;
 }
 
 // ---- rows used on the home, jobs, finder, search and results pages
-const HI_MONTH = ['जन', 'फ़र', 'मार्च', 'अप्रै', 'मई', 'जून', 'जुल', 'अग', 'सितं', 'अक्टू', 'नवं', 'दिसं'];
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 function lastDateOf(j) {
   const m = String(j.lastDate || '').match(/^(\d{4})-(\d{2})-(\d{2})/);
   return m ? new Date(+m[1], m[2] - 1, +m[3]) : (typeof parseFlexibleDate === 'function' ? parseFlexibleDate(j.lastDate) : null);
@@ -63,10 +63,10 @@ function jobPic(j) {
 }
 const picSvg = (k, box) => `<svg viewBox="${box || '0 0 320 130'}" aria-hidden="true">${PICS[k]}</svg>`;
 const postsOf = j => { const n = Number(String(j.totalPosts || '').replace(/,/g, '')); return n ? n.toLocaleString('en-IN') : ''; };
-const dateOf = j => { const d = lastDateOf(j); return d ? d.getDate() + ' ' + HI_MONTH[d.getMonth()] + ' तक' : 'तारीख देखें'; };
+const dateOf = j => { const d = lastDateOf(j); return d ? 'Till ' + d.getDate() + ' ' + MONTHS[d.getMonth()] : 'See date'; };
 function jobRow(j, full) {
   const left = daysLeft(j), off = left !== null && left < 0;
-  return `<a class="row1${off ? ' off' : ''}" href="${itemUrl('job', j.id)}"><span class="d">${picSvg(jobPic(j), '70 0 180 130')}</span><span class="m"><strong>${full ? j.title.replace(/\s+[–-]\s+[\d,]+ Posts?$/, '') : shortName(j)}</strong><small>${full ? j.qualification || '' : j.needHindi || j.qualification || ''}</small></span><span class="p">${postsOf(j) ? `<b>${postsOf(j)}</b> पद` : ''}</span><span class="w"><b>${off ? 'फॉर्म बंद' : dateOf(j)}</b>${left === null || off ? '' : left === 0 ? 'आज आखिरी दिन' : left + ' दिन बाकी'}</span></a>`;
+  return `<a class="row1${off ? ' off' : ''}" href="${itemUrl('job', j.id)}"><span class="d">${picSvg(jobPic(j), '70 0 180 130')}</span><span class="m"><strong>${full ? j.title.replace(/\s+[–-]\s+[\d,]+ Posts?$/, '') : shortName(j)}</strong><small>${full ? j.qualification || '' : j.needShort || j.qualification || ''}</small></span><span class="p">${postsOf(j) ? `<b>${postsOf(j)}</b> posts` : ''}</span><span class="w"><b>${off ? 'Closed' : dateOf(j)}</b>${left === null || off ? '' : left === 0 ? 'Last day today' : left + (left === 1 ? ' day left' : ' days left')}</span></a>`;
 }
 // the form that closes first comes first; closed ones go to the end
 function bySoon(list) {

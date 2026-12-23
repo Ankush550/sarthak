@@ -130,11 +130,11 @@ function toggleStep(i) {
   if (el) el.classList.toggle('open');
 }
 
-// ── Auto date (Hindi) ─────────────────────────────────
+// ── Auto date ─────────────────────────────────
 (function() {
   function updateDate() {
-    var days   = ['रविवार','सोमवार','मंगलवार','बुधवार','गुरुवार','शुक्रवार','शनिवार'];
-    var months = ['जनवरी','फरवरी','मार्च','अप्रैल','मई','जून','जुलाई','अगस्त','सितंबर','अक्टूबर','नवंबर','दिसंबर'];
+    var days   = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+    var months = ['January','February','March','April','May','June','July','August','September','October','November','December'];
     var d = new Date();
     var str = days[d.getDay()] + ', ' + d.getDate() + ' ' + months[d.getMonth()] + ' ' + d.getFullYear();
     document.querySelectorAll('.auto-date').forEach(function(el) { el.textContent = '📅 ' + str; });
