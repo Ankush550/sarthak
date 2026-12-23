@@ -36,7 +36,7 @@ const D = sandbox('/');
   .forEach(f => D.run(read(`assets/js/${f}.js`), f + '.js'));
 const G = D.run(`({ job: JOBS_DATA, result: RESULTS_DATA, admit: ADMIT_CARDS_DATA, answer: ANSWER_KEYS_DATA, guides: GUIDES_DATA, sections: GUIDE_SECTIONS,
   content: { job: JOB_CONTENT, result: RESULT_CONTENT, admit: ADMIT_CARD_CONTENT, answer: ANSWER_KEY_CONTENT },
-  itemUrl, cleanArticle, resolveJobStatus, statusBadge, renderHeader, renderFooter, jobSchema: _buildJobPostingSchema })`);
+  itemUrl, shortName, lastDateOf, daysLeft, months: HI_MONTH, cleanArticle, resolveJobStatus, statusBadge, renderHeader, renderFooter, jobSchema: _buildJobPostingSchema })`);
 const has = Object.fromEntries(['job', 'result', 'admit', 'answer'].map(t => [t, new Set(G[t].map(x => x.id))]));
 const exists = (t, id) => !!has[t] && has[t].has(id);
 
@@ -56,21 +56,18 @@ function rowsFor(t, x) {
   const R = [];
   const add = (k, v) => { v = show(v); if (v && !/^(undefined|null)$/.test(v)) R.push([k, v]); };
   if (t === 'job') {
-    add('Organization', esc(x.organization)); add('Post Name', esc(x.postName || x.title));
-    add('Total Vacancies', esc(show(x.totalPosts)));
-    add('Qualification', esc(show(x.qualification))); add('Age Limit', esc(show(x.ageLimit)));
-    add('Pay', x.salaryMin ? `₹${Number(x.salaryMin).toLocaleString('en-IN')}${x.salaryMax && x.salaryMax !== x.salaryMin ? ' – ₹' + Number(x.salaryMax).toLocaleString('en-IN') : ''} / month` : esc(show(x.salary)));
-    add('Job Location', esc(show(x.location))); add('Application Fee', esc(show(x.fee)));
-    add('Last Date', esc(x.lastDateDisplay)); add('Exam Date', esc(show(x.examDate)));
-  } else if (t === 'scholarship') {
-    add('Provider', esc(x.provider)); add('For', esc(x.beneficiaries)); add('Amount', esc(x.amount));
-    add('How to Apply', esc(x.applicationMode)); add('Start Date', esc(x.startDate)); add('Last Date', esc(x.lastDate));
+    add('संस्था', esc(x.organization)); add('पद', esc(x.postName || x.title));
+    add('कुल पद', esc(/^\d+$/.test(show(x.totalPosts)) ? Number(x.totalPosts).toLocaleString('en-IN') : show(x.totalPosts)));
+    add('योग्यता', esc(show(x.qualification))); add('उम्र', esc(show(x.ageLimit)));
+    add('वेतन', x.salaryMin ? `₹${Number(x.salaryMin).toLocaleString('en-IN')}${x.salaryMax && x.salaryMax !== x.salaryMin ? ' – ₹' + Number(x.salaryMax).toLocaleString('en-IN') : ''} / month` : esc(show(x.salary)));
+    add('जगह', esc(show(x.location))); add('फीस', esc(show(x.fee)));
+    add('आखिरी तारीख', esc(x.lastDateDisplay)); add('परीक्षा की तारीख', esc(show(x.examDate)));
   } else {
-    add('Organization', esc(x.organization)); add('Post / Exam', esc(show(x.postName || x.examName)));
-    add('Total Posts', esc(show(x.totalPosts))); add('Released On', esc(show(x.releaseDateDisplay || x.admitCardDate || x.declaredDate)));
-    add('Exam Date', esc(show(x.examDate))); add('Objection Last Date', esc(show(x.objectionDeadline)));
+    add('संस्था', esc(x.organization)); add('पद / परीक्षा', esc(show(x.postName || x.examName)));
+    add('कुल पद', esc(/^\d+$/.test(show(x.totalPosts)) ? Number(x.totalPosts).toLocaleString('en-IN') : show(x.totalPosts))); add('जारी हुआ', esc(show(x.releaseDateDisplay || x.admitCardDate || x.declaredDate)));
+    add('परीक्षा की तारीख', esc(show(x.examDate))); add('आपत्ति की आखिरी तारीख', esc(show(x.objectionDeadline)));
   }
-  if (/^https?:/.test(site || '')) R.push(['Official Website', link(site, esc(site.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')))]);
+  if (/^https?:/.test(site || '')) R.push(['Official वेबसाइट', link(site, esc(site.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')))]);
   return R;
 }
 
@@ -80,6 +77,11 @@ function related(t, x) {
   const same = y => (y.category === x.category ? 0 : 1);
   return all.map((y, i) => [live(y), same(y), i, y]).sort((a, b) => a[0] - b[0] || a[1] - b[1] || a[2] - b[2]).slice(0, 8).map(a => a[3]);
 }
+
+// the big date on a job page
+const MONTH_FULL = ['जनवरी', 'फ़रवरी', 'मार्च', 'अप्रैल', 'मई', 'जून', 'जुलाई', 'अगस्त', 'सितंबर', 'अक्टूबर', 'नवंबर', 'दिसंबर'];
+const calendar = (x, status) => { const d = G.lastDateOf(x); return d ? `<div class="cal${status === 'expired' ? ' off' : ''}" lang="hi"><b>${MONTH_FULL[d.getMonth()]} ${d.getFullYear()}</b><i>${d.getDate()}</i><span>${status === 'expired' ? 'फॉर्म बंद हो चुका है' : 'फॉर्म की आखिरी तारीख'}</span></div>` : ''; };
+const sideLine = y => { const d = G.lastDateOf(y), n = Number(String(y.totalPosts || '').replace(/,/g, '')); return [n ? n.toLocaleString('en-IN') + ' पद' : '', d ? (G.daysLeft(y) < 0 ? 'फॉर्म बंद' : `${d.getDate()} ${MONTH_FULL[d.getMonth()]} तक`) : ''].filter(Boolean).join(', '); };
 
 const pages = [];                 // for sitemap and feed
 function detailPage(t, x) {
@@ -97,7 +99,7 @@ function detailPage(t, x) {
   schema.push(Object.assign({ '@context': 'https://schema.org', '@type': 'Article', headline: x.title.slice(0, 110), description: desc, mainEntityOfPage: DOMAIN + url, author: { '@type': 'Person', name: 'Ankush Jain' }, publisher: { '@type': 'Organization', name: 'SarthakYojana.in', logo: { '@type': 'ImageObject', url: DOMAIN + '/assets/images/logo.png' } } }, img ? { image: DOMAIN + img } : {}, date ? { datePublished: date } : {}));
   if ((status === 'open' || status === 'closing_soon') && date && /^\d{4}-/.test(x.lastDate)) schema.push(G.jobSchema(Object.assign({}, x, { datePosted: date })));
   const main = x.applyLink || x.resultLink || x.admitCardLink || x.answerKeyLink || x.officialLink || x.officialWebsite;
-  const mainText = t === 'job' ? (status === 'expired' ? 'Official Website' : 'Apply on Official Website') : { result: 'Check Result', admit: 'Download Admit Card', answer: 'Download Answer Key', scholarship: 'Official Website' }[t];
+  const mainText = t === 'job' ? (status === 'expired' ? 'Official वेबसाइट' : 'Official साइट पर आवेदन करें') : { result: 'Official साइट पर रिज़ल्ट देखें', admit: 'Official साइट से एडमिट कार्ड लें', answer: 'Official साइट से आंसर की लें' }[t];
   const pdf = [x.officialNotification, x.notificationPdf, x.resultPdf].find(u => /^https?:/.test(u || '') && u !== main);
   if (index) pages.push({ t, url, title: x.title, desc, date });
   write(url.slice(1), `<!DOCTYPE html>
@@ -118,7 +120,7 @@ function detailPage(t, x) {
 <meta name="twitter:card" content="summary_large_image">
 <meta name="google-adsense-account" content="ca-pub-8602963796651751">
 <link rel="stylesheet" href="/assets/style.css">
-<link rel="stylesheet" href="/assets/css/detail.css">
+<link rel="preload" href="/assets/fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
 ${schema.map(s => `<script type="application/ld+json">${JSON.stringify(s).replace(/</g, '\\u003c')}</script>`).join('\n')}
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8602963796651751" crossorigin="anonymous"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-HG8H9C38KD"></script>
@@ -126,29 +128,30 @@ ${schema.map(s => `<script type="application/ld+json">${JSON.stringify(s).replac
 </head>
 <body>
 <div id="site-header">${C.header}</div>
-<div class="breadcrumb"><div class="breadcrumb-inner"><a href="/">Home</a> &rsaquo; <a href="${K.list}">${K.listName}</a> &rsaquo; ${esc(x.title)}</div></div>
-<div class="center">
-${status === 'expired' ? `<div class="closed-note"><strong>Applications closed.</strong> The last date was ${esc(x.lastDateDisplay)}. This page is kept for reference. <a href="/pages/jobs.html">See other jobs</a></div>\n` : ''}<div class="jd-box">
-<div class="jd-title-bar"><h1>${esc(x.title)}</h1></div>
-<table class="jd-meta"><tbody>
-${rowsFor(t, x).map(([k, v]) => `<tr><td>${k}</td><td>${v}</td></tr>`).join('\n')}${status ? `\n<tr><td>Status</td><td>${G.statusBadge(status)}</td></tr>` : ''}
-</tbody></table>
+<div class="breadcrumb"><div class="breadcrumb-inner"><a href="/">Home</a> / <a href="${K.list}">${K.listName}</a></div></div>
+<section class="hero det"><div class="in">
+<div class="txt">
+<h1>${esc(x.title)}</h1>
+<p>${esc(x.description || x.shortDescription || '')}</p>
+<div class="btns" lang="hi">${/^https?:/.test(main || '') ? `<a href="${esc(main)}" class="btn-y" target="_blank" rel="nofollow noopener">${mainText}</a>` : ''}${pdf ? `<a href="${esc(pdf)}" class="btn-o" target="_blank" rel="nofollow noopener">Notification PDF</a>` : ''}</div>
 </div>
-${img && (t === 'job' || t === 'admit') ? `<div class="job-banner"><img src="${img}" width="1200" height="675" alt="${esc(x.title)}"></div>\n` : ''}<article class="content-article">
+${t === 'job' ? calendar(x, status) : ''}
+</div></section>
+<div class="in cols" style="padding-bottom:56px">
+<main>
+${status === 'expired' ? `<div class="closed-note"><strong>Applications closed.</strong> The last date was ${esc(x.lastDateDisplay)}. This page is kept for reference. <a href="/pages/jobs.html">See other jobs</a></div>\n` : ''}<h2 lang="hi">एक नज़र में</h2>
+<table class="jd-meta"><tbody>
+${rowsFor(t, x).map(([k, v]) => `<tr><td lang="hi">${k}</td><td>${v}</td></tr>`).join('\n')}${status ? `\n<tr><td lang="hi">स्थिति</td><td>${G.statusBadge(status)}</td></tr>` : ''}
+</tbody></table>
+${img && (t === 'job' || t === 'admit') ? `<div class="job-banner"><img src="${img}" width="1200" height="675" loading="lazy" alt="${esc(x.title)}"></div>\n` : ''}<article class="content-article">
 ${article}
 </article>
-<div class="apply-sec">
-<h2>Official Links</h2>
-<div class="apply-links">${/^https?:/.test(main || '') ? `<a href="${esc(main)}" class="apply-btn-main" target="_blank" rel="nofollow noopener">${mainText} &rarr;</a>` : ''}${pdf ? ` <a href="${esc(pdf)}" class="apply-btn-main" target="_blank" rel="nofollow noopener">Official Notification &rarr;</a>` : ''}</div>
 <p class="source-note">SarthakYojana.in is an independent information website, not ${esc(org) || 'the recruiting body'}. Check dates, fees and eligibility on the official website before you act. Found a mistake? <a href="/pages/contact.html">Tell us</a>.</p>
-</div>
-<h2 style="font-size:20px;margin:18px 0 4px;">काम की गाइड</h2>
-<div class="guide-list" lang="hi">${helpFor(t, x).map(card).join('')}</div>
-<div class="sec-box">
-<div class="sec-hdr"><h2>More ${K.listName}</h2></div>
-<ul class="sec-list">${related(t, x).map(y => `<li><a href="${G.itemUrl(t, y.id)}">${esc(y.title)}</a></li>`).join('')}</ul>
-<a href="${K.list}" class="view-more">View All &raquo;</a>
-</div>
+</main>
+<aside lang="hi">
+<div class="tip"><h2>${t === 'job' ? 'इस फॉर्म में मदद' : 'काम की गाइड'}</h2>${helpFor(t, x).map(g => `<a href="${G.itemUrl('guide', g.id)}">${esc(g.title)}</a>`).join('')}</div>
+<div class="list"><h2>${{ job: 'और नौकरियाँ', result: 'और रिज़ल्ट', admit: 'और एडमिट कार्ड', answer: 'और आंसर की' }[t]}</h2>${related(t, x).map(y => `<a href="${G.itemUrl(t, y.id)}">${t === 'job' ? `<strong>${esc(G.shortName(y))}</strong><small>${sideLine(y)}</small>` : esc(y.title)}</a>`).join('')}<a class="all" href="${K.list}">सभी देखें</a></div>
+</aside>
 </div>
 <div id="site-footer">${C.footer}</div>
 <script src="/assets/js/main.js"></script>
@@ -179,13 +182,13 @@ const shell = (o) => `<!DOCTYPE html>
 <meta property="og:image" content="${DOMAIN}/assets/images/logo.png">
 <meta name="google-adsense-account" content="ca-pub-8602963796651751">
 <link rel="stylesheet" href="/assets/style.css">
-<link rel="stylesheet" href="/assets/css/detail.css">
+<link rel="preload" href="/assets/fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
 ${(o.schema || []).map(s => `<script type="application/ld+json">${JSON.stringify(s).replace(/</g, '\\u003c')}</script>`).join('\n')}
 ${ADHEAD}
 </head>
 <body>
 <div id="site-header">${o.C.header}</div>
-<div class="breadcrumb"><div class="breadcrumb-inner"><a href="/">Home</a> &rsaquo; ${o.crumb}</div></div>
+<div class="breadcrumb"><div class="breadcrumb-inner"><a href="/">Home</a> / ${o.crumb}</div></div>
 <div class="center">
 ${o.body}
 </div>
@@ -204,27 +207,26 @@ for (const g of G.guides) {
   const S = G.sections[g.sec], url = G.itemUrl('guide', g.id);
   pages.push({ t: 'guide', url, title: g.title, desc: g.short, date: g.date });
   write(url.slice(1), shell({ url, title: g.title, desc: g.short, C: chrome(S.nav), copy: g.body.some(b => b.c),
-    crumb: `<a href="/pages/${S.page}">${S.nav}</a> &rsaquo; ${esc(g.title)}`,
+    crumb: `<a href="/pages/${S.page}">${S.nav}</a>`,
     schema: [{ '@context': 'https://schema.org', '@type': 'Article', headline: g.title, description: g.short, inLanguage: 'hi', datePublished: g.date, dateModified: g.date, mainEntityOfPage: DOMAIN + url, author: { '@type': 'Person', name: 'Ankush Jain' }, publisher: { '@type': 'Organization', name: 'SarthakYojana.in' } }],
-    body: `<div class="jd-box"><div class="jd-title-bar"><h1>${esc(g.title)}</h1></div></div>
-<article class="content-article">
+    body: `<div class="page-title-box"><h1>${esc(g.title)}</h1><p>${esc(g.short)}</p></div>
+<div class="cols" style="padding-top:0"><main><article class="content-article" style="padding-top:0">
 <p class="guide-meta"><strong>Ankush Jain</strong> | जानकारी जाँची गई: ${hiDate(g.date)}</p>
 ${g.body.map(block).join('\n')}
 <h2>अक्सर पूछे जाने वाले सवाल</h2>
 ${g.faq.map(f => `<h3>${f[0]}</h3><p>${f[1]}</p>`).join('\n')}
 ${g.src.length ? `<h2>आधिकारिक लिंक</h2><ul>${g.src.map(s => `<li>${link(s[1], esc(s[0]))}</li>`).join('')}</ul>` : ''}
-</article>
-<h2 style="font-size:20px;margin:18px 0 4px;">और गाइड</h2>
-<div class="guide-list">${[...G.guides.filter(x => x.sec === g.sec && x.id !== g.id), ...G.guides.filter(x => x.sec !== g.sec)].slice(0, 4).map(card).join('')}</div>` }));
+</article></main>
+<aside><div class="tip"><h2>मुफ्त टूल</h2><a href="/tools/image-resizer.html">फोटो छोटा करें</a><a href="/tools/signature-resizer.html">सिग्नेचर साइज़</a><a href="/tools/jpg-to-pdf.html">JPG से PDF</a></div>
+<div class="list"><h2>और गाइड</h2>${[...G.guides.filter(x => x.sec === g.sec && x.id !== g.id), ...G.guides.filter(x => x.sec !== g.sec)].slice(0, 6).map(y => `<a href="${G.itemUrl('guide', y.id)}">${esc(y.title)}</a>`).join('')}</div></aside></div>` }));
 }
 for (const [k, S] of Object.entries(G.sections)) {
   const url = '/pages/' + S.page;
   write(url.slice(1), shell({ url, title: S.title, desc: S.intro, C: chrome(S.nav), crumb: S.nav,
-    body: `<div class="page-title-box"><h1>${S.title}</h1></div>
-<div class="content-section"><p style="font-size:16px;">${S.intro}</p></div>
+    body: `<div class="page-title-box"><h1>${S.title}</h1><p>${S.intro}</p></div>
 <div class="guide-list">${G.guides.filter(g => g.sec === k).map(card).join('')}</div>
-<div class="content-section"><h2>यह गाइड क्यों?</h2><p style="font-size:16px;">${S.why}</p></div>
-<h2 style="font-size:20px;margin:18px 0 4px;">दूसरे विषय</h2>
+<div class="content-section"><h2>यह गाइड क्यों?</h2><p>${S.why}</p></div>
+<h2 class="sub">दूसरे विषय</h2>
 <div class="guide-list">${Object.values(G.sections).filter(x => x !== S).map(x => `<a class="guide-card" href="/pages/${x.page}"><strong>${x.title}</strong><span>${x.intro}</span></a>`).join('')}</div>` }));
 }
 { const keep = new Set(G.guides.map(g => g.id + '.html')); for (const f of fs.readdirSync(path.join(ROOT, 'guide'))) if (!keep.has(f)) fs.unlinkSync(path.join(ROOT, 'guide', f)); }
@@ -261,7 +263,7 @@ write('404.html', `<!DOCTYPE html>
 </head>
 <body>
 <div id="site-header">${C404.header}</div>
-<div class="center"><div class="content-section"><h1 style="font-size:22px;margin-bottom:10px;">Page not found</h1>
+<div class="center"><div class="page-title-box"><h1>Page not found</h1></div><div class="content-section">
 <p>This page does not exist or has moved.</p>
 <p><a href="/pages/jobs.html">Latest jobs</a> | <a href="/pages/results.html">Results</a> | <a href="/pages/schemes.html">Schemes</a> | <a href="/pages/search.html">Search</a></p></div></div>
 <div id="site-footer">${C404.footer}</div>
@@ -272,6 +274,11 @@ write('404.html', `<!DOCTYPE html>
 // ---- fill the lists, header and footer of the normal pages
 const S = '<!--auto-->', E = '<!--/auto-->';
 const normal = ['index.html', ...fs.readdirSync(path.join(ROOT, 'pages')).filter(f => f.endsWith('.html') && !/-detail\.html$|^(terms|alerts|scholarships|form-help|ai-taiyari|sarkari-app)\.html$/.test(f)).map(f => 'pages/' + f)];
+const tools = fs.readdirSync(path.join(ROOT, 'tools')).filter(f => f.endsWith('.html')).map(f => 'tools/' + f);
+for (const f of tools) {
+  const C = chrome('');
+  write(f, read(f).replace(/(<div id="site-(header|footer)">)(?:<!--auto-->[\s\S]*?<!--\/auto-->)?(<\/div>)/g, (m, a, k, z) => a + '<!--auto-->' + C[k] + '<!--/auto-->' + z));
+}
 for (const f of normal) {
   let html = read(f);
   const body = html.slice(html.indexOf('<body')), box = sandbox('/' + (f === 'index.html' ? '' : f));

@@ -22,34 +22,7 @@
 </script>
 <link rel="stylesheet" href="../assets/style.css">
 <script src="../assets/js/seo-engine.js"></script>
-<link rel="stylesheet" href="../assets/css/common-content.css">
-<style>
-.item-hero{border-radius:3px;overflow:hidden;margin-bottom:12px;}
-.item-hero-bar{padding:12px 16px;}
-.item-hero-bar h1{font-size:17px;font-weight:700;color:#fff;margin:0;}
-.item-hero-bar .sub{font-size:12px;color:rgba(255,255,255,.85);margin-top:4px;}
-.item-meta{background:#fff;border:1px solid #ddd;border-radius:3px;overflow:hidden;margin-bottom:12px;}
-.item-meta table{width:100%;border-collapse:collapse;font-size:13px;}
-.item-meta tr:nth-child(even){background:#f9f9f9;}
-.item-meta td{padding:8px 12px;border-bottom:1px solid #eee;}
-.item-meta td:first-child{font-weight:700;color:#555;width:38%;}
-.dl-box{border-radius:4px;padding:18px;text-align:center;margin-bottom:12px;}
-.dl-box h2{font-size:15px;margin-bottom:8px;}
-.dl-box p{font-size:12.5px;margin-bottom:12px;}
-.dl-btn{display:inline-block;padding:10px 28px;border-radius:4px;font-size:14px;font-weight:700;text-decoration:none;margin:4px;}
-.dl-btn-primary{background:#c0392b;color:#fff;}
-.dl-btn-primary:hover{background:#a93226;color:#fff;text-decoration:none;}
-.dl-btn-secondary{background:#1a1a1a;color:#fff;}
-.dl-btn-secondary:hover{background:#333;color:#fff;text-decoration:none;}
-.steps-box{background:#fff;border:1px solid #ddd;border-radius:3px;padding:14px;margin-bottom:12px;}
-.steps-box h2{font-size:14px;color:#c0392b;font-weight:700;border-bottom:1px solid #eee;padding-bottom:6px;margin-bottom:10px;}
-.step-item{display:flex;gap:12px;margin-bottom:10px;align-items:flex-start;}
-.step-num{background:#c0392b;color:#fff;width:24px;height:24px;border-radius:50%;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px;}
-.step-text{font-size:12.5px;color:#444;line-height:1.6;}
-.notice-box{background:#fff8dc;border:1px solid #f0d080;border-radius:3px;padding:12px 14px;margin-bottom:12px;font-size:12.5px;color:#555;}
-.notice-box strong{color:#c0392b;}
-</style>
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8602963796651751" crossorigin="anonymous"></script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8602963796651751" crossorigin="anonymous"></script>
   <!-- Google Analytics GA4 – G-HG8H9C38KD -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-HG8H9C38KD"></script>
   <script>
@@ -64,13 +37,12 @@
 </head>
 <body>
 <div id="site-header"></div>
-<div id="ticker-wrap"></div>
 <div class="breadcrumb"><div class="breadcrumb-inner" id="bc">
-  <a href="/">Home</a> &rsaquo; Detail
+  <a href="/">Home</a> / Detail
 </div></div>
 
 <div class="center">
-  <div id="mainContent"></div>
+  <div id="mainContent" class="content-article"></div>
 
   <!-- Related items -->
   <div class="sec-box" style="margin-top:10px;">
@@ -89,7 +61,6 @@
 <script src="../assets/js/answerkey-content.js"></script>
 <script src="../assets/js/common.js"></script>
 <script src="../assets/js/main.js"></script>
-<script src="../assets/js/sidebar-widgets.js"></script>
 <script>
 
 renderCookieConsent();
@@ -114,7 +85,7 @@ const ALL = {
 };
 
 const TYPE_LABELS = {
-  result: { label:'Result', color:'#c0392b', icon:'📊', viewAll:'results.html', dlLabel:'Check Result', sec:'All Results 2026' },
+  result: { label:'Result', color:'#1d2f8f', icon:'📊', viewAll:'results.html', dlLabel:'Check Result', sec:'All Results 2026' },
   admit:  { label:'Admit Card', color:'#1a5276', icon:'🪪', viewAll:'results.html#admit', dlLabel:'Download Admit Card', sec:'All Admit Cards 2026' },
   answer: { label:'Answer Key', color:'#1a7a3a', icon:'🗝️', viewAll:'results.html#answer', dlLabel:'Download Answer Key', sec:'All Answer Keys 2026' }
 };
@@ -126,7 +97,7 @@ renderHeader(meta ? meta.label : '');
 renderTicker();
 
 if (!dataset || !meta) {
-  document.getElementById('mainContent').innerHTML = '<h1 style="font-size:20px;color:#1a237e;">Page Not Found</h1><p style="padding:10px 0 30px;text-align:center;color:#c0392b;">Invalid page request. <a href="/">Go Home</a></p>';
+  document.getElementById('mainContent').innerHTML = '<h1 style="color:#1d2f8f;">Page Not Found</h1><p style="padding:10px 0 30px;text-align:center;color:#1d2f8f;">Invalid page request. <a href="/">Go Home</a></p>';
   var adWrap0 = document.getElementById('adBannerWrap');
   if (adWrap0) adWrap0.style.display = 'none';
   // ✅ CORRECT: Only mark truly invalid pages as noindex
@@ -143,7 +114,7 @@ if (!dataset || !meta) {
   const item = dataset.find(x => x.id === id);
 
   if (!item) {
-    document.getElementById('mainContent').innerHTML = '<h1 style="font-size:20px;color:#1a237e;">Item Not Found</h1><p style="padding:10px 0 30px;text-align:center;color:#c0392b;">Sorry, we could not find this item. It may have been moved or the link is incorrect. <a href="results.html">Browse All</a></p>';
+    document.getElementById('mainContent').innerHTML = '<h1 style="color:#1d2f8f;">Item Not Found</h1><p style="padding:10px 0 30px;text-align:center;color:#1d2f8f;">Sorry, we could not find this item. It may have been moved or the link is incorrect. <a href="results.html">Browse All</a></p>';
     var adWrap1 = document.getElementById('adBannerWrap');
     if (adWrap1) adWrap1.style.display = 'none';
     // ✅ CORRECT: Only mark truly invalid pages as noindex
@@ -174,7 +145,7 @@ if (!dataset || !meta) {
         { name: item.title, path: ({result:'result',admit:'admit-card',answer:'answer-key'}[type]||'result') + '/' + encodeURIComponent(item.id) + '.html' }
       ]
     });
-    document.getElementById('bc').innerHTML = `<a href="/">Home</a> &rsaquo; <a href="results.html">${meta.sec}</a> &rsaquo; ${item.title}`;
+    document.getElementById('bc').innerHTML = `<a href="/">Home</a> / <a href="results.html">${meta.sec}</a> / ${item.title}`;
 
     // Build rows
     const rows = [];
@@ -182,7 +153,7 @@ if (!dataset || !meta) {
     if (item.postName) rows.push([meta.label + ' For', item.postName]);
     rows.push([meta.label + ' Date', item.declaredDate || item.date || '—']);
     if (item.examDate)         rows.push(['Exam Date', item.examDate]);
-    if (item.objectionDeadline) rows.push(['Objection Last Date', `<strong style="color:#c0392b;">${item.objectionDeadline}</strong>`]);
+    if (item.objectionDeadline) rows.push(['Objection Last Date', `<strong style="color:#1d2f8f;">${item.objectionDeadline}</strong>`]);
 
     // How-to steps
     const rawSteps = item.howToCheck || item.howToDownload || '';

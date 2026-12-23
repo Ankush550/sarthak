@@ -20,9 +20,7 @@
   })();
 </script>
 <link rel="stylesheet" href="../assets/style.css">
-<link rel="stylesheet" href="../assets/css/common-content.css">
 <script src="../assets/js/seo-engine.js"></script>
-<link rel="stylesheet" href="../assets/css/detail.css">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8602963796651751" crossorigin="anonymous"></script>
   <!-- Google Analytics GA4 – G-HG8H9C38KD -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-HG8H9C38KD"></script>
@@ -38,9 +36,8 @@
 </head>
 <body>
 <div id="site-header"></div>
-<div id="ticker-wrap"></div>
 <div class="breadcrumb"><div class="breadcrumb-inner" id="bc">
-  <a href="/">Home</a> &rsaquo; Latest Job
+  <a href="/">Home</a> / Latest Job
 </div></div>
 
 <div class="center">
@@ -68,7 +65,6 @@
 <script src="../assets/js/common.js"></script>
 <script src="../assets/js/main.js"></script>
 <script src="../assets/js/internal-links.js"></script>
-<script src="../assets/js/sidebar-widgets.js"></script>
 <script>
 renderHeader('Latest Job');
 renderTicker();
@@ -99,7 +95,7 @@ if (job) {
 }
 
 if (!job) {
-  document.getElementById('quickCard').innerHTML = '<div class="content-article"><h1 style="font-size:20px;color:#1a237e;">Job Not Found</h1><p style="text-align:center;color:#c0392b;padding:20px;">Sorry, we could not find this job listing. It may have been moved or the link is incorrect. <a href="jobs.html">Browse All Jobs</a></p></div>';
+  document.getElementById('quickCard').innerHTML = '<div class="content-article"><h1 style="color:#1d2f8f;">Job Not Found</h1><p style="text-align:center;color:#1d2f8f;padding:20px;">Sorry, we could not find this job listing. It may have been moved or the link is incorrect. <a href="jobs.html">Browse All Jobs</a></p></div>';
   // ✅ CORRECT: Only mark truly invalid pages as noindex
   // (Default in <head> is now "index, follow" since almost all requests have a valid ?id=)
   let notFoundRobotsTag = document.querySelector('meta[name="robots"]');
@@ -119,7 +115,7 @@ if (!job) {
   }
   
   // Page title & meta
-  document.getElementById('bc').innerHTML = `<a href="/">Home</a> &rsaquo; <a href="jobs.html">Govt Jobs</a> &rsaquo; ${job.title}`;
+  document.getElementById('bc').innerHTML = `<a href="/">Home</a> / <a href="jobs.html">Govt Jobs</a> / ${job.title}`;
 
   // Valid job confirmed — page is already index,follow by default (see <head>).
 
@@ -151,17 +147,17 @@ if (!job) {
         <table class="jd-meta">
           <tr><td>Organization</td><td><strong>${job.organization}</strong></td></tr>
           <tr><td>Post Name</td><td>${job.title}</td></tr>
-          ${job.totalPosts || job.totalVacancies ? `<tr><td>Total Vacancies</td><td><strong style="color:#c0392b;font-size:14px;">${job.totalPosts || job.totalVacancies} Posts</strong></td></tr>` : ''}
+          ${job.totalPosts || job.totalVacancies ? `<tr><td>Total Vacancies</td><td><strong style="color:#1d2f8f;">${job.totalPosts || job.totalVacancies} Posts</strong></td></tr>` : ''}
           ${job.qualification ? `<tr><td>Qualification</td><td>${job.qualification}</td></tr>` : ''}
           ${job.ageLimit ? `<tr><td>Age Limit</td><td>${job.ageLimit}</td></tr>` : ''}
           ${job.salaryMin ? `<tr><td>Pay Scale</td><td>₹${job.salaryMin.toLocaleString()} – ₹${job.salaryMax.toLocaleString()} / month</td></tr>` : ''}
           ${job.location ? `<tr><td>Job Location</td><td>${job.location}</td></tr>` : ''}
           ${job.employmentType ? `<tr><td>Employment Type</td><td>${job.employmentType.replace(/_/g,' ')}</td></tr>` : ''}
-          ${job.lastDate || job.lastDateDisplay ? `<tr><td>Last Date to Apply</td><td><strong style="color:#c0392b;">${job.lastDateDisplay || job.lastDate}</strong></td></tr>` : ''}
+          ${job.lastDate || job.lastDateDisplay ? `<tr><td>Last Date to Apply</td><td><strong style="color:#1d2f8f;">${job.lastDateDisplay || job.lastDate}</strong></td></tr>` : ''}
           ${job.examDate ? `<tr><td>Exam Date</td><td>${job.examDate}</td></tr>` : ''}
           ${job.fee ? `<tr><td>Application Fee</td><td>${job.fee}</td></tr>` : ''}
           <tr><td>Status</td><td>${statusLabel}</td></tr>
-          ${job.officialNotification ? `<tr><td>Official Notification</td><td><a href="${job.officialNotification}" target="_blank" rel="nofollow noopener" style="color:#1565c0;font-weight:600;">Download PDF &rarr;</a></td></tr>` : ''}
+          ${job.officialNotification ? `<tr><td>Official Notification</td><td><a href="${job.officialNotification}" target="_blank" rel="nofollow noopener" style="color:#1d2f8f;font-weight:600;">Download PDF &rarr;</a></td></tr>` : ''}
         </table>
       </div>
     </div>`;
@@ -184,12 +180,12 @@ if (!job) {
   const applyBox = document.getElementById('applyBox');
   applyBox.style.display = 'block';
   document.getElementById('applyTitle').textContent = (job.status === 'expired' ? 'Official Links – ' : 'Apply Online – ') + job.title;
-  document.getElementById('applyMeta').innerHTML = 'Last Date: <strong style="color:#c0392b;">' + (job.lastDateDisplay || job.lastDate || 'Check Official Site') + '</strong> &nbsp;|&nbsp; Status: <strong>' + statusBadge(job.status) + '</strong>';
+  document.getElementById('applyMeta').innerHTML = 'Last Date: <strong style="color:#1d2f8f;">' + (job.lastDateDisplay || job.lastDate || 'Check Official Site') + '</strong> &nbsp;|&nbsp; Status: <strong>' + statusBadge(job.status) + '</strong>';
   document.getElementById('applyLinks').innerHTML = job.applyLink ?
     `<a href="${job.applyLink}" class="apply-btn-main" target="_blank" rel="nofollow noopener">${job.status === 'expired' ? 'Official Website' : 'Apply Online'} &rarr;</a>
      &nbsp;&nbsp;
-     <a href="${job.officialNotification || job.applyLink}" target="_blank" rel="nofollow noopener" style="font-size:12.5px;color:#555;">Official Notification PDF</a>` :
-    '<p style="color:#888;font-size:12.5px;">Application link will be available soon. Bookmark this page.</p>';
+     <a href="${job.officialNotification || job.applyLink}" target="_blank" rel="nofollow noopener" style="color:#555;">Official Notification PDF</a>` :
+    '<p style="color:#4d5470;">Application link will be available soon. Bookmark this page.</p>';
 
   // Similar jobs
   const sim = _jobs.filter(j => j.id !== id).slice(0, 10);

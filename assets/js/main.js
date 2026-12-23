@@ -10,98 +10,56 @@ const SITE = {
 function renderHeader(activeNav) {
   const R = SITE.root;
   const links = [
-    {label:'Home', href: R},
-    {label:'Latest Job', href: R+'pages/jobs.html'},
-    {label:'Admit Card', href: R+'pages/results.html#admit'},
-    {label:'Result', href: R+'pages/results.html'},
-    {label:'Answer Key', href: R+'pages/results.html#answer'},
-    {label:'Schemes', href: R+'pages/schemes.html'},
-    {label:'Form Help', href: R+'pages/form-help.html'},
-    {label:'AI Taiyari', href: R+'pages/ai-taiyari.html'},
-    {label:'Sarkari App', href: R+'pages/sarkari-app.html'},
-    {label:'Job Finder', href: R+'pages/job-finder.html'},
+    ['Latest Job', 'नौकरी', 'pages/jobs.html'],
+    ['Admit Card', 'एडमिट कार्ड', 'pages/results.html#admit'],
+    ['Result', 'रिज़ल्ट', 'pages/results.html'],
+    ['Answer Key', 'आंसर की', 'pages/results.html#answer', 1],
+    ['Form Help', 'Form Help', 'pages/form-help.html'],
+    ['AI Taiyari', 'AI तैयारी', 'pages/ai-taiyari.html'],
+    ['Sarkari App', 'सरकारी ऐप', 'pages/sarkari-app.html'],
+    ['Schemes', 'योजनाएँ', 'pages/schemes.html'],
+    ['Job Finder', 'Job Finder', 'pages/job-finder.html', 1],
+    ['Search', 'खोजें', 'pages/search.html', 1]
   ];
-  document.getElementById('site-header').innerHTML = `
-    <div class="hdr-inner">
-      <div class="hdr-title"><a href="${R}" style="color:#fff;text-decoration:none;">${SITE.fullName}</a></div>
-      <p class="hdr-sub">${SITE.tagline}</p>
-    </div>
-    <nav id="site-nav"><div class="nav-inner">${links.map(l=>
-    `<a href="${l.href}" class="${l.label===activeNav?'active':''}">${l.label}</a>`
-  ).join('')}</div></nav>
-    <div class="tagline-bar"><b>${SITE.name}</b> — Independent information website for Sarkari Naukri, Results, Admit Cards &amp; Schemes. Not a government website.</div>`;
-}
-
-function renderTicker() {
-  const jobs = typeof JOBS_DATA !== "undefined" ? JOBS_DATA : [];
-const results = typeof RESULTS_DATA !== "undefined" ? RESULTS_DATA : [];
-
-const items =
-    jobs.slice(0,8).map(j=>j.title+" | ").join("") +
-    results.slice(0,4).map(r=>r.title+" | ").join("");
-  const el = document.getElementById('ticker-wrap');
-  if (!el) return;
-  el.innerHTML = `<div class="ticker-inner">
-    <span class="ticker-label">NEW</span>
-    <div class="ticker-scroll"><span>${items}</span></div>
+  document.getElementById('site-header').innerHTML = `<div class="bar">
+    <a class="brand" href="${R}">SarthakYojana<span>.in</span></a>
+    <button class="menu" type="button" aria-label="मेनू" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('site-nav').classList.toggle('on'))"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M3 7h20M3 13h20M3 19h20"></path></svg></button>
+    <nav id="site-nav" aria-label="मुख्य मेनू">${links.map(l =>
+      `<a href="${R}${l[2]}"${l[0] === activeNav ? ' class="active"' : l[3] ? ' class="more"' : ''}>${l[1]}</a>`).join('')}</nav>
   </div>`;
 }
+
+function renderTicker() {}          // the moving line is not part of this design
 
 function renderFooter() {
-  const R = SITE.root;
-  document.getElementById('site-footer').innerHTML = `
-  <div class="footer-main">
-    <div class="footer-col">
-      <h3>${SITE.fullName}</h3>
-      <p style="font-size:11.5px;color:#777;line-height:1.6;">Independent information website. We are not affiliated with any government body. Always check details on the official website before applying.</p>
-    </div>
-    <div class="footer-col">
-      <h3>Govt Jobs</h3>
-      <ul>
-        <li><a href="${R}pages/jobs.html">Latest Jobs</a></li>
-        <li><a href="${R}pages/jobs.html?cat=Defence">Defence Jobs</a></li>
-        <li><a href="${R}pages/jobs.html?cat=Railway">Railway Jobs</a></li>
-        <li><a href="${R}pages/jobs.html?cat=Banking">Banking Jobs</a></li>
-        <li><a href="${R}pages/jobs.html?cat=PSU">PSU Jobs</a></li>
-      </ul>
-    </div>
-    <div class="footer-col">
-      <h3>Results</h3>
-      <ul>
-        <li><a href="${R}pages/results.html">Latest Results</a></li>
-        <li><a href="${R}pages/results.html#admit">Admit Cards</a></li>
-        <li><a href="${R}pages/results.html#answer">Answer Keys</a></li>
-      </ul>
-    </div>
-    <div class="footer-col">
-      <h3>Quick Links</h3>
-      <ul>
-        <li><a href="${R}pages/form-help.html">Form Help</a></li>
-        <li><a href="${R}pages/ai-taiyari.html">AI se Taiyari</a></li>
-        <li><a href="${R}pages/sarkari-app.html">Sarkari App Guide</a></li>
-        <li><a href="${R}pages/job-finder.html">Job Finder</a></li>
-        <li><a href="${R}pages/search.html">Search Jobs</a></li>
-        <li><a href="${R}pages/about-us.html">About Us</a></li>
-        <li><a href="${R}pages/contact.html">Contact Us</a></li>
-        <li><a href="${R}pages/privacy-policy.html">Privacy Policy</a></li>
-        <li><a href="${R}pages/disclaimer.html">Disclaimer</a></li>
-        <li><a href="${R}pages/terms-conditions.html">Terms &amp; Conditions</a></li>
-        <li><a href="${R}pages/sitemap.html">Sitemap</a></li>
-      </ul>
-    </div>
-  </div>
-  <div class="footer-bottom">
-    <a href="${R}">Home</a>
-    <a href="${R}pages/about-us.html">About Us</a>
-    <a href="${R}pages/sitemap.html">Sitemap</a>
-    <a href="${R}pages/contact.html">Contact Us</a>
-    <a href="${R}pages/disclaimer.html">Disclaimer</a>
-    <a href="${R}pages/privacy-policy.html">Privacy Policy</a>
-    <a href="${R}pages/terms-conditions.html">Terms &amp; Conditions</a>
-    <br style="margin-bottom:6px;">
-    &copy; 2026 ${SITE.fullName} — All Rights Reserved | Sarkari Naukri | Sarkari Result | Sarkari Yojana
-  </div>`;
+  const R = SITE.root, a = (u, t) => `<a href="${R}${u}">${t}</a><br>`;
+  document.getElementById('site-footer').innerHTML = `<div class="in"><div class="fcols">
+    <div><strong>${SITE.fullName}</strong><p>यह सरकारी वेबसाइट नहीं है। आवेदन से पहले जानकारी official वेबसाइट पर ज़रूर मिलाएँ।</p><p>Independent information website, not affiliated with any government body.</p></div>
+    <div><strong>नौकरी</strong>${a('pages/jobs.html', 'सभी नौकरियाँ')}${a('pages/jobs.html?cat=Railway', 'Railway')}${a('pages/jobs.html?cat=Banking', 'Banking')}${a('pages/jobs.html?cat=Defence', 'Defence')}${a('pages/jobs.html?cat=PSU', 'PSU')}${a('pages/job-finder.html', 'Job Finder')}</div>
+    <div><strong>परीक्षा और मदद</strong>${a('pages/results.html', 'रिज़ल्ट')}${a('pages/results.html#admit', 'एडमिट कार्ड')}${a('pages/results.html#answer', 'आंसर की')}${a('pages/form-help.html', 'Form Help')}${a('pages/ai-taiyari.html', 'AI से तैयारी')}${a('pages/sarkari-app.html', 'सरकारी ऐप गाइड')}</div>
+    <div><strong>वेबसाइट</strong>${a('pages/about-us.html', 'About Us')}${a('pages/contact.html', 'Contact Us')}${a('pages/privacy-policy.html', 'Privacy Policy')}${a('pages/disclaimer.html', 'Disclaimer')}${a('pages/terms-conditions.html', 'Terms &amp; Conditions')}${a('pages/sitemap.html', 'Sitemap')}</div>
+  </div><p class="copy">&copy; 2026 ${SITE.fullName}</p></div>`;
 }
+
+// ---- rows used on the home, jobs, finder, search and results pages
+const HI_MONTH = ['जन', 'फ़र', 'मार्च', 'अप्रै', 'मई', 'जून', 'जुल', 'अग', 'सितं', 'अक्टू', 'नवं', 'दिसं'];
+function lastDateOf(j) {
+  const m = String(j.lastDate || '').match(/^(\d{4})-(\d{2})-(\d{2})/);
+  return m ? new Date(+m[1], m[2] - 1, +m[3]) : (typeof parseFlexibleDate === 'function' ? parseFlexibleDate(j.lastDate) : null);
+}
+function daysLeft(j) {
+  const d = lastDateOf(j), t = new Date(); t.setHours(0, 0, 0, 0);
+  return d ? Math.round((d - t) / 86400000) : null;
+}
+function shortName(j) {
+  return j.shortName || j.title.replace(/\s+[–-]\s+[\d,]+ .*$/, '').replace(/\s*\b(Recruitment|Notification|Online Form)\b/gi, '').replace(/\s*\b20\d\d(-\d\d)?$/, '').trim();
+}
+function jobRow(j, full) {
+  const d = lastDateOf(j), left = daysLeft(j), posts = Number(String(j.totalPosts || '').replace(/,/g, ''));
+  const box = !d ? '<i>तारीख</i><b>?</b>' : left < 0 ? '<i>फॉर्म</i><b style="font-size:19px;padding:9px 0 7px">बंद</b>' : `<i>${HI_MONTH[d.getMonth()]}</i><b>${String(d.getDate()).padStart(2, '0')}</b>`;
+  return `<a class="row1" href="${itemUrl('job', j.id)}"><span class="d${left !== null && left < 0 ? ' off' : ''}">${box}</span><span class="m"><strong>${full ? j.title.replace(/\s+[–-]\s+[\d,]+ Posts?$/, '') : shortName(j)}</strong><small>${full ? j.qualification || '' : j.needHindi || j.qualification || ''}</small></span><span class="p">${posts ? `<b>${posts.toLocaleString('en-IN')}</b>पद` : ''}</span></a>`;
+}
+const LAST_DATE_NOTE = 'नीले डिब्बे में फॉर्म की आखिरी तारीख है।';
 
 function secBox(title, items, viewAllHref) {
   const rows = items.slice(0,10).map(item => {
@@ -130,27 +88,12 @@ function doSearch(q) {
 
 // ===== COOKIE CONSENT (GDPR/AdSense Compliance) =====
 function renderCookieConsent() {
-  if (localStorage.getItem('cookieConsent') === 'accepted') return;
-  
-  const banner = document.createElement('div');
-  banner.id = 'cookie-consent';
-  banner.style.cssText = 'position:fixed;bottom:0;left:0;right:0;background:#1a1a1a;color:#ccc;padding:12px 16px;z-index:9999;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:12px;font-family:Arial,sans-serif;';
-  banner.innerHTML = `
-    <div style="flex:1;min-width:200px;line-height:1.5;">
-      <strong style="color:#fff;">We use cookies</strong> — SarthakYojana.in uses cookies and Google AdSense to serve relevant ads and improve your experience. 
-      By continuing, you agree to our <a href="${SITE.root}pages/privacy-policy.html" style="color:#f9a825;">Privacy Policy</a>.
-    </div>
-    <div style="display:flex;gap:8px;flex-shrink:0;">
-      <button onclick="document.getElementById('cookie-consent').style.display='none';localStorage.setItem('cookieConsent','accepted');" 
-        style="background:#c0392b;color:#fff;border:none;padding:8px 18px;border-radius:3px;cursor:pointer;font-size:12px;font-weight:700;">
-        Accept
-      </button>
-      <a href="${SITE.root}pages/privacy-policy.html" 
-        style="background:transparent;color:#aaa;border:1px solid #555;padding:8px 14px;border-radius:3px;cursor:pointer;font-size:12px;text-decoration:none;display:inline-block;">
-        Learn More
-      </a>
-    </div>`;
-  document.body.appendChild(banner);
+  try { if (localStorage.getItem('cookieConsent') === 'accepted') return; } catch (e) {}
+  const el = document.createElement('div');
+  el.id = 'cookie-consent';
+  el.innerHTML = `<p>This site uses cookies, including for Google AdSense ads and visitor counts. See our <a href="${SITE.root}pages/privacy-policy.html">Privacy Policy</a>.</p><button type="button">Accept</button>`;
+  document.body.appendChild(el);
+  el.querySelector('button').onclick = () => { el.remove(); try { localStorage.setItem('cookieConsent', 'accepted'); } catch (e) {} };
 }
 
 // ============================================================

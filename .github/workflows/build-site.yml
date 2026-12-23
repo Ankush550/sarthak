@@ -35,7 +35,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git add -A -- jobs result admit-card answer-key guide pages index.html 404.html sitemap.xml sitemaps feed.xml
+          git add -A -- jobs result admit-card answer-key guide tools pages index.html 404.html sitemap.xml sitemaps feed.xml
           if git diff --cached --quiet; then echo "Nothing changed"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
