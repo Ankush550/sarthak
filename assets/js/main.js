@@ -16,7 +16,7 @@ function renderHeader(activeNav) {
     {label:'Result', href: R+'pages/results.html'},
     {label:'Answer Key', href: R+'pages/results.html#answer'},
     {label:'Schemes', href: R+'pages/schemes.html'},
-    {label:'Private Jobs', href: R+'pages/private-jobs.html'},
+    {label:'Scholarship', href: R+'pages/scholarships.html'},
     {label:'Job Finder', href: R+'pages/job-finder.html'},
     {label:'Sitemap', href: R+'pages/sitemap.html'},
   ];
@@ -61,7 +61,7 @@ function renderFooter() {
         <li><a href="${R}pages/jobs.html?cat=Defence">Defence Jobs</a></li>
         <li><a href="${R}pages/jobs.html?cat=Railway">Railway Jobs</a></li>
         <li><a href="${R}pages/jobs.html?cat=Banking">Banking Jobs</a></li>
-        <li><a href="${R}pages/jobs.html?cat=SSC">SSC Jobs</a></li>
+        <li><a href="${R}pages/jobs.html?cat=PSU">PSU Jobs</a></li>
       </ul>
     </div>
     <div class="footer-col">
@@ -76,7 +76,6 @@ function renderFooter() {
       <h3>Quick Links</h3>
       <ul>
         <li><a href="${R}pages/job-finder.html">Job Finder</a></li>
-        <li><a href="${R}pages/private-jobs.html">Private Jobs</a></li>
         <li><a href="${R}pages/search.html">Search Jobs</a></li>
         <li><a href="${R}pages/about-us.html">About Us</a></li>
         <li><a href="${R}pages/contact.html">Contact Us</a></li>

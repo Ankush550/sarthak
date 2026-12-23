@@ -135,7 +135,7 @@ ${status === 'expired' ? `<div class="closed-note"><strong>Applications closed.<
 ${rowsFor(t, x).map(([k, v]) => `<tr><td>${k}</td><td>${v}</td></tr>`).join('\n')}${status ? `\n<tr><td>Status</td><td>${G.statusBadge(status)}</td></tr>` : ''}
 </tbody></table>
 </div>
-<article class="content-article">
+${img && (t === 'job' || t === 'admit') ? `<div class="job-banner"><img src="${img}" width="1200" height="675" alt="${esc(x.title)}"></div>\n` : ''}<article class="content-article">
 ${article}
 </article>
 <div class="apply-sec">
@@ -205,7 +205,11 @@ for (const f of normal) {
     if (m[1]) box.run(read(path.posix.join(path.posix.dirname(f), m[1])), m[1]); else box.run(m[2], f);
   }
   for (const [id, e] of Object.entries(box.els)) {
-    if (!e.innerHTML || id === 'ticker-wrap') continue;
+    if (id === 'ticker-wrap') continue;
+    if (!e.innerHTML) {            // list is empty now: remove what an earlier build wrote
+      html = html.replace(new RegExp(`(<(\\w+)\\b[^>]*\\bid="${id}"[^>]*>)${S}[\\s\\S]*?${E}(</\\2>)`), '$1$3');
+      continue;
+    }
     const re = new RegExp(`(<(\\w+)\\b[^>]*\\bid="${id}"[^>]*>)(?:${S}[\\s\\S]*?${E}|\\s*)(</\\2>)`);
     if (!re.test(html)) { console.log('note: no place for', id, 'in', f); continue; }
     html = html.replace(re, (m, a, tag, z) => a + S + e.innerHTML.trim().replace(/\n\s+/g, '\n') + E + z);

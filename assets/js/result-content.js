@@ -1887,7 +1887,7 @@ hssc.gov.in
 
 <td>
 
-<a href="../assets/notifications/hssc-revised-result-2026.pdf"
+<a href="https://www.hssc.gov.in"
 target="_blank"
 class="apply-small">
 

@@ -62,7 +62,7 @@ R+"pages/results.html#admit"
 secBox(
 "Latest Jobs",
 (JOBS_DATA || []).map(j=>({
-  label:j.title+" — "+(j.totalPosts?j.totalPosts+" Posts":"See details"),
+  label:j.title+(/Posts/.test(j.title)||!j.totalPosts?"":" — "+j.totalPosts+" Posts"),
   href:itemUrl("job",j.id),
   isNew:j.isNew
 })),
@@ -115,9 +115,9 @@ R+"pages/scholarships.html"
 +
 
 secBox("🌐 State Jobs",
-  ["Uttar Pradesh","Rajasthan","Bihar","Maharashtra","Punjab","Gujarat","Jharkhand","Chhattisgarh","Karnataka","Assam","West Bengal"]
+  ["Uttar Pradesh","Rajasthan","Bihar","Maharashtra","Punjab","Gujarat","Jharkhand","Chhattisgarh","Karnataka","Assam","West Bengal","Tamil Nadu","Telangana","Kerala","Delhi"]
   .filter(st=>JOBS_DATA.some(j=>matchState(j,st)))
-  .map(st=>({label:st+" Govt Jobs",href:R+"pages/jobs.html?state="+encodeURIComponent(st)})),
+  .map(st=>({label:st+" Jobs",href:R+"pages/jobs.html?state="+encodeURIComponent(st)})),
 R+"pages/jobs.html")
 
 +

@@ -55,6 +55,8 @@ function resolveJobStatus(j) {
   if (d) {
     var today = new Date(); today.setHours(0, 0, 0, 0);
     var diff = Math.round((d - today) / 86400000);
+    var start = parseFlexibleDate(j.applicationStartDate);
+    if (diff >= 0 && start && start > today) return 'upcoming';
     return diff < 0 ? 'expired' : diff <= 7 ? 'closing_soon' : 'open';
   }
   return explicit === 'upcoming' ? 'upcoming' : 'unknown';

@@ -72,6 +72,7 @@ function renderLeftSidebar() {
   var quals = ['10th', '12th', 'ITI', 'Diploma', 'Graduate', 'Engineering', 'Postgraduate'];
   quals.forEach(function(q) {
     var count = jobs.filter(function(j){ return (j.qualification||'').toLowerCase().includes(q.toLowerCase()); }).length;
+    if (!count) return;
     html += '<a href="' + R + 'pages/jobs.html?qual=' + q + '" style="font-size:11px;background:#e8f5e9;color:#1b5e20;padding:5px 10px;border-radius:14px;text-decoration:none;font-weight:600;">' + q + (count ? ' (' + count + ')' : '') + '</a>';
   });
   html += '</div></div>';
@@ -80,9 +81,10 @@ function renderLeftSidebar() {
   html += '<div class="sidebar-widget" style="background:#fff;border:1px solid #dde3f0;border-radius:10px;margin-bottom:14px;overflow:hidden;">';
   html += '<div style="background:linear-gradient(135deg,#6a1b9a,#8e24aa);padding:10px 14px;"><h3 style="margin:0;color:#fff;font-size:14px;">📍 Jobs by State</h3></div>';
   html += '<div style="padding:10px;display:flex;flex-wrap:wrap;gap:6px;">';
-  var states = ['Uttar Pradesh','Rajasthan','Bihar','Madhya Pradesh','Haryana','Delhi'];
+  var states = ['Uttar Pradesh','Rajasthan','Bihar','Maharashtra','West Bengal','Tamil Nadu','Telangana','Kerala','Delhi'];
   states.forEach(function(s) {
     var count = jobs.filter(function(j){ return matchState(j, s); }).length;
+    if (!count) return;
     html += '<a href="' + R + 'pages/jobs.html?state=' + encodeURIComponent(s) + '" style="font-size:11px;background:#f3e5f5;color:#4a148c;padding:5px 10px;border-radius:14px;text-decoration:none;font-weight:600;">' + s + (count ? ' (' + count + ')' : '') + '</a>';
   });
   html += '</div></div>';
