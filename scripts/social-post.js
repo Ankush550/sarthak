@@ -32,9 +32,11 @@ const list = [
 
 // an entry with its own text and picture (data/social-text.json, assets/social/<id>.jpg) uses them instead
 const own = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/social-text.json'), 'utf8'));
+// tips and guides with their own text ("guide/<id>") go first, once
+for (const k of Object.keys(own).filter(k => k.startsWith('guide/') && fs.existsSync(path.join(ROOT, k + '.html'))).reverse()) list.unshift({ key: k, url: `${SITE}/${k}.html`, text: own[k].head, tag: '#SarthakYojana' });
 for (const p of list) {
   const id = p.key.split('/')[1];
-  if (own[p.key]) p.own = own[p.key].caption;
+  if (own[p.key]) { p.own = own[p.key].caption; p.tg = own[p.key].telegram || p.own; }
   if (fs.existsSync(path.join(ROOT, `assets/social/${id}.jpg`))) p.pic = `${SITE}/assets/social/${id}.jpg`;
 }
 
@@ -45,9 +47,11 @@ async function call(url, body) {
   if (bad) throw new Error(bad);
   return j;
 }
+// Telegram allows 1,024 characters under a picture
+const withInvite = t => { const x = t + '\n\n🔔 Share with a friend: https://t.me/sarthakyojana'; return x.length <= 1024 ? x : t; };
 const NOTE = 'This is not a government website. Read the official notification before you apply.';
 const CHANNELS = {
-  telegram: { max: 3, keys: ['BOT_TOKEN', 'CHANNEL_ID'], send: p => call(`${TG}/bot${env.BOT_TOKEN}/sendPhoto`, { chat_id: env.CHANNEL_ID, photo: p.photo, caption: p.own ? `${p.own}\n\n🔔 Share with a friend: https://t.me/sarthakyojana` : `${p.text}\n\n👉 Full details and official link:\n${p.url}\n\n${NOTE}\n\n🔔 Share with a friend: https://t.me/sarthakyojana` }) },
+  telegram: { max: 3, keys: ['BOT_TOKEN', 'CHANNEL_ID'], send: p => call(`${TG}/bot${env.BOT_TOKEN}/sendPhoto`, { chat_id: env.CHANNEL_ID, photo: p.photo, caption: p.tg && p.tg.length <= 1024 ? withInvite(p.tg) : `${p.text}\n\n👉 Full details and official link:\n${p.url}\n\n${NOTE}\n\n🔔 Share with a friend: https://t.me/sarthakyojana` }) },
   facebook: { max: 1, keys: ['FB_PAGE_ID', 'FB_PAGE_ACCESS_TOKEN'], send: p => call(`${FB}/${env.FB_PAGE_ID}/photos`, { url: p.photo, message: p.own || `${p.text}\n\n👉 Full details and official link:\n${p.url}\n\n${NOTE}`, access_token: env.FB_PAGE_ACCESS_TOKEN }) },
   instagram: { max: 1, keys: ['IG_USER_ID', 'FB_PAGE_ACCESS_TOKEN'], async send(p) {
     const t = env.FB_PAGE_ACCESS_TOKEN;
