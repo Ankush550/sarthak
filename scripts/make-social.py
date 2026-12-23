@@ -17,7 +17,7 @@ def pic(k,h):
 rows=lambda r:'<ul>'+''.join(f'<li>{e(x)}</li>' for x in r)+'</ul>'
 def body(d,k,adm):
     h,b,r=e(d['head']),e(d['big']),rows(d['rows'])
-    if d['layout']=='number': return f'<style>body{{background:#17685f;color:#fff}}.n{{font-size:{300 if len(d["big"])<4 else 270}px;line-height:.95;font-weight:700;color:#ffcf5c}}.w{{padding:62px 70px 0}}li:before{{background:#ffcf5c}}</style><div class=w><div class=n>{b}</div><div class=u>posts</div><h1>{h}</h1>{r}</div>{pic(k,390)}'
+    if d['layout']=='number': return f'<style>body{{background:#17685f;color:#fff}}.n{{font-size:{300 if len(d["big"])<4 else 270}px;line-height:.95;font-weight:700;color:#ffcf5c}}.w{{padding:62px 70px 0}}li:before{{background:#ffcf5c}}</style><div class=w><div class=n>{b}</div><div class=u>{e(d.get("unit","posts"))}</div><h1>{h}</h1>{r}</div>{pic(k,390)}'
     if d['layout']=='date': return f'<style>body{{background:#fbe3a6}}.w{{padding:60px 70px 0}}.cal{{background:#fff;border-radius:36px;overflow:hidden;margin-bottom:44px;text-align:center}}.cal i{{display:block;font-style:normal;background:#b2341c;color:#fff;font-weight:700;font-size:44px;padding:20px 0 10px}}.cal b{{display:block;font-size:104px;line-height:1.1;padding:44px 0 26px}}li:before{{background:#b2341c}}</style><div class=w><div class=cal><i>{"Admit card" if adm else "Last date to apply"}</i><b>{b}</b></div><h1>{h}</h1>{r}</div>{pic(k,390)}'
     if d['layout']=='list': return f'<style>body{{background:#fff}}.w{{padding:48px 70px 0}}li{{border-bottom:3px solid #d5e2df;padding:21px 0 13px 74px;margin:0;font-weight:600}}li:before{{content:"✓";background:#17685f;color:#fff;width:46px;height:46px;top:20px;font-size:32px;line-height:46px;text-align:center}}.t{{display:inline-block;background:#b2341c;color:#fff;font-weight:700;font-size:44px;border-radius:99px;padding:14px 40px 4px;margin-bottom:22px}}</style>{pic(k,360)}<div class=w><div class=t>{b}</div><h1>{h}</h1>{r}</div>'
     return f'<style>body{{background:#cdeeea}}.w{{padding:76px 70px 0}}h1{{font-size:{92 if len(d["head"])<44 else 80}px;line-height:1.12;margin-bottom:38px;color:#a62f18}}.t{{display:inline-block;background:#1c2b30;color:#fff;font-weight:700;font-size:50px;border-radius:99px;padding:16px 44px 6px;margin-bottom:34px}}li:before{{background:#17685f}}</style><div class=w><h1>{h}</h1><div class=t>{b}</div>{r}</div>{pic(k,430)}'
@@ -25,6 +25,7 @@ os.makedirs(ROOT+'/assets/social',exist_ok=True)
 with sync_playwright() as p:
     g=p.chromium.launch().new_page(viewport={'width':1080,'height':1350})
     for key,d in T.items():
+        if key.startswith('daily/'): d.setdefault('unit','jobs')
         i=key.split('/')[1]; out=f'{ROOT}/assets/social/{i}.jpg'
         if (sys.argv[1:] and i not in sys.argv[1:]) or (not sys.argv[1:] and os.path.exists(out)): continue
         k=next((a for a,x in R if re.search(x,i)),'office')
