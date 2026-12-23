@@ -7,6 +7,10 @@ Everything on the website is in simple English, for readers in all of India.
 3. **`assets/js/job-content.js`**: add `JOB_CONTENT["<id>"]` in the same shape as the newest entries: own introduction, overview, vacancies, "Is this job right for you?", eligibility, selection, how to apply, a part that is useful only for this job (a worked example or comparison), documents, FAQs, source note. At least 700 words, no repeated boilerplate.
 4. **Admit cards**: `admit-card-data.js` and `admit-card-content.js`, same way.
 5. **Banner**: `python3 scripts/make-banner.py <image>.jpg "<organisation>" "<title>" "<n> Posts" "Last date: <date>"`
-6. **Build**: `node scripts/build-site.js`. Look at the new page at 390 px and 1280 px, and check that every link opens.
-7. **Publish** to `master` only after Ankush has read the draft and said yes. AdSense does not allow ads on automatically made content that nobody has reviewed.
-8. `scripts/social-post.js` then posts it to Telegram, Facebook and Instagram by itself. Never write a key or token into any file.
+6. **Social post**: every entry gets its own text and picture, never the same wording twice.
+   - Add `"job/<id>"` or `"admit/<id>"` to `data/social-text.json`: `layout` (`number`, `date`, `list` or `ask`; not the same as the last two entries), `head`, `big`, `rows` (3 to 5 short lines), `caption`.
+   - Caption: open with a line about the reader, not with "New job update". Then 3 to 5 facts, one honest tip from the page, sometimes one real question that people can answer, the page link, "Not a government website. Read the official notification before you apply.", and 5 or 6 hashtags: the organisation, the exam or job type, the qualification or place, and `#SarthakYojana` last. Under 900 characters. No "like and share", no tagging requests, no invented urgency.
+   - `python3 scripts/make-social.py <id>` makes `assets/social/<id>.jpg`. Look at it.
+7. **Build**: `node scripts/build-site.js`. Look at the new page at 390 px and 1280 px, and check that every link opens.
+8. **Publish** to `master` only after Ankush has read the draft and said yes. AdSense does not allow ads on automatically made content that nobody has reviewed.
+9. `scripts/social-post.js` then posts it to Telegram, Facebook and Instagram by itself. Never write a key or token into any file.

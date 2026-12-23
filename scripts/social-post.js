@@ -30,6 +30,14 @@ const list = [
     text: lines(['🚨 NEW JOB UPDATE 🚨', '', '📌 ' + j.title.replace(/\s+–\s+[\d,]+ Posts?$/, ''), j.totalPosts && '📊 Vacancy: ' + posts(j.totalPosts), j.qualification && '🎓 Qualification: ' + j.qualification, '📅 Last Date: ' + (j.lastDateDisplay || j.lastDate)]), tag: '#GovtJobs' }))
 ];
 
+// an entry with its own text and picture (data/social-text.json, assets/social/<id>.jpg) uses them instead
+const own = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/social-text.json'), 'utf8'));
+for (const p of list) {
+  const id = p.key.split('/')[1];
+  if (own[p.key]) p.own = own[p.key].caption;
+  if (fs.existsSync(path.join(ROOT, `assets/social/${id}.jpg`))) p.pic = `${SITE}/assets/social/${id}.jpg`;
+}
+
 async function call(url, body) {
   const r = await fetch(url, body ? { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) } : {});
   const j = await r.json().catch(() => ({}));
@@ -39,11 +47,11 @@ async function call(url, body) {
 }
 const NOTE = 'This is not a government website. Read the official notification before you apply.';
 const CHANNELS = {
-  telegram: { max: 3, keys: ['BOT_TOKEN', 'CHANNEL_ID'], send: p => call(`${TG}/bot${env.BOT_TOKEN}/sendPhoto`, { chat_id: env.CHANNEL_ID, photo: p.photo, caption: `${p.text}\n\n👉 Full details and official link:\n${p.url}\n\n${NOTE}\n\n🔔 Share with a friend: https://t.me/sarthakyojana` }) },
-  facebook: { max: 1, keys: ['FB_PAGE_ID', 'FB_PAGE_ACCESS_TOKEN'], send: p => call(`${FB}/${env.FB_PAGE_ID}/photos`, { url: p.photo, message: `${p.text}\n\n👉 Full details and official link:\n${p.url}\n\n${NOTE}`, access_token: env.FB_PAGE_ACCESS_TOKEN }) },
+  telegram: { max: 3, keys: ['BOT_TOKEN', 'CHANNEL_ID'], send: p => call(`${TG}/bot${env.BOT_TOKEN}/sendPhoto`, { chat_id: env.CHANNEL_ID, photo: p.photo, caption: p.own ? `${p.own}\n\n🔔 Share with a friend: https://t.me/sarthakyojana` : `${p.text}\n\n👉 Full details and official link:\n${p.url}\n\n${NOTE}\n\n🔔 Share with a friend: https://t.me/sarthakyojana` }) },
+  facebook: { max: 1, keys: ['FB_PAGE_ID', 'FB_PAGE_ACCESS_TOKEN'], send: p => call(`${FB}/${env.FB_PAGE_ID}/photos`, { url: p.photo, message: p.own || `${p.text}\n\n👉 Full details and official link:\n${p.url}\n\n${NOTE}`, access_token: env.FB_PAGE_ACCESS_TOKEN }) },
   instagram: { max: 1, keys: ['IG_USER_ID', 'FB_PAGE_ACCESS_TOKEN'], async send(p) {
     const t = env.FB_PAGE_ACCESS_TOKEN;
-    const c = await call(`${FB}/${env.IG_USER_ID}/media`, { image_url: p.photo, caption: `${p.text}\n\n👉 Full details: sarthakyojana.in\n\n${NOTE}\n\n${p.tag} #IndiaJobs #SarthakYojana`, access_token: t });
+    const c = await call(`${FB}/${env.IG_USER_ID}/media`, { image_url: p.photo, caption: p.own || `${p.text}\n\n👉 Full details: sarthakyojana.in\n\n${NOTE}\n\n${p.tag} #IndiaJobs #SarthakYojana`, access_token: t });
     for (let i = 0; i < 10; i++) {
       const s = await call(`${FB}/${c.id}?fields=status_code&access_token=${encodeURIComponent(t)}`);
       if (s.status_code === 'FINISHED') break;
@@ -65,8 +73,8 @@ const safe = s => ['BOT_TOKEN', 'FB_PAGE_ACCESS_TOKEN'].reduce((t, k) => (env[k]
     if (!DRY && missing.length) { console.log(`${name}: skipped, secret not set: ${missing.join(', ')}`); continue; }
     if (!todo.length) { console.log(`${name}: nothing new`); continue; }
     for (const next of todo) {
-      next.photo = `${SITE}/assets/images/${encodeURIComponent(next.image || 'logo.png')}`;
-      if (DRY) { console.log(`--- ${name}: ${next.key}\n${next.photo}\n${next.text}\n${next.url}`); continue; }
+      next.photo = next.pic || `${SITE}/assets/images/${encodeURIComponent(next.image || 'logo.png')}`;
+      if (DRY) { console.log(`--- ${name}: ${next.key}\n${next.photo}\n${next.own || next.text}\n${next.url}`); continue; }
       try {
         if (!env.SKIP_LIVE_CHECK) for (const u of [next.url, next.photo]) { const r = await fetch(u, { method: 'HEAD' }); if (!r.ok) throw new Error(`not live yet (${r.status}): ${u}`); }
         await ch.send(next);
