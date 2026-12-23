@@ -477,3 +477,9 @@ textarea:focus {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Long job titles must not push the home page wider than the screen */
+.quick-grid{grid-template-columns:repeat(4,minmax(0,1fr));}
+.qlink{overflow-wrap:break-word;}
+@media(max-width:1200px){.qlink{font-size:14px;padding:16px 8px;}}
+@media(max-width:760px){.quick-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
