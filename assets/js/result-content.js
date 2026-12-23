@@ -1,540 +1,4 @@
-// SarthakYojana.in — result-content.js
-
 const RESULT_CONTENT = {};
-RESULT_CONTENT["oicl-ao-final-result-2026"] = `
-
-<div class="article-meta" style="font-size:20px;color:#666;margin-bottom:12px;padding-bottom:8px;border-bottom:4px solid #bb2424;">
-<strong>By Ankush Jain</strong> | Updated: 09 July 2026
-</div>
-
-<h1 style="font-size:36px;color:#333;">
-Oriental Insurance OICL AO Final Result 2026
-</h1>
-
-<p style="font-size:18px;line-height:1.8;">
-<strong>Oriental Insurance Company Limited (OICL)</strong> has officially released the
-<strong>Final Result</strong> for the <strong>OICL AO Recruitment</strong>. Candidates who participated in the
-selection process can now check their selection status in the final merit list from the link given below.
-</p>
-
-<table class="table table-bordered" style="width:100%;font-size:16px;border-collapse:collapse;margin-top:20px;">
-
-<tr><th>Organization</th><td>Oriental Insurance Company Limited</td></tr>
-<tr><th>Exam Name</th><td>Oriental Insurance OICL AO</td></tr>
-<tr><th>Post Type</th><td>Final Result</td></tr>
-<tr><th>Phase II Exam Date</th><td>28 February 2026</td></tr>
-<tr><th>Mains Result Release Date</th><td>30 April 2026</td></tr>
-<tr><th>Final Result Release Date</th><td>09 July 2026</td></tr>
-<tr><th>Result Download Process</th><td>Online</td></tr>
-<tr><th>Official Website</th><td><a href="https://orientalinsurance.org.in" target="_blank">orientalinsurance.org.in</a></td></tr>
-
-</table>
-
-<h2 style="font-size:26px;margin-top:30px;">Important Links</h2>
-
-<table class="table table-bordered" style="width:100%;font-size:16px;border-collapse:collapse;">
-
-<tr><th>Purpose</th><th>Link</th></tr>
-<tr><td>Download Final Result</td><td><a href="https://orientalinsurance.org.in" target="_blank">Click Here</a></td></tr>
-<tr><td>Official Website</td><td><a href="https://orientalinsurance.org.in" target="_blank">Click Here</a></td></tr>
-
-</table>
-
-<div style="background:#e8f5e9;border:2px solid #43a047;padding:16px;border-radius:8px;margin-top:25px;text-align:center;">
-<a href="https://orientalinsurance.org.in" target="_blank" style="display:inline-block;background:#2e7d32;color:#fff;padding:12px 28px;text-decoration:none;border-radius:6px;font-size:17px;font-weight:bold;">Download Final Result</a>
-</div>
-
-<h2 style="font-size:26px;margin-top:30px;">Related Results</h2>
-<ul style="font-size:17px;line-height:1.9;">
-<li><a href="../item-detail.html?type=result&id=mppsc-mining-inspector-final-result-2026">MPPSC Mining Inspector Final Result 2026</a></li>
-<li><a href="../item-detail.html?type=result&id=hc-calcutta-translator-result-2026">High Court Calcutta Translator Result 2026</a></li>
-<li><a href="../item-detail.html?type=result&id=ssc-je-engineer-final-result-2026">SSC JE Engineer Final Result 2026</a></li>
-</ul>
-
-<p style="font-size:11px;color:#888;">Disclaimer: SarthakYojana.in is an information portal only. Please verify all details from the official OICL website.</p>
-`;
-
-RESULT_CONTENT["mppsc-mining-inspector-final-result-2026"] = `
-
-<div class="article-meta" style="font-size:20px;color:#666;margin-bottom:12px;padding-bottom:8px;border-bottom:4px solid #bb2424;">
-<strong>By Ankush Jain</strong> | Updated: 09 July 2026
-</div>
-
-<h1 style="font-size:36px;color:#333;">
-MPPSC Mining Inspector Final Result 2026
-</h1>
-
-<p style="font-size:18px;line-height:1.8;">
-<strong>Madhya Pradesh Public Service Commission (MPPSC)</strong> has officially released the
-<strong>Final Result</strong> for the <strong>Mining Inspector Recruitment</strong>. Candidates who participated
-in the selection process can now check their selection status in the final merit list from the link given
-below.
-</p>
-
-<table class="table table-bordered" style="width:100%;font-size:16px;border-collapse:collapse;margin-top:20px;">
-
-<tr><th>Organization</th><td>Madhya Pradesh Public Service Commission</td></tr>
-<tr><th>Post Name</th><td>MPPSC Mining Inspector</td></tr>
-<tr><th>Post Type</th><td>Result</td></tr>
-<tr><th>Exam Date</th><td>21 December 2025</td></tr>
-<tr><th>Final Result Release Date</th><td>09 July 2026</td></tr>
-<tr><th>Result Download Process</th><td>Online</td></tr>
-<tr><th>Official Website</th><td><a href="https://mppsc.mp.gov.in" target="_blank">mppsc.mp.gov.in</a></td></tr>
-
-</table>
-
-<h2 style="font-size:26px;margin-top:30px;">Important Links</h2>
-
-<table class="table table-bordered" style="width:100%;font-size:16px;border-collapse:collapse;">
-
-<tr><th>Purpose</th><th>Link</th></tr>
-<tr><td>Download Final Result</td><td><a href="https://mppsc.mp.gov.in" target="_blank">Click Here</a></td></tr>
-<tr><td>Official Website</td><td><a href="https://mppsc.mp.gov.in" target="_blank">Click Here</a></td></tr>
-
-</table>
-
-<div style="background:#e8f5e9;border:2px solid #43a047;padding:16px;border-radius:8px;margin-top:25px;text-align:center;">
-<a href="https://mppsc.mp.gov.in" target="_blank" style="display:inline-block;background:#2e7d32;color:#fff;padding:12px 28px;text-decoration:none;border-radius:6px;font-size:17px;font-weight:bold;">Download Final Result</a>
-</div>
-
-<h2 style="font-size:26px;margin-top:30px;">Related Results</h2>
-<ul style="font-size:17px;line-height:1.9;">
-<li><a href="../item-detail.html?type=result&id=oicl-ao-final-result-2026">Oriental Insurance OICL AO Final Result 2026</a></li>
-<li><a href="../item-detail.html?type=result&id=hc-calcutta-translator-result-2026">High Court Calcutta Translator Result 2026</a></li>
-<li><a href="../item-detail.html?type=result&id=punjab-sind-bank-so-security-manager-result-2026">Punjab and Sind Bank SO Security Manager Result 2026</a></li>
-</ul>
-
-<p style="font-size:11px;color:#888;">Disclaimer: SarthakYojana.in is an information portal only. Please verify all details from the official MPPSC website.</p>
-`;
-
-RESULT_CONTENT["hc-calcutta-translator-result-2026"] = `
-
-<div class="article-meta" style="font-size:20px;color:#666;margin-bottom:12px;padding-bottom:8px;border-bottom:4px solid #bb2424;">
-<strong>By Ankush Jain</strong> | Updated: 08 July 2026
-</div>
-
-<h1 style="font-size:36px;color:#333;">
-High Court Calcutta Translator Result 2026
-</h1>
-
-<p style="font-size:18px;line-height:1.8;">
-<strong>High Court Calcutta, Appellate Side</strong> has released the <strong>Result</strong> for
-<strong>Translator (Purely Contractual Basis)</strong> posts. Candidates who appeared in the written test can
-download the result from the link given below.
-</p>
-
-<table class="table table-bordered" style="width:100%;font-size:16px;border-collapse:collapse;margin-top:20px;">
-
-<tr><th>Organization Name</th><td>High Court Calcutta, Appellate Side</td></tr>
-<tr><th>Post Name</th><td>Translator (Purely Contractual Basis)</td></tr>
-<tr><th>Post Type</th><td>Result</td></tr>
-<tr><th>Result Release Date</th><td>08 July 2026</td></tr>
-<tr><th>Total Posts</th><td>04</td></tr>
-<tr><th>Written Test Date</th><td>18 April 2026</td></tr>
-<tr><th>Result Download Process</th><td>Online</td></tr>
-<tr><th>Official Website</th><td><a href="https://calcuttahighcourt.gov.in" target="_blank">calcuttahighcourt.gov.in</a></td></tr>
-
-</table>
-
-<h2 style="font-size:26px;margin-top:30px;">Important Links</h2>
-
-<table class="table table-bordered" style="width:100%;font-size:16px;border-collapse:collapse;">
-
-<tr><th>Purpose</th><th>Link</th></tr>
-<tr><td>Download Result</td><td><a href="https://calcuttahighcourt.gov.in" target="_blank">Click Here</a></td></tr>
-<tr><td>Official Website</td><td><a href="https://calcuttahighcourt.gov.in" target="_blank">Click Here</a></td></tr>
-
-</table>
-
-<div style="background:#e8f5e9;border:2px solid #43a047;padding:16px;border-radius:8px;margin-top:25px;text-align:center;">
-<a href="https://calcuttahighcourt.gov.in" target="_blank" style="display:inline-block;background:#2e7d32;color:#fff;padding:12px 28px;text-decoration:none;border-radius:6px;font-size:17px;font-weight:bold;">Download Result</a>
-</div>
-
-<h2 style="font-size:26px;margin-top:30px;">Related Results</h2>
-<ul style="font-size:17px;line-height:1.9;">
-<li><a href="../item-detail.html?type=result&id=oicl-ao-final-result-2026">Oriental Insurance OICL AO Final Result 2026</a></li>
-<li><a href="../item-detail.html?type=result&id=punjab-sind-bank-so-security-manager-result-2026">Punjab and Sind Bank SO Security Manager Result 2026</a></li>
-<li><a href="../item-detail.html?type=result&id=ssc-je-engineer-final-result-2026">SSC JE Engineer Final Result 2026</a></li>
-</ul>
-
-<p style="font-size:11px;color:#888;">Disclaimer: SarthakYojana.in is an information portal only. Please verify all details from the official High Court Calcutta website.</p>
-`;
-
-RESULT_CONTENT["punjab-sind-bank-so-security-manager-result-2026"] = `
-
-<div class="article-meta" style="font-size:20px;color:#666;margin-bottom:12px;padding-bottom:8px;border-bottom:4px solid #bb2424;">
-<strong>By Ankush Jain</strong> | Updated: 08 July 2026
-</div>
-
-<h1 style="font-size:36px;color:#333;">
-Punjab and Sind Bank SO Security Manager Result 2026
-</h1>
-
-<p style="font-size:18px;line-height:1.8;">
-<strong>Punjab & Sind Bank</strong> has released the <strong>Result</strong> for
-<strong>Specialist Officers - Security Managers (MMGS II)</strong> posts. Candidates who appeared for the
-Personal Interview can download the result from the link given below.
-</p>
-
-<table class="table table-bordered" style="width:100%;font-size:16px;border-collapse:collapse;margin-top:20px;">
-
-<tr><th>Organization Name</th><td>Punjab & Sind Bank</td></tr>
-<tr><th>Post Name</th><td>Specialist Officers - Security Managers (MMGS II)</td></tr>
-<tr><th>Post Type</th><td>Result</td></tr>
-<tr><th>Result Release Date</th><td>08 July 2026</td></tr>
-<tr><th>Selection Process</th><td>Personal Interview</td></tr>
-<tr><th>Result Download Process</th><td>Online</td></tr>
-<tr><th>Official Website</th><td><a href="https://punjabandsindbank.co.in" target="_blank">punjabandsindbank.co.in</a></td></tr>
-
-</table>
-
-<h2 style="font-size:26px;margin-top:30px;">Important Links</h2>
-
-<table class="table table-bordered" style="width:100%;font-size:16px;border-collapse:collapse;">
-
-<tr><th>Purpose</th><th>Link</th></tr>
-<tr><td>Download Result</td><td><a href="https://punjabandsindbank.co.in" target="_blank">Click Here</a></td></tr>
-<tr><td>Official Website</td><td><a href="https://punjabandsindbank.co.in" target="_blank">Click Here</a></td></tr>
-
-</table>
-
-<div style="background:#e8f5e9;border:2px solid #43a047;padding:16px;border-radius:8px;margin-top:25px;text-align:center;">
-<a href="https://punjabandsindbank.co.in" target="_blank" style="display:inline-block;background:#2e7d32;color:#fff;padding:12px 28px;text-decoration:none;border-radius:6px;font-size:17px;font-weight:bold;">Download Result</a>
-</div>
-
-<h2 style="font-size:26px;margin-top:30px;">Related Results</h2>
-<ul style="font-size:17px;line-height:1.9;">
-<li><a href="../item-detail.html?type=result&id=hc-calcutta-translator-result-2026">High Court Calcutta Translator Result 2026</a></li>
-<li><a href="../item-detail.html?type=result&id=oicl-ao-final-result-2026">Oriental Insurance OICL AO Final Result 2026</a></li>
-<li><a href="../item-detail.html?type=result&id=ssc-je-engineer-final-result-2026">SSC JE Engineer Final Result 2026</a></li>
-</ul>
-
-<p style="font-size:11px;color:#888;">Disclaimer: SarthakYojana.in is an information portal only. Please verify all details from the official Punjab & Sind Bank website.</p>
-`;
-
-RESULT_CONTENT["ssc-je-engineer-final-result-2026"] = `
-
-<div class="article-meta" style="font-size:20px;color:#666;margin-bottom:12px;padding-bottom:8px;border-bottom:4px solid #bb2424;">
-<strong>By Ankush Jain</strong> | Updated: 09 July 2026
-</div>
-
-<h1 style="font-size:36px;color:#333;">
-SSC JE Engineer Final Result 2026
-</h1>
-
-<p style="font-size:18px;line-height:1.8;">
-<strong>Staff Selection Commission (SSC)</strong> has released the <strong>Final Result</strong> for
-<strong>Junior Engineer</strong> posts. Candidates who appeared in the Tier-II exam can download the result
-from the link given below.
-</p>
-
-<table class="table table-bordered" style="width:100%;font-size:16px;border-collapse:collapse;margin-top:20px;">
-
-<tr><th>Organization Name</th><td>Staff Selection Commission (SSC)</td></tr>
-<tr><th>Post Name</th><td>Junior Engineer</td></tr>
-<tr><th>Post Type</th><td>Result</td></tr>
-<tr><th>Tier-II Exam Date</th><td>07 April 2026</td></tr>
-<tr><th>Final Result Release Date</th><td>09 July 2026</td></tr>
-<tr><th>Total Posts</th><td>1,731</td></tr>
-<tr><th>Result Download Process</th><td>Online</td></tr>
-<tr><th>Official Website</th><td><a href="https://ssc.gov.in" target="_blank">ssc.gov.in</a></td></tr>
-
-</table>
-
-<h2 style="font-size:26px;margin-top:30px;">Important Links</h2>
-
-<table class="table table-bordered" style="width:100%;font-size:16px;border-collapse:collapse;">
-
-<tr><th>Purpose</th><th>Link</th></tr>
-<tr><td>Download Final Result</td><td><a href="https://ssc.gov.in" target="_blank">Click Here</a></td></tr>
-<tr><td>Official Website</td><td><a href="https://ssc.gov.in" target="_blank">Click Here</a></td></tr>
-
-</table>
-
-<div style="background:#e8f5e9;border:2px solid #43a047;padding:16px;border-radius:8px;margin-top:25px;text-align:center;">
-<a href="https://ssc.gov.in" target="_blank" style="display:inline-block;background:#2e7d32;color:#fff;padding:12px 28px;text-decoration:none;border-radius:6px;font-size:17px;font-weight:bold;">Download Final Result</a>
-</div>
-
-<h2 style="font-size:26px;margin-top:30px;">Related Results</h2>
-<ul style="font-size:17px;line-height:1.9;">
-<li><a href="../item-detail.html?type=result&id=mppsc-mining-inspector-final-result-2026">MPPSC Mining Inspector Final Result 2026</a></li>
-<li><a href="../item-detail.html?type=result&id=hc-calcutta-translator-result-2026">High Court Calcutta Translator Result 2026</a></li>
-<li><a href="../item-detail.html?type=result&id=punjab-sind-bank-so-security-manager-result-2026">Punjab and Sind Bank SO Security Manager Result 2026</a></li>
-</ul>
-
-<p style="font-size:11px;color:#888;">Disclaimer: SarthakYojana.in is an information portal only. Please verify all details from the official SSC website.</p>
-`;
-RESULT_CONTENT["rssb-hostel-superintendent-grade-2-result-2026"] = `
-
-<div class="article-meta" style="font-size:20px;color:#666;margin-bottom:12px;padding-bottom:8px;border-bottom:4px solid #bb2424;">
-<strong>By SarthakYojana Editorial Team</strong> | Updated: 08 July 2026
-</div>
-
-<h1 style="font-size:36px;color:#333;">
-RSSB Hostel Superintendent Grade II Final Result 2026
-</h1>
-
-<p style="font-size:18px;line-height:1.8;">
-<strong>Rajasthan Staff Selection Board (RSSB)</strong> has released the Final Result for
-<strong>Hostel Superintendent Grade II</strong> posts. Candidates who appeared in this recruitment can
-download the result from the link given below.
-</p>
-
-<table class="table table-bordered" style="width:100%;font-size:16px;border-collapse:collapse;margin-top:20px;">
-
-<tr><th>Organization Name</th><td>Rajasthan Staff Selection Board (RSSB)</td></tr>
-<tr><th>Post Name</th><td>Hostel Superintendent Grade II</td></tr>
-<tr><th>Post Type</th><td>Result</td></tr>
-<tr><th>Final Result Release Date</th><td>08 July 2026</td></tr>
-<tr><th>Result Download Process</th><td>Online</td></tr>
-<tr><th>Official Website</th><td><a href="https://rssb.rajasthan.gov.in" target="_blank">rssb.rajasthan.gov.in</a></td></tr>
-
-</table>
-
-<h2 style="font-size:26px;margin-top:30px;">Important Links</h2>
-
-<table class="table table-bordered" style="width:100%;font-size:16px;border-collapse:collapse;">
-
-<tr><th>Purpose</th><th>Link</th></tr>
-<tr><td>Download Result</td><td><a href="https://rssb.rajasthan.gov.in" target="_blank">Click Here</a></td></tr>
-<tr><td>Official Website</td><td><a href="https://rssb.rajasthan.gov.in" target="_blank">Click Here</a></td></tr>
-
-</table>
-
-<div style="background:#e8f5e9;border:2px solid #43a047;padding:16px;border-radius:8px;margin-top:25px;text-align:center;">
-<a href="https://rssb.rajasthan.gov.in" target="_blank" style="display:inline-block;background:#2e7d32;color:#fff;padding:12px 28px;text-decoration:none;border-radius:6px;font-size:17px;font-weight:bold;">Download Result</a>
-</div>
-
-<h2 style="font-size:26px;margin-top:30px;">Related Results</h2>
-<ul style="font-size:17px;line-height:1.9;">
-<li><a href="../item-detail.html?type=result&id=mppsc-ophthalmologist-specialist-result-2026">MPPSC Ophthalmologist Specialist Result 2026</a></li>
-<li><a href="../item-detail.html?type=result&id=gpsc-deputy-section-officer-provisional-list-2026">GPSC Deputy Section Officer Provisional List 2026</a></li>
-<li><a href="../item-detail.html?type=result&id=jpsc-acf-fro-mains-result-2026">JPSC ACF Mains Result 2026</a></li>
-<li><a href="../item-detail.html?type=result&id=mpesb-police-si-subedar-final-result-2026">MPESB MP Police SI, Subedar Final Result 2026</a></li>
-</ul>
-
-<p style="font-size:11px;color:#888;">Disclaimer: SarthakYojana.in is an information portal only. Please verify all details from the official RSSB website.</p>
-`;
-
-RESULT_CONTENT["mppsc-ophthalmologist-specialist-result-2026"] = `
-
-<div class="article-meta" style="font-size:20px;color:#666;margin-bottom:12px;padding-bottom:8px;border-bottom:4px solid #bb2424;">
-<strong>By SarthakYojana Editorial Team</strong> | Updated: 07 July 2026
-</div>
-
-<h1 style="font-size:36px;color:#333;">
-MPPSC Ophthalmologist Specialist Result 2026
-</h1>
-
-<p style="font-size:18px;line-height:1.8;">
-<strong>Madhya Pradesh Public Service Commission (MPPSC)</strong> has released the Final Result for
-<strong>Ophthalmologist</strong> posts (Advt. No. 50/2024). Candidates who appeared in this recruitment can
-download the marks list and selection list from the link given below.
-</p>
-
-<table class="table table-bordered" style="width:100%;font-size:16px;border-collapse:collapse;margin-top:20px;">
-
-<tr><th>Organization Name</th><td>Madhya Pradesh Public Service Commission (MPPSC)</td></tr>
-<tr><th>Post Name</th><td>Ophthalmologist</td></tr>
-<tr><th>Advertisement Number</th><td>50/2024</td></tr>
-<tr><th>Post Type</th><td>Result</td></tr>
-<tr><th>Total Posts</th><td>248</td></tr>
-<tr><th>Final Result Release Date</th><td>07 July 2026</td></tr>
-<tr><th>Total Posts Advertised (Main Portion)</th><td>40</td></tr>
-<tr><th>Main List Candidates</th><td>28</td></tr>
-<tr><th>Supplementary List Candidates</th><td>08</td></tr>
-<tr><th>Result Download Process</th><td>Online</td></tr>
-<tr><th>Official Website</th><td><a href="https://mppsc.mp.gov.in" target="_blank">mppsc.mp.gov.in</a></td></tr>
-
-</table>
-
-<h2 style="font-size:26px;margin-top:30px;">Important Links</h2>
-
-<table class="table table-bordered" style="width:100%;font-size:16px;border-collapse:collapse;">
-
-<tr><th>Purpose</th><th>Link</th></tr>
-<tr><td>Download Marks List</td><td><a href="https://mppsc.mp.gov.in" target="_blank">Click Here</a></td></tr>
-<tr><td>Download Selection List</td><td><a href="https://mppsc.mp.gov.in" target="_blank">Click Here</a></td></tr>
-<tr><td>Official Website</td><td><a href="https://mppsc.mp.gov.in" target="_blank">Click Here</a></td></tr>
-
-</table>
-
-<div style="background:#e8f5e9;border:2px solid #43a047;padding:16px;border-radius:8px;margin-top:25px;text-align:center;">
-<a href="https://mppsc.mp.gov.in" target="_blank" style="display:inline-block;background:#2e7d32;color:#fff;padding:12px 28px;text-decoration:none;border-radius:6px;font-size:17px;font-weight:bold;">Download Result</a>
-</div>
-
-<h2 style="font-size:26px;margin-top:30px;">Related Results</h2>
-<ul style="font-size:17px;line-height:1.9;">
-<li><a href="../item-detail.html?type=result&id=rssb-hostel-superintendent-grade-2-result-2026">RSSB Hostel Superintendent Grade II Final Result 2026</a></li>
-<li><a href="../item-detail.html?type=result&id=gpsc-deputy-section-officer-provisional-list-2026">GPSC Deputy Section Officer Provisional List 2026</a></li>
-<li><a href="../item-detail.html?type=result&id=jpsc-acf-fro-mains-result-2026">JPSC ACF Mains Result 2026</a></li>
-<li><a href="../item-detail.html?type=result&id=mpesb-police-si-subedar-final-result-2026">MPESB MP Police SI, Subedar Final Result 2026</a></li>
-</ul>
-
-<p style="font-size:11px;color:#888;">Disclaimer: SarthakYojana.in is an information portal only. Please verify all details from the official MPPSC website.</p>
-`;
-
-RESULT_CONTENT["gpsc-deputy-section-officer-provisional-list-2026"] = `
-
-<div class="article-meta" style="font-size:20px;color:#666;margin-bottom:12px;padding-bottom:8px;border-bottom:4px solid #bb2424;">
-<strong>By SarthakYojana Editorial Team</strong> | Updated: 07 July 2026
-</div>
-
-<h1 style="font-size:36px;color:#333;">
-GPSC Deputy Section Officer Provisional List 2026
-</h1>
-
-<p style="font-size:18px;line-height:1.8;">
-<strong>Gujarat Public Service Commission (GPSC)</strong> has released the Provisional List for
-<strong>Deputy Section Officer (Legal Branch), Class-3</strong> posts (Advt. No. 67/2024-25). Candidates who
-appeared in this recruitment can download the provisional list from the link given below.
-</p>
-
-<table class="table table-bordered" style="width:100%;font-size:16px;border-collapse:collapse;margin-top:20px;">
-
-<tr><th>Recruiting Body</th><td>Gujarat Public Service Commission (GPSC)</td></tr>
-<tr><th>Post Name</th><td>Deputy Section Officer (Legal Branch), Class-3</td></tr>
-<tr><th>Advertisement Number</th><td>67/2024-25</td></tr>
-<tr><th>Total Posts</th><td>40</td></tr>
-<tr><th>Exam Dates</th><td>22 February 2026 to 24 February 2026</td></tr>
-<tr><th>List Release Date</th><td>07 July 2026</td></tr>
-<tr><th>Provisional List Download Process</th><td>Online</td></tr>
-<tr><th>Official Website</th><td><a href="https://gpsc.gujarat.gov.in" target="_blank">gpsc.gujarat.gov.in</a></td></tr>
-
-</table>
-
-<h2 style="font-size:26px;margin-top:30px;">Important Links</h2>
-
-<table class="table table-bordered" style="width:100%;font-size:16px;border-collapse:collapse;">
-
-<tr><th>Purpose</th><th>Link</th></tr>
-<tr><td>Download Provisional List</td><td><a href="https://gpsc.gujarat.gov.in" target="_blank">Click Here</a></td></tr>
-<tr><td>Official Website</td><td><a href="https://gpsc.gujarat.gov.in" target="_blank">Click Here</a></td></tr>
-
-</table>
-
-<div style="background:#e8f5e9;border:2px solid #43a047;padding:16px;border-radius:8px;margin-top:25px;text-align:center;">
-<a href="https://gpsc.gujarat.gov.in" target="_blank" style="display:inline-block;background:#2e7d32;color:#fff;padding:12px 28px;text-decoration:none;border-radius:6px;font-size:17px;font-weight:bold;">Download Provisional List</a>
-</div>
-
-<h2 style="font-size:26px;margin-top:30px;">Related Results</h2>
-<ul style="font-size:17px;line-height:1.9;">
-<li><a href="../item-detail.html?type=result&id=rssb-hostel-superintendent-grade-2-result-2026">RSSB Hostel Superintendent Grade II Final Result 2026</a></li>
-<li><a href="../item-detail.html?type=result&id=mppsc-ophthalmologist-specialist-result-2026">MPPSC Ophthalmologist Specialist Result 2026</a></li>
-<li><a href="../item-detail.html?type=result&id=jpsc-acf-fro-mains-result-2026">JPSC ACF Mains Result 2026</a></li>
-<li><a href="../item-detail.html?type=result&id=mpesb-police-si-subedar-final-result-2026">MPESB MP Police SI, Subedar Final Result 2026</a></li>
-</ul>
-
-<p style="font-size:11px;color:#888;">Disclaimer: SarthakYojana.in is an information portal only. Please verify all details from the official GPSC website.</p>
-`;
-
-RESULT_CONTENT["jpsc-acf-fro-mains-result-2026"] = `
-
-<div class="article-meta" style="font-size:20px;color:#666;margin-bottom:12px;padding-bottom:8px;border-bottom:4px solid #bb2424;">
-<strong>By SarthakYojana Editorial Team</strong> | Updated: 07 July 2026
-</div>
-
-<h1 style="font-size:36px;color:#333;">
-JPSC ACF Mains Result 2026
-</h1>
-
-<p style="font-size:18px;line-height:1.8;">
-<strong>Jharkhand Public Service Commission (JPSC)</strong> has released the Mains Result for
-<strong>Assistant Conservator of Forest (ACF)</strong> and <strong>Forest Range Officer (FRO)</strong> posts.
-Candidates who appeared in the mains exam can download the result from the link given below.
-</p>
-
-<table class="table table-bordered" style="width:100%;font-size:16px;border-collapse:collapse;margin-top:20px;">
-
-<tr><th>Organization Name</th><td>Jharkhand Public Service Commission (JPSC)</td></tr>
-<tr><th>Post Name</th><td>Assistant Conservator of Forest (ACF), Forest Range Officer (FRO)</td></tr>
-<tr><th>Post Type</th><td>Result</td></tr>
-<tr><th>Total Posts</th><td>248</td></tr>
-<tr><th>Final Result Release Date</th><td>07 July 2026</td></tr>
-<tr><th>FRO Mains Exam Date</th><td>22-24 January 2026</td></tr>
-<tr><th>Result Download Process</th><td>Online</td></tr>
-<tr><th>Official Website</th><td><a href="https://jpsc.gov.in" target="_blank">jpsc.gov.in</a></td></tr>
-
-</table>
-
-<h2 style="font-size:26px;margin-top:30px;">Important Links</h2>
-
-<table class="table table-bordered" style="width:100%;font-size:16px;border-collapse:collapse;">
-
-<tr><th>Purpose</th><th>Link</th></tr>
-<tr><td>Download Result</td><td><a href="https://jpsc.gov.in" target="_blank">Click Here</a></td></tr>
-<tr><td>Official Website</td><td><a href="https://jpsc.gov.in" target="_blank">Click Here</a></td></tr>
-
-</table>
-
-<div style="background:#e8f5e9;border:2px solid #43a047;padding:16px;border-radius:8px;margin-top:25px;text-align:center;">
-<a href="https://jpsc.gov.in" target="_blank" style="display:inline-block;background:#2e7d32;color:#fff;padding:12px 28px;text-decoration:none;border-radius:6px;font-size:17px;font-weight:bold;">Download Result</a>
-</div>
-
-<h2 style="font-size:26px;margin-top:30px;">Related Results</h2>
-<ul style="font-size:17px;line-height:1.9;">
-<li><a href="../item-detail.html?type=result&id=rssb-hostel-superintendent-grade-2-result-2026">RSSB Hostel Superintendent Grade II Final Result 2026</a></li>
-<li><a href="../item-detail.html?type=result&id=mppsc-ophthalmologist-specialist-result-2026">MPPSC Ophthalmologist Specialist Result 2026</a></li>
-<li><a href="../item-detail.html?type=result&id=gpsc-deputy-section-officer-provisional-list-2026">GPSC Deputy Section Officer Provisional List 2026</a></li>
-<li><a href="../item-detail.html?type=result&id=mpesb-police-si-subedar-final-result-2026">MPESB MP Police SI, Subedar Final Result 2026</a></li>
-</ul>
-
-<p style="font-size:11px;color:#888;">Disclaimer: SarthakYojana.in is an information portal only. Please verify all details from the official JPSC website.</p>
-`;
-
-RESULT_CONTENT["mpesb-police-si-subedar-final-result-2026"] = `
-
-<div class="article-meta" style="font-size:20px;color:#666;margin-bottom:12px;padding-bottom:8px;border-bottom:4px solid #bb2424;">
-<strong>By SarthakYojana Editorial Team</strong> | Updated: 07 July 2026
-</div>
-
-<h1 style="font-size:36px;color:#333;">
-MPESB MP Police SI, Subedar Final Result 2026
-</h1>
-
-<p style="font-size:18px;line-height:1.8;">
-<strong>Madhya Pradesh Employee Selection Board (MPESB)</strong> has released the Final Result for
-<strong>Sub Inspector (SI)</strong> and <strong>Subedar</strong> posts. Candidates who appeared in this
-recruitment can download the result from the link given below.
-</p>
-
-<table class="table table-bordered" style="width:100%;font-size:16px;border-collapse:collapse;margin-top:20px;">
-
-<tr><th>Organization Name</th><td>Madhya Pradesh Employee Selection Board (MPESB)</td></tr>
-<tr><th>Post Name</th><td>Sub Inspector (SI) & Subedar</td></tr>
-<tr><th>Post Type</th><td>Result</td></tr>
-<tr><th>Total Posts</th><td>500</td></tr>
-<tr><th>Final Result Release Date</th><td>07 July 2026</td></tr>
-<tr><th>Second Phase Exam Date</th><td>26 April 2026</td></tr>
-<tr><th>Result Download Process</th><td>Online</td></tr>
-<tr><th>Official Website</th><td><a href="https://esb.mp.gov.in" target="_blank">esb.mp.gov.in</a></td></tr>
-
-</table>
-
-<h2 style="font-size:26px;margin-top:30px;">Important Links</h2>
-
-<table class="table table-bordered" style="width:100%;font-size:16px;border-collapse:collapse;">
-
-<tr><th>Purpose</th><th>Link</th></tr>
-<tr><td>Download Result</td><td><a href="https://esb.mp.gov.in" target="_blank">Click Here</a></td></tr>
-<tr><td>Official Website</td><td><a href="https://esb.mp.gov.in" target="_blank">Click Here</a></td></tr>
-
-</table>
-
-<div style="background:#e8f5e9;border:2px solid #43a047;padding:16px;border-radius:8px;margin-top:25px;text-align:center;">
-<a href="https://esb.mp.gov.in" target="_blank" style="display:inline-block;background:#2e7d32;color:#fff;padding:12px 28px;text-decoration:none;border-radius:6px;font-size:17px;font-weight:bold;">Download Result</a>
-</div>
-
-<h2 style="font-size:26px;margin-top:30px;">Related Results</h2>
-<ul style="font-size:17px;line-height:1.9;">
-<li><a href="../item-detail.html?type=result&id=rssb-hostel-superintendent-grade-2-result-2026">RSSB Hostel Superintendent Grade II Final Result 2026</a></li>
-<li><a href="../item-detail.html?type=result&id=mppsc-ophthalmologist-specialist-result-2026">MPPSC Ophthalmologist Specialist Result 2026</a></li>
-<li><a href="../item-detail.html?type=result&id=gpsc-deputy-section-officer-provisional-list-2026">GPSC Deputy Section Officer Provisional List 2026</a></li>
-<li><a href="../item-detail.html?type=result&id=jpsc-acf-fro-mains-result-2026">JPSC ACF Mains Result 2026</a></li>
-</ul>
-
-<p style="font-size:11px;color:#888;">Disclaimer: SarthakYojana.in is an information portal only. Please verify all details from the official MPESB website.</p>
-`;
 RESULT_CONTENT["jkssb-junior-assistant-result-2026"] = `
 
 <nav class="breadcrumb">
@@ -1724,6 +1188,7 @@ The information provided on this page is for informational purposes only. Althou
 </div>
 
 `;
+
 RESULT_CONTENT["hssc-revised-result-2026"] = `
 
 <div class="article-meta">
@@ -2196,333 +1661,6 @@ Candidates whose Registration Numbers are included in the revised list should do
 </li>
 
 </ul>
-`;
-
-RESULT_CONTENT["up-home-guard-result-2026"] = `
-
-<h2>UP Home Guard Result 2026 Out – Download Scorecard & Merit List at uppbpb.gov.in</h2>
-
-<p><strong>By SarthakYojana Editorial Team</strong> | Updated: 29 June 2026</p>
-
-<h2>UP Home Guard Result 2026 Released – Direct Link to Download Scorecard & Merit List</h2>
-
-<p>
-The <strong>UP Home Guard Result 2026</strong> has been officially released by the
-<strong>Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB)</strong> on
-<strong>28 June 2026</strong>. Candidates who appeared for the Home Guard Enrolment-2025 Written Examination held on
-<strong>25, 26 & 27 April 2026</strong> can now check their qualifying status by downloading the official scorecard from the UPPRPB portal.
-</p>
-
-<p>
-Along with the result, the board has also published the district-wise merit list and shortlisted
-<strong>1,07,221 candidates</strong> for the next stages of the recruitment process including
-<strong>Document Verification (DV)</strong> and
-<strong>Physical Standard Test (PST)</strong>.
-</p>
-
-<div class="download-box">
-
-<h3>⬇ Download UP Home Guard Result 2026</h3>
-
-<p>
-
-Login using your <strong>Roll Number / Application Number</strong> and
-<strong>Date of Birth</strong> to download your scorecard.
-
-</p>
-
-<a href="https://uppbpb.gov.in" target="_blank" class="download-btn">
-
-Download Result
-
-</a>
-
-</div>
-
-<p>
-
-✅ <strong>Status:</strong> UP Home Guard Result Released on
-<strong>28 June 2026</strong>
-
-</p>
-
-<h2>UP Home Guard Result 2026 – Key Highlights</h2>
-
-<table>
-
-<tr>
-
-<th>Particulars</th>
-
-<th>Details</th>
-
-</tr>
-
-<tr>
-
-<td>Conducting Body</td>
-
-<td>Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB)</td>
-
-</tr>
-
-<tr>
-
-<td>Post Name</td>
-
-<td>Home Guard (Swayamsevak)</td>
-
-</tr>
-
-<tr>
-
-<td>Total Vacancies</td>
-
-<td>41,424</td>
-
-</tr>
-
-<tr>
-
-<td>Written Exam Date</td>
-
-<td>25, 26 & 27 April 2026</td>
-
-</tr>
-
-<tr>
-
-<td>Result Date</td>
-
-<td>28 June 2026</td>
-
-</tr>
-
-<tr>
-
-<td>Candidates Shortlisted</td>
-
-<td>1,07,221</td>
-
-</tr>
-
-<tr>
-
-<td>Next Stage</td>
-
-<td>Document Verification (DV) & Physical Standard Test (PST)</td>
-
-</tr>
-
-<tr>
-
-<td>Official Website</td>
-
-<td>uppbpb.gov.in</td>
-
-</tr>
-
-</table>
-
-<h2>When Was the UP Home Guard Result 2026 Released?</h2>
-
-<p>
-The UPPRPB released the <strong>UP Home Guard Result 2026</strong>,
-<strong>Score Card</strong> and <strong>Final Answer Key</strong> on
-<strong>28 June 2026</strong>.
-Candidates can now check their marks and qualifying status through the official website using their login credentials.
-</p>
-
-<p>
-The written examination was conducted successfully on
-<strong>25, 26 and 27 April 2026</strong> across various examination centres in Uttar Pradesh.
-After evaluating the objections received on the provisional answer key, the board published the final answer key along with the result.
-</p>
-
-<h2>How Many Candidates Have Been Shortlisted?</h2>
-
-<p>
-According to the official notification, a total of
-<strong>1,07,221 candidates</strong>
-have been shortlisted for the next stage of recruitment against
-<strong>41,424 Home Guard vacancies</strong>.
-The shortlisted candidates will now appear for the
-<strong>Document Verification (DV)</strong> and
-<strong>Physical Standard Test (PST)</strong>.
-</p>
-
-<p>
-The merit list has been prepared using the normalized written examination marks,
-reservation rules,
-district-wise vacancies,
-and additional marks awarded for preferential qualifications wherever applicable.
-</p>
-
-<h2>How to Check UP Home Guard Result 2026?</h2>
-
-<ol>
-
-<li>Visit the official website <strong>uppbpb.gov.in</strong>.</li>
-
-<li>Open the <strong>UP Home Guard Result 2026</strong> link.</li>
-
-<li>Enter your Roll Number or Application Number.</li>
-
-<li>Enter your Date of Birth.</li>
-
-<li>Click on the <strong>Submit</strong> button.</li>
-
-<li>Your scorecard will appear on the screen.</li>
-
-<li>Download the result PDF and take a printout for future recruitment stages.</li>
-
-</ol>
-
-<h2>Details Mentioned on the UP Home Guard Score Card 2026</h2>
-
-<p>
-Candidates should verify all the details mentioned on the scorecard carefully after downloading it.
-</p>
-
-<ul>
-
-<li>Candidate Name</li>
-
-<li>Father's Name</li>
-
-<li>Roll Number</li>
-
-<li>Registration Number</li>
-
-<li>Date of Birth</li>
-
-<li>Category</li>
-
-<li>Marks Obtained</li>
-
-<li>Qualification Status</li>
-
-<li>Instructions for DV/PST</li>
-
-</ul>
-
-`;
-
-RESULT_CONTENT["ap-high-court-result-2026"] = `
-
-<div class="article-meta">
-  <strong>By SarthakYojana Editorial Team</strong> |
-  <time datetime="2026-06-27">Updated: 27 June 2026</time>
-</div>
-
-<h2>AP High Court Result 2026 Out – 3rd Provisional Selection List Released for Junior Assistant & Other Posts</h2>
-
-<p>The <strong>High Court of Andhra Pradesh at Amaravati</strong> has officially released the <strong>AP High Court Result 2026</strong> in the form of the <strong>3rd Provisional Selection List</strong> dated 25 June 2026 under <strong>ROC No. 72/2025-RC</strong>. The results have been declared for six posts — <strong>Junior Assistant, Office Subordinate, Process Server, Examiner, Field Assistant, and Record Assistant</strong>.</p>
-
-<div style="background:#fff3cd;border-left:4px solid #f39c12;padding:12px 16px;border-radius:6px;margin:16px 0;">
-  <strong>⚠️ Important:</strong> This is a <strong>Provisional Selection List only</strong> — not a final appointment order. Document verification dates will be announced separately district-wise on <a href="https://aphc.gov.in" target="_blank" rel="nofollow noopener">aphc.gov.in</a>.
-</div>
-
-<h2>AP High Court Result 2026 – Overview</h2>
-
-<table class="detail-table">
-  <thead><tr><th>Particulars</th><th>Details</th></tr></thead>
-  <tbody>
-    <tr><td>Organization</td><td>High Court of Andhra Pradesh, Amaravati</td></tr>
-    <tr><td>ROC Number</td><td>72/2025-RC</td></tr>
-    <tr><td>Result Date</td><td>25 June 2026</td></tr>
-    <tr><td>List Number</td><td>3rd Provisional Selection List</td></tr>
-    <tr><td>Posts Covered</td><td>Junior Assistant, Office Subordinate, Process Server, Examiner, Field Assistant, Record Assistant</td></tr>
-    <tr><td>Original Notification Date</td><td>06 May 2025</td></tr>
-    <tr><td>Selection Status</td><td>Provisional (Subject to Document Verification)</td></tr>
-    <tr><td>Official Website</td><td><a href="https://aphc.gov.in" target="_blank" rel="nofollow noopener">aphc.gov.in</a></td></tr>
-  </tbody>
-</table>
-
-<h2>AP High Court 3rd Provisional Selection List 2026 – Direct PDF Download</h2>
-
-<p>Click the button below for your post to directly download the result PDF:</p>
-
-<table class="detail-table">
-  <thead><tr><th>Post Name</th><th>Notification No.</th><th>Download PDF</th></tr></thead>
-  <tbody>
-    <tr>
-      <td><strong>Junior Assistant</strong></td>
-      <td>No. 2/2025-RC</td>
-      <td><a href="../assets/notifications/ap-high-court-junior-assistant-result-2026.pdf" class="apply-small" download target="_blank">⬇ Download PDF</a></td>
-    </tr>
-    <tr>
-      <td><strong>Office Subordinate</strong></td>
-      <td>No. 10/2025-RC</td>
-      <td><a href="../assets/notifications/ap-high-court-office-subordinate-result-2026.pdf" class="apply-small" download target="_blank">⬇ Download PDF</a></td>
-    </tr>
-    <tr>
-      <td><strong>Record Assistant</strong></td>
-      <td>No. 8/2025-RC</td>
-      <td><a href="../assets/notifications/ap-high-court-record-assistant-result-2026.pdf" class="apply-small" download target="_blank">⬇ Download PDF</a></td>
-    </tr>
-    <tr>
-      <td><strong>Examiner</strong></td>
-      <td>No. 5/2025-RC</td>
-      <td><a href="../assets/notifications/ap-high-court-examiner-result-2026.pdf" class="apply-small" download target="_blank">⬇ Download PDF</a></td>
-    </tr>
-    <tr>
-      <td><strong>Field Assistant</strong></td>
-      <td>No. 4/2025-RC</td>
-      <td><a href="../assets/notifications/ap-high-court-field-assistant-result-2026.pdf" class="apply-small" download target="_blank">⬇ Download PDF</a></td>
-    </tr>
-    <tr>
-      <td><strong>Process Server</strong></td>
-      <td>No. 9/2025-RC</td>
-      <td><a href="../assets/notifications/ap-high-court-process-server-result-2026.pdf" class="apply-small" download target="_blank">⬇ Download PDF</a></td>
-    </tr>
-  </tbody>
-</table>
-
-<h2>How to Check AP High Court Result 2026 Online</h2>
-<ol>
-  <li>Upar diye gaye apne post ke <strong>Download PDF</strong> button par click karein</li>
-  <li>PDF open hone par <strong>Ctrl + F</strong> dabaayein</li>
-  <li>Apna <strong>naam ya HT Number</strong> type karke search karein</li>
-  <li>PDF download karke save kar lein — Document Verification mein kaam aayega</li>
-</ol>
-
-<h2>Important Instructions for Provisionally Selected Candidates</h2>
-<ul>
-  <li>Selection <strong>provisional only</strong> hai — final appointment nahi hai</li>
-  <li>Document Verification dates ke liye <a href="https://aphc.gov.in" target="_blank" rel="nofollow noopener">aphc.gov.in</a> regularly check karte rahein — <strong>koi SMS/post nahi aayega</strong></li>
-  <li><strong>Office Subordinate</strong> candidates ke liye original <strong>Transfer Certificate (T.C.)</strong> mandatory hai</li>
-  <li>Office Subordinate candidate ki higher qualification payi gayi to selection <strong>immediately cancel</strong> hogi</li>
-  <li>Jo candidate join nahi karta uski vacancy next notification mein carry forward hogi</li>
-</ul>
-
-<h2>AP High Court Recruitment 2026 – Previous Lists Timeline</h2>
-<table class="detail-table">
-  <thead><tr><th>Post</th><th>1st List</th><th>2nd List</th><th>3rd List</th></tr></thead>
-  <tbody>
-    <tr><td>Junior Assistant</td><td>26 Dec 2025</td><td>08 Apr 2026</td><td>25 Jun 2026</td></tr>
-    <tr><td>Office Subordinate</td><td>07 Jan 2026</td><td>30 Apr 2026</td><td>25 Jun 2026</td></tr>
-    <tr><td>Process Server</td><td>31 Dec 2025</td><td>31 Dec 2025</td><td>25 Jun 2026</td></tr>
-    <tr><td>Examiner</td><td>31 Dec 2025</td><td>08 Apr 2026</td><td>25 Jun 2026</td></tr>
-    <tr><td>Field Assistant</td><td>31 Dec 2025</td><td>08 Apr 2026</td><td>25 Jun 2026</td></tr>
-    <tr><td>Record Assistant</td><td>26 Dec 2025</td><td>08 Apr 2026</td><td>25 Jun 2026</td></tr>
-  </tbody>
-</table>
-
-<h2>FAQs – AP High Court Result 2026</h2>
-
-<h3>Q1. Result kab release hua?</h3>
-<p><strong>25 June 2026</strong> ko 3rd Provisional Selection List release hui — ROC No. 72/2025-RC ke under.</p>
-
-<h3>Q2. Provisional list = Final appointment?</h3>
-<p>Nahi. Document Verification successfully complete hone ke baad hi final appointment hogi.</p>
-
-<h3>Q3. Document Verification kab hogi?</h3>
-<p>Dates abhi announce nahi hui. aphc.gov.in par check karte rahein — district-wise alag dates aayengi.</p>
-
-<h3>Q4. Konse documents chahiye?</h3>
-<p>Educational certificates, community certificate, age proof, photo ID (Aadhaar/PAN). Office Subordinate ke liye original <strong>Transfer Certificate (T.C.)</strong> mandatory.</p>
-
 `;
 
 RESULT_CONTENT["tnpsc-group-2-mains-result-2026"] = `
@@ -3187,5 +2325,332 @@ is officially announced.
 Disclaimer: SarthakYojana.in is not the official examination authority. Please cross-check all details from
 the official website upsssc.gov.in before taking any action.
 </p>
+
+`;
+
+RESULT_CONTENT["up-home-guard-result-2026"] = `
+
+<h2>UP Home Guard Result 2026 Out – Download Scorecard & Merit List at uppbpb.gov.in</h2>
+
+<p><strong>By SarthakYojana Editorial Team</strong> | Updated: 29 June 2026</p>
+
+<h2>UP Home Guard Result 2026 Released – Direct Link to Download Scorecard & Merit List</h2>
+
+<p>
+The <strong>UP Home Guard Result 2026</strong> has been officially released by the
+<strong>Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB)</strong> on
+<strong>28 June 2026</strong>. Candidates who appeared for the Home Guard Enrolment-2025 Written Examination held on
+<strong>25, 26 & 27 April 2026</strong> can now check their qualifying status by downloading the official scorecard from the UPPRPB portal.
+</p>
+
+<p>
+Along with the result, the board has also published the district-wise merit list and shortlisted
+<strong>1,07,221 candidates</strong> for the next stages of the recruitment process including
+<strong>Document Verification (DV)</strong> and
+<strong>Physical Standard Test (PST)</strong>.
+</p>
+
+<div class="download-box">
+
+<h3>⬇ Download UP Home Guard Result 2026</h3>
+
+<p>
+
+Login using your <strong>Roll Number / Application Number</strong> and
+<strong>Date of Birth</strong> to download your scorecard.
+
+</p>
+
+<a href="https://uppbpb.gov.in" target="_blank" class="download-btn">
+
+Download Result
+
+</a>
+
+</div>
+
+<p>
+
+✅ <strong>Status:</strong> UP Home Guard Result Released on
+<strong>28 June 2026</strong>
+
+</p>
+
+<h2>UP Home Guard Result 2026 – Key Highlights</h2>
+
+<table>
+
+<tr>
+
+<th>Particulars</th>
+
+<th>Details</th>
+
+</tr>
+
+<tr>
+
+<td>Conducting Body</td>
+
+<td>Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB)</td>
+
+</tr>
+
+<tr>
+
+<td>Post Name</td>
+
+<td>Home Guard (Swayamsevak)</td>
+
+</tr>
+
+<tr>
+
+<td>Total Vacancies</td>
+
+<td>41,424</td>
+
+</tr>
+
+<tr>
+
+<td>Written Exam Date</td>
+
+<td>25, 26 & 27 April 2026</td>
+
+</tr>
+
+<tr>
+
+<td>Result Date</td>
+
+<td>28 June 2026</td>
+
+</tr>
+
+<tr>
+
+<td>Candidates Shortlisted</td>
+
+<td>1,07,221</td>
+
+</tr>
+
+<tr>
+
+<td>Next Stage</td>
+
+<td>Document Verification (DV) & Physical Standard Test (PST)</td>
+
+</tr>
+
+<tr>
+
+<td>Official Website</td>
+
+<td>uppbpb.gov.in</td>
+
+</tr>
+
+</table>
+
+<h2>When Was the UP Home Guard Result 2026 Released?</h2>
+
+<p>
+The UPPRPB released the <strong>UP Home Guard Result 2026</strong>,
+<strong>Score Card</strong> and <strong>Final Answer Key</strong> on
+<strong>28 June 2026</strong>.
+Candidates can now check their marks and qualifying status through the official website using their login credentials.
+</p>
+
+<p>
+The written examination was conducted successfully on
+<strong>25, 26 and 27 April 2026</strong> across various examination centres in Uttar Pradesh.
+After evaluating the objections received on the provisional answer key, the board published the final answer key along with the result.
+</p>
+
+<h2>How Many Candidates Have Been Shortlisted?</h2>
+
+<p>
+According to the official notification, a total of
+<strong>1,07,221 candidates</strong>
+have been shortlisted for the next stage of recruitment against
+<strong>41,424 Home Guard vacancies</strong>.
+The shortlisted candidates will now appear for the
+<strong>Document Verification (DV)</strong> and
+<strong>Physical Standard Test (PST)</strong>.
+</p>
+
+<p>
+The merit list has been prepared using the normalized written examination marks,
+reservation rules,
+district-wise vacancies,
+and additional marks awarded for preferential qualifications wherever applicable.
+</p>
+
+<h2>How to Check UP Home Guard Result 2026?</h2>
+
+<ol>
+
+<li>Visit the official website <strong>uppbpb.gov.in</strong>.</li>
+
+<li>Open the <strong>UP Home Guard Result 2026</strong> link.</li>
+
+<li>Enter your Roll Number or Application Number.</li>
+
+<li>Enter your Date of Birth.</li>
+
+<li>Click on the <strong>Submit</strong> button.</li>
+
+<li>Your scorecard will appear on the screen.</li>
+
+<li>Download the result PDF and take a printout for future recruitment stages.</li>
+
+</ol>
+
+<h2>Details Mentioned on the UP Home Guard Score Card 2026</h2>
+
+<p>
+Candidates should verify all the details mentioned on the scorecard carefully after downloading it.
+</p>
+
+<ul>
+
+<li>Candidate Name</li>
+
+<li>Father's Name</li>
+
+<li>Roll Number</li>
+
+<li>Registration Number</li>
+
+<li>Date of Birth</li>
+
+<li>Category</li>
+
+<li>Marks Obtained</li>
+
+<li>Qualification Status</li>
+
+<li>Instructions for DV/PST</li>
+
+</ul>
+
+`;
+
+RESULT_CONTENT["ap-high-court-result-2026"] = `
+
+<div class="article-meta">
+  <strong>By SarthakYojana Editorial Team</strong> |
+  <time datetime="2026-06-27">Updated: 27 June 2026</time>
+</div>
+
+<h2>AP High Court Result 2026 Out – 3rd Provisional Selection List Released for Junior Assistant & Other Posts</h2>
+
+<p>The <strong>High Court of Andhra Pradesh at Amaravati</strong> has officially released the <strong>AP High Court Result 2026</strong> in the form of the <strong>3rd Provisional Selection List</strong> dated 25 June 2026 under <strong>ROC No. 72/2025-RC</strong>. The results have been declared for six posts — <strong>Junior Assistant, Office Subordinate, Process Server, Examiner, Field Assistant, and Record Assistant</strong>.</p>
+
+<div style="background:#fff3cd;border-left:4px solid #f39c12;padding:12px 16px;border-radius:6px;margin:16px 0;">
+  <strong>⚠️ Important:</strong> This is a <strong>Provisional Selection List only</strong> — not a final appointment order. Document verification dates will be announced separately district-wise on <a href="https://aphc.gov.in" target="_blank" rel="nofollow noopener">aphc.gov.in</a>.
+</div>
+
+<h2>AP High Court Result 2026 – Overview</h2>
+
+<table class="detail-table">
+  <thead><tr><th>Particulars</th><th>Details</th></tr></thead>
+  <tbody>
+    <tr><td>Organization</td><td>High Court of Andhra Pradesh, Amaravati</td></tr>
+    <tr><td>ROC Number</td><td>72/2025-RC</td></tr>
+    <tr><td>Result Date</td><td>25 June 2026</td></tr>
+    <tr><td>List Number</td><td>3rd Provisional Selection List</td></tr>
+    <tr><td>Posts Covered</td><td>Junior Assistant, Office Subordinate, Process Server, Examiner, Field Assistant, Record Assistant</td></tr>
+    <tr><td>Original Notification Date</td><td>06 May 2025</td></tr>
+    <tr><td>Selection Status</td><td>Provisional (Subject to Document Verification)</td></tr>
+    <tr><td>Official Website</td><td><a href="https://aphc.gov.in" target="_blank" rel="nofollow noopener">aphc.gov.in</a></td></tr>
+  </tbody>
+</table>
+
+<h2>AP High Court 3rd Provisional Selection List 2026 – Direct PDF Download</h2>
+
+<p>Click the button below for your post to directly download the result PDF:</p>
+
+<table class="detail-table">
+  <thead><tr><th>Post Name</th><th>Notification No.</th><th>Download PDF</th></tr></thead>
+  <tbody>
+    <tr>
+      <td><strong>Junior Assistant</strong></td>
+      <td>No. 2/2025-RC</td>
+      <td><a href="../assets/notifications/ap-high-court-junior-assistant-result-2026.pdf" class="apply-small" download target="_blank">⬇ Download PDF</a></td>
+    </tr>
+    <tr>
+      <td><strong>Office Subordinate</strong></td>
+      <td>No. 10/2025-RC</td>
+      <td><a href="../assets/notifications/ap-high-court-office-subordinate-result-2026.pdf" class="apply-small" download target="_blank">⬇ Download PDF</a></td>
+    </tr>
+    <tr>
+      <td><strong>Record Assistant</strong></td>
+      <td>No. 8/2025-RC</td>
+      <td><a href="../assets/notifications/ap-high-court-record-assistant-result-2026.pdf" class="apply-small" download target="_blank">⬇ Download PDF</a></td>
+    </tr>
+    <tr>
+      <td><strong>Examiner</strong></td>
+      <td>No. 5/2025-RC</td>
+      <td><a href="../assets/notifications/ap-high-court-examiner-result-2026.pdf" class="apply-small" download target="_blank">⬇ Download PDF</a></td>
+    </tr>
+    <tr>
+      <td><strong>Field Assistant</strong></td>
+      <td>No. 4/2025-RC</td>
+      <td><a href="../assets/notifications/ap-high-court-field-assistant-result-2026.pdf" class="apply-small" download target="_blank">⬇ Download PDF</a></td>
+    </tr>
+    <tr>
+      <td><strong>Process Server</strong></td>
+      <td>No. 9/2025-RC</td>
+      <td><a href="../assets/notifications/ap-high-court-process-server-result-2026.pdf" class="apply-small" download target="_blank">⬇ Download PDF</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>How to Check AP High Court Result 2026 Online</h2>
+<ol>
+  <li>Upar diye gaye apne post ke <strong>Download PDF</strong> button par click karein</li>
+  <li>PDF open hone par <strong>Ctrl + F</strong> dabaayein</li>
+  <li>Apna <strong>naam ya HT Number</strong> type karke search karein</li>
+  <li>PDF download karke save kar lein — Document Verification mein kaam aayega</li>
+</ol>
+
+<h2>Important Instructions for Provisionally Selected Candidates</h2>
+<ul>
+  <li>Selection <strong>provisional only</strong> hai — final appointment nahi hai</li>
+  <li>Document Verification dates ke liye <a href="https://aphc.gov.in" target="_blank" rel="nofollow noopener">aphc.gov.in</a> regularly check karte rahein — <strong>koi SMS/post nahi aayega</strong></li>
+  <li><strong>Office Subordinate</strong> candidates ke liye original <strong>Transfer Certificate (T.C.)</strong> mandatory hai</li>
+  <li>Office Subordinate candidate ki higher qualification payi gayi to selection <strong>immediately cancel</strong> hogi</li>
+  <li>Jo candidate join nahi karta uski vacancy next notification mein carry forward hogi</li>
+</ul>
+
+<h2>AP High Court Recruitment 2026 – Previous Lists Timeline</h2>
+<table class="detail-table">
+  <thead><tr><th>Post</th><th>1st List</th><th>2nd List</th><th>3rd List</th></tr></thead>
+  <tbody>
+    <tr><td>Junior Assistant</td><td>26 Dec 2025</td><td>08 Apr 2026</td><td>25 Jun 2026</td></tr>
+    <tr><td>Office Subordinate</td><td>07 Jan 2026</td><td>30 Apr 2026</td><td>25 Jun 2026</td></tr>
+    <tr><td>Process Server</td><td>31 Dec 2025</td><td>31 Dec 2025</td><td>25 Jun 2026</td></tr>
+    <tr><td>Examiner</td><td>31 Dec 2025</td><td>08 Apr 2026</td><td>25 Jun 2026</td></tr>
+    <tr><td>Field Assistant</td><td>31 Dec 2025</td><td>08 Apr 2026</td><td>25 Jun 2026</td></tr>
+    <tr><td>Record Assistant</td><td>26 Dec 2025</td><td>08 Apr 2026</td><td>25 Jun 2026</td></tr>
+  </tbody>
+</table>
+
+<h2>FAQs – AP High Court Result 2026</h2>
+
+<h3>Q1. Result kab release hua?</h3>
+<p><strong>25 June 2026</strong> ko 3rd Provisional Selection List release hui — ROC No. 72/2025-RC ke under.</p>
+
+<h3>Q2. Provisional list = Final appointment?</h3>
+<p>Nahi. Document Verification successfully complete hone ke baad hi final appointment hogi.</p>
+
+<h3>Q3. Document Verification kab hogi?</h3>
+<p>Dates abhi announce nahi hui. aphc.gov.in par check karte rahein — district-wise alag dates aayengi.</p>
+
+<h3>Q4. Konse documents chahiye?</h3>
+<p>Educational certificates, community certificate, age proof, photo ID (Aadhaar/PAN). Office Subordinate ke liye original <strong>Transfer Certificate (T.C.)</strong> mandatory.</p>
 
 `;
