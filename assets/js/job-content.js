@@ -1,5 +1,1331 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
+JOB_CONTENT["gujarat-high-court-english-stenographer-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-24">Published: 24 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">The High Court of Gujarat is filling <strong>99 posts of English Stenographer Grade II</strong> (Group C). You need a degree in any subject and English shorthand at 100 words a minute.</p>
+
+<p style="font-size:20px;line-height:1.9;">The form opens on 28 December 2026 at 12 noon and closes on <strong>20 January 2027</strong>. The first test is planned for 14 February, so there are only about seven weeks to prepare.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Organisation</th><td>High Court of Gujarat</td></tr>
+<tr><th>Advertisement No.</th><td>RC/1304/2026 (ES2)</td></tr>
+<tr><th>Total Posts</th><td>99</td></tr>
+<tr><th>Form Dates</th><td>28 December 2026 (12 noon) to <strong>20 January 2027</strong> (11:59 PM)</td></tr>
+<tr><th>Qualification</th><td>Any degree, English shorthand 100 words a minute, computer knowledge</td></tr>
+<tr><th>Age</th><td>18 to 35 years on 20 January 2027</td></tr>
+<tr><th>Fee</th><td>Rs. 1,500; Rs. 750 for reserved groups; bank charges extra</td></tr>
+<tr><th>Pay</th><td>Rs. 39,900 to Rs. 1,26,600</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Vacancies</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Posts</th><th>Kept for women</th></tr>
+<tr><td>General</td><td>29</td><td>10</td></tr>
+<tr><td>SEBC</td><td>32</td><td>11</td></tr>
+<tr><td>ST</td><td>19</td><td>6</td></tr>
+<tr><td>EWS</td><td>12</td><td>4</td></tr>
+<tr><td>SC</td><td>7</td><td>2</td></tr>
+<tr><td><strong>Total</strong></td><td><strong>99</strong></td><td><strong>33</strong></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Within the 99 posts, 6 are for persons with benchmark disabilities (locomotor) and 10 for ex-servicemen.</p>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You already write shorthand at close to 100 words a minute, or you were near this speed and can practise daily until March.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You are starting shorthand from zero. The skill test is expected in March or April 2027, and longhand is not allowed: writing the dictation in ordinary letters means disqualification.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Age Relaxation</h2>
+<p style="font-size:20px;line-height:1.9;">SC, ST, SEBC and EWS candidates of Gujarat get 5 more years, women 5 years and persons with disabilities 10 years. Even after adding these, nobody above 45 can apply.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Three Stages, but Only Two Count</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Stage</th><th>Pattern</th><th>You need</th><th>Planned date</th></tr>
+<tr><td>Elimination test</td><td>100 questions, 120 minutes, in English</td><td>50% general, 45% reserved</td><td>14 February 2027</td></tr>
+<tr><td>Shorthand test</td><td>70 marks</td><td>50%</td><td>March or April 2027</td></tr>
+<tr><td>Interview</td><td>30 marks</td><td>50%</td><td>June 2027</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The first test covers general knowledge, English, current affairs, numerical and mental ability, and computers. It only decides who goes ahead. The final merit list uses the shorthand test and the interview, so shorthand is 70 of the 100 marks that matter.</p>
+
+<p style="font-size:20px;line-height:1.9;">Each wrong answer costs 0.33 mark, and marking two answers counts as wrong. Suppose you try 90 questions and 66 are right. You lose about 8 marks for the 24 wrong ones and finish near 58. If you had left 15 of those guesses blank, you would be near 63.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What the Shorthand Test Looks Like</h2>
+<p style="font-size:20px;line-height:1.9;">You hear two passages of 4 minutes each. At 100 words a minute, that is 400 words in each. You then get 50 minutes to type them out.</p>
+
+<p style="font-size:20px;line-height:1.9;">A simple practice plan: take one 4-minute dictation at 80 words a minute every day in January, move to 90 in February and to 100 to 110 in March. Always type out what you wrote. Many people can take the dictation but cannot read their own strokes later.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Which Gujarat Steno Notice Is Yours?</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Court</th><th>Shorthand</th><th>Age</th><th>Posts</th></tr>
+<tr><td>High Court (this page)</td><td>English, 100 words a minute</td><td>18 to 35</td><td>99</td></tr>
+<tr><td>District and labour courts</td><td>English, 120 words a minute</td><td>21 to 40</td><td>74</td></tr>
+<tr><td>District and labour courts</td><td>Gujarati, 90 words a minute</td><td>21 to 40</td><td>58</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The other two are explained on our <a href="/jobs/gujarat-district-court-stenographer-2026.html">Gujarat district court stenographer page</a>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open <a href="https://hc-ojas.gujarat.gov.in" target="_blank" rel="nofollow noopener">hc-ojas.gujarat.gov.in</a> from 28 December 2026, 12 noon.</li>
+<li>Choose the right advertisement. The notices look alike, so match the number.</li>
+<li>Fill in the form and check your category. Reservation is only for candidates of Gujarat origin.</li>
+<li>Confirm the application, then pay online through SBI e-Pay or with its bank challan.</li>
+<li>Save the printout. A form without a confirmed fee is not accepted.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents to Keep Ready</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>School leaving or birth certificate</li>
+<li>Mark sheets of 10th, 12th and degree</li>
+<li>Computer certificate</li>
+<li>SEBC non-creamy-layer, EWS, SC or ST certificate of Gujarat, if you claim it</li>
+<li>Two good-character certificates, issued in the last 6 months</li>
+<li>Printout of the application with the e-receipt</li>
+<li>Shorthand speed certificate, if you have one</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online</td><td><a href="https://hc-ojas.gujarat.gov.in" target="_blank" rel="nofollow noopener">Open HC-OJAS</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://gujarathighcourt.nic.in/hccms/sites/default/files/Recruitment_files/999_999_2026_12_21_248.pdf" target="_blank" rel="nofollow noopener">Open Notice (PDF)</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://gujarathighcourt.nic.in" target="_blank" rel="nofollow noopener">gujarathighcourt.nic.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. Can people from other states apply?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice asks for a degree and does not limit the general posts to Gujarat. Reservation and age relaxation are only for people of Gujarat origin. Read the notice before you pay.</p>
+<h3 style="font-size:22px;">2. Is a shorthand certificate a must?</h3>
+<p style="font-size:20px;line-height:1.9;">The document list says "if any". Your speed is checked in the test.</p>
+<h3 style="font-size:22px;">3. Is the fee returned if I miss the test?</h3>
+<p style="font-size:20px;line-height:1.9;">No. The fee is not returned for any reason.</p>
+<h3 style="font-size:22px;">4. Are the test dates final?</h3>
+<p style="font-size:20px;line-height:1.9;">No. They are tentative. Your e-call letter gives the final date.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notice as available on 24 December 2026. Please match dates, fee and eligibility with the <a href="https://gujarathighcourt.nic.in/hccms/sites/default/files/Recruitment_files/999_999_2026_12_21_248.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
+JOB_CONTENT["gujarat-district-court-stenographer-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-24">Published: 24 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">District courts, industrial courts and labour courts across Gujarat need <strong>132 stenographers</strong>: 74 for English and 58 for Gujarati. Both are Group B posts with pay from Rs. 44,900.</p>
+
+<p style="font-size:20px;line-height:1.9;">The High Court of Gujarat runs the recruitment with two separate notices. The dates and fee are the same, but the shorthand speed, test day and paper language are different. This page puts them side by side.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Organisation</th><td>High Court of Gujarat, for the lower courts</td></tr>
+<tr><th>Advertisement No.</th><td>RC/1434/2026 (ES2 for English, GS2 for Gujarati)</td></tr>
+<tr><th>Total Posts</th><td>132 (74 English, 58 Gujarati)</td></tr>
+<tr><th>Form Dates</th><td>28 December 2026 (12 noon) to <strong>20 January 2027</strong> (11:59 PM)</td></tr>
+<tr><th>Qualification</th><td>Any degree, shorthand, basic computer certificate, and working knowledge of English, Gujarati and Hindi</td></tr>
+<tr><th>Age</th><td>21 to 40 years on 20 January 2027</td></tr>
+<tr><th>Fee</th><td>Rs. 1,500; Rs. 750 for reserved groups; bank charges extra</td></tr>
+<tr><th>Pay</th><td>Rs. 44,900 to Rs. 1,42,400</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">English or Gujarati: Compare Before You Choose</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Point</th><th>English steno</th><th>Gujarati steno</th></tr>
+<tr><td>Posts</td><td>74</td><td>58</td></tr>
+<tr><td>Shorthand speed</td><td>120 words a minute</td><td>90 words a minute</td></tr>
+<tr><td>Each 4-minute passage</td><td>480 words</td><td>360 words</td></tr>
+<tr><td>Time to type both</td><td>50 minutes</td><td>75 minutes</td></tr>
+<tr><td>First test (planned)</td><td>21 February 2027</td><td>28 February 2027</td></tr>
+<tr><td>Language of the first test</td><td>English, with some Gujarati</td><td>Gujarati, with some English</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The English job asks for more speed and gives less time to type. If you studied in Gujarati and can type with a Gujarati Indic keyboard, the second notice is the more realistic choice. The first tests are on two different Sundays. The notices do not say whether one person may apply for both, so check with the High Court before you pay twice.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Vacancies by Category</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>English</th><th>Gujarati</th></tr>
+<tr><td>General</td><td>47</td><td>38</td></tr>
+<tr><td>SEBC</td><td>16</td><td>8</td></tr>
+<tr><td>ST</td><td>6</td><td>8</td></tr>
+<tr><td>EWS</td><td>3</td><td>3</td></tr>
+<tr><td>SC</td><td>2</td><td>1</td></tr>
+<tr><td><strong>Total</strong></td><td><strong>74</strong></td><td><strong>58</strong></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Most seats are in the district courts: 73 of the English posts and 54 of the Gujarati posts. A district-wise table is given in Annexure A of each notice.</p>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You can live and work in any district of Gujarat, you know Gujarati, and your shorthand is close to the speed asked for.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You want a posting in one particular city. You give three district choices, the High Court decides the fourth, and the choices cannot be changed later.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Age Relaxation</h2>
+<p style="font-size:20px;line-height:1.9;">Reserved candidates of Gujarat origin and women get 5 more years, and persons with disabilities get 10. The final limit is 45 for everyone.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Selection Process</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Elimination test:</strong> 100 questions in 120 minutes. You need 50%, or 45% if you are from a reserved group. It also has questions on Gujarati language and grammar.</li>
+<li><strong>Shorthand test:</strong> 70 marks, in March or April 2027. You need 50% to be called for the interview.</li>
+<li><strong>Interview:</strong> 30 marks, planned for June 2027, again with 50% needed.</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">Each wrong answer costs 0.33 mark, and marking two answers counts as wrong. Suppose you try 90 questions and 66 are right. You lose about 8 marks for the 24 wrong ones and finish near 58. If you had left 15 of those guesses blank, you would be near 63.</p>
+
+<p style="font-size:20px;line-height:1.9;">A waiting list of up to 10% of the posts stays valid for up to one year. This matters for people who miss the main list by a few marks.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open <a href="https://hc-ojas.gujarat.gov.in" target="_blank" rel="nofollow noopener">hc-ojas.gujarat.gov.in</a> from 28 December 2026, 12 noon.</li>
+<li>Choose the right advertisement. The notices look alike, so match the number.</li>
+<li>Fill in the form and check your category. Reservation is only for candidates of Gujarat origin.</li>
+<li>Confirm the application, then pay online through SBI e-Pay or with its bank challan.</li>
+<li>Save the printout. A form without a confirmed fee is not accepted.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents to Keep Ready</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>School leaving or birth certificate</li>
+<li>Mark sheets of 10th, 12th and degree</li>
+<li>Computer certificate</li>
+<li>SEBC non-creamy-layer, EWS, SC or ST certificate of Gujarat, if you claim it</li>
+<li>Two good-character certificates, issued in the last 6 months</li>
+<li>Printout of the application with the e-receipt</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online</td><td><a href="https://hc-ojas.gujarat.gov.in" target="_blank" rel="nofollow noopener">Open HC-OJAS</a></td></tr>
+<tr><td>English Steno Notice</td><td><a href="https://gujarathighcourt.nic.in/hccms/sites/default/files/Recruitment_files/999_999_2026_12_21_145.pdf" target="_blank" rel="nofollow noopener">Open Notice (PDF)</a></td></tr>
+<tr><td>Gujarati Steno Notice</td><td><a href="https://gujarathighcourt.nic.in/hccms/sites/default/files/Recruitment_files/999_999_2026_12_21_496_1.pdf" target="_blank" rel="nofollow noopener">Open Notice (PDF)</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://gujarathighcourt.nic.in" target="_blank" rel="nofollow noopener">gujarathighcourt.nic.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. Do I need to know Gujarati for the English post?</h3>
+<p style="font-size:20px;line-height:1.9;">Yes. Both notices ask for enough knowledge of English, Gujarati and Hindi, and the first test has Gujarati questions.</p>
+<h3 style="font-size:22px;">2. Is this better paid than the High Court steno job?</h3>
+<p style="font-size:20px;line-height:1.9;">The starting pay is higher: Rs. 44,900 here and Rs. 39,900 in the <a href="/jobs/gujarat-high-court-english-stenographer-2026.html">High Court post</a>. The shorthand speed for English is also higher.</p>
+<h3 style="font-size:22px;">3. Can I use Gujarati typing software?</h3>
+<p style="font-size:20px;line-height:1.9;">The Gujarati notice allows Gujarati Indic input tools and lists the keyboard layouts.</p>
+<h3 style="font-size:22px;">4. Are the dates final?</h3>
+<p style="font-size:20px;line-height:1.9;">No. All test dates are tentative.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notice as available on 24 December 2026. Please match dates, fee and eligibility with the <a href="https://gujarathighcourt.nic.in/hccms/sites/default/files/Recruitment_files/999_999_2026_12_21_145.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
+JOB_CONTENT["gujarat-high-court-translator-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-24">Published: 24 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">The High Court of Gujarat wants <strong>6 translators</strong> who can move easily between Gujarati and English. Any degree is accepted, and there is no shorthand or typing test.</p>
+
+<p style="font-size:20px;line-height:1.9;">With so few posts the competition will be hard. But the main paper tests one thing only, translation in both directions, so real language skill counts for more here than memory.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Organisation</th><td>High Court of Gujarat</td></tr>
+<tr><th>Advertisement No.</th><td>RC/1304/2026 (TR)</td></tr>
+<tr><th>Total Posts</th><td>6: general 3, SC 1, SEBC 1, EWS 1</td></tr>
+<tr><th>Form Dates</th><td>28 December 2026 (12 noon) to <strong>20 January 2027</strong> (11:59 PM)</td></tr>
+<tr><th>Qualification</th><td>Any degree and a basic computer certificate as fixed by the Gujarat government</td></tr>
+<tr><th>Age</th><td>18 to 35 years on 20 January 2027</td></tr>
+<tr><th>Fee</th><td>Rs. 1,500; Rs. 750 for reserved groups; bank charges extra</td></tr>
+<tr><th>Pay</th><td>Rs. 35,400 to Rs. 1,12,400</td></tr>
+</table>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You read and write both Gujarati and English well, and you enjoy careful, exact writing.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You belong to the ST category and hope for reservation. No post is kept for ST here. ST candidates can apply for the general posts and get only the lower fee.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Vacancies and Age</h2>
+<p style="font-size:20px;line-height:1.9;">One of the three general posts is for women. Two of the six posts are for persons with benchmark disabilities and one for an ex-serviceman. Age relaxation follows the High Court rules, up to a final limit of 45 years. The notice says ST candidates get no relaxation in age.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Selection Process</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Stage</th><th>Pattern</th><th>You need</th><th>Planned date</th></tr>
+<tr><td>Elimination test</td><td>100 questions, 120 minutes</td><td>50% general, 45% reserved</td><td>7 February 2027</td></tr>
+<tr><td>Translation test</td><td>100 marks, 2 hours 30 minutes</td><td>40 marks</td><td>March or April 2027</td></tr>
+<tr><td>Interview</td><td>50 marks</td><td>40%</td><td>June 2027</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The first test has ten subjects: general knowledge, history and geography of India, sports, current affairs, arithmetic, analytical reasoning, mental ability, computers, English and Gujarati. It is only for screening. The final list adds the marks of translation and interview.</p>
+
+<p style="font-size:20px;line-height:1.9;">Each wrong answer costs 0.33 mark, and marking two answers counts as wrong. Suppose you try 90 questions and 66 are right. You lose about 8 marks for the 24 wrong ones and finish near 58. If you had left 15 of those guesses blank, you would be near 63.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Prepare for the Translation Paper</h2>
+<p style="font-size:20px;line-height:1.9;">You will translate from Gujarati to English and from English to Gujarati. Court language is formal, so ordinary newspaper practice is a start but not enough.</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Take one paragraph of a published court order each day and put it into Gujarati. Keep the meaning exact, even if the sentence sounds plain.</li>
+<li>Next day, translate your own Gujarati version back into English without looking at the original. The gaps show you what was lost.</li>
+<li>Keep a notebook of legal words such as petitioner, respondent, interim relief, set aside and adjourned, with the Gujarati word used in courts.</li>
+<li>Practise by hand with a clock. Two and a half hours of writing is tiring if you are not used to it.</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">Do not add or explain anything in the answer. A translator’s job is to say what the text says, nothing more.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open <a href="https://hc-ojas.gujarat.gov.in" target="_blank" rel="nofollow noopener">hc-ojas.gujarat.gov.in</a> from 28 December 2026, 12 noon.</li>
+<li>Choose the right advertisement. The notices look alike, so match the number.</li>
+<li>Fill in the form and check your category. Reservation is only for candidates of Gujarat origin.</li>
+<li>Confirm the application, then pay online through SBI e-Pay or with its bank challan.</li>
+<li>Save the printout. A form without a confirmed fee is not accepted.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents to Keep Ready</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>School leaving or birth certificate</li>
+<li>Mark sheets of 10th, 12th and degree</li>
+<li>Computer certificate</li>
+<li>SEBC non-creamy-layer, EWS, SC or ST certificate of Gujarat, if you claim it</li>
+<li>Two good-character certificates, issued in the last 6 months</li>
+<li>Printout of the application with the e-receipt</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online</td><td><a href="https://hc-ojas.gujarat.gov.in" target="_blank" rel="nofollow noopener">Open HC-OJAS</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://gujarathighcourt.nic.in/hccms/sites/default/files/Recruitment_files/999_999_2026_12_21_392.pdf" target="_blank" rel="nofollow noopener">Open Notice (PDF)</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://gujarathighcourt.nic.in" target="_blank" rel="nofollow noopener">gujarathighcourt.nic.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. Is a degree in Gujarati or English needed?</h3>
+<p style="font-size:20px;line-height:1.9;">No. A degree in any subject is accepted.</p>
+<h3 style="font-size:22px;">2. Is there a typing test?</h3>
+<p style="font-size:20px;line-height:1.9;">No. The notice has no typing or shorthand test for this post.</p>
+<h3 style="font-size:22px;">3. How long is the waiting list valid?</h3>
+<p style="font-size:20px;line-height:1.9;">Three months, and it has at most 10% names over the vacancies.</p>
+<h3 style="font-size:22px;">4. Can my paper be checked again?</h3>
+<p style="font-size:20px;line-height:1.9;">The first test cannot be re-evaluated.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notice as available on 24 December 2026. Please match dates, fee and eligibility with the <a href="https://gujarathighcourt.nic.in/hccms/sites/default/files/Recruitment_files/999_999_2026_12_21_392.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
+JOB_CONTENT["alhw-junior-engineer-recruitment-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-24">Published: 24 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Would you build jetties and harbours on an island? Andaman Lakshadweep Harbour Works (ALHW) needs <strong>28 Junior Engineers</strong>, 20 in Civil and 8 in Mechanical. The Indian Ports Association is holding the recruitment.</p>
+
+<p style="font-size:20px;line-height:1.9;">A diploma is enough, no experience is asked, and the post is permanent. The form is open until <strong>7 January 2027</strong>. The notice calls this date tentative, so do not wait for an extension.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Organisation</th><td>Indian Ports Association (IPA), for ALHW</td></tr>
+<tr><th>Advertisement No.</th><td>2026/ALHW/01, dated 27 November 2026</td></tr>
+<tr><th>Total Posts</th><td>28 (Civil 20, Mechanical 8)</td></tr>
+<tr><th>Last Date</th><td><strong>7 January 2027</strong> (tentative)</td></tr>
+<tr><th>Qualification</th><td>Diploma in Civil or Mechanical Engineering; B.E. or B.Tech in the same branch is also accepted</td></tr>
+<tr><th>Age</th><td>Up to 30 years on the last date</td></tr>
+<tr><th>Fee</th><td>Rs. 400; OBC and EWS Rs. 300; SC, ST, women and PwBD nil</td></tr>
+<tr><th>Pay</th><td>Level 6, Rs. 35,400 to Rs. 1,12,400, plus allowances</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Vacancies</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Civil</th><th>Mechanical</th></tr>
+<tr><td>General</td><td>8</td><td>3</td></tr>
+<tr><td>OBC</td><td>5</td><td>2</td></tr>
+<tr><td>SC</td><td>3</td><td>1</td></tr>
+<tr><td>ST</td><td>2</td><td>1</td></tr>
+<tr><td>EWS</td><td>2</td><td>1</td></tr>
+<tr><td><strong>Total</strong></td><td><strong>20</strong></td><td><strong>8</strong></td></tr>
+</table>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You hold a diploma, you are under 30, and you are ready to live on the islands. Freshers can apply.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You want to stay near home. The job can be anywhere in Andaman and Nicobar or Lakshadweep, and travel to the mainland takes time and planning.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Exam Pattern</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Section</th><th>Questions</th><th>Marks</th></tr>
+<tr><td>Your engineering subject</td><td>50</td><td>50</td></tr>
+<tr><td>Reasoning</td><td>15</td><td>15</td></tr>
+<tr><td>Quantitative aptitude</td><td>15</td><td>15</td></tr>
+<tr><td>General awareness</td><td>10</td><td>10</td></tr>
+<tr><td>English</td><td>10</td><td>10</td></tr>
+<tr><td><strong>Total</strong></td><td><strong>100</strong></td><td><strong>100</strong></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The test is on a computer, in Hindi and English, and lasts 120 minutes. One quarter mark is cut for each wrong answer. There is no interview in the notice: selection is on the test.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The 30-Mark Rule You Must Not Miss</h2>
+<p style="font-size:20px;line-height:1.9;">Two conditions work together. You need 60% in the technical section, which is <strong>30 out of 50</strong>. You also need an overall minimum: 40% for general, 35% for OBC and EWS, 30% for SC, ST and PwBD.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Example</th><th>Marks</th><th>Qualifies?</th></tr>
+<tr><td>Ravi (general)</td><td>Technical 28 + other sections 26 = 54</td><td>No, technical is below 30</td></tr>
+<tr><td>Meena (general)</td><td>Technical 32 + other sections 14 = 46</td><td>Yes</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Ravi has the higher total and is still out. So spend at least half of your time on your own diploma subject. In a tie, the technical marks are compared first.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What to Study</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Civil:</strong> building materials, estimating and costing, surveying, soil mechanics, hydraulics, irrigation, structures, transport and environmental engineering</li>
+<li><strong>Mechanical:</strong> theory of machines, strength of materials, thermal engineering, IC engines, boilers and turbines, refrigeration, fluid mechanics, production</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Age Relaxation</h2>
+<p style="font-size:20px;line-height:1.9;">SC and ST get 5 more years, OBC (non-creamy layer) 3 and persons with disabilities 10. A reserved candidate who applies for a general post gets no relaxation.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open <a href="https://jobapply.in/IPA2026ALHW" target="_blank" rel="nofollow noopener">the application page</a> from the IPA website.</li>
+<li>Choose Civil or Mechanical and fill in your details carefully. Nothing can be changed after you submit.</li>
+<li>Upload your photo and signature. A form without them is invalid.</li>
+<li>Pay the fee, if you have to, and check that the payment went through.</li>
+<li>Save the form and the e-receipt. You need both at document checking.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">Exam centres are New Delhi, Mumbai, Chennai, Kochi, Bengaluru, Hyderabad, Kolkata, Madurai, Sri Vijaya Puram (Port Blair) and Kavaratti.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents to Keep Ready</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Diploma or degree certificate and mark sheets</li>
+<li>10th certificate for date of birth</li>
+<li>Caste, EWS or disability certificate, where it applies</li>
+<li>No-objection certificate, if you work for the government or a PSU</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online</td><td><a href="https://jobapply.in/IPA2026ALHW" target="_blank" rel="nofollow noopener">Open Application Page</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://ipa.org.in/upload/media/media-2026112810443561743639.pdf" target="_blank" rel="nofollow noopener">Open Notice (PDF)</a></td></tr>
+<tr><td>Syllabus</td><td><a href="https://ipa.org.in/upload/media/media-2026121417160854458240.pdf" target="_blank" rel="nofollow noopener">Open Syllabus (PDF)</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://ipa.org.in" target="_blank" rel="nofollow noopener">ipa.org.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. When is the exam?</h3>
+<p style="font-size:20px;line-height:1.9;">The date will be announced about 21 days before the exam.</p>
+<h3 style="font-size:22px;">2. Can a B.Tech apply?</h3>
+<p style="font-size:20px;line-height:1.9;">Yes, in the same branch. It gives no extra marks.</p>
+<h3 style="font-size:22px;">3. Is the post permanent?</h3>
+<p style="font-size:20px;line-height:1.9;">Yes. It is a Group B non-gazetted post with two years of probation.</p>
+<h3 style="font-size:22px;">4. Is the fee returned?</h3>
+<p style="font-size:20px;line-height:1.9;">No.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notice as available on 24 December 2026. Please match dates, fee and eligibility with the <a href="https://ipa.org.in/upload/media/media-2026112810443561743639.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
+JOB_CONTENT["midhani-sc-st-obc-special-drive-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-24">Published: 24 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">MIDHANI makes special metals for defence and space work. It has <strong>17 backlog posts that are open only to SC, ST and OBC candidates</strong>, so there is no general seat in this notice.</p>
+
+<p style="font-size:20px;line-height:1.9;">There is no online form. Your application must <strong>reach Hyderabad by post or courier by 8 January 2027</strong>. With holidays in between, try to send it by 31 December.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Organisation</th><td>Mishra Dhatu Nigam Limited (MIDHANI)</td></tr>
+<tr><th>Advertisement No.</th><td>MDN/HR/E/NE/2/26, dated 9 December 2026</td></tr>
+<tr><th>Total Posts</th><td>17</td></tr>
+<tr><th>Form Must Reach By</th><td><strong>8 January 2027</strong></td></tr>
+<tr><th>Fee</th><td>Rs. 500 by demand draft for OBC; SC, ST, PwD and ex-servicemen nil</td></tr>
+<tr><th>Job Type</th><td>Regular; two posts begin with one year of training</td></tr>
+<tr><th>Eligibility Date</th><td>9 December 2026</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Workshop and Operator Posts</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Seats</th><th>For</th><th>Needed</th><th>Starting basic pay</th></tr>
+<tr><td>Junior Operative Trainee (Welder)</td><td>4</td><td>OBC 1, SC 2, ST 1</td><td>10th, ITI and NAC in Welder</td><td>Rs. 20,000</td></tr>
+<tr><td>Senior Operative Trainee (Civil)</td><td>3</td><td>ST 3</td><td>Diploma in Civil, 50%</td><td>Rs. 21,900</td></tr>
+<tr><td>Crane Operator</td><td>2</td><td>OBC 1, SC 1</td><td>10th and 5 years on a 30-ton overhead crane</td><td>Rs. 20,000</td></tr>
+<tr><td>Forge Press Operator</td><td>1</td><td>OBC 1</td><td>10th, ITI and NAC, 8 years on large forge presses</td><td>Rs. 22,950</td></tr>
+<tr><td>Refractory Mason</td><td>1</td><td>SC 1</td><td>10th and 2 years of refractory work in a steel plant</td><td>Rs. 19,130</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The upper age for these posts is between 33 and 40 years.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Manager Posts</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Seats</th><th>Needed</th><th>Experience</th></tr>
+<tr><td>Senior Manager (Marketing), Rohtak</td><td>OBC 1</td><td>B.E. or B.Tech with MBA</td><td>10 years</td></tr>
+<tr><td>Senior Manager (Production or Maintenance)</td><td>ST 1</td><td>B.E. or B.Tech</td><td>10 years</td></tr>
+<tr><td>Manager</td><td>OBC 1, SC 1</td><td>B.E. or B.Tech</td><td>7 years</td></tr>
+<tr><td>Deputy Manager</td><td>SC 1</td><td>B.E. or B.Tech</td><td>4 years</td></tr>
+<tr><td>Assistant Manager</td><td>ST 1</td><td>B.E. or B.Tech</td><td>2 years</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Degrees should be in metallurgy, materials, mechanical or production engineering. Basic pay starts at Rs. 40,000 for Assistant Manager and Rs. 70,000 for Senior Manager.</p>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You are SC, ST or OBC (non-creamy layer) and your certificate matches a post in the tables above. A fresh ITI welder with NAC or an ST civil diploma holder needs no work experience.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You are a general or EWS candidate, or your ITI is without the National Apprenticeship Certificate (NAC). The welder post asks for both.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">How Your Score Is Made</h2>
+<p style="font-size:20px;line-height:1.9;">For the trainee and operator posts the written test has 100 marks, lasts 90 minutes and is only in English. No marks are cut for wrong answers. The marks are then scaled:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Part</th><th>Welder and Civil trainee</th><th>Forge, Crane, Mason</th></tr>
+<tr><td>Written test</td><td>85</td><td>70</td></tr>
+<tr><td>Qualification</td><td>15</td><td>15</td></tr>
+<tr><td>Experience</td><td>None</td><td>15</td></tr>
+<tr><td>Trade test</td><td>Pass or fail</td><td>Pass or fail</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Qualification gives 10 marks for the minimum and 2 more for each extra relevant one, up to 15. Example: a welder trainee with 70 in the written test and only the minimum certificates gets 59.5 + 10 = 69.5. One more relevant qualification makes it 71.5. So send proof of every relevant course.</p>
+
+<p style="font-size:20px;line-height:1.9;">Managers are selected mostly by interview.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply by Post</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Download the application form from the careers page of midhani-india.in.</li>
+<li>Fill it in and attach copies of all certificates. OBC candidates also attach the original demand draft in favour of Mishra Dhatu Nigam Limited, payable at Hyderabad.</li>
+<li>Write the post name and the advertisement number on the envelope.</li>
+<li>Send it by post or courier to: Manager (HR), Corporate Office, MIDHANI, Kanchanbagh, Hyderabad 500058. Forms brought by hand are not accepted.</li>
+<li>Keep the receipt and track the parcel until it is delivered.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents to Send</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>10th certificate for date of birth</li>
+<li>ITI, NAC, diploma or degree with mark sheets</li>
+<li>SC, ST or OBC certificate. An OBC certificate should be issued on or after 1 June 2026</li>
+<li>Experience letters with dates and duties</li>
+<li>Proof of pay, for people who are working now</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Application Form</td><td><a href="https://www.midhani-india.in" target="_blank" rel="nofollow noopener">Open Careers Page</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://midhani-india.in/WordPress-content/uploads/2018/11/Detailed-Advertisement_SRD_Final_English.pdf" target="_blank" rel="nofollow noopener">Open Notice (PDF)</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://www.midhani-india.in" target="_blank" rel="nofollow noopener">midhani-india.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. Can general candidates apply?</h3>
+<p style="font-size:20px;line-height:1.9;">No. All 17 posts are backlog posts for SC, ST and OBC.</p>
+<h3 style="font-size:22px;">2. Do I get age relaxation as well?</h3>
+<p style="font-size:20px;line-height:1.9;">The age limits in the notice are printed for each reserved post. Ask the HR office if your age is above the printed limit.</p>
+<h3 style="font-size:22px;">3. Will the trainees get a regular job?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice says trainees are absorbed after one year of training.</p>
+<h3 style="font-size:22px;">4. Is the written test in Telugu or Hindi?</h3>
+<p style="font-size:20px;line-height:1.9;">No, only in English.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notice as available on 24 December 2026. Please match dates, fee and eligibility with the <a href="https://midhani-india.in/WordPress-content/uploads/2018/11/Detailed-Advertisement_SRD_Final_English.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
+JOB_CONTENT["gmc-guwahati-multi-purpose-assistant-2026-12"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-24">Published: 24 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Guwahati Municipal Corporation is taking <strong>12 Multi Purpose Assistants</strong> for its Metropolitan Surveillance Unit, which watches public health in the city. The pay is Rs. 25,000 a month.</p>
+
+<p style="font-size:20px;line-height:1.9;">The qualification is unusual: a degree that had <strong>Statistics as a subject</strong>, together with PGDCA. If you have both, you may have far fewer rivals than for an ordinary assistant post.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Organisation</th><td>Guwahati Municipal Corporation (GMC)</td></tr>
+<tr><th>Advertisement No.</th><td>GPR/59/2025/842, dated 18 December 2026</td></tr>
+<tr><th>Total Posts</th><td>12 (no category-wise list in the notice)</td></tr>
+<tr><th>Form Dates</th><td>21 December 2026 to <strong>11 January 2027</strong>, midnight</td></tr>
+<tr><th>Qualification</th><td>Degree with Statistics, and PGDCA or equivalent</td></tr>
+<tr><th>Age</th><td>26 to 37 years on 1 January 2026</td></tr>
+<tr><th>Pay</th><td>Rs. 25,000 a month, fixed</td></tr>
+<tr><th>Job Type</th><td>Contract for 11 months; can be extended</td></tr>
+<tr><th>Fee</th><td>Not mentioned in the notice</td></tr>
+</table>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You studied Statistics in your degree, you hold PGDCA, and you want work experience in public health data.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You need a permanent job. This is an 11-month contract, and an extension depends on your work and the need of the unit.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Does My Degree Count?</h2>
+<p style="font-size:20px;line-height:1.9;">This is the question most people will have. The notice asks for a graduate degree "with Statistics as a subject". Look at your mark sheets, not at the name of the degree:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Your degree</th><th>Our reading of the notice</th></tr>
+<tr><td>B.Sc in Statistics</td><td>Yes, clearly</td></tr>
+<tr><td>B.Sc or B.A. with Statistics as one of the subjects, shown on the mark sheet</td><td>Matches the wording</td></tr>
+<tr><td>B.Com with one paper called Business Statistics</td><td>Doubtful. Ask GMC before you apply</td></tr>
+<tr><td>Mathematics honours with no Statistics subject</td><td>Does not match the wording</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">This table is our reading and not a decision of GMC. The corporation has the last word. For PGDCA, the notice also accepts an equivalent course, so keep the syllabus or a letter from your institute ready.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Experience</h2>
+<p style="font-size:20px;line-height:1.9;">More than three years of work in health programmes is desirable. It is not compulsory, so a person without it can still apply. If you have worked in a health mission, a survey or a hospital records office, write it clearly in the form.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age Limit</h2>
+<p style="font-size:20px;line-height:1.9;">You must be at least 26 and at most 37 on 1 January 2026. Note the year: the date is in 2026, not 2027. The notice does not mention any relaxation for reserved groups.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Selection</h2>
+<p style="font-size:20px;line-height:1.9;">GMC will put the names of shortlisted candidates on the application website and call them for an interview or a test. The notice does not give marks or a syllabus. Good things to revise are:</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Averages, percentages, rates and simple charts</li>
+<li>Spreadsheet work: sorting, filters, formulas and pivot tables</li>
+<li>What disease surveillance means, and common city diseases such as dengue</li>
+<li>Why you want to work with health data, and any survey you have done</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open <a href="https://gmc.xamtechinnovation.com" target="_blank" rel="nofollow noopener">gmc.xamtechinnovation.com</a>. This address is printed in the GMC notice.</li>
+<li>Fill in the form once. If you send more than one, the one with the higher registration number is taken, if it is complete.</li>
+<li>Enter your employment exchange registration number of Assam.</li>
+<li>Upload self-attested certificates.</li>
+<li>Save the acknowledgement. You do not have to post any paper to GMC.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents to Keep Ready</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Degree mark sheets that show Statistics</li>
+<li>PGDCA certificate</li>
+<li>Assam employment exchange registration</li>
+<li>PAN card or another photo ID with address</li>
+<li>Experience certificates, if any</li>
+<li>No-objection certificate, if you work for the government now</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online</td><td><a href="https://gmc.xamtechinnovation.com" target="_blank" rel="nofollow noopener">Open Application Page</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://gmc.assam.gov.in/sites/default/files/public_utility/Advertizement%20for%20MPA_0.pdf" target="_blank" rel="nofollow noopener">Open Notice (PDF)</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://gmc.assam.gov.in" target="_blank" rel="nofollow noopener">gmc.assam.gov.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. Is there a fee?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice does not mention one. Be careful if anybody asks you for money.</p>
+<h3 style="font-size:22px;">2. Can I apply on paper?</h3>
+<p style="font-size:20px;line-height:1.9;">No. Only online forms are accepted.</p>
+<h3 style="font-size:22px;">3. Whom can I ask?</h3>
+<p style="font-size:20px;line-height:1.9;">GMC gives this number: 0361-2540525, and the email guwahaticom@gmail.com.</p>
+<h3 style="font-size:22px;">4. Will the job become permanent?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice does not promise that.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notice as available on 24 December 2026. Please match dates, fee and eligibility with the <a href="https://gmc.assam.gov.in/sites/default/files/public_utility/Advertizement%20for%20MPA_0.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
+JOB_CONTENT["indian-oil-guwahati-digboi-apprentice-2026-27"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-24">Published: 24 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Indian Oil is taking <strong>54 apprentices at its two refineries in Assam</strong>: 20 at Guwahati and 34 at Digboi. There is no written test. A merit list is made from the marks in your degree or diploma.</p>
+
+<p style="font-size:20px;line-height:1.9;">The two notices close one day apart: <strong>Guwahati on 31 December 2026</strong> and <strong>Digboi on 1 January 2027</strong>, both at 5 PM. The form has two separate steps, so start today.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Organisation</th><td>Indian Oil Corporation Limited (IOCL)</td></tr>
+<tr><th>Total Seats</th><td>54 (Guwahati 20, Digboi 34)</td></tr>
+<tr><th>Last Date</th><td>Guwahati <strong>31 December 2026</strong>, Digboi <strong>1 January 2027</strong>, 5 PM</td></tr>
+<tr><th>Qualification</th><td>B.Sc, diploma, or 12th with a data entry certificate, by trade</td></tr>
+<tr><th>Marks Needed</th><td>50%; 45% for SC, ST and PwBD on reserved seats</td></tr>
+<tr><th>Age</th><td>18 to 24 years on 30 November 2026</td></tr>
+<tr><th>Fee</th><td>None mentioned</td></tr>
+<tr><th>Stipend</th><td>As per the Apprentices Act; the notices give no amount</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Seats: Guwahati and Digboi Side by Side</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Trade and course</th><th>Guwahati</th><th>Digboi</th></tr>
+<tr><td><strong>Attendant Operator (Chemical Plant)</strong> (12 months): B.Sc with Maths, Physics, Chemistry or Industrial Chemistry</td><td>9</td><td>24</td></tr>
+<tr><td><strong>Boiler</strong> (24 months): Same B.Sc</td><td>3</td><td>2</td></tr>
+<tr><td><strong>Technician, Chemical</strong> (12 months): Diploma in Chemical, Petrochemical or Refinery Engineering</td><td>6</td><td>5</td></tr>
+<tr><td><strong>Technician, Instrumentation</strong> (12 months): Diploma in Instrumentation and related branches</td><td>2</td><td>2</td></tr>
+<tr><td><strong>Data Entry Operator</strong> (12 months): 12th with a Domestic Data Entry Operator certificate</td><td>No seat</td><td>1</td></tr>
+<tr><td><strong>Total</strong></td><td><strong>20</strong></td><td><strong>34</strong></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The seats are tentative and can change.</p>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You have a B.Sc with Physics, Chemistry and Maths and good marks. Digboi alone has 24 Attendant Operator seats.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You have a B.Tech, MBA, MCA or another higher degree, or one year or more of work experience after your course. The notices do not allow you. Distance and part-time courses are not accepted either.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Which Refinery Should You Choose?</h2>
+<p style="font-size:20px;line-height:1.9;">You can choose only one trade in a notice. Applying for two trades leads to rejection. Think about these points:</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>B.Sc:</strong> Digboi has more than twice as many operator seats (24 against 9), so your chance on the merit list is likely to be better there.</li>
+<li><strong>Chemical diploma:</strong> the numbers are close, 6 and 5. But at Digboi none of the 5 seats is for the general category. At Guwahati 3 are.</li>
+<li><strong>Boiler:</strong> the training takes two years. Choose it only if you can stay that long.</li>
+<li><strong>Place:</strong> Guwahati is a big city. Digboi is a small oil town in Upper Assam. Ask about a place to stay before you decide.</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">The Two-Step Form</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li><strong>Step 1:</strong> register on the government portal. B.Sc and data entry candidates use NAPS (apprenticeshipindia.gov.in). Diploma candidates use NATS (nats.education.gov.in).</li>
+<li>Find the refinery by its establishment number. Guwahati: NAPS E08191800001, NATS EASKMC000002. Digboi: NAPS E01201800001, NATS EASTIC000002. Apply to it.</li>
+<li><strong>Step 2:</strong> fill in the online form of Indian Oil. It is linked from the <a href="https://iocl.com/apprenticeships" target="_blank" rel="nofollow noopener">Indian Oil apprenticeship page</a> and the notice.</li>
+<li>Use the same email and mobile number in both steps.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">If you do only one step, your application is not complete.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Selection and Dates</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Step</th><th>Guwahati</th><th>Digboi</th></tr>
+<tr><td>List for document checking (tentative)</td><td>6 January 2027</td><td>10 January 2027</td></tr>
+<tr><td>Document checking (tentative)</td><td>12 to 18 January</td><td>15 to 20 January</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">If two people have the same marks, the older one comes first, and then the one with more marks in Class 10. After document checking there is a medical test. A CGPA must be changed into a percentage with a certificate from your college.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age Relaxation</h2>
+<p style="font-size:20px;line-height:1.9;">SC and ST get 5 more years and OBC (non-creamy layer) 3, on reserved seats. Persons with disabilities get 10 years.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents to Keep Ready</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Class 10 certificate; it is the only accepted proof of age</li>
+<li>Mark sheets and certificate of your degree or diploma</li>
+<li>CGPA conversion certificate, if you have a CGPA</li>
+<li>Category certificate in the format of the notice</li>
+<li>Printout of the NAPS or NATS registration</li>
+<li>Affidavit in the Annexure A format, and a photo ID</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply and Step 2 Form</td><td><a href="https://iocl.com/apprenticeships" target="_blank" rel="nofollow noopener">Open Apprenticeship Page</a></td></tr>
+<tr><td>Guwahati Notice</td><td><a href="https://iocl.com/admin/img/Apprenticeships/Files/194d6fe63e0b4cf89eb9dd3e44219140.pdf" target="_blank" rel="nofollow noopener">Open Notice (PDF)</a></td></tr>
+<tr><td>Digboi Notice</td><td><a href="https://iocl.com/admin/img/Apprenticeships/Files/f91812c4556d4e86bbab7a58920aa03a.pdf" target="_blank" rel="nofollow noopener">Open Notice (PDF)</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://iocl.com" target="_blank" rel="nofollow noopener">iocl.com</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. Will I get a permanent job after training?</h3>
+<p style="font-size:20px;line-height:1.9;">The notices say Indian Oil has no duty to give a job after the training. But an apprentice certificate helps in many PSU forms.</p>
+<h3 style="font-size:22px;">2. Can people from outside Assam apply?</h3>
+<p style="font-size:20px;line-height:1.9;">Read the eligibility section of the notice for your refinery. The merit list is by marks.</p>
+<h3 style="font-size:22px;">3. Is there an exam?</h3>
+<p style="font-size:20px;line-height:1.9;">No.</p>
+<h3 style="font-size:22px;">4. Whom can I call?</h3>
+<p style="font-size:20px;line-height:1.9;">Guwahati: 0361-2657001. Digboi: 03751-263133.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notice as available on 24 December 2026. Please match dates, fee and eligibility with the <a href="https://iocl.com/admin/img/Apprenticeships/Files/f91812c4556d4e86bbab7a58920aa03a.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
+JOB_CONTENT["apsrtc-medical-officer-recruitment-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-24">Published: 24 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">The state bus corporation of Andhra Pradesh runs its own hospital and dispensaries for its staff. It now needs <strong>7 Medical Officers (General)</strong> on contract, at Rs. 61,960 a month.</p>
+
+<p style="font-size:20px;line-height:1.9;">Time is very short. The paper application has to <strong>reach Vijayawada by 5:30 PM on 29 December 2026</strong>. APSRTC says it is not responsible for delays in the post.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Organisation</th><td>Andhra Pradesh State Road Transport Corporation</td></tr>
+<tr><th>Notice Date</th><td>15 December 2026</td></tr>
+<tr><th>Total Posts</th><td>7 (provisional)</td></tr>
+<tr><th>Form Must Reach By</th><td><strong>29 December 2026, 5:30 PM</strong></td></tr>
+<tr><th>Qualification</th><td>MBBS, one-year internship, medical council registration, 3 years of experience</td></tr>
+<tr><th>Age</th><td>Not above 34 years on 1 July 2026</td></tr>
+<tr><th>Fee</th><td>Rs. 400 by demand draft, not returned</td></tr>
+<tr><th>Pay</th><td>Rs. 61,960 a month, fixed; no other allowances</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Where Are the Posts?</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Place</th><th>Posts</th></tr>
+<tr><td>APSRTC Central Hospital, Vidyadharapuram, Vijayawada</td><td>2</td></tr>
+<tr><td>Dispensary, Rajahmundry</td><td>1</td></tr>
+<tr><td>Dispensary, Anakapalli</td><td>1</td></tr>
+<tr><td>Dispensary, Amalapuram</td><td>1</td></tr>
+<tr><td>Dispensary, Bhimavaram</td><td>1</td></tr>
+<tr><td>Dispensary, Madanapalle</td><td>1</td></tr>
+<tr><td><strong>Total</strong></td><td><strong>7</strong></td></tr>
+</table>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You are an MBBS doctor below 34 with three years of work after your internship, and you want regular general practice in a fixed place.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You finished your internship recently. Three years of experience in a government, recognised, missionary or private hospital is a must. Also think twice if you plan to leave for PG soon; see the contract rules below.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Contract Rules to Read Before You Sign</h2>
+<p style="font-size:20px;line-height:1.9;">Many doctors look only at the salary. These conditions matter as much:</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>The contract is for one year at first and can be extended if your work is satisfactory.</li>
+<li>You must serve at least 6 months. If you leave earlier, you pay six months of notice pay. At Rs. 61,960 a month that is about Rs. 3.72 lakh.</li>
+<li>After 6 months you can leave with one month of notice.</li>
+<li>You get one day of casual leave for each completed month and no other leave.</li>
+<li>There is no DA, HRA or other allowance. Tax is cut from the pay, and you join the Provident Fund.</li>
+<li>APSRTC can end the contract at any time, and there is no claim to a permanent post.</li>
+<li>You get one week of training at the Vijayawada hospital first.</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">If a PG result or another selection may come in the next few months, the six-month rule can cost you a lot. Decide with that in mind.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Selection</h2>
+<p style="font-size:20px;line-height:1.9;">There is no written test in the notice. APSRTC looks at your final-year MBBS marks, any PG degree or diploma, your experience and an interview. A PG qualification gives extra marks. The weight of each part is not printed. Doctors with a foreign MBBS must have passed the FMGE.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply in Time</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Download the form and the notice from the <a href="https://apsrtc.ap.gov.in/Recruitments.php" target="_blank" rel="nofollow noopener">APSRTC recruitment page</a>.</li>
+<li>Get a demand draft of Rs. 400 in the name written in the notice.</li>
+<li>Fill in the form, paste a recent photo and attach self-attested copies.</li>
+<li>Write on the envelope: Application for the post of Medical Officer on contract basis.</li>
+<li>Address: Chief Manager (Personnel) and Board Secretary, VC&MD Office, RTC House, NTR Administrative Block, PNBS, Vijayawada 520013.</li>
+<li>Because of the short time, ask the office on 9959224900 whether you can hand the form in. The notice counts only forms that arrive in time.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents to Attach</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>10th (SSC) certificate</li>
+<li>MBBS certificate, mark sheets and internship certificate</li>
+<li>Andhra Pradesh or other state medical council registration</li>
+<li>PG degree or diploma with registration, if any</li>
+<li>Experience certificate in the form given with the notice</li>
+<li>Copy of Aadhaar</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Application Form</td><td><a href="https://apsrtc.ap.gov.in/Recruitments.php" target="_blank" rel="nofollow noopener">Open APSRTC Recruitment Page</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://apsrtc.ap.gov.in/Tenders/Medical_Officers_Contract_basis.pdf" target="_blank" rel="nofollow noopener">Open Notice (PDF)</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://apsrtc.ap.gov.in" target="_blank" rel="nofollow noopener">apsrtc.ap.gov.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. Is there age relaxation?</h3>
+<p style="font-size:20px;line-height:1.9;">We did not find any in the notice.</p>
+<h3 style="font-size:22px;">2. Can I choose the place?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice lists the places. Ask the office how the posting is decided.</p>
+<h3 style="font-size:22px;">3. Is the post permanent?</h3>
+<p style="font-size:20px;line-height:1.9;">No, it is a contract.</p>
+<h3 style="font-size:22px;">4. I have an Andhra Pradesh registration that is still in process. Can I apply?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice asks for registration. Call the office before you send the draft.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notice as available on 24 December 2026. Please match dates, fee and eligibility with the <a href="https://apsrtc.ap.gov.in/Tenders/Medical_Officers_Contract_basis.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
+JOB_CONTENT["kerala-fire-rescue-officer-driver-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-24">Published: 24 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">The driver of a fire engine does much more than drive. Kerala PSC has invited applications for <strong>Fire and Rescue Officer (Driver) Trainee</strong> in the Fire and Rescue Services, Category No. 196/2026.</p>
+
+<p style="font-size:20px;line-height:1.9;">You need a 12th pass, a heavy vehicle licence with badge and a fit body. There is no fee. The form closes at midnight on <strong>30 December 2026</strong>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Organisation</th><td>Kerala Public Service Commission</td></tr>
+<tr><th>Department</th><td>Fire and Rescue Services</td></tr>
+<tr><th>Category No.</th><td>196/2026</td></tr>
+<tr><th>Number of Posts</th><td>Anticipated; no number is given</td></tr>
+<tr><th>Last Date</th><td><strong>30 December 2026</strong>, midnight</td></tr>
+<tr><th>Qualification</th><td>Plus Two or equal, and a heavy vehicle licence with badge</td></tr>
+<tr><th>Age</th><td>18 to 30; born from 2 January 1996 to 1 January 2008</td></tr>
+<tr><th>Fee</th><td>None</td></tr>
+<tr><th>Pay</th><td>Rs. 27,900 to Rs. 63,700</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Who Can Apply?</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Men only. The notice says women and differently abled candidates are not eligible.</li>
+<li>You need a valid licence to drive heavy goods vehicles or heavy passenger vehicles, with badge.</li>
+<li>The licence must stay valid at every stage, up to the physical test. If it ends in 2027, renew it early.</li>
+<li>A Diploma in Computer Application is a preference, not a must.</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">OBC, SC and ST candidates get the usual age relaxation of Kerala PSC.</p>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You already hold the heavy licence, you are close to the height limit or above it, and you exercise often.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You have only a light vehicle licence, or you wear glasses. The eyes are tested without glasses, and there is no time to get a heavy licence before 30 December.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Body Standards</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Measure</th><th>General</th><th>SC and ST</th></tr>
+<tr><td>Height (without shoes)</td><td>165 cm</td><td>160 cm</td></tr>
+<tr><td>Weight</td><td>50 kg</td><td>48 kg</td></tr>
+<tr><td>Chest</td><td>81 cm</td><td>76 cm</td></tr>
+<tr><td>Chest expansion</td><td>5 cm</td><td>5 cm</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Each eye must have 6/6 distant vision and 0.5 near vision without glasses. Colour blindness and squint are not accepted.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Physical Test: Pick Your Best Five</h2>
+<p style="font-size:20px;line-height:1.9;">There are eight events and you must pass at least five. You do not have to be good at all of them.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Event</th><th>Standard</th></tr>
+<tr><td>100 metre run</td><td>14 seconds</td></tr>
+<tr><td>High jump</td><td>132.20 cm</td></tr>
+<tr><td>Long jump</td><td>457.20 cm</td></tr>
+<tr><td>Shot put (7.26 kg)</td><td>609.60 cm</td></tr>
+<tr><td>Cricket ball throw</td><td>60.96 metres</td></tr>
+<tr><td>Rope climbing (hands only)</td><td>365.80 cm</td></tr>
+<tr><td>Pull-ups</td><td>8 times</td></tr>
+<tr><td>1,500 metre run</td><td>5 minutes 44 seconds</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><strong>A way to choose:</strong> time yourself once in each event this week. Mark the ones you pass today, then the ones where you are within 10% of the standard. Train those first. Most people improve quickly in the 1,500 metres and pull-ups, while high jump and rope climbing need a coach and equipment. Keep six events ready, so that one bad attempt does not end your chance.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What Happens After You Apply</h2>
+<p style="font-size:20px;line-height:1.9;">Kerala PSC does not print the test plan in this notice. Usually a test date and syllabus are put on the PSC website later. The heavy driving skill itself is important for this post, so stay in practice. The number of posts is not fixed, because the list is used as vacancies come.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open <a href="https://www.keralapsc.gov.in" target="_blank" rel="nofollow noopener">keralapsc.gov.in</a> and complete One Time Registration, if you have not done it before.</li>
+<li>Log in to your profile, find Category No. 196/2026 and click Apply Now.</li>
+<li>Check your name, date of birth, community and qualification first. The form cannot be changed after you submit it.</li>
+<li>Your profile photo must follow the PSC rules: your name and the date of the photo are printed at the bottom.</li>
+<li>Save a copy from "My applications". If a test is announced, you must confirm in your profile that you will write it. Without this your application is rejected.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents to Keep Ready</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Plus Two and SSLC certificates</li>
+<li>Heavy vehicle licence with badge</li>
+<li>Community or non-creamy-layer certificate, where it applies</li>
+<li>Aadhaar card</li>
+<li>Computer diploma, if you have one</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online</td><td><a href="https://www.keralapsc.gov.in" target="_blank" rel="nofollow noopener">Open Kerala PSC</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-196-2026.pdf" target="_blank" rel="nofollow noopener">Open Notice (PDF)</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://www.keralapsc.gov.in" target="_blank" rel="nofollow noopener">keralapsc.gov.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. I have a heavy licence but no badge. Can I apply?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice asks for a licence with badge. Do not apply without checking with PSC.</p>
+<h3 style="font-size:22px;">2. Can people from other states apply?</h3>
+<p style="font-size:20px;line-height:1.9;">Read the general conditions of Kerala PSC. Daily work and training are in Kerala, so Malayalam is very useful.</p>
+<h3 style="font-size:22px;">3. Is there a fee?</h3>
+<p style="font-size:20px;line-height:1.9;">No.</p>
+<h3 style="font-size:22px;">4. Where can I see other Kerala PSC jobs?</h3>
+<p style="font-size:20px;line-height:1.9;">See the <a href="/jobs/kerala-police-constable-trainee-227-2026.html">Kerala Police Constable Trainee</a> page, open until 20 January 2027.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notice as available on 24 December 2026. Please match dates, fee and eligibility with the <a href="https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-196-2026.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
+JOB_CONTENT["kerala-beat-forest-officer-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-24">Published: 24 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Kerala PSC is filling <strong>9 posts of Beat Forest Officer</strong> that stayed empty in an earlier recruitment. These are NCA posts, which means "no candidate available". Each one is kept for one community in one district.</p>
+
+<p style="font-size:20px;line-height:1.9;">If your community and district are in the table below, only a few people can compete with you. If not, you cannot apply. The form closes on <strong>30 December 2026</strong>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Organisation</th><td>Kerala Public Service Commission</td></tr>
+<tr><th>Department</th><td>Forest and Wildlife</td></tr>
+<tr><th>Category No.</th><td>215/2026 to 220/2026</td></tr>
+<tr><th>Total Posts</th><td>9</td></tr>
+<tr><th>Last Date</th><td><strong>30 December 2026</strong>, midnight</td></tr>
+<tr><th>Qualification</th><td>Plus Two or equal</td></tr>
+<tr><th>Age</th><td>19 to 37 years; SC and ST 19 to 39</td></tr>
+<tr><th>Fee</th><td>None</td></tr>
+<tr><th>Pay</th><td>Rs. 27,900 to Rs. 63,700</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Find Your Community and District</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category No.</th><th>Community</th><th>District and posts</th></tr>
+<tr><td>215/2026</td><td>Scheduled Caste</td><td>Kannur 1</td></tr>
+<tr><td>216/2026</td><td>Scheduled Tribe</td><td>Wayanad 1, Thiruvananthapuram 1</td></tr>
+<tr><td>217/2026</td><td>Muslim</td><td>Wayanad 2, Ernakulam 1, Kottayam 1</td></tr>
+<tr><td>218/2026</td><td>Hindu Nadar</td><td>Idukki 1</td></tr>
+<tr><td>219/2026</td><td>Ezhava, Billava, Thiyya</td><td>Thiruvananthapuram 1</td></tr>
+<tr><td>220/2026</td><td>Viswakarma</td><td>Palakkad 1</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">An application from any other community is rejected. A person who already works as Beat Forest Officer in any district cannot apply.</p>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> Your community is in the table, you passed 12th, and you can run 2 km without stopping.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You are looking for desk work. A beat officer walks through the forest in all weather, often far from a town. The first year is spent at a forest training school.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Age: Check Your Birth Date</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>You must be born between</th></tr>
+<tr><td>SC and ST</td><td>2 January 1987 to 1 January 2007</td></tr>
+<tr><td>Other communities in the table</td><td>2 January 1989 to 1 January 2007</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Physical Standards</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Test</th><th>Men</th><th>Women</th></tr>
+<tr><td>Height</td><td>168 cm (SC and ST 160)</td><td>157 cm (SC and ST 150)</td></tr>
+<tr><td>Chest</td><td>81 cm with 5 cm expansion</td><td>Not measured</td></tr>
+<tr><td>Events to pass</td><td>5 of 8</td><td>5 of 9</td></tr>
+<tr><td>2 km run</td><td>13 minutes</td><td>15 minutes</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Eyesight must be 6/6 in each eye without glasses. Normal colour vision and hearing are needed, and night blindness is not accepted. Differently abled candidates are not eligible.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">A Four-Week Plan for the 2 km Run</h2>
+<p style="font-size:20px;line-height:1.9;">The run can end the chance of a good candidate. For men, 13 minutes means 6 minutes 30 seconds for each kilometre. For women, 15 minutes means 7 minutes 30 seconds. This is a slow run, not a race, and most healthy people can reach it with practice.</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Week 1:</strong> run 2 minutes, walk 1 minute, eight times. Four days.</li>
+<li><strong>Week 2:</strong> run 5 minutes, walk 1 minute, four times.</li>
+<li><strong>Week 3:</strong> run 2 km without a break. Do not look at the time.</li>
+<li><strong>Week 4:</strong> run 2 km with a watch. Start slowly and keep the speed even.</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">If you have a heart or breathing problem, or chest pain while running, see a doctor before you start.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open <a href="https://www.keralapsc.gov.in" target="_blank" rel="nofollow noopener">keralapsc.gov.in</a> and complete One Time Registration, if you have not done it before.</li>
+<li>Log in to your profile, find Category No. 215 to 220/2026, the one for your community and click Apply Now.</li>
+<li>Check your name, date of birth, community and qualification first. The form cannot be changed after you submit it.</li>
+<li>Your profile photo must follow the PSC rules: your name and the date of the photo are printed at the bottom.</li>
+<li>Save a copy from "My applications". If a test is announced, you must confirm in your profile that you will write it. Without this your application is rejected.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents to Keep Ready</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Plus Two and SSLC certificates</li>
+<li>Community certificate; non-creamy-layer certificate for the OBC groups</li>
+<li>Aadhaar card</li>
+<li>Medical certificate from a government doctor, when PSC asks for it</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Training and Probation</h2>
+<p style="font-size:20px;line-height:1.9;">Selected candidates get one year of training at a forest school. Probation is two years of service within three years.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online</td><td><a href="https://www.keralapsc.gov.in" target="_blank" rel="nofollow noopener">Open Kerala PSC</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-215-220-26.pdf" target="_blank" rel="nofollow noopener">Open Notice (PDF)</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://www.keralapsc.gov.in" target="_blank" rel="nofollow noopener">keralapsc.gov.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. What does NCA mean?</h3>
+<p style="font-size:20px;line-height:1.9;">No Candidate Available. The post was reserved for a community, nobody was found, and it is now advertised again for the same community.</p>
+<h3 style="font-size:22px;">2. Can I apply for two districts?</h3>
+<p style="font-size:20px;line-height:1.9;">Each post belongs to one category number and community. Follow the instructions in the notice for choosing the district.</p>
+<h3 style="font-size:22px;">3. Can women apply?</h3>
+<p style="font-size:20px;line-height:1.9;">Yes. The notice gives separate standards for women.</p>
+<h3 style="font-size:22px;">4. Is there a fee?</h3>
+<p style="font-size:20px;line-height:1.9;">No.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notice as available on 24 December 2026. Please match dates, fee and eligibility with the <a href="https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-215-220-26.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
+JOB_CONTENT["kerala-junior-chemist-221-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-24">Published: 24 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Kerala tests the water of its wells and borewells in the laboratories of the Ground Water Department. Kerala PSC has now advertised the post of <strong>Junior Chemist (Hydrochemistry Branch)</strong>, Category No. 221/2026.</p>
+
+<p style="font-size:20px;line-height:1.9;">There is one vacancy today. But the ranked list stays valid for one to three years, so people below the first rank can also get a call if new posts open.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Organisation</th><td>Kerala Public Service Commission</td></tr>
+<tr><th>Department</th><td>Ground Water Department</td></tr>
+<tr><th>Category No.</th><td>221/2026</td></tr>
+<tr><th>Total Posts</th><td>1</td></tr>
+<tr><th>Last Date</th><td><strong>20 January 2027</strong>, midnight</td></tr>
+<tr><th>Qualification</th><td>Master’s degree in Chemistry with 50%, and 3 years of routine analysis in a government laboratory</td></tr>
+<tr><th>Age</th><td>18 to 40; born from 2 January 1986 to 1 January 2008</td></tr>
+<tr><th>Fee</th><td>None</td></tr>
+<tr><th>Pay</th><td>Rs. 51,400 to Rs. 1,10,300</td></tr>
+</table>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You are an M.Sc chemist and have worked for three years on routine analysis in a government laboratory, for example in water, food, soil or pollution testing.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> Your experience is from a private laboratory, a college project or a PhD. The notice asks for a government laboratory.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Your Experience Certificate Decides Everything</h2>
+<p style="font-size:20px;line-height:1.9;">The certificate needs the most care. PSC wants it in the form printed at the end of the notice, given by a state or central government institute and attested by the officer named there. Check these points before you upload anything:</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>It says <strong>routine analytical work</strong>, not only "worked as project assistant".</li>
+<li>The start and end dates add up to three full years.</li>
+<li>The name of the laboratory shows that it belongs to the government.</li>
+<li>The signature, name, post and office seal of the officer are clear.</li>
+<li>The attestation by the enforcement officer is there.</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">Ask your old office for this paper now. A government office can take two or three weeks, and the last date is 20 January.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Is It Worth Applying for One Post?</h2>
+<p style="font-size:20px;line-height:1.9;">A fair question. Three things speak for it. There is no fee. The pay starts at Rs. 51,400, which is good for a laboratory post. And very few people have the government laboratory experience, so the real number of rivals is small. Against it: only one person is sure to be appointed, and it may take a year or more until the list comes out.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Selection</h2>
+<p style="font-size:20px;line-height:1.9;">The notice does not fix the method. PSC may hold a written, OMR or online test. If a test is held, you must confirm in your PSC profile that you will write it. The admission ticket can be downloaded in the last 15 days before the test. Useful topics to revise are water quality parameters, titration, spectrophotometry, sampling and quality control in a laboratory.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age Relaxation</h2>
+<p style="font-size:20px;line-height:1.9;">SC, ST and OBC candidates get the usual relaxation of Kerala PSC.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open <a href="https://www.keralapsc.gov.in" target="_blank" rel="nofollow noopener">keralapsc.gov.in</a> and complete One Time Registration, if you have not done it before.</li>
+<li>Log in to your profile, find Category No. 221/2026 and click Apply Now.</li>
+<li>Check your name, date of birth, community and qualification first. The form cannot be changed after you submit it.</li>
+<li>Your profile photo must follow the PSC rules: your name and the date of the photo are printed at the bottom.</li>
+<li>Save a copy from "My applications". If a test is announced, you must confirm in your profile that you will write it. Without this your application is rejected.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents to Keep Ready</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>M.Sc certificate and mark sheets</li>
+<li>Experience certificate in the PSC form</li>
+<li>SSLC certificate for age</li>
+<li>Community certificate, and non-creamy-layer certificate for OBC</li>
+<li>Aadhaar card</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">After Selection</h2>
+<p style="font-size:20px;line-height:1.9;">It is a regular government post with two years of probation within three years of service.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online</td><td><a href="https://www.keralapsc.gov.in" target="_blank" rel="nofollow noopener">Open Kerala PSC</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-221-26.pdf" target="_blank" rel="nofollow noopener">Open Notice (PDF)</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://www.keralapsc.gov.in" target="_blank" rel="nofollow noopener">keralapsc.gov.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. Does private laboratory experience count?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice asks for work in a government laboratory.</p>
+<h3 style="font-size:22px;">2. Is M.Sc Biochemistry or Applied Chemistry accepted?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice asks for a master’s degree in Chemistry or an equal qualification. Keep an equivalency certificate ready if the name is different.</p>
+<h3 style="font-size:22px;">3. How long is the ranked list valid?</h3>
+<p style="font-size:20px;line-height:1.9;">At least one year and at most three years, or until a new list comes.</p>
+<h3 style="font-size:22px;">4. Is there a fee?</h3>
+<p style="font-size:20px;line-height:1.9;">No.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notice as available on 24 December 2026. Please match dates, fee and eligibility with the <a href="https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-221-26.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
+JOB_CONTENT["aiims-nagpur-faculty-recruitment-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-24">Published: 24 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">AIIMS Nagpur is hiring <strong>72 teachers</strong> across its departments, from Assistant Professor to Professor. More than half of the posts, 40, are for Assistant Professors.</p>
+
+<p style="font-size:20px;line-height:1.9;">There are two last dates. The online form closes on <strong>11 January 2027</strong>. The signed printout must then <strong>arrive by 18 January 2027</strong>. Do not miss the second one.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Organisation</th><td>AIIMS Nagpur</td></tr>
+<tr><th>Advertisement No.</th><td>AIIMS/NGP/Admin I/Faculty/2026/02, dated 12 December 2026</td></tr>
+<tr><th>Total Posts</th><td>72 (65 carried over, 7 vacant)</td></tr>
+<tr><th>Online Last Date</th><td><strong>11 January 2027</strong></td></tr>
+<tr><th>Printed Copy Must Arrive By</th><td><strong>18 January 2027</strong></td></tr>
+<tr><th>Fee</th><td>Rs. 2,000; SC and ST Rs. 500; PwD nil</td></tr>
+<tr><th>Selection</th><td>Interview in Nagpur</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Posts, Experience, Age and Pay</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Seats</th><th>Teaching experience</th><th>Age limit and pay</th></tr>
+<tr><td>Assistant Professor</td><td>40</td><td>3 years</td><td>50 years; Level 12, from Rs. 1,01,500</td></tr>
+<tr><td>Associate Professor</td><td>14</td><td>6 years</td><td>50 years; Level 13A1+, from Rs. 1,38,300</td></tr>
+<tr><td>Additional Professor</td><td>9</td><td>10 years</td><td>58 years; Level 13A2+, from Rs. 1,48,200</td></tr>
+<tr><td>Professor</td><td>9</td><td>14 years</td><td>58 years; Level 14A, from Rs. 1,68,900</td></tr>
+<tr><td><strong>Total</strong></td><td><strong>72</strong></td><td></td><td></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The experience is counted after the qualifying degree. There are special rules for super-speciality subjects. The seats in each department are on page 2 of the notice, so look there first.</p>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You have MD, MS, DM or MCh in the subject and at least three years of teaching experience after it. Teachers with a master’s degree and a doctorate can apply in non-medical subjects such as Biochemistry, Biostatistics or Pharmacology.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You finished your residency less than three years ago, or your department has no seat in the table on page 2.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Which Level Should You Apply For?</h2>
+<p style="font-size:20px;line-height:1.9;">Count your years after the qualifying degree up to 11 January 2027, not up to the interview. Take a surgeon who passed MS in June 2020 and has taught without a break since then. That is about six and a half years, so she is past the 6 years for Associate Professor. With MS passed in June 2021 it is about five and a half, and only the Assistant Professor post is open.</p>
+
+<p style="font-size:20px;line-height:1.9;">Do not count your junior residency. Gaps and part-time work can also be left out by the committee, so write exact dates.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age Relaxation</h2>
+<p style="font-size:20px;line-height:1.9;">OBC candidates get 3 more years, SC and ST 5, persons with disabilities 10, and central government servants and ex-servicemen 5.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open the <a href="https://aiimsnagpur.edu.in/recruitment" target="_blank" rel="nofollow noopener">AIIMS Nagpur recruitment page</a> and download the notice with its application form and Annexures A and B.</li>
+<li>Pay the fee through the link on the website.</li>
+<li>Fill in the application, sign it and scan it with your certificates.</li>
+<li>Upload everything in the online form named in the notice by 11 January 2027.</li>
+<li>Post the printed and signed application to the Executive Director, AIIMS Nagpur. Use Speed Post by about 12 January, so that it arrives before the 18th.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Interview Preparation</h2>
+<p style="font-size:20px;line-height:1.9;">The date and place will be put on the website. Keep a one-page summary with your publications, the courses you have taught, thesis guidance and any patient service or laboratory you set up. A committee has only a few minutes for each person, and a clear page helps both sides.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents to Keep Ready</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>MBBS, MD, MS, DM, MCh or doctorate certificates</li>
+<li>Medical council registration</li>
+<li>Teaching experience certificates with exact dates</li>
+<li>List of publications with copies of the best papers</li>
+<li>Caste, EWS or disability certificate in the central format</li>
+<li>No-objection certificate, if you are in a government job</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online</td><td><a href="https://aiimsnagpur.edu.in/recruitment" target="_blank" rel="nofollow noopener">Open Recruitment Page</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://aiimsnagpur.edu.in/upload/recruitment/Faculty_Advt_2026_02.pdf" target="_blank" rel="nofollow noopener">Open Notice (PDF)</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://aiimsnagpur.edu.in" target="_blank" rel="nofollow noopener">aiimsnagpur.edu.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. Can retired teachers apply?</h3>
+<p style="font-size:20px;line-height:1.9;">Yes. The notice has a contract option for retired faculty, and they do not pay the fee.</p>
+<h3 style="font-size:22px;">2. Is there a written exam?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice speaks of an interview. Check the website for changes.</p>
+<h3 style="font-size:22px;">3. Where will I work?</h3>
+<p style="font-size:20px;line-height:1.9;">At AIIMS Nagpur, in the MIHAN area.</p>
+<h3 style="font-size:22px;">4. Are there other jobs at AIIMS Nagpur now?</h3>
+<p style="font-size:20px;line-height:1.9;">Yes, some contract posts. See the <a href="/jobs/aiims-nagpur-contract-jobs-december-2026.html">AIIMS Nagpur contract jobs page</a>.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notice as available on 24 December 2026. Please match dates, fee and eligibility with the <a href="https://aiimsnagpur.edu.in/upload/recruitment/Faculty_Advt_2026_02.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
+JOB_CONTENT["aiims-nagpur-contract-jobs-december-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-24">Published: 24 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">AIIMS Nagpur has put out <strong>four small notices for contract and project jobs</strong> in December 2026. Each has its own form, rules and last date, and it is easy to mix them up. This page brings them together.</p>
+
+<p style="font-size:20px;line-height:1.9;">Two of them close on <strong>31 December 2026</strong>, one on 2 January and one on 21 January 2027. None of these jobs is permanent.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Organisation</th><td>AIIMS Nagpur, Maharashtra</td></tr>
+<tr><th>Type of Job</th><td>Contract or research project</td></tr>
+<tr><th>Notices</th><td>4</td></tr>
+<tr><th>Last Dates</th><td>31 December 2026, 2 January 2027 and 21 January 2027</td></tr>
+<tr><th>Pay</th><td>Rs. 21,600 to Rs. 1,08,320 a month, by post</td></tr>
+<tr><th>How to Apply</th><td>Online form for three notices, paper form by post for one</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">All Posts in One Table</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post and last date</th><th>Needed</th><th>Age and monthly pay</th></tr>
+<tr><td><strong>Project Nurse I</strong><br>Till 2 January</td><td>2-year ANM course</td><td>Up to 30 years, Rs. 21,600</td></tr>
+<tr><td><strong>Project Technical Support I</strong><br>Till 2 January</td><td>10th with science and DMLT, MLT or ITI; or a degree and 1 year of experience</td><td>Up to 35 years, Rs. 21,600</td></tr>
+<tr><td><strong>Research Nurse II</strong><br>Till 31 December</td><td>GNM or B.Sc Nursing with council registration</td><td>Up to 30 years, Rs. 24,000</td></tr>
+<tr><td><strong>Technologist, Nuclear Medicine</strong><br>Till 31 December, 5 PM</td><td>B.Sc in Nuclear Medicine Technology, or B.Sc in life sciences with a PG diploma</td><td>Up to 40 years, Rs. 56,640</td></tr>
+<tr><td><strong>Technical Coordinator</strong><br>Till 21 January</td><td>Master’s in public health or hospital management, or MSW, with 5 years of experience</td><td>21 to 45 years, Rs. 60,000</td></tr>
+<tr><td><strong>Research Scientist I (non-medical)</strong><br>Till 2 January</td><td>Postgraduate degree, or 4-year engineering or IT degree</td><td>Up to 35 years, Rs. 67,200</td></tr>
+<tr><td><strong>Research Scientist I (medical)</strong><br>Till 2 January</td><td>MBBS, BDS or BVSc</td><td>Up to 35 years, Rs. 80,400</td></tr>
+<tr><td><strong>Technical Officer, Nuclear Medicine</strong><br>Till 31 December, 5 PM</td><td>M.Sc in Nuclear Medicine Technology and 5 years of experience</td><td>Up to 40 years, Rs. 89,760</td></tr>
+<tr><td><strong>Senior Technical Officer, Nuclear Medicine</strong><br>Till 31 December, 5 PM</td><td>M.Sc in Nuclear Medicine with 60% and 2 years, or M.Sc with a PG diploma</td><td>Up to 40 years, Rs. 1,08,320</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The three nuclear medicine posts have two vacancies each, all unreserved. The Research Nurse and Coordinator notices have one vacancy each. In the project of the Radiation Oncology department there is one vacancy for each post.</p>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You are a nurse, laboratory technician or nuclear medicine graduate who wants the AIIMS name on the CV, and you can start soon.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You would have to leave a steady job. The project posts are for 6 months at first, the nuclear medicine contracts for up to 11 months, and the coordinator post for one year.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Which Post for Which Course?</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>ANM:</strong> Project Nurse I is the only post here that accepts ANM.</li>
+<li><strong>GNM or B.Sc Nursing:</strong> Research Nurse II. One year in a hospital, best in maternity care, is preferred.</li>
+<li><strong>DMLT or ITI after 10th with science:</strong> Project Technical Support I.</li>
+<li><strong>MSW:</strong> Technical Coordinator, if you have five years in public health.</li>
+<li><strong>BAMS:</strong> the project notice says BAMS doctors can also apply for the medical Research Scientist post.</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">How the Pay Is Made Up</h2>
+<p style="font-size:20px;line-height:1.9;">Project jobs quote a basic amount and add 20% for house rent. For example, Project Nurse I gets Rs. 18,000 + Rs. 3,600 = Rs. 21,600. Nuclear medicine and coordinator pay is one fixed amount. There is no rise during the contract, so ask about tax and leave before you join.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open the <a href="https://aiimsnagpur.edu.in/recruitment" target="_blank" rel="nofollow noopener">AIIMS Nagpur recruitment page</a> and download the notice of your post.</li>
+<li><strong>Project posts and Research Nurse:</strong> fill in the online form and upload the scanned application with certificates. Send a separate form for each project post.</li>
+<li><strong>Nuclear medicine:</strong> pay Rs. 1,000 first (SC, ST and PwBD nil). Then fill in the online form with the receipt.</li>
+<li><strong>Technical Coordinator:</strong> send the paper form by Speed Post or Registered Post to the Deputy Director (Admin), AIIMS Nagpur, Plot 2, Sector 20, MIHAN, Nagpur 441124.</li>
+<li>For the Research Nurse and nuclear medicine posts, the form link in the PDF is different from the one on the website. Use the recruitment page, and ask the institute if you are not sure.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Selection</h2>
+<p style="font-size:20px;line-height:1.9;">Shortlisted candidates are called for an interview. The dates come later by email or on the website, so check your inbox and spam folder in January.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents to Keep Ready</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>10th certificate for age</li>
+<li>Course certificates and mark sheets</li>
+<li>State nursing council registration for nurses</li>
+<li>Experience certificates with dates</li>
+<li>Category certificate, if you ask for a lower fee</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online</td><td><a href="https://aiimsnagpur.edu.in/recruitment" target="_blank" rel="nofollow noopener">Open Recruitment Page</a></td></tr>
+<tr><td>Nuclear Medicine Notice</td><td><a href="https://aiimsnagpur.edu.in/upload/recruitment/Rolling_Advertisement_Nuclear_Medicine_16122026.pdf" target="_blank" rel="nofollow noopener">Open Notice (PDF)</a></td></tr>
+<tr><td>Research Nurse Notice</td><td><a href="https://aiimsnagpur.edu.in/upload/recruitment/Advt_Research_Nurse_II_CAR_HDP_OBGYN_21122026.pdf" target="_blank" rel="nofollow noopener">Open Notice (PDF)</a></td></tr>
+<tr><td>Project Posts Notice</td><td><a href="https://aiimsnagpur.edu.in/upload/recruitment/Advt_M_LATTICE_Trial_Radiation_Oncology_21122026.pdf" target="_blank" rel="nofollow noopener">Open Notice (PDF)</a></td></tr>
+<tr><td>Coordinator Notice</td><td><a href="https://aiimsnagpur.edu.in/upload/recruitment/Advt_Technical_Coordinator_CoE_Rare_Diseases_22122026.pdf" target="_blank" rel="nofollow noopener">Open Notice (PDF)</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. Can these jobs become permanent?</h3>
+<p style="font-size:20px;line-height:1.9;">The notices do not promise it. Regular AIIMS nursing posts are filled through a separate exam.</p>
+<h3 style="font-size:22px;">2. Is there a fee for the nurse posts?</h3>
+<p style="font-size:20px;line-height:1.9;">The notices do not mention one.</p>
+<h3 style="font-size:22px;">3. Can I apply for two posts?</h3>
+<p style="font-size:20px;line-height:1.9;">Yes, if you fit both. In the project notice you must send separate forms.</p>
+<h3 style="font-size:22px;">4. Is the work outside Nagpur?</h3>
+<p style="font-size:20px;line-height:1.9;">The posts are at AIIMS Nagpur. Ask about field work in the interview.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notice as available on 24 December 2026. Please match dates, fee and eligibility with the <a href="https://aiimsnagpur.edu.in/upload/recruitment/Rolling_Advertisement_Nuclear_Medicine_16122026.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
 JOB_CONTENT["iocl-haldia-refinery-apprentice-2026-27"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-24">Published: 24 December 2026</time>
