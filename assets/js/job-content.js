@@ -1,5 +1,465 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
+JOB_CONTENT["rcfl-officer-finance-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-24">Published: 24 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Rashtriya Chemicals and Fertilizers (RCFL) is looking for <strong>10 Finance Officers in E1 grade</strong>. The total pay starts at about Rs. 83,880 a month. The form opened on 24 December 2026 and closes on <strong>9 January 2027 at 5 PM</strong>.</p>
+<p style="font-size:20px;line-height:1.9;">This is not a job for fresh graduates. You need a CA, a CMA or a finance master's degree, and two years of work as an executive after it.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Organisation</th><td>Rashtriya Chemicals and Fertilizers Limited</td></tr>
+<tr><th>Advertisement No.</th><td>10112026</td></tr>
+<tr><th>Post</th><td>Officer (Finance), E1 grade</td></tr>
+<tr><th>Posts</th><td>10</td></tr>
+<tr><th>Form dates</th><td>24 December 2026 (8 AM) to <strong>9 January 2027</strong> (5 PM)</td></tr>
+<tr><th>Upper age</th><td>34 years general and EWS, 37 OBC, 39 SC</td></tr>
+<tr><th>Fee</th><td>Rs. 1,000 plus GST and bank charges; nil for SC, ST, PwBD, women and ex-servicemen</td></tr>
+<tr><th>Pay scale</th><td>Rs. 40,000 to 1,40,000; about Rs. 83,880 a month in total at the start</td></tr>
+<tr><th>Selection</th><td>Online test 80%, interview 20%</td></tr>
+</table>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You are a CA or CMA, or you have a 2-year MBA or similar degree in finance after a commerce degree, and you have worked with accounts, audit, budgets or tax for two years.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You have an M.Com. The notice says in plain words that M.Com is not considered. Articleship and internship are also not counted as experience.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Do You Qualify? Check in This Order</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li><strong>Qualification:</strong> CA or CMA; or a degree in commerce, accounting or finance and then a two-year full master's course in finance.</li>
+<li><strong>Marks:</strong> with the master's way you need 60% in the final year or in the last two semesters together. For SC candidates it is 55%. No percentage is printed for CA and CMA.</li>
+<li><strong>Work:</strong> two years in an executive post after the qualification, in accounts and finance, including audit, budget or tax. SAP FICO knowledge is a plus.</li>
+<li><strong>Age:</strong> see the next part, because the date is unusual.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Look Closely at the Age Date</h2>
+<p style="font-size:20px;line-height:1.9;">The notice counts the age and eligibility on <strong>1 February 2025</strong>, almost two years before the form opened. We have shown it here as it is printed. If you are now 35, you may still be inside the limit, because you were 33 on that day. In the same way, your qualification and experience are measured on the old date.</p>
+<p style="font-size:20px;line-height:1.9;">A date like this can be corrected later. If your case depends on it, look at the <a href="https://www.rcfltd.com/hrrecruitment/recruitment-1" target="_blank" rel="nofollow noopener">recruitment page of RCFL</a> for a correction before you pay Rs. 1,000.</p>
+<p style="font-size:20px;line-height:1.9;">PwBD candidates get up to 10 more years in general and EWS, 13 in OBC and 15 in SC and ST.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Online Test</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Part</th><th>Questions</th><th>Marks for each</th><th>Total</th></tr>
+<tr><td>Finance and accounts</td><td>50</td><td>2</td><td>100</td></tr>
+<tr><td>English, maths, reasoning, general knowledge</td><td>50</td><td>1</td><td>50</td></tr>
+<tr><td><strong>Together</strong></td><td><strong>100</strong></td><td></td><td><strong>150</strong></td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">You get 90 minutes, in Hindi or English. Marks are cut for wrong answers. We could not confirm how much is cut, so check your call letter before you guess.</p>
+<p style="font-size:20px;line-height:1.9;">Finance questions bring two thirds of the marks. A person with 35 right in finance and 25 in the general part gets 70 + 25 = 95. Another person with 25 in finance and 35 in general gets 50 + 35 = 85. Both have 60 right answers, but the first one is 10 marks ahead before any marks are cut. Give most of your study time to accounting standards, costing, direct tax, GST, audit and budgets.</p>
+<p style="font-size:20px;line-height:1.9;">Use the time in the same way. With 90 minutes, you can plan about 55 minutes for the 50 finance questions and 35 for the rest.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">After the Test</h2>
+<p style="font-size:20px;line-height:1.9;">For each post, 7 people are called for the interview. So about 70 people can be called for 10 posts. In the interview you need at least 50% on average. The final list is made of 80% test and 20% interview. If two people are equal, the one with the higher percentage in the qualifying exam goes first.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Exam Cities</h2>
+<p style="font-size:20px;line-height:1.9;">Bhopal, Delhi, Lucknow, Hyderabad, Bengaluru, Chennai, Guwahati, Kolkata, Mumbai and Nagpur. The company can give you another city than the one you chose.</p>
+<p style="font-size:20px;line-height:1.9;">SC, ST and PwBD candidates from other places get the train or bus fare for the test back. For the interview, all candidates from other places get the third AC train fare.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Where You Will Work</h2>
+<p style="font-size:20px;line-height:1.9;">The place can be Trombay or Thal in Maharashtra, an area office in another state or a project site. The company decides. Company flats are at Thal, and at Trombay only if one is free.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open the <a href="https://ibpsreg.ibps.in/rcffodec26/" target="_blank" rel="nofollow noopener">application page of RCFL on the IBPS site</a>.</li>
+<li>Register with your own email and mobile number. Write your name as it is on your certificates.</li>
+<li>Choose your category carefully. It cannot be changed later.</li>
+<li>Upload the photo, signature, left thumb print and a declaration written by your own hand in English. A signature in capital letters is not accepted. The site can also ask for a live photo from your phone or webcam.</li>
+<li>Upload all certificates now. You get no second chance to add papers.</li>
+<li>Pay the fee once. Do not press back or refresh on the payment page.</li>
+<li>Save the e-receipt and the form.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents to Keep Ready</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>CA or CMA certificate, or the degree and master's mark sheets</li>
+<li>Experience letters that show the post, the dates and the finance work</li>
+<li>Proof of date of birth</li>
+<li>SC, OBC, EWS or disability certificate, if you claim it</li>
+<li>Photo ID with the same name as in the form. A ration card or a learner licence is not accepted</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">Has your name changed after marriage? Bring the marriage certificate, the gazette notice or an affidavit in original, or the name on your ID will not match.</p>
+<p style="font-size:20px;line-height:1.9;">Not from finance? The company also has <a href="/jobs/rcfl-nurse-crane-boiler-operator-2026.html">7 posts by skill test</a> for nurses, X-ray technicians and operators.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online</td><td><a href="https://ibpsreg.ibps.in/rcffodec26/" target="_blank" rel="nofollow noopener">Open Application Page</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://www.rcfltd.com/files/DETAILED%20ADVERTISEMENT%20FOR%20OFFICER%20%20FINANCE%20E1%20GRADE%202026.pdf" target="_blank" rel="nofollow noopener">Open Notice (PDF)</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://www.rcfltd.com" target="_blank" rel="nofollow noopener">rcfltd.com</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. Can a CA who qualified in 2026 apply?</h3>
+<p style="font-size:20px;line-height:1.9;">You need two years of work after the qualification, so a new CA does not meet the rule.</p>
+<h3 style="font-size:22px;">2. Is an M.Com with 70% enough?</h3>
+<p style="font-size:20px;line-height:1.9;">No. M.Com is not considered for this post, whatever the marks are.</p>
+<h3 style="font-size:22px;">3. Do women pay the fee?</h3>
+<p style="font-size:20px;line-height:1.9;">No. Women, SC, ST, PwBD and ex-servicemen pay nothing.</p>
+<h3 style="font-size:22px;">4. When is the online test?</h3>
+<p style="font-size:20px;line-height:1.9;">We did not find a date in the notice. Watch your email and the website of the company.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notice as available on 24 December 2026. Please match dates, fee and eligibility with the <a href="https://www.rcfltd.com/files/DETAILED%20ADVERTISEMENT%20FOR%20OFFICER%20%20FINANCE%20E1%20GRADE%202026.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
+JOB_CONTENT["rcfl-nurse-crane-boiler-operator-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-24">Published: 24 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Rashtriya Chemicals and Fertilizers (RCFL) is a government company with plants at Trombay and Thal in Maharashtra. It has <strong>7 posts</strong> for people who already do the work: crane operators, boiler operators, one nurse and one X-ray technician.</p>
+<p style="font-size:20px;line-height:1.9;">There is no written exam and no interview. You show your work in a <strong>skill test</strong>. The form closes on <strong>2 January 2027 at 5 PM</strong>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Organisation</th><td>Rashtriya Chemicals and Fertilizers Limited</td></tr>
+<tr><th>Advertisement No.</th><td>05122026</td></tr>
+<tr><th>Posts</th><td>7</td></tr>
+<tr><th>Form dates</th><td>19 December 2026 to <strong>2 January 2027</strong> (5 PM)</td></tr>
+<tr><th>Experience</th><td>2 years for every post</td></tr>
+<tr><th>Age, qualification and experience counted on</th><td>1 December 2026</td></tr>
+<tr><th>Fee</th><td>Rs. 700 plus GST and bank charges; nil for SC, ST, women, PwBD and ex-servicemen</td></tr>
+<tr><th>Selection</th><td>Skill test</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Four Kinds of Posts</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Posts</th><th>Upper age</th><th>Total pay a month (about)</th></tr>
+<tr><td>Equipment Attendant (crane operator)</td><td>3, all general</td><td>30</td><td>Rs. 40,100</td></tr>
+<tr><td>Boiler Operator Grade III</td><td>2: 1 general, 1 EWS</td><td>30</td><td>Rs. 44,600</td></tr>
+<tr><td>Nurse Grade II</td><td>1, general</td><td>31</td><td>Rs. 49,000</td></tr>
+<tr><td>X-Ray Technician Grade II</td><td>1, general</td><td>31</td><td>Rs. 49,000</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">The nurse post is also marked for a person with a hearing disability (HH), and one of the 7 posts is for an ex-serviceman. These pay figures are the company's own estimate for the start of the scale, with house rent in a big city.</p>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You have two years of real work after your certificate, and your licence or registration is valid today.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You have only training or apprenticeship behind you. The notice says that training time is not counted as experience. Final-year students should wait for another notice.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">What Each Post Asks For</h2>
+<h3 style="font-size:22px;">Equipment Attendant</h3>
+<p style="font-size:20px;line-height:1.9;">10th pass, a valid heavy vehicle licence and a mobile crane licence. You need two years of work with a heavy vehicle or with a crane of 30 tons or more. A learner licence is not accepted.</p>
+<h3 style="font-size:22px;">Boiler Operator</h3>
+<p style="font-size:20px;line-height:1.9;">10th pass and a Second Class Boiler Attendant certificate, or an NCVT or diploma course as Boiler Attendant with the proper endorsement. A Navy engine-room route also exists. You need two years as a boiler attendant or operator. The certificate must be permanent on 1 December 2026, not provisional.</p>
+<h3 style="font-size:22px;">Nurse</h3>
+<p style="font-size:20px;line-height:1.9;">12th and a 3-year GNM course, or a regular B.Sc Nursing, with 55% in the last year. You need a valid nursing council registration and two years in a hospital with at least 20 beds and an operation theatre.</p>
+<h3 style="font-size:22px;">X-Ray Technician</h3>
+<p style="font-size:20px;line-height:1.9;">12th and a 2-year X-ray or radiography diploma, or a 3-year B.Sc in Radiography, with 55%. Two years of work after it.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What Happens in the Skill Test</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>What you do</th><th>Marks</th></tr>
+<tr><td>Equipment Attendant</td><td>Drive a crane of 30 tons or more 50 metres forward and back, then lift loads</td><td>100</td></tr>
+<tr><td>Boiler Operator</td><td>Practical and technical handling: 80. Safety and computer: 20</td><td>100</td></tr>
+<tr><td>Nurse, X-Ray Technician</td><td>Equipment, patient care, protection and reports: 80. General awareness and computer: 20</td><td>100</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">You need 60 marks to pass. Look at the 20 marks for safety, computer and general awareness. A nurse who gets 45 out of 80 in the practical part needs 15 out of 20 there to reach 60. With 50 in the practical part, 10 are enough. Spend a few evenings on basic computer use and fire and safety rules.</p>
+<p style="font-size:20px;line-height:1.9;">For the crane post, bring a licence that is valid on the day of the test. People whose licence is expired or under renewal are not allowed to sit the test. If yours ends in January or February, begin the renewal now.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Before You Pay Rs. 700</h2>
+<p style="font-size:20px;line-height:1.9;">Go through these questions first. If one answer is "no", do not pay, because the fee is not returned.</p>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Was my certificate complete before 1 December 2026?</li>
+<li>Do I have two full years of work after it, without training time?</li>
+<li>Do my experience letters show the dates and the kind of work? For a nurse: the number of beds. For a crane operator: the tons.</li>
+<li>Is my licence or registration valid?</li>
+<li>Can I work in night shifts? The notice says that all posts have changing shifts, for men and women.</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Age Relaxation</h2>
+<p style="font-size:20px;line-height:1.9;">Ex-servicemen get their years of service plus 3 years. A PwBD candidate can get up to 10 years on a reserved post. No post in this notice is reserved for SC, ST or OBC.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open the <a href="https://ibpsreg.ibps.in/rcflvapdec26/" target="_blank" rel="nofollow noopener">application page of RCFL on the IBPS site</a>.</li>
+<li>Click on "New Registration" and use your own email and mobile number.</li>
+<li>Upload your photo, signature, left thumb print and a declaration in your own handwriting, in English. A signature in capital letters is not accepted.</li>
+<li>Upload your certificates. This is the only chance: papers cannot be added or changed later.</li>
+<li>Pay the fee, if it applies to you, and submit before 5 PM on 2 January 2027.</li>
+<li>Print the form by 17 January 2027.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents to Keep Ready</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>10th certificate for date of birth</li>
+<li>Mark sheets and certificate of the course</li>
+<li>Licence, boiler certificate or nursing registration</li>
+<li>Experience letters</li>
+<li>EWS certificate issued on or after 1 April 2026, if you claim it</li>
+<li>Disability or discharge certificate, if it applies</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">If you already work for the government or a public company, ask your office about a no-objection certificate now.</p>
+<p style="font-size:20px;line-height:1.9;">Did you do a B.Sc in Chemistry? The same company also has <a href="/jobs/rcf-operator-chemical-trainee-2026.html">50 Operator (Chemical) Trainee posts</a>, open until 6 January 2027.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online</td><td><a href="https://ibpsreg.ibps.in/rcflvapdec26/" target="_blank" rel="nofollow noopener">Open Application Page</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://www.rcfltd.com/files/Final%20Detailed%20Advertisement%20direct%20skill%20test%2014122026.pdf" target="_blank" rel="nofollow noopener">Open Notice (PDF)</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://www.rcfltd.com" target="_blank" rel="nofollow noopener">rcfltd.com</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. Will RCFL pay my travel to the test?</h3>
+<p style="font-size:20px;line-height:1.9;">Candidates from other cities get the sleeper class train fare in their bank account, if they hand in the tickets.</p>
+<h3 style="font-size:22px;">2. Can women apply for every post?</h3>
+<p style="font-size:20px;line-height:1.9;">Yes. The notice says that the work and the shifts are the same for all, and women pay no fee.</p>
+<h3 style="font-size:22px;">3. Can I ask for Trombay or Thal?</h3>
+<p style="font-size:20px;line-height:1.9;">No. The company decides the place and does not change it on request.</p>
+<h3 style="font-size:22px;">4. When is the skill test?</h3>
+<p style="font-size:20px;line-height:1.9;">The date is not in the notice. The call letter comes by email and on the website, so check both.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notice as available on 24 December 2026. Please match dates, fee and eligibility with the <a href="https://www.rcfltd.com/files/Final%20Detailed%20Advertisement%20direct%20skill%20test%2014122026.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
+JOB_CONTENT["sebi-grade-a-assistant-manager-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-24">Published: 24 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">SEBI, the regulator of the stock market, will fill <strong>184 posts of Officer Grade A (Assistant Manager)</strong>. This first notice is an early signal. The form is not open yet.</p>
+<p style="font-size:20px;line-height:1.9;">The detailed advertisement and the application link are planned for <strong>29 January 2027</strong>. SEBI has not given a last date and says that the plan can change. You have about five weeks to check your eligibility and begin to study.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Organisation</th><td>Securities and Exchange Board of India (SEBI)</td></tr>
+<tr><th>Post</th><td>Officer Grade A (Assistant Manager)</td></tr>
+<tr><th>Posts</th><td>184 in 7 streams</td></tr>
+<tr><th>Form opens</th><td><strong>29 January 2027</strong> (planned)</td></tr>
+<tr><th>Last date</th><td>Not announced yet</td></tr>
+<tr><th>Age</th><td>Not more than 30 years on 31 December 2026</td></tr>
+<tr><th>Fee</th><td>Rs. 1,000 plus tax; Rs. 100 plus tax for SC, ST and PwBD</td></tr>
+<tr><th>Pay</th><td>Basic pay from Rs. 62,500; about Rs. 1,93,000 a month in Mumbai without a staff flat</td></tr>
+<tr><th>Selection</th><td>Two online exams and an interview</td></tr>
+</table>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You have any degree with 60% marks, or you will sit the final examination before the last date of the form, and you want a well-paid job in finance and regulation.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You want to stay in one city. SEBI can post you to any of its offices and to any department, whatever your stream is.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Which Stream Fits Your Degree?</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Stream</th><th>Posts</th><th>What you need</th></tr>
+<tr><td>General</td><td>125</td><td>Any degree with 60% (50% for SC, ST and PwBD on reserved posts); or a 2-year master's or PG diploma; or CA, CFA, CS or Cost Accountant</td></tr>
+<tr><td>Legal</td><td>26</td><td>Law degree</td></tr>
+<tr><td>Information Technology</td><td>10</td><td>Engineering degree in any branch; or any degree and a 2-year PG in computers or IT</td></tr>
+<tr><td>Research</td><td>10</td><td>2-year master's or PG diploma in subjects such as economics, commerce, finance, statistics or data science</td></tr>
+<tr><td>Official Language</td><td>5</td><td>Master's in Hindi, English, Sanskrit, Economics or Commerce, with the right Hindi and English combination</td></tr>
+<tr><td>Electrical Engineering</td><td>4</td><td>Degree in Electrical Engineering</td></tr>
+<tr><td>Civil Engineering</td><td>4</td><td>Degree in Civil Engineering</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">Two people out of three will come in through the General stream. A B.Com or B.A. graduate with 60% belongs here. If you have less than 60%, look at the other ways in the same row: a two-year master's degree or a CA, CS or CMA qualification also counts, and the notice puts no percentage on them.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Got a CGPA?</h2>
+<p style="font-size:20px;line-height:1.9;">If your university has its own formula, use that one. If it has none, SEBI counts 6.75 on a 10-point scale as 60% and 5.75 as 50%. The marks of the whole course are counted, not only the last year.</p>
+<p style="font-size:20px;line-height:1.9;">For example, Neha has a CGPA of 6.9 and her university gives no formula. She is above 6.75, so she can apply. Arjun has 6.6. He cannot use the 60% way, unless he has a master's degree or a professional qualification.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Check Your Birth Date</h2>
+<p style="font-size:20px;line-height:1.9;">You must be born on <strong>1 January 1997 or later</strong>. Reserved groups get more years under the usual rules, but this first notice does not print the numbers. They will be in the detailed advertisement.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What the Pay Looks Like</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Point</th><th>Amount</th></tr>
+<tr><td>Basic pay at the start</td><td>Rs. 62,500</td></tr>
+<tr><td>Yearly steps at first</td><td>Rs. 3,600 for 4 years, then Rs. 4,050</td></tr>
+<tr><td>Top of the scale</td><td>Rs. 1,26,100 after 17 years</td></tr>
+<tr><td>Total a month in Mumbai, no staff flat</td><td>About Rs. 1,93,000</td></tr>
+<tr><td>Total a month in Mumbai, with staff flat</td><td>About Rs. 1,78,000</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">The probation time is two years. Staff flats are given only if one is free.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How the Selection Works</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Phase</th><th>What happens</th></tr>
+<tr><td>1</td><td>Online exam with two papers</td></tr>
+<tr><td>2</td><td>Online exam with two papers</td></tr>
+<tr><td>3</td><td>Interview</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">The subjects, marks and exam dates are not in this notice. If you study with the pattern of an earlier year, use it only as a guide. The rule for this year comes with the detailed advertisement.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">A Simple Plan Until 29 January</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>This week:</strong> choose your stream and work out your percentage or CGPA. Ask your university for its formula if you do not know it.</li>
+<li><strong>First half of January:</strong> read about what SEBI does: shares, mutual funds, brokers and how investors are protected. The annual report on its website is free.</li>
+<li><strong>Second half of January:</strong> practise maths, reasoning and English every day. They are useful for bank exams too.</li>
+<li><strong>Before 29 January:</strong> scan your photo, signature, degree and category certificate. OBC and EWS candidates should check the date on the certificate.</li>
+<li><strong>From 29 January:</strong> read the detailed advertisement before you pay. The fee is not returned.</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">Are you waiting for such jobs with a general degree? The form for <a href="/jobs/nabard-grade-a-assistant-manager-2026.html">NABARD Grade A</a> is open now, and a part of the preparation is the same.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Free Training for Some Candidates</h2>
+<p style="font-size:20px;line-height:1.9;">SEBI gives free online training before the exam to SC, ST, OBC (non-creamy layer) and PwBD candidates. You must ask for it inside the application form. A later request is not accepted, so look for this question when you fill in the form.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open <a href="https://www.sebi.gov.in" target="_blank" rel="nofollow noopener">sebi.gov.in</a> on or after 29 January 2027 and go to Careers.</li>
+<li>Read the detailed advertisement for the last date, the reservation and the exam cities.</li>
+<li>Fill in the online form. No other way of applying is accepted.</li>
+<li>Tick the free training, if it is meant for you.</li>
+<li>Pay the fee and save the form.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>First notice</td><td><a href="https://www.sebi.gov.in/sebi_data/careerfiles/dec-2026/1798022178792.pdf" target="_blank" rel="nofollow noopener">Open Notice (PDF)</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://www.sebi.gov.in" target="_blank" rel="nofollow noopener">sebi.gov.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. Can final-year students apply?</h3>
+<p style="font-size:20px;line-height:1.9;">Yes. You may apply if your final examination takes place by the last date of the form. You must show the proof at the interview.</p>
+<h3 style="font-size:22px;">2. Do I need work experience?</h3>
+<p style="font-size:20px;line-height:1.9;">No. For the two engineering streams it is only an advantage.</p>
+<h3 style="font-size:22px;">3. How many posts are kept for OBC, SC, ST and EWS?</h3>
+<p style="font-size:20px;line-height:1.9;">The numbers are not in this notice. They come with the detailed advertisement.</p>
+<h3 style="font-size:22px;">4. Can the form open later than 29 January?</h3>
+<p style="font-size:20px;line-height:1.9;">Yes. SEBI says that it may change the date.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notice as available on 24 December 2026. Please match dates, fee and eligibility with the <a href="https://www.sebi.gov.in/sebi_data/careerfiles/dec-2026/1798022178792.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
+JOB_CONTENT["asrb-icar-technical-assistant-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-24">Published: 24 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Did you miss the ICAR Technical Assistant form in December? You have a second chance. On 23 December 2026 the Agricultural Scientists Recruitment Board (ASRB) moved the last date from 17 December to <strong>6 January 2027, 11:59 PM</strong>, and also accepted four more degrees for the agriculture group.</p>
+<p style="font-size:20px;line-height:1.9;">There are <strong>1,393 posts</strong>: 1,254 Technical Assistants (T-3) in the research institutes of ICAR and 139 Senior Technical Assistants (T-4) in Krishi Vigyan Kendras. One exam covers both.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Organisation</th><td>ASRB, for the Indian Council of Agricultural Research (ICAR)</td></tr>
+<tr><th>Notice</th><td>F. No. 2(2)/2025-Exam, 11 November 2026</td></tr>
+<tr><th>Posts</th><td>1,393 (T-3: 1,254, T-4: 139)</td></tr>
+<tr><th>Last date</th><td><strong>6 January 2027</strong> (11:59 PM)</td></tr>
+<tr><th>Qualification</th><td>Degree in your subject; a 3-year engineering diploma is enough for the workshop groups</td></tr>
+<tr><th>Age</th><td>21 to 30 years</td></tr>
+<tr><th>Fee</th><td>Rs. 300 for one post, Rs. 600 for both; half for OBC and EWS; nil for others listed below</td></tr>
+<tr><th>Pay</th><td>T-3: Rs. 29,200 to 92,300; T-4: Rs. 35,400 to 1,12,400</td></tr>
+<tr><th>First exam</th><td>February 2027</td></tr>
+</table>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You have a degree in agriculture, computers, library science, fisheries, veterinary or home science, or a diploma in engineering. General graduates cannot apply, so you compete only with people of your own field.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You can pick only one subject group and the exam is in February. A quarter of the first paper is general agriculture, even for computer and engineering candidates.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">What Changed on 23 December</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>The last date to apply is now 6 January 2027.</li>
+<li>For the agriculture group, degrees in <strong>Forestry, Food Technology, Dairy Technology and Dairy Science</strong> are now accepted as well.</li>
+<li>Age and qualification are counted on <strong>17 December 2026</strong>, the old last date. A degree that comes after that day does not help.</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">The notice of 23 December says nothing about a new date for the fee or for corrections. The old dates for both are over. So fill in the form early and check on the portal that the fee is accepted and the form shows as submitted. If the payment does not open, write to t3t42026@asrb.gov.in.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Find Your Group</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>T-3</th><th>T-4</th><th>Degree or diploma</th></tr>
+<tr><td>Agriculture</td><td>699</td><td>73</td><td>Agriculture, Horticulture, Agricultural Engineering, Agro-forestry, Food Science, Biotechnology, Environmental Science, Home Science, Natural Farming and the four new ones</td></tr>
+<tr><td>Information Technology</td><td>133</td><td>48</td><td>BCA, B.Sc Computer Science or IT; B.Tech in IT, CS or ECE</td></tr>
+<tr><td>Animal Science</td><td>115</td><td>9</td><td>B.V.Sc and A.H.</td></tr>
+<tr><td>Fisheries</td><td>90</td><td>7</td><td>B.F.Sc</td></tr>
+<tr><td>Library</td><td>59</td><td>0</td><td>Bachelor in Library Science</td></tr>
+<tr><td>Civil workshop</td><td>51</td><td>0</td><td>B.Tech or 3-year diploma in Civil</td></tr>
+<tr><td>Agricultural Engineering workshop</td><td>42</td><td>0</td><td>B.Tech or diploma in Agricultural, Mechanical, Textile or Fibre Processing</td></tr>
+<tr><td>Electrical workshop</td><td>35</td><td>0</td><td>B.Tech or diploma in Electrical</td></tr>
+<tr><td>Electronics workshop</td><td>25</td><td>0</td><td>B.Tech or diploma in Electronics or Instrumentation</td></tr>
+<tr><td>Home Science</td><td>5</td><td>2</td><td>Home Science or Community Science</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;"><strong>Fisheries candidates:</strong> B.Sc in Zoology, Aquaculture or Industrial Fisheries is accepted for now, because of an order of the Kerala High Court. The final result depends on the case. Read the <a href="https://asrb.gov.in/UserDocs/__/__f9eea00c-087c-422a-a041-c02633da9658_Notification%20No%20FNo%20222025.pdf" target="_blank" rel="nofollow noopener">notice of 18 December</a> first, because the fee is not returned.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">T-3, T-4 or Both?</h2>
+<p style="font-size:20px;line-height:1.9;">T-4 has higher pay, but it has only 139 posts, and 121 of them are in agriculture and computers. If your group has no T-4 post, for example library or civil, pay only for T-3. If your group has both, you can apply for both in one form and write your order of preference.</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>One post</th><th>Both posts</th></tr>
+<tr><td>General</td><td>Rs. 300</td><td>Rs. 600</td></tr>
+<tr><td>OBC and EWS</td><td>Rs. 150</td><td>Rs. 300</td></tr>
+<tr><td>SC, ST, PwBD, women, transgender, ex-servicemen</td><td>Nil</td><td>Nil</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">A male general candidate from computer science pays Rs. 600 for both. For this he is looked at for 71 general T-3 posts and 24 general T-4 posts.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Posts by Category</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>T-3</th><th>T-4</th><th>Total</th></tr>
+<tr><td>General</td><td>558</td><td>84</td><td>642</td></tr>
+<tr><td>OBC</td><td>281</td><td>25</td><td>306</td></tr>
+<tr><td>SC</td><td>164</td><td>14</td><td>178</td></tr>
+<tr><td>EWS</td><td>160</td><td>10</td><td>170</td></tr>
+<tr><td>ST</td><td>91</td><td>6</td><td>97</td></tr>
+<tr><td><strong>Total</strong></td><td><strong>1,254</strong></td><td><strong>139</strong></td><td><strong>1,393</strong></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Age Limit</h2>
+<p style="font-size:20px;line-height:1.9;">You must be at least 21 and not more than 30 years old. OBC candidates get 3 more years, SC and ST 5 years and PwBD 10 years. Technical staff already working in ICAR have a separate limit of 40 years.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Two Exams</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Point</th><th>Prelims</th><th>Mains</th></tr>
+<tr><td>Questions</td><td>100</td><td>100</td></tr>
+<tr><td>Marks</td><td>100</td><td>300</td></tr>
+<tr><td>Time</td><td>1 hour</td><td>2 hours</td></tr>
+<tr><td>Subjects</td><td>General knowledge, English, maths, general agriculture (25 each)</td><td>Only your own subject</td></tr>
+<tr><td>Marks cut for a wrong answer</td><td>0.25</td><td>1 (one third of the 3 marks)</td></tr>
+<tr><td>When</td><td>February 2027</td><td>Not announced</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">Both are computer tests and there is no interview. You need 30% in general, 25% in OBC and EWS, and 20% in SC, ST and PwBD. The prelims only choose who goes ahead: 15 people for each post. The final list uses the mains.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What Does 15 Per Post Mean for You?</h2>
+<p style="font-size:20px;line-height:1.9;">Take the library group. It has 59 posts, so about 59 x 15 = 885 people can be called for the mains. In the electronics workshop group, it is about 25 x 15 = 375. The list is made separately for each category.</p>
+<p style="font-size:20px;line-height:1.9;">So passing with 30% is usually not enough. You must be among the first 15 for each post in your own group. Many computer and engineering candidates will leave out the 25 agriculture questions. If you learn basic crops, soil, seasons, fertilisers and animal care in January, you can gain marks there that others in your group do not get.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open <a href="https://asrb.gov.in" target="_blank" rel="nofollow noopener">asrb.gov.in</a> and go to the T-3/T-4 Examination 2026 form.</li>
+<li>Choose your group. You can choose only one.</li>
+<li>Choose T-3, T-4 or both, and your order of preference.</li>
+<li>Choose the exam city carefully. It cannot be changed later.</li>
+<li>Upload a photo (JPG, up to 200 KB), a signature (JPG, up to 100 KB) and your certificates (up to 100 KB each).</li>
+<li>Pay the fee through Bharatkosh. A payment without a submitted form does not count.</li>
+<li>Save the final form. Name, category and date of birth cannot be changed after you submit it.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents to Keep Ready</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>10th certificate for date of birth</li>
+<li>Degree or diploma and mark sheets, dated 17 December 2026 or earlier</li>
+<li>SC, ST, OBC non-creamy-layer or EWS certificate, if you claim it</li>
+<li>Disability or discharge certificate, if it applies</li>
+<li>Photo ID; bring the original to the exam</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online</td><td><a href="https://asrb.gov.in" target="_blank" rel="nofollow noopener">Open asrb.gov.in</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://icar.org.in/sites/default/files/2026-11/Notification.pdf" target="_blank" rel="nofollow noopener">Open Notice (PDF)</a></td></tr>
+<tr><td>Last date and new degrees</td><td><a href="https://asrb.gov.in/UserDocs/__/__46c0c7e8-43cf-4431-95a6-3e3ff4002efa_Addendum%20Notice%20ASRB%2023%2012%202026%20(6)%20Hindi.pdf" target="_blank" rel="nofollow noopener">Notice of 23 December (Hindi PDF)</a></td></tr>
+<tr><td>Syllabus</td><td><a href="https://asrb.gov.in/asset/pdf/netSyllabus/T3T4%20Syllabus.pdf" target="_blank" rel="nofollow noopener">Open Syllabus (PDF)</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. Can a B.A. or B.Com graduate apply?</h3>
+<p style="font-size:20px;line-height:1.9;">No. Every group asks for a degree or diploma in its own subject.</p>
+<h3 style="font-size:22px;">2. Can I apply for two groups?</h3>
+<p style="font-size:20px;line-height:1.9;">No. The notice allows only one group for each candidate.</p>
+<h3 style="font-size:22px;">3. Is my B.Tech in Mechanical accepted?</h3>
+<p style="font-size:20px;line-height:1.9;">Yes, in the agricultural engineering workshop group. So is a 3-year diploma in Mechanical.</p>
+<h3 style="font-size:22px;">4. In which language is the exam?</h3>
+<p style="font-size:20px;line-height:1.9;">Hindi and English, except the English part.</p>
+<h3 style="font-size:22px;">5. I turned 31 on 20 December 2026. Can I still apply?</h3>
+<p style="font-size:20px;line-height:1.9;">Age is counted on 17 December 2026, according to the notice of 23 December. On that day you were still 30. The first notice has other words for this, so ask the helpdesk before you pay.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notice as available on 24 December 2026. Please match dates, fee and eligibility with the <a href="https://icar.org.in/sites/default/files/2026-11/Notification.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
 JOB_CONTENT["rrc-wr-act-apprentice-recruitment-2026-27"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-24">Published: 24 December 2026</time>

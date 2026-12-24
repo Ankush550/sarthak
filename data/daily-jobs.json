@@ -1,5 +1,86 @@
 [
  {
+  "id": "rcfl-officer-finance-10112026",
+  "added": "2026-12-24",
+  "title": "RCFL Officer (Finance), E1 grade",
+  "org": "Rashtriya Chemicals and Fertilizers Limited",
+  "posts": 10,
+  "need": "CA or CMA, or commerce degree with a 2-year PG in finance; 2 years of work",
+  "level": "PG",
+  "state": "All India",
+  "last": "2027-01-09",
+  "age": "Up to 34 years general and EWS, 37 OBC, 39 SC; the notice counts it on 1 February 2025",
+  "pay": "Rs. 40,000 to 1,40,000; about Rs. 83,880 a month in total at the start",
+  "fee": "Rs. 1,000 plus GST; nil for SC, ST, PwBD, women and ex-servicemen",
+  "apply": "Online on the IBPS page of RCFL, till 5 PM on the last day",
+  "note": "M.Com is not considered. Articleship does not count as experience.",
+  "link": "https://www.rcfltd.com/files/DETAILED%20ADVERTISEMENT%20FOR%20OFFICER%20%20FINANCE%20E1%20GRADE%202026.pdf",
+  "fits": [
+   "mba"
+  ],
+  "page": "/jobs/rcfl-officer-finance-2026.html"
+ },
+ {
+  "id": "sbi-rajbhasha-adhikari-32-2026",
+  "added": "2026-12-24",
+  "title": "SBI Rajbhasha Adhikari (Official Language Officer)",
+  "org": "State Bank of India",
+  "need": "See the official advertisement",
+  "level": "PG",
+  "state": "All India",
+  "last": "2026-12-30",
+  "apply": "Online on the IBPS page of SBI; the fee must also be paid by 30 December",
+  "note": "Advertisement No. CRPD/SCO/2026-27/32. We could not open the detailed notice, so the number of posts, qualification, age and fee are not shown here. Read them on the SBI website before you apply.",
+  "link": "https://ibpsreg.ibps.in/sbirajmoct26/"
+ },
+ {
+  "id": "rcfl-skill-test-posts-05122026",
+  "added": "2026-12-24",
+  "title": "RCFL Nurse, X-Ray Technician, Boiler Operator and Crane Operator",
+  "org": "Rashtriya Chemicals and Fertilizers Limited",
+  "posts": 7,
+  "need": "GNM or B.Sc Nursing, X-ray diploma, boiler certificate, or 10th with crane licence; 2 years of work",
+  "level": "Other",
+  "state": "Maharashtra",
+  "last": "2027-01-02",
+  "age": "Up to 30 years (crane, boiler) or 31 years (nurse, X-ray) on 1 December 2026",
+  "pay": "About Rs. 40,100 to 49,000 a month in total",
+  "fee": "Rs. 700 plus GST; nil for SC, ST, women, PwBD and ex-servicemen",
+  "apply": "Online on the IBPS page of RCFL, till 5 PM on the last day",
+  "note": "No written exam. Selection is by skill test.",
+  "link": "https://www.rcfltd.com/files/Final%20Detailed%20Advertisement%20direct%20skill%20test%2014122026.pdf",
+  "fits": [
+   "med",
+   "10",
+   "dip"
+  ],
+  "page": "/jobs/rcfl-nurse-crane-boiler-operator-2026.html"
+ },
+ {
+  "id": "asrb-t3-t4-2026",
+  "added": "2026-12-24",
+  "title": "ICAR Technical Assistant and Senior Technical Assistant (last date extended)",
+  "org": "Agricultural Scientists Recruitment Board",
+  "posts": 1393,
+  "need": "Degree in agriculture, IT, library science, fisheries, veterinary or home science; or engineering degree or diploma",
+  "level": "Graduate",
+  "state": "All India",
+  "last": "2027-01-06",
+  "age": "21 to 30 years on 17 December 2026; more for reserved groups",
+  "pay": "T-3: Rs. 29,200 to 92,300; T-4: Rs. 35,400 to 1,12,400",
+  "fee": "Rs. 300 for one post, Rs. 600 for both; half for OBC and EWS; nil for SC, ST, PwBD, women and ex-servicemen",
+  "apply": "Online at asrb.gov.in",
+  "note": "Last date moved from 17 December to 6 January. Forestry, Food Technology, Dairy Technology and Dairy Science are now accepted in the agriculture group.",
+  "link": "https://asrb.gov.in/UserDocs/__/__46c0c7e8-43cf-4431-95a6-3e3ff4002efa_Addendum%20Notice%20ASRB%2023%2012%202026%20(6)%20Hindi.pdf",
+  "fits": [
+   "bca",
+   "be",
+   "dip",
+   "bsc"
+  ],
+  "page": "/jobs/asrb-icar-technical-assistant-2026.html"
+ },
+ {
   "id": "rrc-wr-act-apprentice-02-2026",
   "added": "2026-12-24",
   "title": "Western Railway Act Apprentice",
