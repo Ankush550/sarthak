@@ -1,5 +1,31 @@
 [
  {
+  "id": "goa-ssc-mts-driver-5-2026",
+  "added": "2026-12-24",
+  "title": "Goa SSC MTS, Driver, Sailor and more",
+  "org": "Goa Staff Selection Commission",
+  "posts": 676,
+  "need": "10th or ITI with Konkani and 15 years of residence in Goa; MTS needs 1 year of work experience",
+  "level": "10th",
+  "state": "Goa",
+  "last": "2027-01-04",
+  "link": "https://gssc.goa.gov.in/docs/recruitment/candidates/advertisements/advt-no-5-year-2026-dated-14-12-2026.pdf",
+  "page": "/jobs/goa-ssc-mts-driver-recruitment-2026.html"
+ },
+ {
+  "id": "iit-delhi-non-academic-03-2026",
+  "added": "2026-12-24",
+  "title": "IIT Delhi Technical Assistant, Administrative Assistant and more",
+  "org": "Indian Institute of Technology Delhi",
+  "posts": 200,
+  "need": "Degree or engineering diploma with 55% marks for most posts",
+  "level": "Graduate",
+  "state": "Delhi",
+  "last": "2027-01-22",
+  "link": "https://home.iitd.ac.in/jobs-iitd/uploads/Advt.%20No.%20Rectt.03.2026(DR)%20dated%2023.12.2026.pdf",
+  "page": "/jobs/iit-delhi-non-academic-recruitment-2026.html"
+ },
+ {
   "id": "jkssb-junior-engineer-civil-11-2026",
   "added": "2026-12-24",
   "title": "JKSSB Junior Engineer (Civil)",
@@ -194,7 +220,8 @@
   "level": "Graduate",
   "state": "Haryana",
   "last": "2027-01-05",
-  "link": "https://www.nhpcindia.com/assests/pzi_public/job/details_1797244390_5187.pdf"
+  "link": "https://www.nhpcindia.com/assests/pzi_public/job/details_1797244390_5187.pdf",
+  "page": "/jobs/nhpc-apprentice-recruitment-2026-27.html"
  },
  {
   "id": "gujarat-hc-english-steno-group-c-2026",
@@ -282,7 +309,8 @@
   "level": "ITI",
   "state": "Uttarakhand",
   "last": "2027-01-14",
-  "link": "https://cbri.res.in/wp-content/uploads/2026/12/Technician-advt.-F.pdf"
+  "link": "https://cbri.res.in/wp-content/uploads/2026/12/Technician-advt.-F.pdf",
+  "page": "/jobs/csir-cbri-technician-recruitment-2026.html"
  },
  {
   "id": "midhani-backlog-sc-st-obc-2026",
