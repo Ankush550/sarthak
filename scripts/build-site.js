@@ -251,7 +251,7 @@ daily.bad.forEach(x => console.log('daily job left out:', x));
 {
   const short = d => new Date(d + 'T00:00:00+05:30').toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
   const opt = (k, all) => `<select data-k="${k}" aria-label="${all}"><option value="">${all}</option>${[...new Set(daily.list.map(x => x[k]))].sort((a, b) => (k === 'level' ? require('./daily-jobs.js').LEVELS.indexOf(a) - require('./daily-jobs.js').LEVELS.indexOf(b) : a < b ? -1 : 1)).map(v => `<option value="${esc(v)}">${esc(v)}</option>`).join('')}</select>`;
-  const row = x => `<div class="dj" data-level="${esc(x.level)}" data-state="${esc(x.state)}"><div><strong>${esc(x.title)}</strong><small>${esc(x.org)}</small><small>${esc(x.need)} | ${esc(x.state)}</small></div><div class="n">${x.posts ? `<b>${x.posts.toLocaleString('en-IN')}</b> post${x.posts > 1 ? 's' : ''}` : 'Posts: see notice'}<em>${x.opens && x.opens > require('./daily-jobs.js').today() ? `Opens ${short(x.opens)}<br>` : ''}Last date ${short(x.last)}</em></div><div class="go">${x.page && exists(x.page) ? `<a href="${x.page}">Full details</a>` : ''}${link(x.link, 'Official site')}</div></div>`;
+  const row = x => `<div class="dj" id="${esc(x.id)}" data-level="${esc(x.level)}" data-state="${esc(x.state)}"><div><strong>${esc(x.title)}</strong><small>${esc(x.org)}</small><small>${esc(x.need)} | ${esc(x.state)}</small></div><div class="n">${x.posts ? `<b>${x.posts.toLocaleString('en-IN')}</b> post${x.posts > 1 ? 's' : ''}` : 'Posts: see notice'}<em>${x.opens && x.opens > require('./daily-jobs.js').today() ? `Opens ${short(x.opens)}<br>` : ''}Last date ${short(x.last)}</em></div><div class="go">${x.page && fs.existsSync(path.join(ROOT, x.page)) ? `<a href="${x.page}">Full details</a>` : ''}${link(x.link, 'Official site')}</div></div>`;
   const days = [...new Set(daily.list.map(x => x.added))], url = '/pages/new-jobs.html';
   write(url.slice(1), shell({ url, title: 'All New Government Jobs Today', desc: 'Every new government job we find across India, with number of posts, qualification, last date and the official link. Updated every morning.', noads: true, C: chrome('Latest Job'), crumb: '<a href="/pages/jobs.html">Jobs</a>',
     body: `<div class="page-title-box"><h1>All new government jobs</h1><p>New jobs from central and state departments, banks, railways, PSUs and universities all over India. Updated every morning.</p></div>
@@ -314,6 +314,13 @@ for (const f of normal) {
     const re = new RegExp(`(<(\\w+)\\b[^>]*\\bid="${id}"[^>]*>)(?:${S}[\\s\\S]*?${E}|\\s*)(</\\2>)`);
     if (!re.test(html)) { console.log('note: no place for', id, 'in', f); continue; }
     html = html.replace(re, (m, a, tag, z) => a + S + e.innerHTML.trim().replace(/\n\s+/g, '\n') + E + z);
+  }
+  if (f === 'index.html') {        // the newest entries of data/daily-jobs.json: newest day first, most posts first
+    const t = require('./daily-jobs.js').today(), d8 = d => new Date(d + 'T00:00:00+05:30').toLocaleDateString('en-IN', { day: 'numeric', month: 'short' });
+    const top = [...daily.list].sort((a, b) => (a.added !== b.added ? (a.added < b.added ? 1 : -1) : (b.posts || 0) - (a.posts || 0) || (a.last < b.last ? -1 : 1))).slice(0, 10);
+    const rows = top.map(x => `<a href="${x.page && fs.existsSync(path.join(ROOT, x.page)) ? x.page : '/pages/new-jobs.html#' + x.id}"><span><strong>${esc(x.title)}</strong><small>${x.posts ? `${x.posts.toLocaleString('en-IN')} post${x.posts > 1 ? 's' : ''}, ` : ''}${esc(x.state)}</small></span><em>${x.opens && x.opens > t ? 'Opens ' + d8(x.opens) : 'Till ' + d8(x.last)}</em></a>`).join('');
+    html = html.replace(/(<div class="rest" id="homeDaily">)[\s\S]*?(<\/div>)/, (m, a, z) => a + S + rows + E + z)
+      .replace(/(id="allDaily">)[\s\S]*?(<\/a>)/, (m, a, z) => a + S + (daily.list.length ? `See all ${daily.list.length} latest jobs` : 'See the latest jobs') + E + z);
   }
   write(f, html);
 }
