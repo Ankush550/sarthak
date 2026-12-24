@@ -288,3 +288,13 @@ body>.content-section{max-width:1180px;margin:0 auto;padding:8px 20px 40px}
 .VIpgJd-yAWNEb-VIpgJd-fmcmS-sn54Q{background:none!important;box-shadow:none!important}
 @media(max-width:480px){#lang-box{right:12px;bottom:12px}}
 @media print{#lang-box,#site-header,#site-footer,aside,#cookie-consent{display:none}}
+.dj{cursor:pointer}
+.dj:hover{background:#f3faf8}
+.dj strong .t{color:inherit}
+.dj:hover strong .t{text-decoration:underline}
+.dm{flex-basis:100%;grid-column:1/-1;cursor:auto;padding:6px 0 10px}
+.dm[hidden]{display:none}
+.dm table{width:100%;border-collapse:collapse;font-size:17px}
+.dm th,.dm td{text-align:left;padding:9px 12px 6px 0;border-top:1px solid var(--line);vertical-align:top}
+.dm th{width:34%;font-weight:400;color:var(--grey)}
+.dm p{font-size:16px;margin:10px 0}
