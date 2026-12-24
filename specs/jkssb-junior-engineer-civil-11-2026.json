@@ -1,0 +1,75 @@
+{
+ "picture": "office",
+ "theme": 2,
+ "scenes": [
+  {
+   "type": "hook",
+   "tag": "Jammu and Kashmir",
+   "line1": "Civil diploma?",
+   "line2": "458 engineer posts.",
+   "sub": "No work experience asked"
+  },
+  {
+   "type": "number",
+   "n": 458,
+   "label": "Junior Engineer (Civil)",
+   "bars": [
+    [
+     "Jal Shakti",
+     282
+    ],
+    [
+     "Public Works",
+     176
+    ]
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "What you need",
+   "items": [
+    [
+     "Diploma or degree",
+     "in Civil Engineering"
+    ],
+    [
+     "J&K domicile"
+    ],
+    [
+     "18 to 40 years",
+     "Open merit"
+    ]
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Good to know",
+   "items": [
+    [
+     "Written exam only",
+     "No interview"
+    ],
+    [
+     "Rs. 35,400 to 1,12,400",
+     "Pay scale"
+    ]
+   ],
+   "warn": "Form fee: Rs. 600, or Rs. 500 for SC, ST, EWS and PwBD"
+  },
+  {
+   "type": "dates",
+   "title": "Last date",
+   "days": [
+    [
+     "December",
+     "29",
+     "2026"
+    ]
+   ],
+   "note": "Do not wait for the last day."
+  },
+  {
+   "type": "end"
+  }
+ ]
+}

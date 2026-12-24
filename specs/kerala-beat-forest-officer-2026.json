@@ -1,0 +1,79 @@
+{
+ "picture": "forest",
+ "theme": 3,
+ "scenes": [
+  {
+   "type": "hook",
+   "tag": "Kerala Forest Department",
+   "line1": "Only 9 posts.",
+   "line2": "But few can apply.",
+   "sub": "Is your community on the list?"
+  },
+  {
+   "type": "cards",
+   "title": "Community and district",
+   "items": [
+    [
+     "Scheduled Caste",
+     "Kannur"
+    ],
+    [
+     "Scheduled Tribe",
+     "Wayanad, Thiruvananthapuram"
+    ],
+    [
+     "Muslim",
+     "Wayanad, Ernakulam, Kottayam"
+    ]
+   ],
+   "sec": 5
+  },
+  {
+   "type": "cards",
+   "title": "One post each",
+   "items": [
+    [
+     "Hindu Nadar",
+     "Idukki"
+    ],
+    [
+     "Ezhava, Billava, Thiyya",
+     "Thiruvananthapuram"
+    ],
+    [
+     "Viswakarma",
+     "Palakkad"
+    ]
+   ],
+   "sec": 4.6
+  },
+  {
+   "type": "cards",
+   "title": "The 2 km run",
+   "items": [
+    [
+     "Men: 13 minutes"
+    ],
+    [
+     "Women: 15 minutes"
+    ]
+   ],
+   "warn": "12th pass, no fee. Start running today."
+  },
+  {
+   "type": "dates",
+   "title": "Last date",
+   "days": [
+    [
+     "December",
+     "30",
+     "Midnight"
+    ]
+   ],
+   "note": "Pay: Rs. 27,900 to Rs. 63,700"
+  },
+  {
+   "type": "end"
+  }
+ ]
+}

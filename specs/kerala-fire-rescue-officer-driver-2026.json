@@ -1,0 +1,70 @@
+{
+ "picture": "fire",
+ "theme": 1,
+ "scenes": [
+  {
+   "type": "hook",
+   "tag": "Kerala PSC",
+   "line1": "You drive a lorry.",
+   "line2": "Could you drive a fire engine?",
+   "sub": "12th pass and a heavy licence\nwith badge"
+  },
+  {
+   "type": "cards",
+   "title": "Who can apply?",
+   "items": [
+    [
+     "Men, 18 to 30 years",
+     "More for OBC, SC and ST"
+    ],
+    [
+     "12th pass (Plus Two)",
+     "No fee"
+    ],
+    [
+     "Height 165 cm",
+     "SC and ST 160 cm"
+    ]
+   ]
+  },
+  {
+   "type": "number",
+   "n": 5,
+   "label": "of 8 physical events\nare enough to pass",
+   "sec": 3.6
+  },
+  {
+   "type": "cards",
+   "title": "Some of the events",
+   "items": [
+    [
+     "100 metres",
+     "in 14 seconds"
+    ],
+    [
+     "1,500 metres",
+     "in 5 minutes 44 seconds"
+    ],
+    [
+     "8 pull-ups"
+    ]
+   ],
+   "warn": "Pick your best five and train"
+  },
+  {
+   "type": "dates",
+   "title": "Last date",
+   "days": [
+    [
+     "December",
+     "30",
+     "Midnight"
+    ]
+   ],
+   "note": "Pay: Rs. 27,900 to Rs. 63,700"
+  },
+  {
+   "type": "end"
+  }
+ ]
+}
