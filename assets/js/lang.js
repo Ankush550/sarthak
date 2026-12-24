@@ -64,6 +64,8 @@
       b.type = 'button'; b.className = 'lang notranslate'; b.setAttribute('translate', 'no');
       b.setAttribute('aria-label', 'Change language'); b.textContent = 'अ / A'; b.onclick = open;
       bar.insertBefore(b, bar.querySelector('.menu'));
+      // the account link next to the menu (assets/js/my-jobs.js) says "My jobs" for people who are signed in
+      try { if (JSON.parse(localStorage.getItem('myJobs')).on) bar.querySelector('.acc').textContent = 'My jobs'; } catch (e) {}
       var brand = bar.querySelector('.brand'); if (brand) brand.classList.add('notranslate');
     }
     if (saved && saved !== 'en') { setCookie('/en/' + saved); translate(); }

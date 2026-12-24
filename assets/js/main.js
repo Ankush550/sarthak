@@ -25,7 +25,7 @@ function renderHeader(activeNav) {
     <a class="brand" href="${R}">SarthakYojana</a>
     <button class="menu" type="button" aria-label="Menu" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('site-nav').classList.toggle('on'))"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M3 7h20M3 13h20M3 19h20"></path></svg></button>
     <nav id="site-nav" aria-label="Main menu">${links.map(l =>
-      `<a href="${R}${l[2]}"${l[0] === activeNav ? ' class="active"' : l[3] ? ' class="more"' : ''}>${l[1]}</a>`).join('')}</nav>
+      `<a href="${R}${l[2]}"${l[0] === activeNav ? ' class="active"' : l[3] ? ' class="more"' : ''}>${l[1]}</a>`).join('')}<a class="acc" href="/#account">Sign up / Sign in</a></nav>
   </div>`;
 }
 
