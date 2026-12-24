@@ -55,15 +55,16 @@ if (typeof document !== 'undefined' && typeof HTMLElement !== 'undefined') (func
 
   function show() {
     const on = me && me.on;
-    line.innerHTML = on ? `<a class="btn-y" href="#myJobs">See my jobs</a><button type="button" class="btn-o" data-my="out">Sign out</button>`
+    line.innerHTML = on ? `<a class="btn-y" href="#myJobs">See my jobs</a>`
       : `<button type="button" class="btn-d" data-my="open">Sign up / Sign in</button><small>See the jobs for your qualification</small>`;
+    const top = document.querySelector('.acc'); if (top) top.textContent = on ? 'My jobs' : 'Sign up / Sign in';
     box.hidden = !on;
     if (!on) { box.innerHTML = ''; return; }
     const mine = allJobs().filter(r => r.fits.some(x => me.q.includes(x))).sort((a, b) => daysLeft(a.j) - daysLeft(b.j));
     const near = me.state ? mine.filter(r => r.where.includes(me.state) || /all india/i.test(r.where)) : [], rest = mine.filter(r => !near.includes(r));
     const list = (rs, n) => `<div class="rest">${rs.slice(0, n).map(row).join('')}</div>` + (rs.length > n ? `<details><summary>${rs.length - n} more</summary><div class="rest">${rs.slice(n).map(row).join('')}</div></details>` : '');
     box.innerHTML = `<h2 class="big">${me.name ? 'Jobs for ' + `<span class="notranslate" translate="no">${safe(me.name)}</span>` : 'Jobs for you'}</h2>
-<p>${safe(MY_Q.filter(q => me.q.includes(q[0])).map(q => q[1]).join(', '))}${me.state ? ' | ' + safe(me.state) : ''} <button type="button" class="lnk" data-my="edit">Change</button></p>
+<p>${safe(MY_Q.filter(q => me.q.includes(q[0])).map(q => q[1]).join(', '))}${me.state ? ' | ' + safe(me.state) : ''} <button type="button" class="lnk" data-my="edit">Change</button> <button type="button" class="lnk" data-my="out">Sign out</button></p>
 ${me.uid ? (me.check ? `<p class="my-note">We sent a link to <span class="notranslate" translate="no">${safe(me.email)}</span>. Open it to confirm your email.</p>` : '') : '<p class="my-note">Saved only on this device. <button type="button" class="lnk" data-my="up">Create an account</button> to see your jobs on any phone.</p>'}
 ${near.length ? `<h3>In ${safe(me.state)} and all India</h3>${list(near, 8)}` : ''}
 ${rest.length ? `${me.state ? `<h3>In other places</h3>` : ''}${list(rest, 8)}` : ''}
@@ -190,7 +191,9 @@ ${byPass ? '<label>Your password<input type="password" name="pass" autocomplete=
     remove: () => run(remove),
     out: () => { if (!me.uid) { me.on = false; save(me); return show(); } clear(); fb().then(({ F, auth }) => F.signOut(auth)).catch(() => {}); }
   };
+  const top = () => { document.getElementById('site-nav').classList.remove('on'); if (me && me.on) box.scrollIntoView(); else act.open(); };
   document.addEventListener('click', e => {
+    if (e.target.closest('.acc')) { e.preventDefault(); return top(); }
     const b = e.target.closest('[data-my]');
     if (b) act[b.dataset.my](); else if (e.target === dlg) dlg.close();
   });
@@ -230,6 +233,7 @@ ${byPass ? '<label>Your password<input type="password" name="pass" autocomplete=
   });
   show();
   if (me && me.on) more();
+  if (location.hash === '#account') { history.replaceState(null, '', location.pathname); top(); }   // came from another page
   // signed in with an account: take over changes made on another phone
   if (me && me.on && me.uid) fb().then(async ({ F, auth, ref }) => {
     const u = auth.currentUser;
