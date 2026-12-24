@@ -18,6 +18,7 @@ Everything on the website is in simple English, for readers in all of India.
 ## The short list of all new jobs (every morning)
 
 - `data/daily-jobs.json`: one entry for every new government job (fields are explained at the top of `scripts/daily-jobs.js`). `added` is the day it was put on the list. `link` must be the official site or official PDF. If a job later gets its own page, add `"page": "/jobs/<id>.html"`.
+- Open the official PDF of every job and fill in `posts`, `need`, `age`, `pay`, `fee`, `apply` and `note`. A row that only says "See the official notice" does not help anybody: use it only if the notice cannot be read, and say so in `note`. Leave out jobs only for people who already work there.
 - Check with `node scripts/daily-jobs.js`, then `node scripts/build-site.js`. It makes `pages/new-jobs.html` (no ads on it) and drops jobs whose last date is over.
 - `scripts/social-post.js` sends every job of the list to Telegram once (`list/<id>` in `data/social-posted.json`). Jobs added later on the same day go out in a second message.
 - Many official sites show their notices only in a browser, after a few seconds (bseidc.bihar.gov.in, gmc.assam.gov.in, biada1.bihar.gov.in/Recruitment.aspx, apsrtc.ap.gov.in/Recruitments.php, iocl.com/apprenticeships). Leave out departmental exams (LDCE), they are only for serving staff.
