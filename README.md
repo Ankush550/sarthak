@@ -27,4 +27,5 @@ Needs: ffmpeg, Python with playwright, numpy, scipy, Pillow.
 - Only the YouTube channel @AnkushPinch: its link in Buffer must be `https://www.youtube.com/channel/UCP7Mp3Bd-637qRq6Qhtem-A`. Another channel has the same name "Ankush Jain". If the link is different, post nothing.
 - Push the video to this branch, then give Buffer `https://raw.githubusercontent.com/Ankush550/sarthak/social-videos/videos/<job id>.mp4`.
 - Type short, category 27 (Education), public, not made for kids. Title under 90 characters with ` #Shorts`. Description: who can apply, posts, last date, one tip, the page link, website, Telegram, "SarthakYojana.in is not a government website. Read the official notification before you apply.", and 5 hashtags.
+- Buffer's free plan takes only 1 YouTube post a day. Schedule the best video there. Give the others to Ankush as files with title and description; he uploads them himself. Do not work around the limit with a second Buffer account.
 - Write every posted id in `posted.json`, so that no job is posted twice. Delete videos older than 14 days from the branch.
