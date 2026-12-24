@@ -4,6 +4,7 @@
 // One entry: { "id": "up-nhm-cho-2026", "added": "2026-12-24", "title": "UP NHM CHO", "org": "National Health Mission, Uttar Pradesh",
 //   "posts": 5000 (leave out if not given), "need": "GNM or B.Sc Nursing", "level": "10th|12th|ITI|Diploma|Graduate|PG|Other",
 //   "state": "Uttar Pradesh" or "All India", "opens": "2027-01-02" (only if the form is not open yet), "last": "2027-01-20",
+//   "age", "pay", "fee", "apply", "note": short text, shown under "See details"; only what the official notice says,
 //   "link": "https://official-site/...", "page": "/jobs/<id>.html" (only if the job has its own page here) }
 const fs = require('fs'), path = require('path');
 const FILE = path.join(__dirname, '../data/daily-jobs.json');
