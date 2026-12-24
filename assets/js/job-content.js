@@ -1,5 +1,306 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
+JOB_CONTENT["iit-delhi-non-academic-recruitment-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-24">Published: 24 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">IIT Delhi has opened <strong>200 non-academic posts</strong>, from office assistants and lab staff to engineers and a medical officer. The largest groups are Technical Assistant with 70 posts and Administrative Assistant with 39.</p>
+
+<p style="font-size:20px;line-height:1.9;">Freshers have a real chance here, since 113 of the 200 posts do not ask for experience. But the 55% marks rule and a costly form need a careful look before you pay. Forms are open from 23 December 2026 to <strong>22 January 2027</strong>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Organisation</th><td>Indian Institute of Technology (IIT) Delhi</td></tr>
+<tr><th>Advertisement No.</th><td>Rectt./03/2026(DR), dated 23 December 2026</td></tr>
+<tr><th>Total Posts</th><td>200 in 25 types of post</td></tr>
+<tr><th>Form Opened</th><td>23 December 2026</td></tr>
+<tr><th>Last Date</th><td><strong>22 January 2027</strong></td></tr>
+<tr><th>Qualification</th><td>Degree or engineering diploma with 55% for most posts</td></tr>
+<tr><th>Age</th><td>30, 35, 45 or 55 years, by post</td></tr>
+<tr><th>Fee</th><td>Rs. 1,500, or Rs. 750 for women, SC, ST, PwBD and ex-servicemen; separate for each post</td></tr>
+<tr><th>Pay</th><td>Level 5 to Level 13 of the 7th Pay Commission</td></tr>
+<tr><th>Official Website</th><td><a href="https://home.iitd.ac.in/jobs-iitd/index.php" target="_blank" rel="nofollow noopener">IIT Delhi jobs page</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Vacancies</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Posts</th><th>Pay Level</th><th>Age up to</th></tr>
+<tr><td>Technical Assistant</td><td>70</td><td>5</td><td>30</td></tr>
+<tr><td>Administrative Assistant</td><td>39</td><td>5</td><td>30</td></tr>
+<tr><td>Junior Technical Officer</td><td>26</td><td>6</td><td>35</td></tr>
+<tr><td>Hospitality Assistant</td><td>7</td><td>5</td><td>30</td></tr>
+<tr><td>Junior Engineer (Civil)</td><td>6</td><td>6</td><td>35</td></tr>
+<tr><td>Application Analyst</td><td>6</td><td>6</td><td>35</td></tr>
+<tr><td>Assistant Administrative Officer</td><td>5</td><td>6</td><td>35</td></tr>
+<tr><td>Technical Officer</td><td>5</td><td>10</td><td>45</td></tr>
+<tr><td>Assistant Registrar</td><td>4</td><td>10</td><td>45</td></tr>
+<tr><td>Accounts and Audit Assistant</td><td>4</td><td>5</td><td>30</td></tr>
+<tr><td>Security Inspector</td><td>4</td><td>5</td><td>30</td></tr>
+<tr><td>Assistant (Caretaking)</td><td>4</td><td>5</td><td>30</td></tr>
+<tr><td>Assistant Executive Engineer (Civil)</td><td>3</td><td>10</td><td>45</td></tr>
+<tr><td>Assistant Executive Engineer (Electrical)</td><td>2</td><td>10</td><td>45</td></tr>
+<tr><td>Junior Accounts and Audit Officer</td><td>2</td><td>6</td><td>35</td></tr>
+<tr><td>Library Information Assistant</td><td>2</td><td>5</td><td>30</td></tr>
+<tr><td>Junior Superintendent (Hospitality)</td><td>2</td><td>6</td><td>35</td></tr>
+<tr><td>Junior Counsellor</td><td>2</td><td>6</td><td>35</td></tr>
+<tr><td>Superintending Engineer</td><td>1</td><td>13</td><td>55</td></tr>
+<tr><td>Medical Officer</td><td>1</td><td>10</td><td>45</td></tr>
+<tr><td>Assistant Programme Coordinator</td><td>1</td><td>10</td><td>45</td></tr>
+<tr><td>Fire Officer, Assistant Sports Officer, Production Manager, Junior Superintendent (Caretaking)</td><td>1 each</td><td>6</td><td>35</td></tr>
+<tr><td><strong>Total</strong></td><td><strong>200</strong></td><td></td><td></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">By category the 200 posts are general 113, OBC 46, SC 22, EWS 11 and ST 8. Some posts are also marked for persons with benchmark disabilities.</p>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You are a graduate or an engineering diploma holder with 55% marks, you are below 30, and you want a regular office or laboratory post in Delhi.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> Your marks are below 55%, or you want to try four or five posts together. Each one needs its own form and its own fee, and no fee comes back.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Which Post Fits Your Degree?</h2>
+<p style="font-size:20px;line-height:1.9;">The three posts below have no experience condition in the notice. Together they make 113 posts:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Your qualification (55% marks)</th><th>Post to look at</th><th>Posts</th></tr>
+<tr><td>Any degree</td><td>Administrative Assistant</td><td>39</td></tr>
+<tr><td>Diploma in engineering or applied science; B.Sc; BCA or other computer degree; B.Tech</td><td>Technical Assistant</td><td>70</td></tr>
+<tr><td>B.Com</td><td>Accounts and Audit Assistant</td><td>4</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">With some experience, more posts open up:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>What you have</th><th>Post to look at</th></tr>
+<tr><td>Any degree + 3 years, or any master’s degree + 1 year</td><td>Assistant Administrative Officer</td></tr>
+<tr><td>Diploma, B.Sc or BCA + 3 years; or B.Tech + 1 year</td><td>Junior Technical Officer</td></tr>
+<tr><td>Civil engineering degree + 2 years</td><td>Junior Engineer (Civil)</td></tr>
+<tr><td>Hotel management degree + 1 year</td><td>Hospitality Assistant</td></tr>
+<tr><td>Hotel management degree + 2 years</td><td>Assistant (Caretaking)</td></tr>
+<tr><td>Any degree + 4 years in security work</td><td>Security Inspector</td></tr>
+<tr><td>M.Lib.Sc, or a master’s degree with B.Lib.Sc, + 1 year in a library</td><td>Library Information Assistant</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">For Junior Engineer (Civil), a diploma alone is not enough: the notice asks for a bachelor’s degree. Diploma holders should look at Technical Assistant first.</p>
+
+<p style="font-size:20px;line-height:1.9;">Marks, age and experience are all counted on 22 January 2027. Experience is counted only after you complete the minimum qualification, so a job done during college will not help.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What the Form Really Costs</h2>
+<p style="font-size:20px;line-height:1.9;">The fee has two parts, an application fee of Rs. 750 and a processing fee of Rs. 750. Women, SC, ST, PwBD, ex-servicemen and regular IIT Delhi employees are excused from the first part only.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Posts you apply for</th><th>General, OBC and EWS men</th><th>Women, SC, ST, PwBD, ex-servicemen</th></tr>
+<tr><td>1</td><td>Rs. 1,500</td><td>Rs. 750</td></tr>
+<tr><td>2</td><td>Rs. 3,000</td><td>Rs. 1,500</td></tr>
+<tr><td>3</td><td>Rs. 4,500</td><td>Rs. 2,250</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Suppose you have a B.Tech and no experience. You could apply for both Technical Assistant and Administrative Assistant and pay Rs. 3,000. If money is tight, Technical Assistant has more posts (35 general and 14 OBC) and leaves out people who hold only an arts or commerce degree, so it may be the better first choice.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age Limit</h2>
+<p style="font-size:20px;line-height:1.9;">The upper limit is 30 years for Level 5 posts, 35 for Level 6, 45 for Level 10 and 55 for the Level 13 post. Relaxation is given under government rules, but this notice does not print the number of years for SC, ST and OBC. It refers to the recruitment rules on the institute’s RTI website. Check them there if you are over the limit.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Selection Process</h2>
+<p style="font-size:20px;line-height:1.9;">The notice speaks of Tier-I, Tier-II and Tier-III stages and document verification. It does not print the number of questions, the marks or negative marking. For these it gives a link to a separate scheme of examination and syllabus in point 25. Open that link in the notice for your post before you start preparing; we have not listed a pattern here because we could not confirm it.</p>
+
+<p style="font-size:20px;line-height:1.9;">If too many people apply, the institute can set a higher bar for shortlisting. Being called for a test does not mean your eligibility has been accepted.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Read the notice and note the serial number of your post.</li>
+<li>Open the <a href="https://cdn.digialm.com/EForms/configuredHtml/33192/103304/AamJuNu8JDERdVBIbc/Index.html" target="_blank" rel="nofollow noopener">online form</a> and register.</li>
+<li>Fill in marks and experience exactly as in your certificates.</li>
+<li>Upload your category certificate now if you claim reservation. Without it the form may be rejected.</li>
+<li>Pay before the last date. A failed payment is not accepted as a reason later.</li>
+<li>If you apply for a second post, fill in a new form. If you send two forms for the same post, only the latest one is considered.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">Government and PSU employees must also send a printed form through their office by Speed Post within 20 days of the closing date.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents to Keep Ready</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>10th, degree or diploma certificates and mark sheets</li>
+<li>Experience certificates with dates</li>
+<li>OBC non-creamy-layer or EWS certificate issued between 1 April 2026 and 31 March 2027</li>
+<li>SC, ST or disability certificate, where it applies</li>
+<li>Equivalence certificate, if your degree has a different name from the one asked for</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online</td><td><a href="https://cdn.digialm.com/EForms/configuredHtml/33192/103304/AamJuNu8JDERdVBIbc/Index.html" target="_blank" rel="nofollow noopener">Open Application Form</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://home.iitd.ac.in/jobs-iitd/uploads/Advt.%20No.%20Rectt.03.2026(DR)%20dated%2023.12.2026.pdf" target="_blank" rel="nofollow noopener">Open Notice (PDF)</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://home.iitd.ac.in/jobs-iitd/index.php" target="_blank" rel="nofollow noopener">IIT Delhi jobs page</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. Can a 12th pass candidate apply?</h3>
+<p style="font-size:20px;line-height:1.9;">No. The lowest qualification in this notice is an engineering or applied science diploma, or a degree.</p>
+<h3 style="font-size:22px;">2. Can people from any state apply?</h3>
+<p style="font-size:20px;line-height:1.9;">Yes. Applications are open to Indian nationals. The posting can be at any campus of IIT Delhi.</p>
+<h3 style="font-size:22px;">3. I have an old OBC certificate. Will it work?</h3>
+<p style="font-size:20px;line-height:1.9;">No. It must be issued between 1 April 2026 and 31 March 2027. Otherwise you are treated as general.</p>
+<h3 style="font-size:22px;">4. Is any part of the fee returned after the test?</h3>
+<p style="font-size:20px;line-height:1.9;">No. The notice says the fee is not refunded under any circumstances.</p>
+<h3 style="font-size:22px;">5. Is there a helpline?</h3>
+<p style="font-size:20px;line-height:1.9;">Yes: 7353275333, from 9 AM to 6 PM, Monday to Saturday.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notice as available on 24 December 2026. Please match dates, fee and eligibility with the <a href="https://home.iitd.ac.in/jobs-iitd/uploads/Advt.%20No.%20Rectt.03.2026(DR)%20dated%2023.12.2026.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
+JOB_CONTENT["goa-ssc-mts-driver-recruitment-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-24">Published: 24 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Goa is filling <strong>676 Group C posts</strong> in one notice, and the basic qualification for all of them is 10th pass or ITI. The biggest group by far is Multi-Tasking Staff with 507 posts. Drivers and river navigation sailors come next.</p>
+
+<p style="font-size:20px;line-height:1.9;">Two conditions decide whether you can apply: a 15-year residence certificate of Goa and knowledge of Konkani. The form closes on <strong>4 January 2027</strong>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Organisation</th><td>Goa Staff Selection Commission (GSSC)</td></tr>
+<tr><th>Advertisement No.</th><td>5 of 2026, dated 14 December 2026</td></tr>
+<tr><th>Total Posts</th><td>676 (our total of the 26 posts; the notice does not print one)</td></tr>
+<tr><th>Last Date</th><td><strong>4 January 2027</strong></td></tr>
+<tr><th>Qualification</th><td>10th (SSC) or ITI, with Konkani; many posts need something more</td></tr>
+<tr><th>Age</th><td>Up to 45 years</td></tr>
+<tr><th>Fee</th><td>Rs. 200 general, Rs. 100 OBC and EWS, Rs. 50 SC and ST, nil for PwD</td></tr>
+<tr><th>Pay</th><td>Pay Level 1 or 2, by post</td></tr>
+<tr><th>Selection</th><td>Two computer based tests, and a skill test for some posts</td></tr>
+<tr><th>Official Website</th><td><a href="https://gssc.goa.gov.in" target="_blank" rel="nofollow noopener">gssc.goa.gov.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Post-wise Vacancies</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Posts</th><th>Pay Level</th></tr>
+<tr><td>Multi-Tasking Staff (MTS)</td><td>507</td><td>1</td></tr>
+<tr><td>Light Vehicle Driver</td><td>52</td><td>2</td></tr>
+<tr><td>Sailor, River Navigation</td><td>42</td><td>2</td></tr>
+<tr><td>Milkman, Animal Husbandry</td><td>23</td><td>1</td></tr>
+<tr><td>Mess Servant, Police</td><td>8</td><td>1</td></tr>
+<tr><td>Heavy Vehicle Driver</td><td>5</td><td>2</td></tr>
+<tr><td>Police Constable (Band)</td><td>5</td><td>2</td></tr>
+<tr><td>Barber</td><td>4</td><td>2</td></tr>
+<tr><td>Dhobi</td><td>3</td><td>2</td></tr>
+<tr><td>Police Constable (Cook Helper)</td><td>3</td><td>2</td></tr>
+<tr><td>Ahya, Women and Child Development</td><td>3</td><td>1</td></tr>
+<tr><td>Police Constable (Sweeper)</td><td>2</td><td>2</td></tr>
+<tr><td>Library Attendant, Art and Culture</td><td>2</td><td>1</td></tr>
+<tr><td>Field Worker, Social Welfare</td><td>2</td><td>1</td></tr>
+<tr><td>Bailiff, Civil Supplies</td><td>2</td><td>1</td></tr>
+<tr><td>Court Master, Civil Supplies</td><td>2</td><td>1</td></tr>
+<tr><td>Field Khalasis, Captain of Ports</td><td>2</td><td>1</td></tr>
+<tr><td>Nine other posts, one vacancy each: Motorcycle Rider, Ticket Collector, two Assistant Cooks, Library Attendant (Museums), Field Assistant, Maid Servant, Waiter, Assistant Dhobi-cum-Helper</td><td>9</td><td>1 or 2</td></tr>
+<tr><td><strong>Total</strong></td><td><strong>676</strong></td><td></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The 507 MTS posts are divided as general 273, OBC 122, ST 61, EWS 40 and SC 11. The notice says vacancies may change because of the 2026 rules on regularising contract employees.</p>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You have lived in Goa for 15 years and can prove it, you know Konkani, and you have at least one year of work experience for MTS or a driving licence for a driver post.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You are from another state. The residence certificate and Goa Employment Exchange registration are on the list of required documents, so most outside candidates will not qualify.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Eligibility</h2>
+<p style="font-size:20px;line-height:1.9;">Every post needs a pass in the Secondary School Certificate exam or a recognised ITI course in the right trade, plus knowledge of Konkani. Marathi is desirable, not compulsory. You must meet all conditions on 4 January 2027.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Extra requirement</th></tr>
+<tr><td>MTS</td><td>At least one year of work experience</td></tr>
+<tr><td>Light or Heavy Vehicle Driver</td><td>Driving licence of that class</td></tr>
+<tr><td>Sailor</td><td>New Entrants course (deck or engine) of the Maritime School, and swimming</td></tr>
+<tr><td>Milkman</td><td>Practical milking experience and one year of work</td></tr>
+<tr><td>Ahya, Bailiff, Court Master, Field Worker</td><td>Computer course and one year of work</td></tr>
+<tr><td>Barber</td><td>Practical experience in a licensed saloon</td></tr>
+<tr><td>Dhobi</td><td>Three years in a licensed laundry</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The upper age is 45. The notice allows 5 more years for SC and ST, 3 for OBC and 10 for persons with disabilities. Government servants may get up to 5 years under the rules.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">No Experience? Check These Posts First</h2>
+<p style="font-size:20px;line-height:1.9;">MTS looks like a fresher post, but it is not: one year of experience is essential. Persons with benchmark disabilities are exempt from this condition. These posts do not ask for past work. (Ticket Collector and one Assistant Cook post do not either, but they are reserved for a blind or low vision candidate and an ex-serviceman.)</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Posts</th><th>What you need instead</th></tr>
+<tr><td>Light Vehicle Driver</td><td>52</td><td>Light vehicle licence</td></tr>
+<tr><td>Sailor</td><td>42</td><td>Maritime School course and swimming</td></tr>
+<tr><td>Heavy Vehicle Driver</td><td>5</td><td>Heavy vehicle licence</td></tr>
+<tr><td>Police Constable (Band)</td><td>5</td><td>Able to read, write and play music</td></tr>
+<tr><td>Police Constable (Sweeper)</td><td>2</td><td>Nothing beyond 10th or ITI and Konkani</td></tr>
+<tr><td>Field Khalasis</td><td>2</td><td>Maritime School course and swimming</td></tr>
+<tr><td>Motorcycle Rider</td><td>1</td><td>Motorcycle licence</td></tr>
+<tr><td>Assistant Dhobi-cum-Helper</td><td>1</td><td>Nothing beyond 10th or ITI and Konkani</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Proving your year of work.</strong> An apprenticeship counts only if it lasted at least 11 months (335 days). Work in a private establishment counts if five or more people are employed there, and you need its Labour Inspector registration certificate and Form I statement. If you worked for an advocate, chartered accountant or similar office, a bank account statement is a must. Start collecting these papers now, because an old employer may take days to reply.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Selection Process</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Stage</th><th>Pattern</th><th>Use</th></tr>
+<tr><td>CBT-I</td><td>60 marks, 75 minutes</td><td>Screening only</td></tr>
+<tr><td>CBT-II</td><td>60 marks, 75 minutes</td><td>Decides the merit list</td></tr>
+<tr><td>Skill, cooking, milking, music or swimming test</td><td>For certain posts</td><td>Pass or fail</td></tr>
+<tr><td>Computer test</td><td>25 marks; 12.5 needed, where it applies</td><td>Pass or fail</td></tr>
+</table>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>There is no negative marking, so answer every question.</li>
+<li>Qualifying marks are 45% for general, 40% for OBC, and 35% for SC, ST and PwD. In a 60-mark paper that is 27, 24 and 21 marks. The notice does not give a separate figure for EWS.</li>
+<li>The first 10 questions are on Konkani. You must score at least 4 out of 10 in them to be considered for the merit list.</li>
+<li>For most posts CBT-I has English 20, reasoning 20, numerical ability 10 and Konkani 10.</li>
+<li>If two people have equal marks, the older one is placed first.</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">For MTS, only two and a half times the number of posts will be called for CBT-II in each category. For the 273 general posts that is about 683 people. For Light Vehicle Drivers and Sailors it is five times.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open <a href="https://gssc.goa.gov.in" target="_blank" rel="nofollow noopener">gssc.goa.gov.in</a> and read the instructions for candidates first.</li>
+<li>Choose your post and the correct category. A separate application is needed for every post.</li>
+<li>Upload a recent passport-size photo and fill in your details as in your certificates.</li>
+<li>Pay by internet banking, card or UPI. Cash or other physical payment is not accepted.</li>
+<li>Save the application and the payment receipt.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">Even if you apply for several posts, you sit CBT-I in one batch only. The notice does not clearly say whether the fee is charged again for every post, so check the amount on the payment page.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents to Keep Ready</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>10th or ITI certificate</li>
+<li>15-year residence certificate from the competent authority in Goa</li>
+<li>Employment Exchange registration card of Goa</li>
+<li>Birth certificate</li>
+<li>Experience certificate, and computer course certificate where asked</li>
+<li>Goa caste, EWS or disability certificate, if you claim it. An OBC candidate without a valid Goa certificate is treated as general.</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online</td><td><a href="https://gssc.goa.gov.in" target="_blank" rel="nofollow noopener">Open Official Page</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://gssc.goa.gov.in/docs/recruitment/candidates/advertisements/advt-no-5-year-2026-dated-14-12-2026.pdf" target="_blank" rel="nofollow noopener">Open Notice (PDF)</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://gssc.goa.gov.in" target="_blank" rel="nofollow noopener">gssc.goa.gov.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. Can people from other states apply?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice asks for a 15-year Goa residence certificate and Goa Employment Exchange registration. Without them, you should not spend money on the form.</p>
+<h3 style="font-size:22px;">2. Can a fresher apply for MTS?</h3>
+<p style="font-size:20px;line-height:1.9;">No, unless you are a person with a benchmark disability. Others need at least one year of experience.</p>
+<h3 style="font-size:22px;">3. Is there a physical test for all posts?</h3>
+<p style="font-size:20px;line-height:1.9;">No. Sailor and Field Khalasis candidates must pass a swimming test and a medical check, with 6/6 vision without glasses.</p>
+<h3 style="font-size:22px;">4. When is the exam?</h3>
+<p style="font-size:20px;line-height:1.9;">The date is not given in the notice. Watch the official website.</p>
+<h3 style="font-size:22px;">5. Does the computer test add to my merit?</h3>
+<p style="font-size:20px;line-height:1.9;">No. It is only for qualifying. The final list is made from CBT-II marks.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notice as available on 24 December 2026. Please match dates, fee and eligibility with the <a href="https://gssc.goa.gov.in/docs/recruitment/candidates/advertisements/advt-no-5-year-2026-dated-14-12-2026.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
 JOB_CONTENT["rrc-er-act-apprentice-recruitment-2026-27"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-23">Published: 23 December 2026</time>
