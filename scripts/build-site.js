@@ -151,7 +151,7 @@ ${article}
 <aside>
 <div class="tip"><h2>${t === 'job' ? 'Help with this form' : 'Useful guides'}</h2>${helpFor(t, x).map(g => `<a href="${G.itemUrl('guide', g.id)}">${esc(g.title)}</a>`).join('')}</div>
 <div class="list"><h2>${{ job: 'More jobs', result: 'More results', admit: 'More admit cards', answer: 'More answer keys' }[t]}</h2>${related(t, x).map(y => `<a href="${G.itemUrl(t, y.id)}">${t === 'job' ? `<strong>${esc(G.shortName(y))}</strong><small>${sideLine(y)}</small>` : esc(y.title)}</a>`).join('')}<a class="all" href="${K.list}">See all</a></div>
-<div class="list"><h2>New jobs on your phone</h2><a href="https://t.me/sarthakyojana" rel="nofollow noopener" target="_blank">Telegram channel</a><a href="https://whatsapp.com/channel/0029Vb8H18cCHDydoevviH1f" rel="nofollow noopener" target="_blank">WhatsApp channel</a></div>
+<div class="list"><h2>New jobs on your phone</h2><a href="https://t.me/sarthakyojana" rel="nofollow noopener" target="_blank">Telegram channel</a><a href="https://www.facebook.com/1044489558750323" rel="nofollow noopener" target="_blank">Facebook page</a><a href="https://whatsapp.com/channel/0029Vb8H18cCHDydoevviH1f" rel="nofollow noopener" target="_blank">WhatsApp channel</a></div>
 </aside>
 </div>
 <div id="site-footer">${C.footer}</div>
