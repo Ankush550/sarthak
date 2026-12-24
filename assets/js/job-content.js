@@ -1,5 +1,644 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
+JOB_CONTENT["tgpsc-technical-posts-08-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-24">Published: 24 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Telangana has opened <strong>235 technical posts</strong>, and most of them need only an ITI certificate in Draughtsman (Civil). The form started on 23 December 2026 and closes on <strong>20 January 2027 at 5 PM</strong>.</p>
+<p style="font-size:20px;line-height:1.9;">There is one written paper of 150 marks, planned for April 2027. The upper age limit is 44 years, so people who finished ITI long ago can also apply.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Organisation</th><td>Telangana Public Service Commission (TGPSC)</td></tr>
+<tr><th>Total Posts</th><td>235</td></tr>
+<tr><th>Notification No.</th><td>08/G/MS/2026, dated 21 December 2026</td></tr>
+<tr><th>Start Date</th><td>23 December 2026</td></tr>
+<tr><th>Last Date</th><td><strong>20 January 2027 (5:00 PM)</strong></td></tr>
+<tr><th>Qualification</th><td>ITI Draughtsman (Civil) for most posts</td></tr>
+<tr><th>Age</th><td>18 to 44 years on 1 July 2026</td></tr>
+<tr><th>Exam</th><td>April 2027 (tentative)</td></tr>
+<tr><th>Official Website</th><td><a href="https://www.tgpsc.gov.in" target="_blank" rel="nofollow noopener">tgpsc.gov.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Vacancies by Post and Department</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Department</th><th>Vacancies</th></tr>
+<tr><td>Technical Assistant (Civil)</td><td>Irrigation and CAD</td><td>95</td></tr>
+<tr><td>Technical Assistant (Civil)</td><td>Environment, Forest, Science and Technology</td><td>32</td></tr>
+<tr><td>Technical Assistant (Civil)</td><td>Roads and Buildings</td><td>27</td></tr>
+<tr><td>Technical Assistant (Civil)</td><td>Panchayat Raj Engineering</td><td>21</td></tr>
+<tr><td>Technical Assistant (Civil)</td><td>Public Health and Municipal Engineering</td><td>6</td></tr>
+<tr><td>Technical Assistant (Civil)</td><td>Mission Bhagiratha</td><td>6</td></tr>
+<tr><td>Surveyor</td><td>Town and Country Planning</td><td>18</td></tr>
+<tr><td>Assistant Architectural Draughtsman</td><td>Town and Country Planning</td><td>12</td></tr>
+<tr><td>Tracer (Civil)</td><td>Ground Water</td><td>9</td></tr>
+<tr><td>Tracer (Civil)</td><td>Tribal Welfare Engineering</td><td>4</td></tr>
+<tr><td>Assistant Driller</td><td>Ground Water</td><td>4</td></tr>
+<tr><td>Sub-Overseer</td><td>Town and Country Planning</td><td>1</td></tr>
+<tr><td>Total</td><td></td><td>235</td></tr>
+</table>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You have an ITI certificate in Draughtsman (Civil) and your result was out by 21 December 2026. The same paper covers all the civil posts, so you prepare only once.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> 95% of the zonal and district posts are for local candidates. If you studied in another state, your real chance is small, and you cannot claim any reservation.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Where the Irrigation Posts Are</h2>
+
+<p style="font-size:20px;line-height:1.9;">The Irrigation department has 95 of the 235 posts. Here is how they are spread over the seven zones of Telangana.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Zone</th><th>Some of Its Districts</th><th>Irrigation Posts</th></tr>
+<tr><td>I Kaleshwaram</td><td>Mancherial, Peddapalli, Mulugu</td><td>11</td></tr>
+<tr><td>II Basara</td><td>Adilabad, Nirmal, Nizamabad, Jagtial</td><td>9</td></tr>
+<tr><td>III Rajanna</td><td>Karimnagar, Siddipet, Medak, Kamareddy</td><td>17</td></tr>
+<tr><td>IV Bhadradri</td><td>Khammam, Warangal, Hanamkonda, Mahabubabad</td><td>14</td></tr>
+<tr><td>V Yadadri</td><td>Suryapet, Nalgonda, Jangaon</td><td>14</td></tr>
+<tr><td>VI Charminar</td><td>Hyderabad, Ranga Reddy, Sangareddy, Vikarabad</td><td>14</td></tr>
+<tr><td>VII Jogulamba</td><td>Mahabubnagar, Wanaparthy, Nagarkurnool</td><td>16</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">You are local to an area if you studied there for the four academic years in a row before the qualifying exam. There is another rule for people who did not study in a school or college there. It is based on where they lived.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Qualification</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>What Is Needed</th></tr>
+<tr><td>Technical Assistant (Civil)</td><td>ITI trade certificate in Draughtsman (Civil)</td></tr>
+<tr><td>Tracer (Civil)</td><td>ITI Draughtsman (Civil). For one Ground Water post the notice asks for SSC as well</td></tr>
+<tr><td>Assistant Architectural Draughtsman</td><td>SSC and a Civil Engineering diploma. Some ITI holders with one year of drawing or survey work can also apply</td></tr>
+<tr><td>Assistant Driller</td><td>ITI in Motor Mechanic or Diesel Mechanic</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">For Surveyor and Sub-Overseer, read section 3 of the notification with care, because the table there is long and has several choices. The ITI must be recognised by the Telangana government.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age Limit</h2>
+
+<p style="font-size:20px;line-height:1.9;">You must be between 18 and 44 years on 1 July 2026. That means a date of birth from 2 July 1982 to 1 July 2008.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Extra Years</th></tr>
+<tr><td>SC, ST, BC and EWS</td><td>5 years</td></tr>
+<tr><td>Persons with disabilities</td><td>10 years</td></tr>
+<tr><td>Telangana government employees</td><td>Up to 5 years</td></tr>
+<tr><td>Ex-servicemen and NCC instructors</td><td>3 years plus their service</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Application Fee</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Fee</th><th>Who Pays</th><th>Amount</th></tr>
+<tr><td>Application processing fee</td><td>OC and BC</td><td>Rs. 1,000</td></tr>
+<tr><td>Application processing fee</td><td>SC, ST and PwD</td><td>Rs. 500</td></tr>
+<tr><td>Examination fee</td><td>Everyone except unemployed candidates</td><td>Rs. 80</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">An unemployed OC or BC candidate pays Rs. 1,000 and uploads a declaration. A person from the same group who has a government job pays Rs. 1,080.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Exam Pattern</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Part</th><th>Questions</th><th>Marks</th><th>Language</th></tr>
+<tr><td>General Knowledge</td><td>75</td><td>75</td><td>English and Telugu</td></tr>
+<tr><td>Civil trade (Motor or Diesel Mechanic for Assistant Driller)</td><td>75</td><td>75</td><td>English</td></tr>
+<tr><td>Total</td><td>150</td><td>150</td><td>150 minutes</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The trade questions for civil posts come from building materials, concrete, surveying, building planning, estimation, roads, irrigation, drawing and CAD. Half the marks are from general knowledge, with many topics on Telangana, so do not prepare only the trade part.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Minimum Marks</th></tr>
+<tr><td>OC, EWS and sportspersons</td><td>40%</td></tr>
+<tr><td>BC</td><td>35%</td></tr>
+<tr><td>SC, ST and PwD</td><td>30%</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The notification does not mention any cut for wrong answers. Look at the instructions on your hall ticket and question paper too.</p>
+
+<div style="background:#fff4f0;border-left:4px solid #c0392b;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#a93226;margin-top:0;">Keep in Mind While Filling the Form</h3>
+<ul style="font-size:18px;line-height:1.8;">
+<li>One Time Registration (OTR) is not the application. You must also fill in the form for Notification 08/2026.</li>
+<li>After payment, click Confirm and Submit. Without that, the form is not saved.</li>
+<li>Nothing can be changed after you submit.</li>
+<li>The photo must be 100 to 200 KB and the signature 20 to 30 KB, in JPG or PNG.</li>
+<li>BC candidates need a non-creamy layer certificate. Without it, they are counted as open category.</li>
+</ul>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open tgpsc.gov.in and register in OTR if you do not have a TGPSC ID.</li>
+<li>Log in with your TGPSC ID, date of birth and the OTP on your mobile.</li>
+<li>Check the details that come from your OTR.</li>
+<li>Take the live photo and choose the exam centre.</li>
+<li>Pay by UPI, card or net banking.</li>
+<li>Click Confirm and Submit, and save the PDF with the Reference ID.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">Exam centres are Hyderabad, Karimnagar, Khammam, Warangal and Nizamabad. A request to change the centre is not accepted later.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online</td><td><a href="https://www.tgpsc.gov.in" target="_blank" rel="nofollow noopener">tgpsc.gov.in</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://websitenew.tgpsc.gov.in/preview/UFJFU1NOT1RFL05PVElGTi0wOEdNUzIwMjYtMjExMjIwMjYyMDI2MTIyMTIwMDEzOS5wZGZhY2Nlc3N0aW1lPTIwMjctMDYtMzA=r95v17a0y2d8i13v" target="_blank" rel="nofollow noopener">Open PDF</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://www.tgpsc.gov.in" target="_blank" rel="nofollow noopener">tgpsc.gov.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents Required</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>ITI certificate and SSC certificate</li>
+<li>Study certificates from class 1 to 7, or a residence certificate</li>
+<li>Community certificate, and non-creamy layer certificate for BC</li>
+<li>EWS certificate in the present format, if you claim it</li>
+<li>SADAREM certificate for persons with disabilities</li>
+<li>Declaration of unemployment, if you want the exam fee waived</li>
+<li>No objection certificate, if you already have a government job</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Help</h2>
+
+<p style="font-size:20px;line-height:1.9;">For trouble with the form: 040-23120301 or 040-23120302, 10:30 AM to 5 PM on working days, or helpdesk@tgpsc.gov.in.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. Can I apply if my ITI result is still awaited?</h3>
+<p style="font-size:20px;line-height:1.9;">No. The result had to be declared by 21 December 2026.</p>
+<h3 style="font-size:22px;">2. Can people from other states apply?</h3>
+<p style="font-size:20px;line-height:1.9;">The notification does not stop them, but they get no reservation, and 95% of the zonal and district posts are for local candidates.</p>
+<h3 style="font-size:22px;">3. Is there an interview?</h3>
+<p style="font-size:20px;line-height:1.9;">The notification describes a written exam. Certificates are checked after that.</p>
+<h3 style="font-size:22px;">4. Is the exam on paper or on computer?</h3>
+<p style="font-size:20px;line-height:1.9;">It is not decided yet. TGPSC will announce it, and it will also be on the hall ticket.</p>
+<h3 style="font-size:22px;">5. When will the hall ticket come?</h3>
+<p style="font-size:20px;line-height:1.9;">It can be downloaded from 7 days before the exam.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notification, read on 24 December 2026. Please match dates, fee and eligibility with the <a href="https://websitenew.tgpsc.gov.in/preview/UFJFU1NOT1RFL05PVElGTi0wOEdNUzIwMjYtMjExMjIwMjYyMDI2MTIyMTIwMDEzOS5wZGZhY2Nlc3N0aW1lPTIwMjctMDYtMzA=r95v17a0y2d8i13v" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
+JOB_CONTENT["jkssb-junior-engineer-civil-11-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-24">Published: 24 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Jammu and Kashmir needs <strong>458 Junior Engineers (Civil)</strong>, and the form closes on <strong>29 December 2026</strong>. The posts are in two departments: Jal Shakti, which looks after water supply and irrigation, and Public Works (Roads and Buildings).</p>
+<p style="font-size:20px;line-height:1.9;">No work experience is asked for and there is no interview. The written exam decides the merit list. Only people with a J&K domicile certificate can apply.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Organisation</th><td>Jammu and Kashmir Services Selection Board (JKSSB)</td></tr>
+<tr><th>Post</th><td>Junior Engineer (Civil)</td></tr>
+<tr><th>Total Posts</th><td>458</td></tr>
+<tr><th>Advertisement No.</th><td>11 of 2026, dated 27 October 2026</td></tr>
+<tr><th>Start Date</th><td>30 November 2026</td></tr>
+<tr><th>Last Date</th><td><strong>29 December 2026</strong></td></tr>
+<tr><th>Qualification</th><td>Diploma or degree in Civil Engineering, or AMIE Section A and B</td></tr>
+<tr><th>Pay</th><td>Level 6, Rs. 35,400 to 1,12,400</td></tr>
+<tr><th>Application Fee</th><td>Rs. 600 | SC, ST-1, ST-2, EWS and PwBD: Rs. 500</td></tr>
+<tr><th>Official Website</th><td><a href="https://www.jkssb.nic.in" target="_blank" rel="nofollow noopener">jkssb.nic.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Vacancies by Department and Category</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Jal Shakti</th><th>Public Works (R&B)</th><th>Total</th></tr>
+<tr><td>Open Merit</td><td>113</td><td>71</td><td>184</td></tr>
+<tr><td>SC</td><td>23</td><td>14</td><td>37</td></tr>
+<tr><td>ST-1</td><td>28</td><td>18</td><td>46</td></tr>
+<tr><td>ST-2</td><td>28</td><td>18</td><td>46</td></tr>
+<tr><td>OBC</td><td>22</td><td>14</td><td>36</td></tr>
+<tr><td>ALC/IB</td><td>11</td><td>7</td><td>18</td></tr>
+<tr><td>RBA</td><td>28</td><td>17</td><td>45</td></tr>
+<tr><td>EWS</td><td>29</td><td>17</td><td>46</td></tr>
+<tr><td>Total</td><td>282</td><td>176</td><td>458</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">RBA means Resident of Backward Area. ALC/IB means people living near the Actual Line of Control or the International Border. JKSSB says the number of posts can still go up or down.</p>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You have a J&K domicile and a civil diploma or degree. Freshers and experienced engineers are on the same footing here, because only the written exam counts.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> The last date is close, and the certificates must be ready now. If your domicile or category certificate is not valid on 29 December 2026, the form can be rejected.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Two Different Dates to Check</h2>
+
+<p style="font-size:20px;line-height:1.9;">Many candidates mix up these two dates, so look at them one by one.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>What Is Checked</th><th>On Which Date</th></tr>
+<tr><td>Your age</td><td>1 January 2026</td></tr>
+<tr><td>Domicile, category and qualification certificates</td><td>29 December 2026</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Here is an example. An Open Merit candidate born on 15 March 1986 was still 39 on 1 January 2026, so the age is fine. A candidate born on 20 December 1985 had already turned 40 and falls outside the dates in the notice.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age Limit</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Oldest Age</th><th>Born Between</th></tr>
+<tr><td>Open Merit</td><td>40 years</td><td>1 January 1986 and 1 January 2008</td></tr>
+<tr><td>SC, ST-1, ST-2, RBA, ALC/IB, EWS, OBC</td><td>43 years</td><td>1 January 1983 and 1 January 2008</td></tr>
+<tr><td>PwBD</td><td>42 years</td><td>1 January 1984 and 1 January 2008</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Ex-servicemen can take away their years of service from their age. The age left must not be more than 3 years above the limit.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Department Preference</h2>
+
+<p style="font-size:20px;line-height:1.9;">You choose your department in the form, and this choice cannot be changed later. Jal Shakti has 282 posts and Public Works has 176, so Jal Shakti has more seats in every category. Think about the work too: one is about water supply schemes, pipelines and canals, the other about roads, bridges and government buildings.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Selection and Exam</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Objective questions on an OMR sheet or in a written test</li>
+<li>Question paper in English only</li>
+<li>One-fourth of the marks of a question are cut for a wrong answer</li>
+<li>No interview</li>
+<li>Original certificates are checked after the exam</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">The syllabus will be put on jkssb.nic.in separately. The exam date is not announced yet. The admit card comes on the website about one week before the exam, and JKSSB does not send it by post.</p>
+
+<div style="background:#fff4f0;border-left:4px solid #c0392b;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#a93226;margin-top:0;">Keep in Mind While Filling the Form</h3>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Upload the category certificate with the form. It is not accepted later.</li>
+<li>The signature file must be between 10 KB and 20 KB. Certificates must be PDF files of up to 200 KB each.</li>
+<li>Your name, your parents' names and your date of birth must match the 10th certificate.</li>
+<li>A blurred photo or signature can lead to rejection.</li>
+<li>Do not wait for the last evening, because the website can be slow.</li>
+</ul>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open jkssb.nic.in and go to the online application for Advertisement 11 of 2026.</li>
+<li>Fill in your details as they are printed in your 10th certificate.</li>
+<li>Choose the department and cadre preferences.</li>
+<li>Take the live photo and upload the signature and certificates.</li>
+<li>Pay Rs. 600 or Rs. 500 by net banking, debit card or credit card.</li>
+<li>Submit the form and keep a printout. You will need it when documents are checked.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online</td><td><a href="https://www.jkssb.nic.in" target="_blank" rel="nofollow noopener">jkssb.nic.in</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://jkssb.nic.in/Pdf/Advertisement_11OF2026_27102026.pdf" target="_blank" rel="nofollow noopener">Open PDF</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://www.jkssb.nic.in" target="_blank" rel="nofollow noopener">jkssb.nic.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents Required</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>J&K domicile certificate</li>
+<li>10th certificate for the date of birth</li>
+<li>Civil Engineering diploma, degree or AMIE certificate</li>
+<li>Category, EWS or PwBD certificate, if you claim it</li>
+<li>Photo ID, such as Aadhaar, PAN, voter ID or driving licence</li>
+<li>Ex-servicemen: certificate in Form XIV</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">If you are already in a government job, a printout signed and stamped by your head of department must reach JKSSB by the last date of document checking.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. Can a B.Tech Civil graduate apply, or only diploma holders?</h3>
+<p style="font-size:20px;line-height:1.9;">Both can apply. The notice accepts a diploma, a degree or AMIE Section A and B in Civil Engineering.</p>
+<h3 style="font-size:22px;">2. Is work experience needed?</h3>
+<p style="font-size:20px;line-height:1.9;">No. The notice does not ask for experience for this post.</p>
+<h3 style="font-size:22px;">3. Can candidates from other states apply?</h3>
+<p style="font-size:20px;line-height:1.9;">No. A valid domicile certificate of the Union Territory of Jammu and Kashmir is needed.</p>
+<h3 style="font-size:22px;">4. Can I correct the form after submitting it?</h3>
+<p style="font-size:20px;line-height:1.9;">No. The notice says changes are not accepted after submission.</p>
+<h3 style="font-size:22px;">5. Is the fee returned if I do not take the exam?</h3>
+<p style="font-size:20px;line-height:1.9;">No. The fee is not returned and is not moved to another exam.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notification, read on 24 December 2026. Please match dates, fee and eligibility with the <a href="https://jkssb.nic.in/Pdf/Advertisement_11OF2026_27102026.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
+JOB_CONTENT["jkssb-various-posts-12-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-24">Published: 24 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">JKSSB has announced <strong>178 posts in eight departments</strong> of Jammu and Kashmir. The form is not open yet. It opens on <strong>19 January 2027</strong> and closes on <strong>17 February 2027</strong>, so you have time to get your papers in order.</p>
+<p style="font-size:20px;line-height:1.9;">More than half of the posts are in two groups: 61 for drivers and 40 for Junior X-Ray Technicians. The rest are for field staff in agriculture, hospital technicians, electricians and a few single posts.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Organisation</th><td>Jammu and Kashmir Services Selection Board (JKSSB)</td></tr>
+<tr><th>Total Posts</th><td>178</td></tr>
+<tr><th>Advertisement No.</th><td>12 of 2026, dated 2 December 2026</td></tr>
+<tr><th>Form Opens</th><td>19 January 2027</td></tr>
+<tr><th>Last Date</th><td><strong>17 February 2027</strong></td></tr>
+<tr><th>Who Can Apply</th><td>People with a J&K domicile certificate</td></tr>
+<tr><th>Application Fee</th><td>Rs. 600 | SC, ST-1, ST-2, EWS and PwBD: Rs. 500</td></tr>
+<tr><th>Selection</th><td>Written exam, plus driving or physical test for some posts</td></tr>
+<tr><th>Official Website</th><td><a href="https://www.jkssb.nic.in" target="_blank" rel="nofollow noopener">jkssb.nic.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Vacancies by Department</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Department</th><th>Posts</th></tr>
+<tr><td>Health and Medical Education</td><td>89</td></tr>
+<tr><td>Transport</td><td>32</td></tr>
+<tr><td>Agriculture Production</td><td>27</td></tr>
+<tr><td>Home (Prisons)</td><td>17</td></tr>
+<tr><td>Tourism</td><td>9</td></tr>
+<tr><td>Geology and Mining</td><td>2</td></tr>
+<tr><td>Law, Justice and Parliamentary Affairs</td><td>1</td></tr>
+<tr><td>Science and Technology</td><td>1</td></tr>
+<tr><td>Total</td><td>178</td></tr>
+</table>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You have a J&K domicile and a 10th or 12th certificate with a trade, a health course or a heavy vehicle licence. Many of these posts ask for a specific skill, so fewer people can compete for them.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> If you live outside Jammu and Kashmir, you cannot apply. Many posts have only one or two seats in a district, so check the seats for your category first.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Find the Post That Matches Your Qualification</h2>
+
+<p style="font-size:20px;line-height:1.9;">The notice lists 52 separate items. This table puts the main ones together by what you have studied.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>What You Have</th><th>Posts You Can Look At</th><th>Seats</th></tr>
+<tr><td>10th or 12th + HGV/PSV driving licence</td><td>Driver, Driver Grade II, Driver II and Warder Driver</td><td>61</td></tr>
+<tr><td>10th + X-ray technician course</td><td>Junior X-Ray Technician, ten districts of Kashmir</td><td>40</td></tr>
+<tr><td>12th with Science</td><td>Field Assistant, Plant Protection Operator, Agriculture Overseer and similar posts</td><td>21</td></tr>
+<tr><td>12th with Science + radiology or imaging course</td><td>Junior Radiographer</td><td>13</td></tr>
+<tr><td>12th with Science + anaesthesia course</td><td>Anaesthesiology Technical Assistant</td><td>7</td></tr>
+<tr><td>10th + 18-month health worker (MPHW) course</td><td>ANM</td><td>6</td></tr>
+<tr><td>10th + ITI Electrician</td><td>Electrician in Kathua, Poonch, Rajouri, Reasi and Samba</td><td>5</td></tr>
+<tr><td>12th with Science + theatre technology course</td><td>Junior Theatre Assistant</td><td>3</td></tr>
+<tr><td>12th (Physics, Chemistry, Biology) + lab diploma</td><td>Lab Attendant</td><td>3</td></tr>
+<tr><td>Two-year draftsman course or diploma</td><td>Draftsman and Assistant Draftsman</td><td>4</td></tr>
+<tr><td>Graduate + PG diploma in social work, sociology, psychology or criminology</td><td>Assistant Superintendent (Jail)</td><td>2</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The remaining 13 seats are for posts such as Turner, Plumber, Fitter, Artist, Library Assistant, Dent Beater and Deployment Monitor.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">A Rule Drivers Often Miss</h2>
+
+<p style="font-size:20px;line-height:1.9;">For most driver posts the notice gives both a lowest and a highest qualification: at least 10th and not more than 12th. So a graduate with a heavy licence should read this line carefully before paying the fee. The licence must be for a heavy goods vehicle (HGV) or a passenger vehicle (PSV). A normal car licence is not what the notice asks for.</p>
+<p style="font-size:20px;line-height:1.9;">A driving test comes before the written exam. Warder Driver and Assistant Superintendent (Jail) candidates also have a physical standards test. PwBD candidates are not eligible for the posts of Driver, Driver II, Warder Driver and Assistant Superintendent (Jail).</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Junior X-Ray Technician Seats by District</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>District</th><th>Seats</th></tr>
+<tr><td>Kulgam</td><td>9</td></tr>
+<tr><td>Baramulla</td><td>8</td></tr>
+<tr><td>Budgam</td><td>7</td></tr>
+<tr><td>Pulwama</td><td>6</td></tr>
+<tr><td>Srinagar</td><td>3</td></tr>
+<tr><td>Anantnag</td><td>2</td></tr>
+<tr><td>Bandipora</td><td>2</td></tr>
+<tr><td>Ganderbal</td><td>1</td></tr>
+<tr><td>Kupwara</td><td>1</td></tr>
+<tr><td>Shopian</td><td>1</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Age Limit on 1 January 2026</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Oldest Age</th><th>Born Between</th></tr>
+<tr><td>Open Merit</td><td>40 years</td><td>1 January 1986 and 1 January 2008</td></tr>
+<tr><td>SC, ST-1, ST-2, RBA, ALC/IB, EWS, OBC</td><td>43 years</td><td>1 January 1983 and 1 January 2008</td></tr>
+<tr><td>PwBD</td><td>42 years</td><td>1 January 1984 and 1 January 2008</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The age is counted on 1 January 2026, not on the last date of the form. Ex-servicemen can take away their years of service from their age as explained in the notice.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Pay</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Pay Level</th><th>Pay Range</th><th>Examples</th></tr>
+<tr><td>Level 2</td><td>Rs. 19,900 to 63,200</td><td>Driver, Field Assistant, ANM</td></tr>
+<tr><td>Level 4</td><td>Rs. 25,500 to 81,100</td><td>Junior X-Ray Technician, Electrician, Junior Radiographer</td></tr>
+<tr><td>Level 6</td><td>Rs. 35,400 to 1,12,400</td><td>Library Assistant</td></tr>
+<tr><td>Level 6C</td><td>Rs. 35,700 to 1,13,100</td><td>Assistant Superintendent (Jail)</td></tr>
+<tr><td>SL1</td><td>Rs. 14,800 to 47,100</td><td>Lab Attendant</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Written Exam</h2>
+
+<p style="font-size:20px;line-height:1.9;">The exam has objective questions and the paper is in English only. One-fourth of the marks of a question are cut for a wrong answer. The syllabus and the exam date will be put on the JKSSB website later. There is no interview.</p>
+
+<div style="background:#fff4f0;border-left:4px solid #c0392b;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#a93226;margin-top:0;">Keep in Mind While Filling the Form</h3>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Your domicile and category certificates must be valid on 17 February 2027.</li>
+<li>Upload the category certificate with the form. JKSSB does not accept it later.</li>
+<li>Your name, parents' names and date of birth must be the same as in the 10th certificate.</li>
+<li>Give the preferences with care. They cannot be changed after you submit.</li>
+<li>Send only one form for one item number.</li>
+</ul>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply from 19 January</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open jkssb.nic.in and go to the online application.</li>
+<li>Choose the item number of your post and district from the notice.</li>
+<li>Fill in your details exactly as in your 10th certificate.</li>
+<li>Take the live photo, then upload the signature (10 to 20 KB) and the certificates (PDF, up to 200 KB each).</li>
+<li>Pay the fee online by card or net banking.</li>
+<li>Save a printout. Do not send it to the JKSSB office.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online (from 19 January 2027)</td><td><a href="https://www.jkssb.nic.in" target="_blank" rel="nofollow noopener">jkssb.nic.in</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://jkssb.nic.in/Pdf/ADVT_12OF2026_02122026.pdf" target="_blank" rel="nofollow noopener">Open PDF</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://www.jkssb.nic.in" target="_blank" rel="nofollow noopener">jkssb.nic.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Use the Time Before the Form Opens</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Check that your J&K domicile certificate is in the present format.</li>
+<li>Renew a category or EWS certificate that ends before 17 February 2027.</li>
+<li>Drivers: check that the licence is valid and that the HGV or PSV entry is on it.</li>
+<li>Scan each certificate as a PDF below 200 KB and check that it can still be read.</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. Can I apply now?</h3>
+<p style="font-size:20px;line-height:1.9;">No. The form opens on 19 January 2027.</p>
+<h3 style="font-size:22px;">2. Can people from other states apply?</h3>
+<p style="font-size:20px;line-height:1.9;">No. A valid domicile certificate of the Union Territory of Jammu and Kashmir is needed.</p>
+<h3 style="font-size:22px;">3. Is there an interview?</h3>
+<p style="font-size:20px;line-height:1.9;">No interview is mentioned. Selection is by the written exam, and some posts have a driving or physical test.</p>
+<h3 style="font-size:22px;">4. I have only passed 10th. Is there any post for me?</h3>
+<p style="font-size:20px;line-height:1.9;">Yes, but with one more thing, such as a heavy vehicle licence, an ITI certificate or a health course.</p>
+<h3 style="font-size:22px;">5. Can I pay the fee by UPI?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice names net banking, credit card and debit card. It does not mention UPI.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notification, read on 24 December 2026. Please match dates, fee and eligibility with the <a href="https://jkssb.nic.in/Pdf/ADVT_12OF2026_02122026.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
+JOB_CONTENT["upsc-assistant-legislative-counsel-15-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-24">Published: 24 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">UPSC is looking for <strong>8 Assistant Legislative Counsel</strong> for the Legislative Department in the Ministry of Law and Justice. These are the people who draft Bills and Ordinances. The form is open until <strong>1 January 2027, 6 PM</strong>.</p>
+<p style="font-size:20px;line-height:1.9;">One thing first: UPSC had advertised the same 8 posts earlier in Advertisement 12/2026 and then cancelled that notice. If you applied at that time, your old form does not count. You must apply again.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Organisation</th><td>UPSC, for the Legislative Department, Ministry of Law and Justice</td></tr>
+<tr><th>Post</th><td>Assistant Legislative Counsel (Grade IV of the Indian Legal Service)</td></tr>
+<tr><th>Total Posts</th><td>8</td></tr>
+<tr><th>Advertisement No.</th><td>15/2026 (Vacancy No. 26121501212)</td></tr>
+<tr><th>Start Date</th><td>12 December 2026</td></tr>
+<tr><th>Last Date</th><td><strong>1 January 2027 (6:00 PM)</strong></td></tr>
+<tr><th>Type of Post</th><td>Permanent, Group A Gazetted</td></tr>
+<tr><th>Pay</th><td>Level 11 of the 7th Pay Commission</td></tr>
+<tr><th>Application Fee</th><td>Rs. 25 | Women, SC, ST and PwBD: Nil</td></tr>
+<tr><th>Place</th><td>New Delhi</td></tr>
+<tr><th>Official Website</th><td><a href="https://upsc.gov.in" target="_blank" rel="nofollow noopener">upsc.gov.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Vacancies</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Posts</th></tr>
+<tr><td>Unreserved</td><td>4</td></tr>
+<tr><td>OBC</td><td>2</td></tr>
+<tr><td>EWS</td><td>1</td></tr>
+<tr><td>SC</td><td>1</td></tr>
+<tr><td>Total</td><td>8</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">One of these 8 posts is for a PwBD candidate with blindness or low vision. It is counted inside the 8.</p>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You have a law degree and about 7 years in a State Judicial Service, a State legal department, Central Government legal work or practice as an advocate. It suits people who like careful writing more than arguing in court.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> A fresh law graduate does not fit this notice. There are only 8 posts, and UPSC can shortlist on higher qualification or experience, so a form that only just meets the minimum may not reach the interview.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Which Experience Route Fits You?</h2>
+
+<p style="font-size:20px;line-height:1.9;">Every route needs a law degree. Along with it you need any one of the following. Find your own row before you start the form.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Your Background</th><th>What the Notice Asks For</th></tr>
+<tr><td>State Judicial Service</td><td>At least 7 years as a member</td></tr>
+<tr><td>State legal department</td><td>At least 7 years in a superior post</td></tr>
+<tr><td>Central Government servant</td><td>At least 7 years of experience in legal affairs</td></tr>
+<tr><td>Law teacher or researcher</td><td>Master's degree in law and at least 5 years of teaching or research</td></tr>
+<tr><td>Practising advocate</td><td>Qualified legal practitioner, at least 30 years of age. A note in the notice explains this as 7 years of practice as an advocate or pleader</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The notice also says that time spent in one of these roles can be added to time in another. For example, 4 years of practice and 3 years in a State legal department may be counted together. Read the notes under the qualification in the PDF to see how your own case is treated. Experience in drafting laws is not compulsory, but it is preferred.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age Limit</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Oldest Age on 1 January 2027</th></tr>
+<tr><td>Unreserved and EWS</td><td>40 years</td></tr>
+<tr><td>OBC (Non-Creamy Layer)</td><td>43 years</td></tr>
+<tr><td>SC</td><td>45 years</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">PwBD candidates can get up to 10 more years, and Central Government employees up to 5 more years if they meet the conditions. Ex-servicemen also have a relaxation. Each claim needs its own certificate.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What the Work Is Like</h2>
+
+<p style="font-size:20px;line-height:1.9;">The officer drafts Bills, Ordinances and Constitutional amendments, checks the rules and orders made under a law, and looks at Cabinet notes that contain a proposal for a new law. The probation period is two years.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Selection</h2>
+
+<p style="font-size:20px;line-height:1.9;">UPSC first makes a shortlist from the online forms. It may hold a recruitment test, but the notice does not say that one is fixed for this post. The interview carries 100 marks.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Minimum Marks in the Interview</th></tr>
+<tr><td>Unreserved and EWS</td><td>50</td></tr>
+<tr><td>OBC</td><td>45</td></tr>
+<tr><td>SC, ST and PwBD</td><td>40</td></tr>
+</table>
+
+<div style="background:#fff4f0;border-left:4px solid #c0392b;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#a93226;margin-top:0;">Keep in Mind While Filling the Form</h3>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Upload an experience certificate in the UPSC format. It must show the period, the pay and your duties, and be signed by the head of the office.</li>
+<li>Do not upload appointment letters, relieving letters, pay slips or a resume as proof of experience. The notice says not to.</li>
+<li>Write all your degrees and all your experience, not only the minimum. Shortlisting is done from the form.</li>
+<li>Sign three times, one below the other, in black ink on white paper for the signature upload.</li>
+<li>A submitted form cannot be corrected or taken back.</li>
+</ul>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open upsconline.nic.in and create an account.</li>
+<li>Complete the Universal Registration. You get a permanent number called URN.</li>
+<li>Fill in the Common Application Form. A live photo is taken at this step.</li>
+<li>Choose the post, fill in its own part and upload a separate PDF for each claim.</li>
+<li>Pay Rs. 25 by card, UPI or net banking, unless you are exempt, and submit.</li>
+<li>Save the form. Do not post it to UPSC. Carry a printout to the interview if you are called.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online</td><td><a href="https://upsconline.nic.in" target="_blank" rel="nofollow noopener">upsconline.nic.in</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://www.upsc.gov.in/uploads/2026/12/AdvtNo-15-2026-Engl-111226.pdf" target="_blank" rel="nofollow noopener">Open PDF</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://upsc.gov.in" target="_blank" rel="nofollow noopener">upsc.gov.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents Required</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>10th certificate or mark sheet that shows the date of birth</li>
+<li>Law degree, or provisional certificate with mark sheets of all years</li>
+<li>Experience certificates in the UPSC format</li>
+<li>Caste, EWS or PwBD certificate, if you claim it</li>
+<li>OBC candidates: non-creamy layer declaration</li>
+<li>Government employees: declaration that the head of office has been informed</li>
+<li>One photo ID, such as Aadhaar, PAN, passport or driving licence</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Help</h2>
+
+<p style="font-size:20px;line-height:1.9;">UPSC helpline: 011-24041001 and 011-40303444, or upscsoap@nic.in, from 10 AM to 5:30 PM on working days.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. I applied under Advertisement 12/2026. Do I need to apply again?</h3>
+<p style="font-size:20px;line-height:1.9;">Yes. That notice was cancelled, and the new notice asks everyone to apply afresh.</p>
+<h3 style="font-size:22px;">2. Can a fresh LLB graduate apply?</h3>
+<p style="font-size:20px;line-height:1.9;">No. Every route needs experience or a period of practice along with the law degree.</p>
+<h3 style="font-size:22px;">3. Is there a written exam?</h3>
+<p style="font-size:20px;line-height:1.9;">A test may be held if UPSC decides so. The interview of 100 marks is certain for shortlisted candidates.</p>
+<h3 style="font-size:22px;">4. Do OBC and EWS candidates pay the fee?</h3>
+<p style="font-size:20px;line-height:1.9;">Yes, men from OBC and EWS pay Rs. 25. Women of every category pay nothing.</p>
+<h3 style="font-size:22px;">5. Is this a contract post?</h3>
+<p style="font-size:20px;line-height:1.9;">No. The notice describes it as a permanent post with two years of probation.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notification, read on 24 December 2026. Please match dates, fee and eligibility with the <a href="https://www.upsc.gov.in/uploads/2026/12/AdvtNo-15-2026-Engl-111226.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
 JOB_CONTENT["rrc-er-act-apprentice-recruitment-2026-27"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-23">Published: 23 December 2026</time>
