@@ -26,5 +26,5 @@ Everything on the website is in simple English, for readers in all of India.
 
 ## Sign up / Sign in on the home page
 
-- `assets/js/my-jobs.js` shows a visitor the jobs for their qualification. No server and no password: the details stay in the visitor's browser.
+- `assets/js/my-jobs.js` shows a visitor the jobs for their qualification. Accounts are in Firebase (project `sarthak-yojana`), the details in Firestore `jobUsers`, protected by `scripts/firestore.rules` (paste changes in the Firebase console). Without an account the details stay in the visitor's browser. Never copy user data into this repo.
 - It reads the qualification words of `jobs-data.js` and `data/daily-jobs.json` (10th, 12th, ITI, Diploma, B.Com, Graduate and so on). When the words are not clear, for example only "Degree", add `"fits"` to the entry: any of `10 12 iti dip ba bcom bsc bca be pg mba law med`, each in quotes.

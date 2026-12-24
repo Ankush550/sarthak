@@ -1,0 +1,27 @@
+rules_version = '2';
+// Paste in Firebase console > Firestore Database > Rules > Publish.
+// Each person can read, change and delete only their own details. Everything else is closed.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /jobUsers/{uid} {
+      function own() { return request.auth != null && request.auth.uid == uid; }
+      function good(d) {
+        return d.keys().hasOnly(['name', 'email', 'phone', 'q', 'state', 'consent', 'consentAt', 'createdAt', 'updatedAt'])
+          && d.keys().hasAll(['name', 'email', 'phone', 'q', 'state', 'consent', 'consentAt', 'createdAt', 'updatedAt'])
+          && d.name is string && d.name.size() <= 40
+          && d.email == request.auth.token.email
+          && d.phone is string && d.phone.matches('^([6-9][0-9]{9})?$')
+          && d.q is list && d.q.size() > 0
+          && d.q.hasOnly(['10', '12', 'iti', 'dip', 'ba', 'bcom', 'bsc', 'bca', 'be', 'pg', 'mba', 'law', 'med'])
+          && d.state is string && d.state.size() <= 40
+          && d.consent is string && d.consent.size() <= 20
+          && d.updatedAt == request.time;
+      }
+      allow read, delete: if own();
+      allow create: if own() && good(request.resource.data)
+        && request.resource.data.createdAt == request.time && request.resource.data.consentAt == request.time;
+      allow update: if own() && good(request.resource.data)
+        && request.resource.data.createdAt == resource.data.createdAt && request.resource.data.consentAt == resource.data.consentAt;
+    }
+  }
+}
