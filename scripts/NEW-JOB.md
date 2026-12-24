@@ -12,7 +12,7 @@ Everything on the website is in simple English, for readers in all of India.
    - Caption: open with a line about the reader, not with "New job update". Then 3 to 5 facts, one honest tip from the page, sometimes one real question that people can answer, the page link, "Not a government website. Read the official notification before you apply.", and 7 or 8 hashtags: the organisation, the exam or job type, the qualification or place, then `#GovtJobs2026` (`#GovtExams` for an admit card; use the current year), `#SarkariNaukri`, and `#SarthakYojana` last. Under 900 characters, because Telegram uses the same text and allows 1,024. A tip or guide can be added as `"guide/<id>"`; it goes to Telegram too. No "like and share", no tagging requests, no invented urgency.
    - `python3 scripts/make-social.py <id>` makes `assets/social/<id>.jpg`. Look at it.
 7. **Build**: `node scripts/build-site.js`. Look at the new page at 390 px and 1280 px, and check that every link opens.
-8. **Publish** to `master` only after Ankush has read the draft and said yes. AdSense does not allow ads on automatically made content that nobody has reviewed.
+8. **Publish** to `master`. On 24 December 2026 Ankush gave a standing yes: every new job gets a proper picture and a full page, without asking him each time. This holds only for pages written from the official notification itself. If the notification cannot be read, make no page: the job stays in the short list only.
 9. `scripts/social-post.js` then posts it to Telegram, Facebook and Instagram by itself. Never write a key or token into any file.
 
 ## The short list of all new jobs (every morning)
@@ -21,4 +21,5 @@ Everything on the website is in simple English, for readers in all of India.
 - Check with `node scripts/daily-jobs.js`, then `node scripts/build-site.js`. It makes `pages/new-jobs.html` (no ads on it) and drops jobs whose last date is over.
 - `scripts/social-post.js` sends every job of the list to Telegram once (`list/<id>` in `data/social-posted.json`). Jobs added later on the same day go out in a second message.
 - Many official sites show their notices only in a browser, after a few seconds (bseidc.bihar.gov.in, gmc.assam.gov.in, biada1.bihar.gov.in/Recruitment.aspx, apsrtc.ap.gov.in/Recruitments.php, iocl.com/apprenticeships). Leave out departmental exams (LDCE), they are only for serving staff.
-- This list may go live without a separate yes from Ankush (he asked for it on 23 December 2026). Full job pages still need his yes.
+- This list may go live without a separate yes from Ankush (he asked for it on 23 December 2026). Full job pages too, since 24 December 2026 (see step 8).
+- The home page shows the newest 10 entries of this list (`homeDaily`, made by `scripts/build-site.js`). A click opens the job's own page if `"page"` is set.
