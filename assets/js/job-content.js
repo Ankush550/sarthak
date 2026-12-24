@@ -1,5 +1,150 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
+JOB_CONTENT["rrc-wr-act-apprentice-recruitment-2026-27"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-24">Published: 24 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Western Railway has opened <strong>6,473 Act Apprentice training slots</strong> for 2026-27. If you have passed 10th with 50% marks and hold an ITI certificate in the right trade, there is no written test and no interview between you and the merit list.</p>
+<p style="font-size:20px;line-height:1.9;">The form opened today, 24 December 2026, at 11 AM. It closes on <strong>23 January 2027 at 5 PM</strong>, not at midnight.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Organisation</th><td>Railway Recruitment Cell (RRC), Western Railway</td></tr>
+<tr><th>Notification No.</th><td>RRC/WR/02/2026 Apprentice, dated 23 December 2026</td></tr>
+<tr><th>Training slots</th><td>6,473 (the notice says the number can change)</td></tr>
+<tr><th>Form dates</th><td>24 December 2026 (11 AM) to <strong>23 January 2027 (5 PM)</strong></td></tr>
+<tr><th>Qualification</th><td>10th with 50% marks and ITI (NCVT or SCVT) in the trade</td></tr>
+<tr><th>Age</th><td>15 years completed, not yet 24, on 23 January 2027</td></tr>
+<tr><th>Fee</th><td>Rs. 100; nothing for SC, ST, PwBD and women</td></tr>
+<tr><th>Training time</th><td>One year</td></tr>
+<tr><th>Selection</th><td>Average of 10th and ITI marks, then documents and medical fitness</td></tr>
+</table>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> Your 10th and ITI results were both out by 23 December 2026, and you want one year of railway workshop training on your record.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> This is training and not a permanent job. The railway gives no hostel, so you must pay for your own room. Engineering diploma holders and engineering graduates cannot apply.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Check Your Date of Birth</h2>
+<p style="font-size:20px;line-height:1.9;">The easiest way to check your age is to see whether your birth date falls between these two dates. Both dates are included.</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>Born on or after</th><th>Born on or before</th></tr>
+<tr><td>General and EWS</td><td>24 January 2003</td><td>23 January 2012</td></tr>
+<tr><td>OBC</td><td>24 January 2000</td><td>23 January 2012</td></tr>
+<tr><td>SC and ST</td><td>24 January 1998</td><td>23 January 2012</td></tr>
+<tr><td>PwBD, General and EWS</td><td>24 January 1993</td><td>23 January 2012</td></tr>
+<tr><td>PwBD, OBC</td><td>24 January 1990</td><td>23 January 2012</td></tr>
+<tr><td>PwBD, SC and ST</td><td>24 January 1988</td><td>23 January 2012</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">Ex-servicemen have their own rule, linked to the length of their service. It is in clause 1 of the notice.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">One ITI Certificate Can Open Two Trades</h2>
+<p style="font-size:20px;line-height:1.9;">Most trades need an ITI in the same trade. But for a few of them Western Railway accepts more than one certificate, and many applicants miss this.</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Your ITI</th><th>You can apply for</th></tr>
+<tr><td>Electrician</td><td>Electrician and Wireman</td></tr>
+<tr><td>Plumber</td><td>Plumber and Pipe Fitter</td></tr>
+<tr><td>Turner</td><td>Turner and Machinist (Grinder)</td></tr>
+<tr><td>Machinist</td><td>Machinist and Machinist (Grinder)</td></tr>
+<tr><td>COPA</td><td>Programming and System Administration Assistant</td></tr>
+<tr><td>Stenography (English)</td><td>Stenographer</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;"><strong>How to use it:</strong> fill in one separate form for each trade. Suppose Ravi has an ITI in Electrician. He can send one form for Electrician and a second form for Wireman, and his name can be looked at in both trade lists. What he must not do is send two forms for Electrician. The notice says that two forms for the same trade are rejected, even if a small detail is different.</p>
+<p style="font-size:20px;line-height:1.9;">The other trades in the notice are Fitter, Welder, Carpenter, Painter (General), Diesel Mechanic, Motor Vehicle Mechanic, Electronics Mechanic, Refrigeration and AC Mechanic, Draftsman (Civil), Forger and Heat Treater, and Mechanic Auto Electrical and Electronics.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How Your Merit Marks Are Counted</h2>
+<p style="font-size:20px;line-height:1.9;">Your 10th percentage and your ITI percentage have equal weight. Add them and divide by two.</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Example</th><th>10th</th><th>ITI</th><th>Merit marks</th></tr>
+<tr><td>Asha</td><td>64%</td><td>82%</td><td>73%</td></tr>
+<tr><td>Imran</td><td>78%</td><td>71%</td><td>74.5%</td></tr>
+<tr><td>Joseph</td><td>51%</td><td>90%</td><td>70.5%</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">Imran is first here, although his ITI marks are the lowest. If two people have equal marks, the older one is placed higher. If the birth date is also the same, the one who passed 10th earlier goes first.</p>
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>10th:</strong> count all subjects. "Best of five" is not allowed. If your board gave a CGPA, change it into a percentage first.</li>
+<li><strong>ITI:</strong> use the average of all semesters from the combined mark sheet.</li>
+<li><strong>Do not round up in your favour.</strong> If the marks in the form and on the mark sheet are different, you are rejected at document checking.</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Choose Your Division With Care</h2>
+<p style="font-size:20px;line-height:1.9;">You can choose only one division or workshop, and it cannot be changed later. The railway may still send you to another unit if some unit has too few candidates.</p>
+<p style="font-size:20px;line-height:1.9;">The notice lists the Stenographer and Programming Assistant slots under Mumbai Central Division and the headquarters. The headquarters alone has 30 Programming Assistant and 18 Stenographer slots.</p>
+<p style="font-size:20px;line-height:1.9;">The slots of every other division, trade and category are in a long table that starts near page 12 of the <a href="https://www.rrc-wr.com/rrwc/Files/60928f4f-87b3-45ae-b9de-21b00af013b4.pdf" target="_blank" rel="nofollow noopener">official PDF</a>. Find your trade there before you choose. A division with 60 slots in your trade is usually a better choice than one with 2. Within the total, 4% of the slots are for persons with benchmark disabilities and 3% for ex-servicemen.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open <a href="https://www.rrc-wr.com" target="_blank" rel="nofollow noopener">rrc-wr.com</a>. This is the only place where the form is accepted.</li>
+<li>Register with your own email and mobile number. Keep both active until the selection is over.</li>
+<li>Write your name, your father's name and your date of birth exactly as on the 10th certificate.</li>
+<li>Enter your Aadhaar number. If the card has not come yet, use the 28-digit enrolment ID.</li>
+<li>Fill in the marks, the trade and the division.</li>
+<li>Upload the photo, signature and certificates.</li>
+<li>Pay the fee online by card, UPI or net banking. Nothing can be edited after payment, so read the form once more before this step.</li>
+<li>Download the form and keep a print. Do not post any paper to the railway.</li>
+</ol>
+<p style="font-size:20px;line-height:1.9;">Was the money taken but the form does not download? Use the "Verify Payment" option on the site before you pay again.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Photo and Signature Sizes</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>File</th><th>Size</th><th>Format</th></tr>
+<tr><td>Photo</td><td>20 KB to 70 KB, 3.5 cm x 3.5 cm</td><td>JPG, 100 DPI</td></tr>
+<tr><td>Signature</td><td>20 KB to 30 KB, 3.5 cm x 3.5 cm</td><td>JPG, 100 DPI</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">The photo must be less than 3 months old, from the front, without a cap or sunglasses. A form without a clear photo or signature is rejected.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents to Keep Ready</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>10th mark sheet and proof of date of birth</li>
+<li>Combined ITI mark sheet of all semesters</li>
+<li>National Trade Certificate, or the provisional one</li>
+<li>SC, ST or OBC certificate in the Central Government format</li>
+<li>For OBC: a non-creamy-layer certificate issued on or after 1 April 2026, and the self-declaration form</li>
+<li>For EWS: an income and asset certificate that is valid on 23 January 2027</li>
+<li>Disability certificate or discharge certificate, if you claim it</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">An old OBC certificate is a common problem. If yours was made before 1 April 2026, ask for a new one this week. Without the right certificate the railway treats you as a general candidate, and then the general age limit also applies.</p>
+<p style="font-size:20px;line-height:1.9;">At document checking, bring the originals, two sets of self-attested copies, your Aadhaar and a medical certificate in the format of the notice, signed by a government doctor.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">After the Training</h2>
+<p style="font-size:20px;line-height:1.9;">The notice says clearly that the railway does not have to give you a job. There is one real benefit: in direct recruitment for Level 1 railway posts, people who have finished a railway apprenticeship and hold the national certificate get preference in up to 20% of the vacancies. You still have to apply and clear that recruitment.</p>
+<p style="font-size:20px;line-height:1.9;">A stipend is paid at the rate fixed by the Railway Board. The notice does not print the amount.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Eastern Railway Is Open Too</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Point</th><th>Western Railway</th><th>Eastern Railway</th></tr>
+<tr><td>Slots</td><td>6,473</td><td>3,304</td></tr>
+<tr><td>Last date</td><td>23 January 2027, 5 PM</td><td>21 January 2027, 6 PM</td></tr>
+<tr><td>Fee</td><td>Rs. 100</td><td>Rs. 100</td></tr>
+<tr><td>Written test</td><td>No</td><td>No</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">If you live nearer to Kolkata, Asansol or Malda, read our <a href="/jobs/rrc-er-act-apprentice-recruitment-2026-27.html">Eastern Railway apprentice page</a> first. There is no hostel in Western Railway, so living near the unit saves money.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online</td><td><a href="https://www.rrc-wr.com" target="_blank" rel="nofollow noopener">Open rrc-wr.com</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://www.rrc-wr.com/rrwc/Files/60928f4f-87b3-45ae-b9de-21b00af013b4.pdf" target="_blank" rel="nofollow noopener">Open Notice (PDF)</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://www.rrc-wr.com" target="_blank" rel="nofollow noopener">rrc-wr.com</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. My ITI result has not come. Can I apply?</h3>
+<p style="font-size:20px;line-height:1.9;">No. Both results had to be out by the date of the notice, 23 December 2026.</p>
+<h3 style="font-size:22px;">2. Is there a minimum percentage in ITI?</h3>
+<p style="font-size:20px;line-height:1.9;">The 50% rule is written only for 10th. But your ITI marks are half of your merit marks, so they matter a lot.</p>
+<h3 style="font-size:22px;">3. Can I apply in two divisions?</h3>
+<p style="font-size:20px;line-height:1.9;">No. You can choose only one division or workshop.</p>
+<h3 style="font-size:22px;">4. Do women pay the fee?</h3>
+<p style="font-size:20px;line-height:1.9;">No. Women of every category, SC, ST and PwBD candidates pay nothing. For others, the Rs. 100 is not returned.</p>
+<h3 style="font-size:22px;">5. When will the merit list come?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice gives no date. Look at rrc-wr.com after 23 January 2027 and keep checking your email.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notice as available on 24 December 2026. Please match dates, fee and eligibility with the <a href="https://www.rrc-wr.com/rrwc/Files/60928f4f-87b3-45ae-b9de-21b00af013b4.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
 JOB_CONTENT["gujarat-high-court-english-stenographer-2026"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-24">Published: 24 December 2026</time>
