@@ -1,6 +1,10 @@
 // "Sign up / Sign in" on the home page: shows the open jobs that suit the visitor's qualification.
-// There is no server and no password. Name, qualification and state stay in this browser (localStorage "myJobs")
-// and are never sent anywhere.
+// With an account: Firebase (project sarthak-yojana) keeps the sign-in, and the details are in Firestore, jobUsers/<user id>.
+// Who may read them is decided by scripts/firestore.rules. Without an account the details stay in this browser only
+// (localStorage "myJobs"). Firebase is loaded only when somebody opens the box or is signed in.
+// The values in FB are not secret: every Firebase website shows them. Never put a service account key here.
+const FB = { apiKey: 'AIzaSyAZK0Bgi2c0xyeW3AsQGCvuJmEQLMjXw60', authDomain: 'sarthak-yojana.firebaseapp.com', projectId: 'sarthak-yojana', appId: '1:415549619039:web:9d119879d78ee17ed1d4ea' };
+const CONSENT = '2026-12';          // change this when the privacy text for accounts changes
 const MY_Q = [['10', '10th'], ['12', '12th'], ['iti', 'ITI'], ['dip', 'Diploma'], ['ba', 'B.A.'], ['bcom', 'B.Com'], ['bsc', 'B.Sc'], ['bca', 'BCA or BBA'], ['be', 'B.E. or B.Tech'], ['pg', 'M.A., M.Com or M.Sc'], ['mba', 'MBA'], ['law', 'Law degree'], ['med', 'Nursing or medical']];
 const MY_DEGREES = ['ba', 'bcom', 'bsc', 'bca', 'be', 'pg', 'mba', 'law', 'med'];
 
@@ -60,6 +64,7 @@ if (typeof document !== 'undefined' && typeof HTMLElement !== 'undefined') (func
     const list = (rs, n) => `<div class="rest">${rs.slice(0, n).map(row).join('')}</div>` + (rs.length > n ? `<details><summary>${rs.length - n} more</summary><div class="rest">${rs.slice(n).map(row).join('')}</div></details>` : '');
     box.innerHTML = `<h2 class="big">${me.name ? 'Jobs for ' + `<span class="notranslate" translate="no">${safe(me.name)}</span>` : 'Jobs for you'}</h2>
 <p>${safe(MY_Q.filter(q => me.q.includes(q[0])).map(q => q[1]).join(', '))}${me.state ? ' | ' + safe(me.state) : ''} <button type="button" class="lnk" data-my="edit">Change</button></p>
+${me.uid ? (me.check ? `<p class="my-note">We sent a link to <span class="notranslate" translate="no">${safe(me.email)}</span>. Open it to confirm your email.</p>` : '') : '<p class="my-note">Saved only on this device. <button type="button" class="lnk" data-my="up">Create an account</button> to see your jobs on any phone.</p>'}
 ${near.length ? `<h3>In ${safe(me.state)} and all India</h3>${list(near, 8)}` : ''}
 ${rest.length ? `${me.state ? `<h3>In other places</h3>` : ''}${list(rest, 8)}` : ''}
 ${mine.length ? '' : '<p>No open job matches right now. New jobs are added every day, so look again tomorrow.</p>'}
@@ -70,25 +75,86 @@ ${mine.length ? '' : '<p>No open job matches right now. New jobs are added every
   dlg.className = 'my-dlg'; dlg.setAttribute('aria-labelledby', 'myHead');
   document.body.appendChild(dlg);
   const X = '<button type="button" class="x" data-my="close" aria-label="Close">&times;</button>';
-  function form(edit) {
-    const p = edit && me || { name: '', q: [], state: '' };
-    dlg.innerHTML = `${X}<form><h2 id="myHead">${edit ? 'Change my details' : 'Sign up'}</h2>
-<p>Free. No password, mobile number or email needed.</p>
-<label>Your name (you can leave it empty)<input name="name" maxlength="40" autocomplete="given-name" value="${safe(p.name)}"></label>
-<fieldset><legend>What have you passed? Choose all that apply.</legend><div class="my-q">${MY_Q.map(q => `<label><input type="checkbox" name="q" value="${q[0]}"${p.q.includes(q[0]) ? ' checked' : ''}><span>${q[1]}</span></label>`).join('')}</div><p class="err" role="alert" hidden>Choose at least one qualification.</p></fieldset>
-<label>Your state<select name="state"><option value="">Any state</option>${STATES.map(s => `<option value="${s}"${p.state === s ? ' selected' : ''}>${s}</option>`).join('')}</select></label>
-<button class="btn-y">${edit ? 'Save' : 'Sign up and see my jobs'}</button>
-<small>These details are saved only in this browser on this device. We do not receive them. On another phone you have to fill them in again.</small>
-${edit ? '<button type="button" class="lnk" data-my="delete">Delete my details</button>' : ''}</form>`;
-    if (!dlg.open) dlg.showModal();
+  const ERR = '<p class="err" role="alert" hidden></p>';
+  const AGREE = `<label class="tick"><input type="checkbox" name="agree"><span>I am 18 or older. I agree that SarthakYojana.in saves my email and the details I fill in, to show me jobs that suit me. <a href="/pages/privacy-policy.html#account" target="_blank">Privacy policy</a></span></label>`;
+  const paint = html => { dlg.innerHTML = X + html; if (!dlg.open) dlg.showModal(); dlg.scrollTop = 0; };
+  const fail = text => { const e = dlg.querySelector('.err'); if (e) { e.textContent = text; e.hidden = false; e.scrollIntoView({ block: 'center' }); } };
+  const busy = on => dlg.querySelectorAll('button:not(.x)').forEach(b => { b.disabled = on; });
+
+  // ---- Firebase
+  let sdk = null, agreed = false, cloud = null;      // cloud: the saved details of the signed-in person
+  const fb = () => sdk || (sdk = import('/assets/js/firebase-12.19.0.js').then(async F => {
+    const app = F.initializeApp(FB);
+    const auth = F.initializeAuth(app, { persistence: [F.indexedDBLocalPersistence, F.browserLocalPersistence], popupRedirectResolver: F.browserPopupRedirectResolver });
+    await auth.authStateReady();
+    return { F, auth, ref: uid => F.doc(F.getFirestore(app), 'jobUsers', uid) };
+  }).catch(e => { sdk = null; throw e; }));
+  const SAY = {
+    'auth/email-already-in-use': 'This email already has an account. Choose Sign in.', 'auth/invalid-email': 'This email address does not look right.',
+    'auth/invalid-credential': 'Email or password is wrong.', 'auth/wrong-password': 'Email or password is wrong.', 'auth/user-not-found': 'Email or password is wrong.',
+    'auth/weak-password': 'Use a password of at least 8 letters or numbers.', 'auth/password-does-not-meet-requirements': 'Use a longer password with letters and numbers.',
+    'auth/too-many-requests': 'Too many tries. Please wait a few minutes.', 'auth/popup-blocked': 'Your browser stopped the Google window. Allow pop-ups for this site and try again.',
+    'auth/user-mismatch': 'That is a different Google account. Choose the one you signed up with.', 'auth/network-request-failed': 'No internet connection. Please try again.', 'auth/user-disabled': 'This account has been stopped. Please contact us.'
+  };
+  async function run(work) {        // one job at a time, with a clear message if it fails
+    busy(true);
+    try { await work(await fb()); } catch (e) {
+      if (!/popup-closed|cancelled-popup/.test(e.code || '')) { console.warn('sign-in:', e.code || e.message); fail(SAY[e.code] || 'This did not work. Please try again a little later.'); }
+    }
+    busy(false);
   }
-  function open() {
-    if (!me) return form();
-    dlg.innerHTML = `${X}<h2 id="myHead">Sign in</h2><p>Your details are saved on this device.</p>
+  async function welcome(user) {    // after sign-in: open the saved details, or ask for them the first time
+    const { F, ref } = await fb(), d = await F.getDoc(ref(user.uid));
+    if (!d.exists()) return form();
+    cloud = d.data(); agreed = false;
+    enter({ uid: user.uid, email: user.email, name: cloud.name, q: cloud.q, state: cloud.state, check: !user.emailVerified });
+  }
+
+  // ---- the boxes
+  function account(up) {
+    paint(`<form data-f="${up ? 'up' : 'in'}"><h2 id="myHead">${up ? 'Sign up' : 'Sign in'}</h2>
+<p>${up ? 'Free. See the jobs for your qualification on any phone.' : 'Welcome back.'}</p>
+${up ? AGREE : ''}<button type="button" class="btn-o" data-my="google">Continue with Google</button>
+<p class="or">or use your email</p>
+<label>Email<input type="email" name="email" autocomplete="email" required></label>
+<label>Password${up ? ' (at least 8 letters or numbers)' : ''}<input type="password" name="pass" autocomplete="${up ? 'new-password' : 'current-password'}"${up ? ' minlength="8"' : ''} required></label>
+${ERR}<button class="btn-y">${up ? 'Sign up' : 'Sign in'}</button>
+${up ? '' : '<button type="button" class="lnk" data-my="forgot">Forgot password?</button>'}
+<p class="swap">${up ? 'Already have an account?' : 'New here?'} <button type="button" class="lnk" data-my="${up ? 'signin' : 'up'}">${up ? 'Sign in' : 'Sign up'}</button></p>
+<button type="button" class="lnk" data-my="local">Use without an account</button></form>`);
+    fb().catch(() => {});           // ready before the click, or phones block the Google window
+  }
+  function forgot() {
+    paint(`<form data-f="forgot"><h2 id="myHead">Forgot password</h2><p>We will send you a link to set a new password.</p>
+<label>Email<input type="email" name="email" autocomplete="email" required></label>${ERR}<button class="btn-y">Send the link</button>
+<button type="button" class="lnk" data-my="signin">Back to sign in</button></form>`);
+  }
+  function form(local) {            // the details: of the account, or only for this device
+    const old = local ? me : cloud || me, p = Object.assign({ name: '', q: [], state: '', phone: '' }, old), first = local ? !me : !cloud;
+    paint(`<form data-f="${local ? 'local' : 'cloud'}"><h2 id="myHead">${first ? (local ? 'Use without an account' : 'One last step') : 'Change my details'}</h2>
+<p>${local ? 'No email, password or mobile number needed.' : 'Tell us what you have passed, and we show the jobs that fit.'}</p>
+<label>Your name (you can leave it empty)<input name="name" maxlength="40" autocomplete="given-name" value="${safe(p.name)}"></label>
+<fieldset><legend>What have you passed? Choose all that apply.</legend><div class="my-q">${MY_Q.map(q => `<label><input type="checkbox" name="q" value="${q[0]}"${p.q.includes(q[0]) ? ' checked' : ''}><span>${q[1]}</span></label>`).join('')}</div></fieldset>
+<label>Your state<select name="state"><option value="">Any state</option>${STATES.map(s => `<option value="${s}"${p.state === s ? ' selected' : ''}>${s}</option>`).join('')}</select></label>
+${local ? '' : `<label>Mobile number (you can leave it empty)<input type="tel" name="phone" inputmode="numeric" maxlength="17" autocomplete="tel-national" value="${safe(p.phone)}"><small>Only for job alerts, if we start them. We never ask for an OTP or money.</small></label>`}
+${!local && first && !agreed ? AGREE : ''}${ERR}<button class="btn-y">${first ? 'See my jobs' : 'Save'}</button>
+${local ? '<small>These details are saved only in this browser on this device. We do not receive them. On another phone you have to fill them in again.</small>' : ''}
+${local ? (me ? '<button type="button" class="lnk" data-my="delete">Delete my details</button>' : '') : `<button type="button" class="lnk" data-my="remove">Delete my account</button>`}</form>`);
+  }
+  async function remove() {         // Firebase wants a fresh sign-in before it deletes an account
+    const { auth } = await fb(), u = auth.currentUser;
+    if (!u) return account(false);
+    const byPass = u.providerData.some(x => x.providerId === 'password');
+    paint(`<form data-f="remove"><h2 id="myHead">Delete my account</h2><p>Your sign-in, email, qualification, state and mobile number will be deleted. This cannot be undone.</p>
+${byPass ? '<label>Your password<input type="password" name="pass" autocomplete="current-password" required></label>' : '<p>Google will ask you to choose your account once more.</p>'}${ERR}
+<button class="btn-y">Delete for ever</button><button type="button" class="btn-o" data-my="close">Keep my account</button></form>`);
+  }
+  function back() {                 // signed out on this device, details kept here (no account)
+    paint(`<h2 id="myHead">Sign in</h2><p>Your details are saved on this device.</p>
 <button type="button" class="btn-y" data-my="in">Continue${me.name ? ` as <span class="notranslate" translate="no">&nbsp;${safe(me.name)}</span>` : ''}</button>
-<button type="button" class="btn-o" data-my="new">Sign up as someone else</button>
-<button type="button" class="lnk" data-my="delete">Delete my details</button>`;
-    dlg.showModal();
+<button type="button" class="btn-o" data-my="up">Create an account</button>
+<button type="button" class="lnk" data-my="signin">I have an account</button>
+<button type="button" class="lnk" data-my="delete">Delete my details</button>`);
   }
   function enter(p) {
     me = Object.assign({}, p, { on: true });
@@ -99,26 +165,78 @@ ${edit ? '<button type="button" class="lnk" data-my="delete">Delete my details</
     box.scrollIntoView();
     more();
   }
+  const clear = () => { me = cloud = null; agreed = false; save(null); if (dlg.open) dlg.close(); show(); };
   function more() {                // the short list is loaded only for people who are signed in
     if (daily) return;
     fetch('/data/daily-jobs.json').then(r => r.ok ? r.json() : []).then(d => { daily = d; show(); }).catch(() => {});
   }
+  const ticked = () => { const t = dlg.querySelector('[name=agree]'); if (t && !t.checked) { fail('Please tick the box about your age and your details first.'); return false; } if (t) agreed = true; return true; };
   const act = {
-    open, close: () => dlg.close(), edit: () => form(true), new: () => form(), in: () => enter(me),
-    out: () => { me.on = false; save(me); show(); },
-    delete: () => { me = null; save(null); if (dlg.open) dlg.close(); show(); }
+    open: () => {
+      if (me) return back();
+      account(true);               // signed in earlier but the details were never filled in: go on from there
+      fb().then(({ auth }) => { if (auth.currentUser && !me && dlg.open) run(() => welcome(auth.currentUser)); }).catch(() => {});
+    }, up: () => account(true), signin: () => account(false), local: () => form(true), forgot,
+    close: () => dlg.close(), in: () => enter(me), delete: clear,
+    google: () => { if (ticked()) run(async ({ F, auth }) => welcome((await F.signInWithPopup(auth, new F.GoogleAuthProvider())).user)); },
+    edit: async () => {
+      if (!me.uid) return form(true);
+      paint('<h2 id="myHead">Change my details</h2><p>Opening...</p>' + ERR);
+      run(async ({ F, auth, ref }) => {
+        if (!auth.currentUser) { clear(); return account(false); }
+        const d = await F.getDoc(ref(auth.currentUser.uid)); cloud = d.exists() ? d.data() : null; form();
+      });
+    },
+    remove: () => run(remove),
+    out: () => { if (!me.uid) { me.on = false; save(me); return show(); } clear(); fb().then(({ F, auth }) => F.signOut(auth)).catch(() => {}); }
   };
   document.addEventListener('click', e => {
     const b = e.target.closest('[data-my]');
     if (b) act[b.dataset.my](); else if (e.target === dlg) dlg.close();
   });
-  dlg.addEventListener('change', e => { if (e.target.name === 'q') dlg.querySelector('.err').hidden = true; });
+  dlg.addEventListener('change', () => { const e = dlg.querySelector('.err'); if (e) e.hidden = true; });
   dlg.addEventListener('submit', e => {
     e.preventDefault();
-    const d = new FormData(e.target), q = d.getAll('q');
-    if (!q.length) { const er = dlg.querySelector('.err'); er.hidden = false; er.scrollIntoView({ block: 'center' }); return; }
-    enter({ name: String(d.get('name')).trim(), q, state: d.get('state') });
+    const kind = e.target.dataset.f, d = new FormData(e.target), v = k => String(d.get(k) || '').trim(), pass = String(d.get('pass') || '');
+    if (kind === 'up' && ticked()) run(async ({ F, auth }) => {
+      const u = (await F.createUserWithEmailAndPassword(auth, v('email'), pass)).user;
+      F.sendEmailVerification(u).catch(() => {});
+      cloud = null; form();
+    });
+    if (kind === 'in') run(async ({ F, auth }) => welcome((await F.signInWithEmailAndPassword(auth, v('email'), pass)).user));
+    if (kind === 'forgot') run(async ({ F, auth }) => {
+      await F.sendPasswordResetEmail(auth, v('email')).catch(x => { if (x.code !== 'auth/user-not-found') throw x; });
+      paint('<h2 id="myHead">Check your email</h2><p>If this email has an account, a link to set a new password is on its way. Look in the spam folder too.</p><button type="button" class="btn-y" data-my="signin">Back to sign in</button>');
+    });
+    if (kind === 'remove') run(async ({ F, auth, ref }) => {
+      const u = auth.currentUser;
+      if (pass) await F.reauthenticateWithCredential(u, F.EmailAuthProvider.credential(u.email, pass)); else await F.reauthenticateWithPopup(u, new F.GoogleAuthProvider());
+      await F.deleteDoc(ref(u.uid)); await F.deleteUser(u); clear();
+    });
+    if (kind === 'local' || kind === 'cloud') {
+      const p = { name: v('name'), q: d.getAll('q'), state: v('state') }, phone = v('phone').replace(/[\s-]/g, '').replace(/^(\+91|0)(?=\d{10}$)/, '');
+      if (!p.q.length) return fail('Choose at least one qualification.');
+      if (kind === 'local') return enter(p);
+      if (phone && !/^[6-9]\d{9}$/.test(phone)) return fail('Write a 10-digit mobile number, or leave it empty.');
+      if (!ticked()) return;
+      run(async ({ F, auth, ref }) => {
+        const u = auth.currentUser, now = F.serverTimestamp();
+        if (!u) return account(false);
+        await F.setDoc(ref(u.uid), Object.assign({}, p, { phone, email: u.email, updatedAt: now }, cloud ? {} : { consent: CONSENT, consentAt: now, createdAt: now }), { merge: true });
+        cloud = Object.assign({}, p, { phone });
+        enter(Object.assign({}, p, { uid: u.uid, email: u.email, check: !u.emailVerified }));
+      });
+    }
   });
   show();
   if (me && me.on) more();
+  // signed in with an account: take over changes made on another phone
+  if (me && me.on && me.uid) fb().then(async ({ F, auth, ref }) => {
+    const u = auth.currentUser;
+    if (!u || u.uid !== me.uid) return clear();
+    const d = await F.getDoc(ref(u.uid));
+    if (!d.exists() || !me) return;
+    const c = d.data(), n = { uid: u.uid, email: u.email, name: c.name, q: c.q, state: c.state, check: !u.emailVerified, on: true };
+    if (JSON.stringify(n) !== JSON.stringify(me)) { me = n; save(me); show(); }
+  }).catch(() => {});
 })();
