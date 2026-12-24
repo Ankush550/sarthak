@@ -177,6 +177,7 @@ const JOBS_DATA = [
 },
 {
  "id": "iit-delhi-non-academic-recruitment-2026",
+ "fits": ["dip", "ba", "bcom", "bsc", "bca", "be", "pg", "mba", "law"],
  "shortName": "IIT Delhi Non-Academic",
  "needShort": "Degree or diploma, 55% marks",
  "title": "IIT Delhi Non-Academic Recruitment 2026 – 200 Posts",
@@ -207,6 +208,7 @@ const JOBS_DATA = [
 },
 {
  "id": "nhpc-apprentice-recruitment-2026-27",
+ "fits": ["iti", "dip", "be", "bcom", "mba", "law"],
  "shortName": "NHPC Apprentice",
  "needShort": "Degree, diploma or ITI",
  "title": "NHPC Apprentice Recruitment 2026-27 – 136 Posts",
@@ -452,6 +454,7 @@ const JOBS_DATA = [
   },
   {
     "id": "crpf-paramedical-staff-recruitment-2027",
+    "fits": ["10", "12", "dip", "bsc", "med"],
     "shortName": "CRPF Paramedical Staff",
     "needShort": "10th, 12th, GNM, diploma, degree",
     "title": "CRPF Paramedical Staff Recruitment 2027 – 502 Posts",
@@ -794,6 +797,7 @@ const JOBS_DATA = [
   },
   {
     "id": "ecil-manager-deputy-manager-advt-13-2026",
+    "fits": ["be", "mba", "law"],
     "shortName": "ECIL Manager",
     "needShort": "MBA, law, CA, CS, engineering + experience",
     "title": "ECIL Manager and Deputy Manager Recruitment 2026",

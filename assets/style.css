@@ -56,6 +56,25 @@ h1,h2,h3{line-height:1.2;font-weight:700}
 .sky h1{font-size:clamp(35px,5.4vw,62px);line-height:1.22;text-wrap:balance}
 .sky p{font-size:20px;margin:6px 0 18px}
 .sky .find{margin:0 auto}
+.my-line{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:center;margin-top:16px}
+.my-line small{font-size:16px}
+#myJobs h3{font-size:20px;margin-top:22px}
+#myJobs summary{cursor:pointer;font-weight:600;color:var(--link);padding:8px 0}
+.my-note{font-size:16px;color:var(--grey)}
+.lnk{background:none;border:0;color:var(--link);text-decoration:underline;cursor:pointer;min-height:44px;padding:0 6px;font-weight:600}
+.my-dlg{border:0;border-radius:22px;padding:26px 24px;width:min(560px,calc(100vw - 24px));max-height:calc(100dvh - 24px);margin:auto;color:var(--ink);background:#fff;overflow:auto}
+.my-dlg::backdrop{background:rgba(28,43,48,.6)}
+.my-dlg .x{float:right;width:44px;height:44px;margin:-10px -10px 0 0;border:0;background:none;font-size:30px;line-height:1;cursor:pointer}
+.my-dlg p{margin:4px 0 14px}
+.my-dlg form>label{display:block;font-weight:600;margin-bottom:16px}
+.my-dlg input[name=name],.my-dlg select{display:block;width:100%;height:48px;margin-top:4px;padding:0 14px;border:1.5px solid #7d918d;border-radius:12px;background:#fff;font-weight:400}
+.my-dlg fieldset{border:0;margin-bottom:16px}.my-dlg legend{font-weight:600;margin-bottom:8px}
+.my-q{display:flex;flex-wrap:wrap;gap:8px}
+.my-q label{position:relative;cursor:pointer}.my-q input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer}
+.my-q span{display:inline-flex;align-items:center;min-height:44px;padding:5px 16px 2px;border:1.5px solid var(--green);border-radius:99px;color:var(--green);font-weight:600}
+.my-q input:checked+span{background:var(--green);color:#fff}.my-q input:focus-visible+span{outline:3px solid #1f5fa8;outline-offset:2px}
+.my-dlg .err{color:var(--red);font-weight:600;margin:8px 0 0}
+.my-dlg .btn-y,.my-dlg .btn-o{width:100%;margin-bottom:10px}.my-dlg small{display:block;font-size:15px;color:var(--grey)}
 .scene{display:block;width:100%;height:clamp(220px,28vw,380px)}
 .pics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px;margin-top:16px}
 .pics a{background:#fff;border-radius:16px;overflow:hidden;color:var(--ink);display:flex;flex-direction:column}

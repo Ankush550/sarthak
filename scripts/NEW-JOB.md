@@ -23,3 +23,8 @@ Everything on the website is in simple English, for readers in all of India.
 - Many official sites show their notices only in a browser, after a few seconds (bseidc.bihar.gov.in, gmc.assam.gov.in, biada1.bihar.gov.in/Recruitment.aspx, apsrtc.ap.gov.in/Recruitments.php, iocl.com/apprenticeships). Leave out departmental exams (LDCE), they are only for serving staff.
 - This list may go live without a separate yes from Ankush (he asked for it on 23 December 2026). Full job pages too, since 24 December 2026 (see step 8).
 - The home page shows the newest 10 entries of this list (`homeDaily`, made by `scripts/build-site.js`). A click opens the job's own page if `"page"` is set.
+
+## Sign up / Sign in on the home page
+
+- `assets/js/my-jobs.js` shows a visitor the jobs for their qualification. No server and no password: the details stay in the visitor's browser.
+- It reads the qualification words of `jobs-data.js` and `data/daily-jobs.json` (10th, 12th, ITI, Diploma, B.Com, Graduate and so on). When the words are not clear, for example only "Degree", add `"fits"` to the entry: any of `10 12 iti dip ba bcom bsc bca be pg mba law med`, each in quotes.
