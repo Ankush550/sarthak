@@ -307,7 +307,7 @@ for (const f of normal) {
   let html = read(f);
   const body = html.slice(html.indexOf('<body')), box = sandbox('/' + (f === 'index.html' ? '' : f));
   for (const m of body.matchAll(/<script(?:\s+src="([^"]+)")?\s*>([\s\S]*?)<\/script>/g)) {
-    if (m[1] && /^https?:|lang\.js/.test(m[1])) continue;     // the language box is made only in the visitor's browser
+    if (m[1] && /^https?:|lang\.js|my-jobs\.js/.test(m[1])) continue;     // the language box and the sign-up are made only in the visitor's browser
     if (m[1]) box.run(read(path.posix.join(path.posix.dirname(f), m[1].split('?')[0])), m[1]); else box.run(m[2], f);
   }
   for (const [id, e] of Object.entries(box.els)) {
