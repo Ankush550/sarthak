@@ -5,10 +5,10 @@ ADMIT_CARD_CONTENT["rrb-ntpc-graduate-cbt-1-admit-card-2026"] = `
 </div>
 
 <p style="font-size:20px;line-height:1.9;">The first computer-based test for <strong>CEN 06/2026</strong> runs on six days from 23 to 31 December 2026. It covers 3,548 graduate posts such as Goods Train Manager, Chief Commercial cum Ticket Supervisor, and Senior Clerk cum Typist.</p>
-
 <p style="font-size:20px;line-height:1.9;">The city slip and the admit card are two different papers. The <strong>city slip</strong> only tells you the exam city and date so that you can plan travel. You need the <strong>admit card</strong> to enter the centre.</p>
 
 <h2 style="font-size:36px;margin-top:40px;">Exam Details</h2>
+
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
 <tr><th>Point</th><th>Detail</th></tr>
 <tr><td>Notice</td><td>CEN 06/2026</td></tr>
@@ -19,15 +19,31 @@ ADMIT_CARD_CONTENT["rrb-ntpc-graduate-cbt-1-admit-card-2026"] = `
 <tr><td>Admit card</td><td>About 4 days before your date</td></tr>
 </table>
 
+<h2 style="font-size:36px;margin-top:40px;">When Will My Admit Card Come?</h2>
+
+<p style="font-size:20px;line-height:1.9;">Everyone does not get the card on the same day. Count four days back from the date on your city slip:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Your Exam Date</th><th>Start Looking From</th></tr>
+<tr><td>28 December</td><td>24 December</td></tr>
+<tr><td>29 December</td><td>25 December</td></tr>
+<tr><td>30 December</td><td>26 December</td></tr>
+<tr><td>31 December</td><td>27 December</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">These are only guide dates made from the four-day rule. The link can open a little earlier or later. If your date is less than two days away and there is still no card, call the helpdesk and do not keep waiting.</p>
+
 <h2 style="font-size:36px;margin-top:40px;">Which Paper Does What</h2>
+
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
 <tr><th>Paper</th><th>Use</th></tr>
 <tr><td>City slip</td><td>Shows city and date</td></tr>
 <tr><td>Admit card</td><td>Needed for entry at the centre</td></tr>
-<tr><td>Travel Authority</td><td>For eligible SC/ST candidates, from the same login</td></tr>
+<tr><td>Travel Authority</td><td>For eligible SC and ST candidates, from the same login</td></tr>
 </table>
 
 <h2 style="font-size:36px;margin-top:40px;">How to Download</h2>
+
 <ol style="font-size:18px;line-height:1.8;">
 <li>Open rrb.indianrailways.gov.in, or your own RRB website.</li>
 <li>Click the CEN 06/2026 city slip or admit card link.</li>
@@ -36,22 +52,61 @@ ADMIT_CARD_CONTENT["rrb-ntpc-graduate-cbt-1-admit-card-2026"] = `
 <li>Print the admit card. Take two copies.</li>
 </ol>
 
+<h2 style="font-size:36px;margin-top:40px;">What to Check on the Card</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Line on the Card</th><th>Why It Matters</th></tr>
+<tr><td>Name and date of birth</td><td>They should be the same as on your 10th certificate and Aadhaar</td></tr>
+<tr><td>Photo and signature</td><td>If the photo is not clear, tell the helpdesk before the exam day</td></tr>
+<tr><td>Reporting time and gate closing time</td><td>These are different from the start of the exam</td></tr>
+<tr><td>Centre address</td><td>Some cities have two centres with nearly the same name</td></tr>
+<tr><td>Instruction pages</td><td>They list what you may bring in</td></tr>
+</table>
+
 <h2 style="font-size:36px;margin-top:40px;">What to Carry</h2>
+
 <ul style="font-size:18px;line-height:1.8;">
 <li>Printed admit card</li>
 <li>Original Aadhaar, or a printout of e-verified Aadhaar</li>
+<li>Anything else that the instruction pages of your card ask for</li>
 </ul>
+
+<h2 style="font-size:36px;margin-top:40px;">If the Login Does Not Work</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Problem</th><th>What to Try</th></tr>
+<tr><td>Registration number forgotten</td><td>Search your email and SMS for the message from the day you filled in the form</td></tr>
+<tr><td>Date of birth not accepted</td><td>Type it as in the form, day first, then month and year</td></tr>
+<tr><td>Page does not open</td><td>Try early in the morning or late at night, or use another browser</td></tr>
+<tr><td>Card shows a wrong detail</td><td>Take a screenshot and call the helpdesk</td></tr>
+</table>
 
 <div style="background:#fdf6e8;border-left:4px solid #e8963b;padding:18px 20px;margin:30px 0;border-radius:6px;">
 <h3 style="font-size:22px;color:#8a5a1e;margin-top:0;">Useful Points Before the Exam</h3>
 <ul style="font-size:18px;line-height:1.8;">
 <li>If your Aadhaar biometrics are locked, unlock them before the exam. The centre does a biometric check.</li>
-<li>Check that your name and date of birth match the 10th certificate.</li>
 <li>If the slip shows another city, book your ticket now. Trains are full at the end of the year.</li>
+<li>Winter fog delays trains in north India. If you can, reach the city one evening before.</li>
+<li>In 90 minutes, do the questions you know first and mark the long ones for later.</li>
 </ul>
 </div>
 
-<p style="font-size:20px;line-height:1.9;">RRB helpdesk: 9513630765 (Monday to Saturday, 9 AM to 6 PM).</p>
+<h2 style="font-size:36px;margin-top:40px;">Plan for the Last Evening</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Put the admit card and Aadhaar in one clear folder.</li>
+<li>Look up the centre on a map and note how long the trip takes in the morning.</li>
+<li>Set two alarms and leave with at least one extra hour.</li>
+<li>Stop new topics. Read only your short notes and sleep on time.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>City Slip and Admit Card</td><td><a href="https://rrb.indianrailways.gov.in" target="_blank" rel="nofollow noopener">rrb.indianrailways.gov.in</a></td></tr>
+<tr><td>Helpdesk</td><td>9513630765, Monday to Saturday, 9 AM to 6 PM</td></tr>
+</table>
 
 <h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
 <h3 style="font-size:22px;">1. My admit card is not showing. Why?</h3>
@@ -60,6 +115,10 @@ ADMIT_CARD_CONTENT["rrb-ntpc-graduate-cbt-1-admit-card-2026"] = `
 <p style="font-size:20px;line-height:1.9;">No. The admit card is needed.</p>
 <h3 style="font-size:22px;">3. How long is the test?</h3>
 <p style="font-size:20px;line-height:1.9;">90 minutes.</p>
+<h3 style="font-size:22px;">4. Can I change the exam city or date?</h3>
+<p style="font-size:20px;line-height:1.9;">We found no such option in the information we checked. Plan with the city on your slip.</p>
+<h3 style="font-size:22px;">5. Is the Travel Authority the same as an admit card?</h3>
+<p style="font-size:20px;line-height:1.9;">No. It is a paper for free train travel for eligible SC and ST candidates. You still need the admit card.</p>
 
 <p style="font-size:15px;color:#555;">Details on this page are based on the recruitment notice and public listings available on 23 December 2026. Your own admit card and the official website are final for date, time and centre.</p>
 `;
@@ -70,64 +129,109 @@ ADMIT_CARD_CONTENT["ibps-clerk-mains-admit-card-2026"] = `
 </div>
 
 <p style="font-size:20px;line-height:1.9;">IBPS has put out the <strong>mains call letter for CRP CSA XVI</strong>, the clerk recruitment now called Customer Service Associate. Only candidates who cleared the prelims can download it.</p>
-
-<p style="font-size:20px;line-height:1.9;">Download it early so that you have time to fix a printing or login problem. Read the date, time and centre on your own letter, because they can differ from one candidate to another.</p>
+<p style="font-size:20px;line-height:1.9;">Please read this before anything else: the new call letter alone is not enough. You must also carry your <strong>prelims call letter with the stamp</strong> of the prelims centre and the stamped copy of your photo ID. The IBPS notification says that a candidate without them will not be allowed to take the mains.</p>
 
 <h2 style="font-size:36px;margin-top:40px;">Quick Details</h2>
+
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
 <tr><th>Point</th><th>Detail</th></tr>
 <tr><td>Exam</td><td>IBPS Clerk Mains, CRP CSA XVI</td></tr>
-<tr><td>Released</td><td>21 December 2026</td></tr>
-<tr><td>Who can download</td><td>Candidates who cleared prelims</td></tr>
-<tr><td>Where</td><td>ibps.in, page CRP Customer Service Associates XVI</td></tr>
+<tr><td>Listed on ibps.in</td><td>Mains call letter, dated 19 December 2026</td></tr>
+<tr><td>Who can download</td><td>Candidates who cleared the prelims</td></tr>
+<tr><td>Exam date</td><td>Printed on your own call letter</td></tr>
+<tr><td>Test time</td><td>125 minutes</td></tr>
+<tr><td>Time at the centre</td><td>About 3 hours or more</td></tr>
 </table>
-
-<h2 style="font-size:36px;margin-top:40px;">Check These on the Letter</h2>
-<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
-<tr><th>Item</th><th>Why It Matters</th></tr>
-<tr><td>Name and photo</td><td>Must match your ID</td></tr>
-<tr><td>Reporting time</td><td>Plan your travel around it</td></tr>
-<tr><td>Centre address</td><td>Can differ from your prelims centre</td></tr>
-<tr><td>Instructions page</td><td>Lists the papers to carry</td></tr>
-</table>
-
-<h2 style="font-size:36px;margin-top:40px;">How to Download</h2>
-<ol style="font-size:18px;line-height:1.8;">
-<li>Open ibps.in and choose the CRP Customer Service Associates XVI page.</li>
-<li>Click the mains call letter link.</li>
-<li>Sign in with the registration details the page asks for.</li>
-<li>Download the PDF with all its pages.</li>
-<li>Print it and paste a photo in the box if the letter asks for one.</li>
-</ol>
 
 <h2 style="font-size:36px;margin-top:40px;">What to Carry</h2>
-<ul style="font-size:18px;line-height:1.8;">
-<li>Printed mains call letter</li>
-<li>Original photo ID with the same name as the form</li>
-<li>A photocopy of that ID</li>
-<li>Any other paper named in the letter</li>
-</ul>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Paper</th><th>What to Check</th></tr>
+<tr><td>Mains call letter</td><td>Printed, with your photo pasted on it</td></tr>
+<tr><td>Prelims call letter</td><td>The one that was stamped at the prelims centre</td></tr>
+<tr><td>Stamped photocopy of your photo ID from the prelims</td><td>It goes with the prelims call letter</td></tr>
+<tr><td>Photo ID in original</td><td>The name must be exactly the same as on the call letter</td></tr>
+<tr><td>A photocopy of the photo ID</td><td>It is given to the invigilator with the call letter</td></tr>
+<tr><td>One more passport photo</td><td>The same photo as the one on the call letter</td></tr>
+<tr><td>Ball-point pen</td><td>For rough work; the rough sheet is given at the centre</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Cannot find the stamped prelims letter? Look for it today in the folder or bag you used on the prelims day. A fresh print will not have the stamp. If it is really lost, contact IBPS before your exam day through the help link on its website.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Which Photo ID Is Accepted?</h2>
+
+<p style="font-size:20px;line-height:1.9;">PAN card, passport, permanent driving licence, voter card, bank passbook with photo, Aadhaar or e-Aadhaar with photo, and a valid college or employee ID are on the IBPS list. A <strong>ration card and a learner's driving licence are not accepted</strong>.</p>
+<p style="font-size:20px;line-height:1.9;">If you changed your name, for example after marriage, carry the original gazette notification, marriage certificate or affidavit.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Download</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open ibps.in and go to the CRP Customer Service Associates XVI page.</li>
+<li>Click the link of the online main exam call letter.</li>
+<li>Log in with your registration or roll number and your password or date of birth, as the page asks.</li>
+<li>Download the PDF with all its pages, print it and paste the photo.</li>
+<li>Read the date, reporting time and centre address twice.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Mains Pattern</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Test</th><th>Questions</th><th>Marks</th><th>Time</th></tr>
+<tr><td>General and Financial Awareness</td><td>40</td><td>50</td><td>20 minutes</td></tr>
+<tr><td>General English</td><td>40</td><td>40</td><td>35 minutes</td></tr>
+<tr><td>Reasoning Ability</td><td>40</td><td>60</td><td>35 minutes</td></tr>
+<tr><td>Quantitative Aptitude</td><td>40</td><td>50</td><td>35 minutes</td></tr>
+<tr><td>Total</td><td>160</td><td>200</td><td>125 minutes</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Each test has its own time, so you cannot save minutes in one and use them in another. One-fourth of the marks of a question are cut for a wrong answer. The final merit list is made only from the mains marks. Your prelims score is not added.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Where Is One Right Answer Worth the Most?</h2>
+
+<p style="font-size:20px;line-height:1.9;">The marks of each question are not equal in the four tests. This helps you decide what to revise in the last days.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Test</th><th>Marks for One Right Answer</th><th>Cut for One Wrong Answer</th><th>Average Time for One Question</th></tr>
+<tr><td>Reasoning</td><td>1.5</td><td>0.375</td><td>About 52 seconds</td></tr>
+<tr><td>General and Financial Awareness</td><td>1.25</td><td>0.31</td><td>30 seconds</td></tr>
+<tr><td>Quantitative Aptitude</td><td>1.25</td><td>0.31</td><td>About 52 seconds</td></tr>
+<tr><td>English</td><td>1</td><td>0.25</td><td>About 52 seconds</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">General awareness gives 50 marks in only 20 minutes, and you either know the answer or you do not. A daily hour of banking news and current affairs is the cheapest way to add marks in the last week.</p>
 
 <div style="background:#fdf6e8;border-left:4px solid #e8963b;padding:18px 20px;margin:30px 0;border-radius:6px;">
 <h3 style="font-size:22px;color:#8a5a1e;margin-top:0;">Useful Points Before the Exam</h3>
 <ul style="font-size:18px;line-height:1.8;">
-<li>The mains centre can be different from the prelims centre. Look up the route one day before.</li>
-<li>If the name on your ID differs from the form, carry the right document.</li>
-<li>In the last week, do mock tests and revise your mistakes instead of starting a new book.</li>
+<li>Reach before the reporting time on the letter. Candidates who come after it are not allowed in.</li>
+<li>Do not put mehndi or ink on your fingers. A thumb impression may be taken, and a refusal can cancel your candidature.</li>
+<li>Keep the same look as in your form photo.</li>
+<li>Leave phones, smartwatches, calculators, jewellery and bags at home.</li>
+<li>The mains centre can be different from the prelims centre. Look at the route one day before.</li>
 </ul>
 </div>
 
-<p style="font-size:20px;line-height:1.9;">Exam rules can change, so follow the instruction pages of your own call letter over any website, including this one.</p>
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Call Letter and Notices</td><td><a href="https://www.ibps.in/index.php/clerical-cadre-xvi/" target="_blank" rel="nofollow noopener">IBPS CRP CSA XVI page</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://www.ibps.in/wp-content/uploads/Notification_CRP_CSA_XVI-Final.pdf" target="_blank" rel="nofollow noopener">Open PDF</a></td></tr>
+</table>
 
 <h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
-<h3 style="font-size:22px;">1. Who can download this letter?</h3>
-<p style="font-size:20px;line-height:1.9;">Candidates who cleared the CRP CSA XVI prelims.</p>
-<h3 style="font-size:22px;">2. I forgot my registration number. What now?</h3>
-<p style="font-size:20px;line-height:1.9;">Use the forgot link on the login page, or search for "IBPS" in your registered email and SMS.</p>
-<h3 style="font-size:22px;">3. Is a soft copy allowed?</h3>
-<p style="font-size:20px;line-height:1.9;">Take a printed copy. Centres collect or check the paper letter.</p>
+<h3 style="font-size:22px;">1. Is the mains call letter enough for entry?</h3>
+<p style="font-size:20px;line-height:1.9;">No. The stamped prelims call letter and the stamped ID copy are needed too.</p>
+<h3 style="font-size:22px;">2. Do prelims marks count in the final result?</h3>
+<p style="font-size:20px;line-height:1.9;">No. Only the mains marks are used for the final merit list.</p>
+<h3 style="font-size:22px;">3. Can I use e-Aadhaar as photo ID?</h3>
+<p style="font-size:20px;line-height:1.9;">Yes, if it has your photo and the same name as the call letter.</p>
+<h3 style="font-size:22px;">4. Is a soft copy on the phone allowed?</h3>
+<p style="font-size:20px;line-height:1.9;">No. Take printed papers. Phones are not allowed in the exam hall.</p>
+<h3 style="font-size:22px;">5. What if I reach late?</h3>
+<p style="font-size:20px;line-height:1.9;">The notification says that candidates who come after the reporting time are not permitted to take the exam.</p>
 
-<p style="font-size:15px;color:#555;">Details on this page are based on the recruitment notice and public listings available on 23 December 2026. Your own admit card and the official website are final for date, time and centre.</p>
+<p style="font-size:15px;color:#555;">Details on this page were checked again on 24 December 2026 with the IBPS notification and the IBPS page for CRP CSA XVI. Your own admit card and the official website are final for date, time and centre.</p>
 `;
 
 ADMIT_CARD_CONTENT["ssc-chsl-tier-1-admit-card-2026"] = `
@@ -136,20 +240,10 @@ ADMIT_CARD_CONTENT["ssc-chsl-tier-1-admit-card-2026"] = `
 </div>
 
 <p style="font-size:20px;line-height:1.9;">The <strong>SSC CHSL 2026 Tier 1</strong> exam started on 3 December and runs on selected days until <strong>31 December 2026</strong>. It is for 2,536 posts of LDC, JSA and Data Entry Operator.</p>
-
 <p style="font-size:20px;line-height:1.9;">If your exam falls in the last week of December, do not worry that the card is not visible yet. SSC opens it about <strong>two to three days before your own date</strong>. The city slip has been available since 23 November.</p>
 
-<h2 style="font-size:36px;margin-top:40px;">Tier 1 Pattern</h2>
-<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
-<tr><th>Section</th><th>Questions</th><th>Marks</th></tr>
-<tr><td>English Language</td><td>25</td><td>50</td></tr>
-<tr><td>General Intelligence</td><td>25</td><td>50</td></tr>
-<tr><td>Quantitative Aptitude</td><td>25</td><td>50</td></tr>
-<tr><td>General Awareness</td><td>25</td><td>50</td></tr>
-<tr><th>Total</th><th>100</th><th></th></tr>
-</table>
-
 <h2 style="font-size:36px;margin-top:40px;">Key Dates</h2>
+
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
 <tr><th>Event</th><th>Date</th></tr>
 <tr><td>City slip</td><td>From 23 November 2026</td></tr>
@@ -157,7 +251,46 @@ ADMIT_CARD_CONTENT["ssc-chsl-tier-1-admit-card-2026"] = `
 <tr><td>Exam</td><td>3 to 31 December 2026, on selected days</td></tr>
 </table>
 
+<h2 style="font-size:36px;margin-top:40px;">When Should You Look for the Card?</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>If Your Exam Is On</th><th>Look From</th></tr>
+<tr><td>28 December</td><td>25 December</td></tr>
+<tr><td>29 December</td><td>26 December</td></tr>
+<tr><td>30 December</td><td>27 December</td></tr>
+<tr><td>31 December</td><td>28 December</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">We counted three days back in this table. The city slip in your login shows your exam date and city, so open it first. Not every date in the table is an exam day for everyone.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Tier 1 Pattern</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Section</th><th>Questions</th><th>Marks</th></tr>
+<tr><td>English Language</td><td>25</td><td>50</td></tr>
+<tr><td>General Intelligence</td><td>25</td><td>50</td></tr>
+<tr><td>Quantitative Aptitude</td><td>25</td><td>50</td></tr>
+<tr><td>General Awareness</td><td>25</td><td>50</td></tr>
+<tr><td>Total</td><td>100</td><td>200</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The time is 60 minutes for all 100 questions. That is 36 seconds for one question, on average.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">A Simple Way to Use the 60 Minutes</h2>
+
+<p style="font-size:20px;line-height:1.9;">All four sections have the same marks, but they do not take the same time. This is one plan you can try in a mock test and change to suit yourself:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Section</th><th>Minutes</th><th>Reason</th></tr>
+<tr><td>General Awareness</td><td>8</td><td>You know it or you do not. Move on quickly.</td></tr>
+<tr><td>English Language</td><td>12</td><td>Short questions, little calculation</td></tr>
+<tr><td>General Intelligence</td><td>17</td><td>Some puzzles are slow. Skip and come back.</td></tr>
+<tr><td>Quantitative Aptitude</td><td>20</td><td>Calculation takes the most time</td></tr>
+<tr><td>Last check</td><td>3</td><td>Look at the questions you marked</td></tr>
+</table>
+
 <h2 style="font-size:36px;margin-top:40px;">How to Download</h2>
+
 <ol style="font-size:18px;line-height:1.8;">
 <li>Open ssc.gov.in and click Login.</li>
 <li>Enter your registration number and password.</li>
@@ -167,22 +300,43 @@ ADMIT_CARD_CONTENT["ssc-chsl-tier-1-admit-card-2026"] = `
 </ol>
 
 <h2 style="font-size:36px;margin-top:40px;">What to Carry</h2>
+
 <ul style="font-size:18px;line-height:1.8;">
 <li>Printed admit card</li>
 <li>Original photo ID</li>
 <li>Passport-size photos, as the card says</li>
+<li>Any other paper that the instructions on your card name</li>
 </ul>
+
+<p style="font-size:20px;line-height:1.9;">Compare the date of birth on your photo ID with the one on the admit card. If your ID shows only the year of birth, read the instruction page of the card to see which extra certificate to carry.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">If You Cannot Log In</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Problem</th><th>What to Try</th></tr>
+<tr><td>Password forgotten</td><td>Reset it on ssc.gov.in today, not on the exam morning</td></tr>
+<tr><td>Old registration number does not work</td><td>Use the number from the new SSC website, not the one from the old site</td></tr>
+<tr><td>Mobile number changed</td><td>Check if the OTP can come to your email</td></tr>
+<tr><td>Card says not available</td><td>See your exam date on the city slip and try again three days before</td></tr>
+</table>
 
 <div style="background:#fdf6e8;border-left:4px solid #e8963b;padding:18px 20px;margin:30px 0;border-radius:6px;">
 <h3 style="font-size:22px;color:#8a5a1e;margin-top:0;">Useful Points Before the Exam</h3>
 <ul style="font-size:18px;line-height:1.8;">
-<li>The paper has 100 questions in 60 minutes. Doing General Awareness first saves time for maths.</li>
 <li>See the gate closing time on the admit card and arrive at least an hour early.</li>
 <li>Leave your phone, smartwatch and earphones at home or in the vehicle.</li>
+<li>Wear simple clothes. Metal buttons and jewellery make the check slower.</li>
+<li>Print the card one day before. Shops near the centre are crowded in the morning.</li>
 </ul>
 </div>
 
-<p style="font-size:20px;line-height:1.9;">If you have forgotten your password, do not wait for exam day. Reset it now on ssc.gov.in.</p>
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Admit Card Login</td><td><a href="https://ssc.gov.in/login" target="_blank" rel="nofollow noopener">ssc.gov.in</a></td></tr>
+<tr><td>Official Exam Notice</td><td><a href="https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_chsl_2026.pdf" target="_blank" rel="nofollow noopener">Open PDF</a></td></tr>
+</table>
 
 <h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
 <h3 style="font-size:22px;">1. My card says not available. Why?</h3>
@@ -191,6 +345,10 @@ ADMIT_CARD_CONTENT["ssc-chsl-tier-1-admit-card-2026"] = `
 <p style="font-size:20px;line-height:1.9;">200 marks, with 100 questions in 60 minutes.</p>
 <h3 style="font-size:22px;">3. Where do I see my exam city?</h3>
 <p style="font-size:20px;line-height:1.9;">On the city slip, in your SSC login.</p>
+<h3 style="font-size:22px;">4. Does SSC send the admit card by post?</h3>
+<p style="font-size:20px;line-height:1.9;">No. Download it from your login and print it.</p>
+<h3 style="font-size:22px;">5. What comes after Tier 1?</h3>
+<p style="font-size:20px;line-height:1.9;">Candidates who are shortlisted go to Tier 2. SSC announces its date on ssc.gov.in.</p>
 
 <p style="font-size:15px;color:#555;">Details on this page are based on the recruitment notice and public listings available on 23 December 2026. Your own admit card and the official website are final for date, time and centre.</p>
 `;

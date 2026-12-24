@@ -1,5 +1,757 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
+JOB_CONTENT["iocl-haldia-refinery-apprentice-2026-27"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-24">Published: 24 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Haldia Refinery in West Bengal has <strong>75 apprentice seats</strong>, and more than half of them, 39, are for diploma holders in Mechanical Engineering. The other 36 are for B.Sc graduates. Indian Oil makes the list from marks, without a written test.</p>
+<p style="font-size:20px;line-height:1.9;">The window is short. It opened on 17 December and closes on <strong>31 December 2026 at 5 PM</strong>, and the application has two separate steps.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Organisation</th><td>Indian Oil Corporation Limited, Haldia Refinery</td></tr>
+<tr><th>Advertisement No.</th><td>HR/RECTT/01/2026-27(APP)-II</td></tr>
+<tr><th>Total Seats</th><td>75</td></tr>
+<tr><th>Start Date</th><td>17 December 2026</td></tr>
+<tr><th>Last Date</th><td><strong>31 December 2026 (5:00 PM)</strong></td></tr>
+<tr><th>Eligibility Counted On</th><td>30 November 2026</td></tr>
+<tr><th>Age</th><td>18 to 24 years</td></tr>
+<tr><th>Application Fee</th><td>Not mentioned in the notice</td></tr>
+<tr><th>Official Website</th><td><a href="https://iocl.com/apprenticeships" target="_blank" rel="nofollow noopener">iocl.com</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Seats by Trade and Category</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Code and Trade</th><th>UR</th><th>EWS</th><th>SC</th><th>ST</th><th>OBC</th><th>Total</th></tr>
+<tr><td>101 Attendant Operator (Chemical Plant)</td><td>7</td><td>4</td><td>8</td><td>2</td><td>8</td><td>29</td></tr>
+<tr><td>103 Boiler</td><td>4</td><td>0</td><td>2</td><td>0</td><td>1</td><td>7</td></tr>
+<tr><td>105 Technician Apprentice, Mechanical</td><td>15</td><td>4</td><td>9</td><td>2</td><td>9</td><td>39</td></tr>
+<tr><td>Total</td><td>26</td><td>8</td><td>19</td><td>4</td><td>18</td><td>75</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Three of the 39 Mechanical seats are kept for persons with disabilities. They cannot apply for codes 101 and 103, because the notice treats that work as hazardous.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Qualification and Training Time</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Code</th><th>Qualification</th><th>Training</th></tr>
+<tr><td>101</td><td>B.Sc with Maths, Physics and Chemistry or Industrial Chemistry</td><td>12 months</td></tr>
+<tr><td>103</td><td>The same B.Sc</td><td>24 months</td></tr>
+<tr><td>105</td><td>Diploma in Mechanical Engineering</td><td>12 months</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The course must be regular and full-time, with at least 50% marks, or 45% for SC, ST and PwBD candidates on reserved seats. Diploma holders who came in through lateral entry are also accepted.</p>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You passed a Mechanical diploma or a B.Sc (PCM) in the last five years, and you have not worked for a year or done an apprenticeship before.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> Refinery training is not a permanent job, and the notice gives no promise of one. There is no hostel and no house rent.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Code 101 or Code 103? A Choice for B.Sc Graduates</h2>
+
+<p style="font-size:20px;line-height:1.9;">You can apply for only one of the two, and a form for both is rejected. Look at the seats of your own category before you decide.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Your Category</th><th>Seats in 101</th><th>Seats in 103</th></tr>
+<tr><td>Unreserved</td><td>7</td><td>4</td></tr>
+<tr><td>SC</td><td>8</td><td>2</td></tr>
+<tr><td>OBC</td><td>8</td><td>1</td></tr>
+<tr><td>EWS</td><td>4</td><td>None</td></tr>
+<tr><td>ST</td><td>2</td><td>None</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">An EWS or ST candidate has seats only in 101, unless they compete for an unreserved seat. Code 103 is about boilers and takes two years, so it suits those who are ready to stay longer. Code 101 finishes in one year.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Who Cannot Apply</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Those whose result came after 30 November 2026 or is still awaited</li>
+<li>Those who passed the course more than five years ago</li>
+<li>Those with B.E., B.Tech, MBA, LLB, CA or MCA</li>
+<li>Those with one year or more of job experience after a technical course</li>
+<li>Those who finished an apprenticeship less than a year ago</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Age Limit on 30 November 2026</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Oldest Age</th></tr>
+<tr><td>General and EWS</td><td>24 years</td></tr>
+<tr><td>OBC Non-Creamy Layer</td><td>27 years</td></tr>
+<tr><td>SC and ST</td><td>29 years</td></tr>
+<tr><td>PwBD</td><td>10 more years</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Selection and Dates After the Form</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Step</th><th>Planned Date</th></tr>
+<tr><td>List of candidates called</td><td>7 January 2027</td></tr>
+<tr><td>Checking of documents</td><td>15 to 18 January 2027</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">These dates are tentative. The list is made from the percentage in your diploma or B.Sc over all years. If two people are equal, the older one is placed first, and then the one with better 10th marks. A medical check comes after that.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply Before 31 December</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>B.Sc candidates (codes 101 and 103): register on the NAPS portal and apply to IOCL Haldia Refinery.</li>
+<li>Diploma candidates (code 105): register on the NATS portal and apply there.</li>
+<li>Next, open the Haldia Refinery 2026-27-II notice on iocl.com and fill in the Microsoft Form given with it.</li>
+<li>Write the same email, mobile and registration number in both places.</li>
+<li>Submit only one response and save a copy.</li>
+</ol>
+
+<div style="background:#fff4f0;border-left:4px solid #c0392b;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#a93226;margin-top:0;">Keep in Mind While Filling the Form</h3>
+<ul style="font-size:18px;line-height:1.8;">
+<li>New registration on NAPS or NATS needs your documents, so start it today.</li>
+<li>Without the Microsoft Form, the application is not complete.</li>
+<li>Check the marks in your NAPS or NATS profile. Indian Oil does not correct them.</li>
+<li>A wrong or missing registration number leads to rejection.</li>
+</ul>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>NAPS Registration</td><td><a href="https://apprenticeshipindia.gov.in/" target="_blank" rel="nofollow noopener">apprenticeshipindia.gov.in</a></td></tr>
+<tr><td>NATS Registration</td><td><a href="https://nats.education.gov.in" target="_blank" rel="nofollow noopener">nats.education.gov.in</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://iocl.com/admin/img/Apprenticeships/Files/30185c04a1c34c0e8737f06c2a6e168b.pdf" target="_blank" rel="nofollow noopener">Open PDF</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://iocl.com/apprenticeships" target="_blank" rel="nofollow noopener">iocl.com/apprenticeships</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents Required</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>10th certificate for age</li>
+<li>12th and diploma or B.Sc mark sheets and certificate</li>
+<li>CGPA conversion certificate, if marks are in grades</li>
+<li>SC, ST, OBC, EWS or PwBD certificate in the Indian Oil format</li>
+<li>Print of the NAPS or NATS registration</li>
+<li>Affidavit in the format of Annexure A</li>
+<li>One original photo ID</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Help</h2>
+
+<p style="font-size:20px;line-height:1.9;">Phone: 03224-223289, 03224-223262 or 8101474673. Email: hrrectt@indianoil.in.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. Is there a written test?</h3>
+<p style="font-size:20px;line-height:1.9;">No. Marks decide the list.</p>
+<h3 style="font-size:22px;">2. Can a final-year student apply?</h3>
+<p style="font-size:20px;line-height:1.9;">No. The result had to be out by 30 November 2026.</p>
+<h3 style="font-size:22px;">3. Can a B.Tech Mechanical graduate apply?</h3>
+<p style="font-size:20px;line-height:1.9;">No. Higher technical degrees are not allowed.</p>
+<h3 style="font-size:22px;">4. What is the stipend?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice gives no figure. It says that the stipend is paid under the apprenticeship rules.</p>
+<h3 style="font-size:22px;">5. Will SC and ST candidates get travel money?</h3>
+<p style="font-size:20px;line-height:1.9;">Those called for the document check get second-class train fare if they live at least 30 km away.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notification, read on 24 December 2026. Please match dates, fee and eligibility with the <a href="https://iocl.com/admin/img/Apprenticeships/Files/30185c04a1c34c0e8737f06c2a6e168b.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
+JOB_CONTENT["iocl-mathura-refinery-apprentice-2026-27"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-24">Published: 24 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">You have got two more weeks for this one. Indian Oil had set 23 December 2026 as the last date for its <strong>59 apprentice seats at Mathura Refinery</strong>, and has now moved it to <strong>7 January 2027, 5 PM</strong>.</p>
+<p style="font-size:20px;line-height:1.9;">There is no written test. Your marks decide. It is also one of the few refinery notices with a place for arts and commerce graduates: 13 seats are for office work.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Organisation</th><td>Indian Oil Corporation Limited, Mathura Refinery</td></tr>
+<tr><th>Advertisement No.</th><td>MR/HR/APP2/2026-27, dated 9 December 2026</td></tr>
+<tr><th>Total Seats</th><td>59</td></tr>
+<tr><th>Last Date</th><td><strong>7 January 2027 (5:00 PM)</strong>, extended from 23 December</td></tr>
+<tr><th>Eligibility Counted On</th><td>30 November 2026</td></tr>
+<tr><th>Age</th><td>18 to 24 years</td></tr>
+<tr><th>Training</th><td>12, 15 or 24 months, by trade</td></tr>
+<tr><th>Application Fee</th><td>Not mentioned in the notice</td></tr>
+<tr><th>Official Website</th><td><a href="https://iocl.com/apprenticeships" target="_blank" rel="nofollow noopener">iocl.com</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Seats by Trade</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Trade</th><th>Qualification</th><th>Training</th><th>Seats</th></tr>
+<tr><td>Technician Apprentice, Instrumentation</td><td>Diploma in Instrumentation or a listed related branch</td><td>12 months</td><td>14</td></tr>
+<tr><td>Trade Apprentice, Boiler</td><td>B.Sc with Maths, Physics and Chemistry or Industrial Chemistry</td><td>24 months</td><td>13</td></tr>
+<tr><td>Secretarial Assistant</td><td>B.A., B.Sc or B.Com</td><td>15 months</td><td>13</td></tr>
+<tr><td>Fitter</td><td>10th and ITI Fitter of two years</td><td>12 months</td><td>11</td></tr>
+<tr><td>Attendant Operator, Chemical Plant</td><td>B.Sc with Maths, Physics and Chemistry or Industrial Chemistry</td><td>12 months</td><td>8</td></tr>
+<tr><td>Total</td><td></td><td></td><td>59</td></tr>
+</table>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Seats</th></tr>
+<tr><td>Unreserved</td><td>26</td></tr>
+<tr><td>OBC Non-Creamy Layer</td><td>15</td></tr>
+<tr><td>SC</td><td>13</td></tr>
+<tr><td>EWS</td><td>5</td></tr>
+<tr><td>ST</td><td>0</td></tr>
+<tr><td>Total</td><td>59</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Three of these seats are for persons with disabilities, in the Fitter, Instrumentation and Secretarial Assistant trades. There is no ST seat this time, because the notice follows the reservation used for Uttar Pradesh.</p>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You are 18 to 24, have 50% marks, and have not yet worked for a full year after your course. Arts and commerce graduates near Mathura should look at Secretarial Assistant.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> This is training, and Indian Oil does not promise a job at the end. It also gives no house rent and no room, so count your living cost in Mathura if you come from far away.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">B.Sc Holders Must Choose One of Three</h2>
+
+<p style="font-size:20px;line-height:1.9;">A B.Sc graduate with Maths, Physics and Chemistry fits three trades here, but may apply for only one. A form for two trades is rejected.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Choice</th><th>Seats</th><th>Training</th><th>Good If You Want</th></tr>
+<tr><td>Boiler</td><td>13</td><td>24 months</td><td>Longer plant training on boilers</td></tr>
+<tr><td>Secretarial Assistant</td><td>13</td><td>15 months</td><td>Office work; B.A. and B.Com graduates also apply here</td></tr>
+<tr><td>Attendant Operator</td><td>8</td><td>12 months</td><td>A shorter plant course</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">More seats do not always mean less competition. Secretarial Assistant is open to graduates of three streams, while Boiler takes only science graduates with the right subjects.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Marks and Other Conditions</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>At least 50% marks. SC and PwBD candidates need 45% for reserved seats.</li>
+<li>A full-time regular course. Distance and part-time courses are not accepted.</li>
+<li>The result must be out by 30 November 2026.</li>
+<li>Not more than five years should have passed since the qualification.</li>
+<li>Candidates with B.E., B.Tech, MBA, LLB, CA or MCA cannot apply.</li>
+<li>One year or more of job experience after an engineering or technical course makes you ineligible.</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Age Limit on 30 November 2026</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Oldest Age</th></tr>
+<tr><td>General and EWS</td><td>24 years</td></tr>
+<tr><td>OBC Non-Creamy Layer</td><td>27 years</td></tr>
+<tr><td>SC</td><td>29 years</td></tr>
+<tr><td>PwBD</td><td>10 more years</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Selection</h2>
+
+<p style="font-size:20px;line-height:1.9;">The merit list uses the percentage in the qualification asked for, counted over all years or semesters. Candidates who have never done an apprenticeship get preference. If two people have the same marks, the older one comes first, and after that the 10th percentage is seen.</p>
+<p style="font-size:20px;line-height:1.9;">The first plan was to check documents on 5 and 6 January 2027. The notice about the new last date does not give new dates for this, so watch the Indian Oil website.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply: Two Steps, Both Needed</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>For Attendant Operator, Fitter, Boiler and Secretarial Assistant, register on the NAPS portal and apply to IOCL Mathura Refinery.</li>
+<li>For Instrumentation, register on the NATS portal and apply there.</li>
+<li>Open the Mathura Refinery 2026-27-II notice on iocl.com and fill in the Microsoft Form given with it.</li>
+<li>Use the same email, mobile number and registration number in both steps.</li>
+<li>Send only one response, before 5 PM on 7 January 2027.</li>
+</ol>
+
+<div style="background:#fff4f0;border-left:4px solid #c0392b;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#a93226;margin-top:0;">Keep in Mind While Filling the Form</h3>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Registration on NAPS or NATS alone is not enough.</li>
+<li>Use the form of the 2026-27-II notice. An older Mathura notice is also on the website.</li>
+<li>If you have CGPA, change it to a percentage and keep the conversion certificate.</li>
+<li>Corrections in your profile must be made on NAPS or NATS before you apply.</li>
+</ul>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>NAPS Registration</td><td><a href="https://apprenticeshipindia.gov.in/" target="_blank" rel="nofollow noopener">apprenticeshipindia.gov.in</a></td></tr>
+<tr><td>NATS Registration</td><td><a href="https://nats.education.gov.in" target="_blank" rel="nofollow noopener">nats.education.gov.in</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://iocl.com/admin/img/Apprenticeships/Files/bcf78db881564b4dab66419f79a9a5e1.pdf" target="_blank" rel="nofollow noopener">Open PDF</a></td></tr>
+<tr><td>Notice of the New Last Date</td><td><a href="https://iocl.com/admin/img/Apprenticeships/Files/bc334300ac644b23abc8e3954c4f2580.pdf" target="_blank" rel="nofollow noopener">Open PDF</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://iocl.com/apprenticeships" target="_blank" rel="nofollow noopener">iocl.com/apprenticeships</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents Required</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>10th certificate, the only accepted proof of age</li>
+<li>12th, ITI, diploma or degree mark sheets and certificate</li>
+<li>SC, OBC, EWS or PwBD certificate in the Indian Oil format</li>
+<li>Print of the NAPS or NATS registration</li>
+<li>Affidavit in the format of Annexure A</li>
+<li>One original photo ID</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Help</h2>
+
+<p style="font-size:20px;line-height:1.9;">Call 0565-241-8153 or write to mr_apprenticeship@indianoil.in.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. Is there an exam?</h3>
+<p style="font-size:20px;line-height:1.9;">No. The list is made from marks.</p>
+<h3 style="font-size:22px;">2. Can a B.Com graduate apply?</h3>
+<p style="font-size:20px;line-height:1.9;">Yes, for Secretarial Assistant.</p>
+<h3 style="font-size:22px;">3. How much is the stipend?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice does not print an amount. It says the stipend follows the apprenticeship rules.</p>
+<h3 style="font-size:22px;">4. Can candidates from other states apply?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice we read has no rule that stops them, but the seats follow the Uttar Pradesh reservation.</p>
+<h3 style="font-size:22px;">5. I applied before 23 December. Must I apply again?</h3>
+<p style="font-size:20px;line-height:1.9;">The new notice only changes the last date and keeps all other terms the same. It does not ask for a second form.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notification, read on 24 December 2026. Please match dates, fee and eligibility with the <a href="https://iocl.com/admin/img/Apprenticeships/Files/bcf78db881564b4dab66419f79a9a5e1.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
+JOB_CONTENT["rrc-er-sports-quota-recruitment-2026-27"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-24">Published: 24 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">If you have played at state, university or national level since April 2024, Eastern Railway has <strong>60 jobs</strong> under the sports quota. There is no written exam. A field trial and your certificates decide the result. The form closes on <strong>8 January 2027 at 6 PM</strong>.</p>
+<p style="font-size:20px;line-height:1.9;">Swimmers have the most seats at Level 1, with 7 for men and 3 for women. Footballers, athletes and cricketers come next.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Organisation</th><td>Railway Recruitment Cell, Eastern Railway</td></tr>
+<tr><th>Total Posts</th><td>60</td></tr>
+<tr><th>Form Opened</th><td>9 December 2026 (10:00 AM)</td></tr>
+<tr><th>Last Date</th><td><strong>8 January 2027 (6:00 PM)</strong></td></tr>
+<tr><th>Age</th><td>18 to 25 years on 1 January 2027</td></tr>
+<tr><th>Field Trial</th><td>From February 2027 (tentative)</td></tr>
+<tr><th>Application Fee</th><td>Rs. 500 | SC, ST, women, minorities and EBC: Rs. 250</td></tr>
+<tr><th>Official Website</th><td><a href="https://www.rrcer.org" target="_blank" rel="nofollow noopener">rrcer.org</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Vacancies by Level</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Level</th><th>Posts</th><th>Education Needed</th></tr>
+<tr><td>Level 4 and 5</td><td>5</td><td>Graduate in any subject</td></tr>
+<tr><td>Level 2 and 3</td><td>16</td><td>12th, or 10th with ITI or a finished apprenticeship</td></tr>
+<tr><td>Level 1</td><td>39</td><td>10th, ITI or National Apprenticeship Certificate</td></tr>
+<tr><td>Total</td><td>60</td><td></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Which Sports Have Seats?</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Sport</th><th>Level 1</th><th>Level 2 and 3</th><th>Level 4 and 5</th></tr>
+<tr><td>Swimming</td><td>Men 7, Women 3</td><td>-</td><td>-</td></tr>
+<tr><td>Athletics</td><td>Men 3, Women 1</td><td>Women 1</td><td>Women 2</td></tr>
+<tr><td>Cross country</td><td>Men 1, Women 1</td><td>-</td><td>-</td></tr>
+<tr><td>Football</td><td>Men 4</td><td>Men 2</td><td>-</td></tr>
+<tr><td>Cricket</td><td>Men 2, Women 2</td><td>Women 1</td><td>-</td></tr>
+<tr><td>Gymnastics</td><td>Men 2, Women 1</td><td>Women 1</td><td>-</td></tr>
+<tr><td>Basketball</td><td>Women 2</td><td>Women 1</td><td>Women 1</td></tr>
+<tr><td>Archery</td><td>Men 1, Women 1</td><td>Men 1, Women 1</td><td>-</td></tr>
+<tr><td>Cycling</td><td>Men 1, Women 1</td><td>Women 1</td><td>-</td></tr>
+<tr><td>Badminton</td><td>Men 1</td><td>Men 1, Women 1</td><td>-</td></tr>
+<tr><td>Tennis</td><td>Men 1</td><td>Men 1</td><td>-</td></tr>
+<tr><td>Volleyball</td><td>Women 1</td><td>Women 1</td><td>-</td></tr>
+<tr><td>Water polo</td><td>Men 2</td><td>Men 1</td><td>-</td></tr>
+<tr><td>Shooting</td><td>-</td><td>Men or women 1</td><td>Men or women 2</td></tr>
+<tr><td>Chess</td><td>-</td><td>Men or women 1</td><td>-</td></tr>
+<tr><td>Snooker (cue sports)</td><td>Men or women 1</td><td>-</td><td>-</td></tr>
+</table>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> Your best result is from 1 April 2024 or later, in a championship that a recognised federation held, and you are not older than 25.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> There is no age relaxation for any category, and no caste reservation in these posts. An old medal, even a big one, does not count if it was won before April 2024.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">How Good Must Your Record Be?</h2>
+
+<p style="font-size:20px;line-height:1.9;">For Level 1, any one of these is enough:</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>You have played for India in a listed event</li>
+<li>Third place or better in the Federation Cup (senior)</li>
+<li>Third place or better in the National Games or the All India Inter-University championship</li>
+<li>You played for your state and it finished in the first eight in the Senior National Championship</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">Level 2 and 3 ask for more, for example a third place in a Senior, Youth or Junior National Championship. Level 4 and 5 ask for an international medal in most sports. Cricket, athletics, badminton, tennis, chess, shooting and volleyball have their own rules, so read paragraph 7 of the notice for your game.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How the 100 Marks Are Counted</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Part</th><th>Marks</th></tr>
+<tr><td>Field trial: skill, fitness and coach's view</td><td>40</td></tr>
+<tr><td>Sports achievements</td><td>50</td></tr>
+<tr><td>Education</td><td>10</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">You need at least 25 out of 40 in the trial. Only then are the other marks added. The minimum total is 60 for Level 1, 65 for Level 2 and 3, and 70 for Level 4 and 5.</p>
+<p style="font-size:20px;line-height:1.9;">Take a Level 1 player with the basic record. The notice gives 29 marks for the minimum achievement and 6 for the minimum education, which makes 35. This player needs 25 more to reach 60, and that is exactly the pass mark of the trial. To get ahead of others, a better trial or one more certificate is needed.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Fee and Refund</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>Fee</th><th>Refund</th></tr>
+<tr><td>General, OBC and EWS men</td><td>Rs. 500</td><td>Rs. 400, if found eligible and you attend the trial</td></tr>
+<tr><td>SC, ST, women, minorities and EBC</td><td>Rs. 250</td><td>Rs. 250, if found eligible and you attend the trial and document check</td></tr>
+</table>
+
+<div style="background:#fff4f0;border-left:4px solid #c0392b;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#a93226;margin-top:0;">Keep in Mind While Filling the Form</h3>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Each sport and each level needs a separate form and a separate fee.</li>
+<li>Upload every sports certificate as its own file.</li>
+<li>Do not sign in capital letters, and do not wear a cap or sunglasses in the photo.</li>
+<li>Fill in bank details with care, because the refund goes there.</li>
+<li>The form cannot be changed after you submit it.</li>
+</ul>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open rrcer.org and click the Sports Quota 2026-27 link.</li>
+<li>Make a new registration. The number and password come by email and SMS.</li>
+<li>Fill in the level, the sport and every achievement with place, event and year.</li>
+<li>Upload the photo (20 to 50 KB), signature, thumb impression and certificates.</li>
+<li>Pay by card, net banking or UPI.</li>
+<li>Print two copies of the form.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online</td><td><a href="https://www.rrcer.org" target="_blank" rel="nofollow noopener">rrcer.org</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://www.rrcer.org/Sports%20Notification%202026-27.pdf" target="_blank" rel="nofollow noopener">Open PDF</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://www.rrcer.org" target="_blank" rel="nofollow noopener">rrcer.org</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents Required</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>10th certificate for date of birth</li>
+<li>Certificate of the qualification for your level</li>
+<li>All sports certificates</li>
+<li>Photo ID, such as Aadhaar, PAN or voter ID</li>
+<li>Caste, minority or EBC papers for the lower fee</li>
+<li>NOC, if you already have a government job</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Before the Trial</h2>
+
+<p style="font-size:20px;line-height:1.9;">Carry your own kit and six photos. You may have to stay for two or three days at your own cost. Phones and other devices are not allowed at the trial. A person who is selected signs a bond of five years.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. Is there a written exam?</h3>
+<p style="font-size:20px;line-height:1.9;">No. Selection is by the trial, sports record and education marks.</p>
+<h3 style="font-size:22px;">2. Can I apply for two sports?</h3>
+<p style="font-size:20px;line-height:1.9;">Yes, but with a separate form and fee for each.</p>
+<h3 style="font-size:22px;">3. Do SC and ST players get age relaxation?</h3>
+<p style="font-size:20px;line-height:1.9;">No. The notice gives no age relaxation to anyone.</p>
+<h3 style="font-size:22px;">4. Does a 2023 national medal count?</h3>
+<p style="font-size:20px;line-height:1.9;">No. The achievement must be on or after 1 April 2024.</p>
+<h3 style="font-size:22px;">5. When is the trial?</h3>
+<p style="font-size:20px;line-height:1.9;">From February 2027 as a tentative plan. The exact date will be on rrcer.org.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notification, read on 24 December 2026. Please match dates, fee and eligibility with the <a href="https://www.rrcer.org/Sports%20Notification%202026-27.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
+JOB_CONTENT["kerala-police-constable-trainee-227-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-24">Published: 24 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Kerala PSC is taking applications for <strong>Police Constable (Trainee)</strong> in the Armed Police Battalions under Category No. 227/2026. You need a Plus Two pass and the right height, chest and eyesight. There is no application fee, and the last date is <strong>20 January 2027</strong>, up to midnight.</p>
+<p style="font-size:20px;line-height:1.9;">Only men can apply for this category. The notice does not print the number of vacancies, so please do not trust any figure you see on social media.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Organisation</th><td>Kerala PSC, for the Kerala Police</td></tr>
+<tr><th>Post</th><td>Police Constable (Trainee), Armed Police Battalion</td></tr>
+<tr><th>Category No.</th><td>227/2026</td></tr>
+<tr><th>Vacancies</th><td>Battalion-wise; number not given in the notice</td></tr>
+<tr><th>Last Date</th><td><strong>20 January 2027 (midnight)</strong></td></tr>
+<tr><th>Qualification</th><td>Plus Two (HSE) or equal</td></tr>
+<tr><th>Age</th><td>18 to 30 years</td></tr>
+<tr><th>Pay</th><td>Rs. 31,100 to 66,800</td></tr>
+<tr><th>Application Fee</th><td>Nil</td></tr>
+<tr><th>Official Website</th><td><a href="https://www.keralapsc.gov.in" target="_blank" rel="nofollow noopener">keralapsc.gov.in</a></td></tr>
+</table>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You are a man between 18 and 30 with a Plus Two pass, at least 168 cm tall, with good eyesight without glasses.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> If you wear glasses for distance, read the eyesight part before anything else. The notice asks for 6/6 in each eye without glasses.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Choose Your Battalion With Care</h2>
+
+<p style="font-size:20px;line-height:1.9;">You can apply to only one battalion, and each one has its own ranked list. A list stays valid for one year.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Battalion</th><th>Districts It Covers</th></tr>
+<tr><td>SAP</td><td>Thiruvananthapuram</td></tr>
+<tr><td>KAP I</td><td>Ernakulam</td></tr>
+<tr><td>KAP II</td><td>Thrissur and Palakkad</td></tr>
+<tr><td>KAP III</td><td>Kollam, Alappuzha and Pathanamthitta</td></tr>
+<tr><td>KAP IV</td><td>Kannur, Wayanad and Kasaragod</td></tr>
+<tr><td>KAP V</td><td>Kottayam and Idukki</td></tr>
+<tr><td>MSP</td><td>Malappuram and Kozhikode</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">After you join, a transfer is allowed only to the district armed reserve linked to that battalion. So choose the area where you are ready to work for years, not only the one where you expect fewer applicants.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age Limit</h2>
+
+<p style="font-size:20px;line-height:1.9;">Your date of birth must be from 2 January 1996 to 1 January 2008, both days included.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Oldest Age</th></tr>
+<tr><td>General</td><td>30 years</td></tr>
+<tr><td>OBC</td><td>33 years</td></tr>
+<tr><td>SC and ST</td><td>35 years</td></tr>
+<tr><td>Ex-servicemen</td><td>45 years</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Height, Chest and Eyesight</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Standard</th><th>General and OBC</th><th>SC and ST</th></tr>
+<tr><td>Height</td><td>168 cm</td><td>160 cm</td></tr>
+<tr><td>Chest</td><td>81 cm</td><td>76 cm</td></tr>
+<tr><td>Chest expansion</td><td>5 cm</td><td>5 cm</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Distant vision must be 6/6 and near vision 0.5 in each eye, without glasses. Colour blindness, squint, flat foot, knock-knee and varicose veins lead to rejection. The body is measured first. Those who do not meet the figures are not allowed into the physical test.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Physical Test: Pass Any 5 of 8</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Event</th><th>Standard</th></tr>
+<tr><td>100 m run</td><td>14 seconds</td></tr>
+<tr><td>High jump</td><td>132.20 cm</td></tr>
+<tr><td>Long jump</td><td>457.20 cm</td></tr>
+<tr><td>Shot put (7.264 kg)</td><td>609.60 cm</td></tr>
+<tr><td>Cricket ball throw</td><td>60.96 metres</td></tr>
+<tr><td>Rope climbing, hands only</td><td>365.80 cm</td></tr>
+<tr><td>Pull-ups</td><td>8 times</td></tr>
+<tr><td>1500 m run</td><td>5 minutes 44 seconds</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">You need only five of the eight, so start by testing yourself. A runner may pick the 100 m, 1500 m, long jump, high jump and ball throw. A person with strong arms may do better with pull-ups, rope climbing and shot put, plus two more. Prepare six events, so that one bad attempt does not end your chance. The notice says that an injury during the test does not give a second chance.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Selection</h2>
+
+<p style="font-size:20px;line-height:1.9;">Kerala PSC can hold a written, OMR or online test, along with the body measurement, the physical test and a medical check. The syllabus, marks and date of the test are not in this notice. They come later in the exam calendar.</p>
+<p style="font-size:20px;line-height:1.9;">When the test is announced, you must give a confirmation in your PSC profile. If you do not confirm in time, your application is rejected, even if everything else is right.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Extra Marks</h2>
+
+<p style="font-size:20px;line-height:1.9;">Holders of an NCC A, B or C certificate get 2%, 3% or 5% more marks. Sports achievements and the Student Police Cadet certificate also have extra marks under government orders.</p>
+
+<div style="background:#fff4f0;border-left:4px solid #c0392b;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#a93226;margin-top:0;">Keep in Mind While Filling the Form</h3>
+<ul style="font-size:18px;line-height:1.8;">
+<li>The photo must be less than six months old, with your name and the photo date printed at the bottom.</li>
+<li>You cannot edit or delete the application after you submit it.</li>
+<li>Applying to two battalions is not allowed.</li>
+<li>The medical certificate must give the figures for each eye. Words like normal or good are not accepted.</li>
+</ul>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open keralapsc.gov.in and complete the One Time Registration if you are new.</li>
+<li>Log in to your profile and check your name, date of birth and qualification.</li>
+<li>Find Category No. 227/2026 in the notifications.</li>
+<li>Choose one battalion and click Apply Now.</li>
+<li>Save a printout from My Applications.</li>
+<li>Log in often, so that you do not miss the confirmation for the test.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online</td><td><a href="https://www.keralapsc.gov.in" target="_blank" rel="nofollow noopener">keralapsc.gov.in</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-227-26.pdf" target="_blank" rel="nofollow noopener">Open PDF</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://www.keralapsc.gov.in" target="_blank" rel="nofollow noopener">keralapsc.gov.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents Required</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Plus Two certificate</li>
+<li>SSLC book or other proof of date of birth</li>
+<li>Community certificate, and non-creamy layer certificate for OBC</li>
+<li>Medical certificate from a government doctor of the rank given in the notice</li>
+<li>NCC, sports or SPC certificate, if you have one</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. Can women apply?</h3>
+<p style="font-size:20px;line-height:1.9;">Not under this category. The notice is for men only.</p>
+<h3 style="font-size:22px;">2. Is there a fee?</h3>
+<p style="font-size:20px;line-height:1.9;">No.</p>
+<h3 style="font-size:22px;">3. How many posts are there?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice does not give a number.</p>
+<h3 style="font-size:22px;">4. Can I apply with glasses?</h3>
+<p style="font-size:20px;line-height:1.9;">The eyesight standard must be met without glasses.</p>
+<h3 style="font-size:22px;">5. Can I apply for two battalions to improve my chance?</h3>
+<p style="font-size:20px;line-height:1.9;">No. Only one battalion is allowed.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notification, read on 24 December 2026. Please match dates, fee and eligibility with the <a href="https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-227-26.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
+JOB_CONTENT["rcf-operator-chemical-trainee-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-24">Published: 24 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">RCF, the government fertiliser company in Mumbai, is taking <strong>50 Operator (Chemical) Trainees</strong>. You train for six months at Rs. 22,000 a month, and after that you are taken in as an Operator in the Rs. 22,000 to 60,000 pay scale. The form is open until <strong>6 January 2027, 5 PM</strong>.</p>
+<p style="font-size:20px;line-height:1.9;">This is different from an apprenticeship, because a regular post follows the training. But the qualification rule is narrow, and many B.Sc and diploma holders miss one part of it. Check that first.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Organisation</th><td>Rashtriya Chemicals and Fertilizers Limited (RCF)</td></tr>
+<tr><th>Post</th><td>Operator (Chemical) Trainee</td></tr>
+<tr><th>Total Posts</th><td>50, of which 21 are backlog posts</td></tr>
+<tr><th>Advertisement No.</th><td>10122026</td></tr>
+<tr><th>Start Date</th><td>23 December 2026 (8:00 AM)</td></tr>
+<tr><th>Last Date</th><td><strong>6 January 2027 (5:00 PM)</strong></td></tr>
+<tr><th>Eligibility Counted On</th><td>1 December 2026</td></tr>
+<tr><th>Training Pay</th><td>Rs. 22,000 a month for six months</td></tr>
+<tr><th>Application Fee</th><td>Rs. 700 | Women, SC, ST, PwBD and ex-servicemen: Nil</td></tr>
+<tr><th>Official Website</th><td><a href="https://www.rcfltd.com/hrrecruitment/recruitment-1" target="_blank" rel="nofollow noopener">rcfltd.com</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Vacancies by Category</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Posts</th></tr>
+<tr><td>Unreserved</td><td>15</td></tr>
+<tr><td>EWS</td><td>15 (13 are backlog)</td></tr>
+<tr><td>ST</td><td>10 (8 are backlog)</td></tr>
+<tr><td>OBC Non-Creamy Layer</td><td>7</td></tr>
+<tr><td>SC</td><td>3</td></tr>
+<tr><td>Total</td><td>50</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">EWS has as many posts as the unreserved group this time, which is unusual. If you belong to EWS or ST, this notice is worth a serious look. RCF says the numbers can change.</p>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You have a chemical diploma or B.Sc Chemistry with the AO(CP) trade, and you are ready for shift work in a plant, including nights.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> The work is physical and the medical check is strict. It includes eyesight, hearing, lungs and heart. A plain B.Sc Chemistry without the AO(CP) certificate is not enough.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Three Ways to Be Eligible</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Your Course</th><th>What Else Is Needed</th></tr>
+<tr><td>B.Sc Chemistry, with Physics as a subject</td><td>NCVT certificate in Attendant Operator (Chemical Plant), completed after the B.Sc</td></tr>
+<tr><td>3-year Diploma in Chemical Engineering or Technology</td><td>One year of BOAT apprenticeship, completed after the diploma</td></tr>
+<tr><td>4-year or 3.5-year sandwich Diploma in Chemical Engineering or Technology</td><td>Nothing more</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">You need at least 55% marks in the last year, or as the average of the last two semesters. SC and ST candidates need 50%. The date of issue on your certificate must be 1 December 2026 or earlier.</p>
+<p style="font-size:20px;line-height:1.9;">The name of the course matters too. If your diploma has a joint name, Chemical must be the main part of it, as in Chemical and Petrochemical Engineering.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age Limit on 1 December 2026</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Oldest Age</th></tr>
+<tr><td>Unreserved and EWS</td><td>30 years</td></tr>
+<tr><td>OBC Non-Creamy Layer</td><td>33 years</td></tr>
+<tr><td>SC and ST</td><td>35 years</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Ex-servicemen get five more years as explained in the notice.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Pay After Training</h2>
+
+<p style="font-size:20px;line-height:1.9;">After six months, a successful trainee becomes Operator (Chemical) Grade II in the scale of Rs. 22,000 to 60,000. RCF estimates the total at about Rs. 49,000 a month at the start of the scale, with allowances. During training you also get shared accommodation and free medical care for yourself.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Selection</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Stage</th><th>Details</th><th>Use</th></tr>
+<tr><td>Online test</td><td>100 questions, 200 marks, 90 minutes</td><td>Decides the merit list</td></tr>
+<tr><td>Papers and skill test</td><td>100 marks; pass mark 60 (55 for SC and ST)</td><td>Pass or fail only</td></tr>
+<tr><td>Medical check</td><td>At RCF standards</td><td>Must be fit</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Seven people are called for the skill test for each post. There is no interview. The online test is held in Mumbai and Nagpur, and it can be taken in Marathi, Hindi or English.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Divide Your Study Time</h2>
+
+<p style="font-size:20px;line-height:1.9;">In the online test 80 of the 100 questions come from your own chemical course. Only 20 come from English, maths, reasoning and general knowledge together. Each question has 2 marks, so your subject is worth 160 of the 200 marks.</p>
+<p style="font-size:20px;line-height:1.9;">For example, a candidate who gets 60 of the 80 subject questions right and leaves the general part empty has 120 marks. Another who gets all 20 general questions right but only 30 in the subject has 100. So finish your diploma or B.Sc topics first. Marks are cut for wrong answers, so do not guess blindly.</p>
+
+<div style="background:#fff4f0;border-left:4px solid #c0392b;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#a93226;margin-top:0;">Keep in Mind While Filling the Form</h3>
+<ul style="font-size:18px;line-height:1.8;">
+<li>The handwritten declaration must be in your own handwriting and in English.</li>
+<li>Do not sign in capital letters.</li>
+<li>The name on your photo ID must match the call letter exactly.</li>
+<li>Do not press back or refresh while paying the fee.</li>
+<li>Nothing can be changed after Complete Registration.</li>
+</ul>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open rcfltd.com, then HR and Recruitment, and choose the Operator (Chemical) Trainee notice.</li>
+<li>Click Apply Online and make a new registration.</li>
+<li>Fill in the form and use Save and Next as you go.</li>
+<li>Upload the photo, signature, thumb impression, declaration and certificates.</li>
+<li>Check the preview, then complete the registration.</li>
+<li>Pay the fee and save the e-receipt and the form.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online</td><td><a href="https://ibpsreg.ibps.in/rcflocedec26/" target="_blank" rel="nofollow noopener">Open Application Form</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://www.rcfltd.com/files/Final%20Detailed%20Advertisement%20Operator%20BACKLOG%2018_12_2026.pdf" target="_blank" rel="nofollow noopener">Open PDF</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://www.rcfltd.com/hrrecruitment/recruitment-1" target="_blank" rel="nofollow noopener">rcfltd.com</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents Required</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>10th certificate for name and date of birth</li>
+<li>B.Sc or diploma mark sheets and certificate</li>
+<li>NCVT AO(CP) certificate or BOAT certificate, by route</li>
+<li>Caste, OBC Non-Creamy Layer or EWS certificate</li>
+<li>Photo, signature, left thumb impression and handwritten declaration</li>
+<li>PAN, passport, driving licence, voter ID or Aadhaar for the test</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. Can a final-year student apply?</h3>
+<p style="font-size:20px;line-height:1.9;">No. The certificate must be issued by 1 December 2026.</p>
+<h3 style="font-size:22px;">2. I have B.Sc Chemistry but no AO(CP). Can I apply?</h3>
+<p style="font-size:20px;line-height:1.9;">No. Under the B.Sc route the NCVT AO(CP) certificate is needed.</p>
+<h3 style="font-size:22px;">3. Are skill test marks added to the merit?</h3>
+<p style="font-size:20px;line-height:1.9;">No. You only have to pass it. The merit list is made from the online test.</p>
+<h3 style="font-size:22px;">4. Is the fee returned?</h3>
+<p style="font-size:20px;line-height:1.9;">No. The notice says the fee is not refunded.</p>
+<h3 style="font-size:22px;">5. Can women apply?</h3>
+<p style="font-size:20px;line-height:1.9;">Yes, and they pay no fee. The notice says posting can be at any plant, whatever the gender.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notification, read on 24 December 2026. Please match dates, fee and eligibility with the <a href="https://www.rcfltd.com/files/Final%20Detailed%20Advertisement%20Operator%20BACKLOG%2018_12_2026.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
 JOB_CONTENT["goa-ssc-mts-driver-recruitment-2026"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-24">Published: 24 December 2026</time>
@@ -567,6 +1319,16 @@ JOB_CONTENT["csir-cbri-technician-recruitment-2026"] = `
 <tr><td>Official Website</td><td><a href="https://www.cbri.res.in/" target="_blank" rel="nofollow noopener">cbri.res.in</a></td></tr>
 </table>
 
+<h2 style="font-size:36px;margin-top:40px;">Documents to Keep Ready</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>10th mark sheet and certificate that show science and at least 55% marks</li>
+<li>ITI or trade certificate, or the apprentice or work experience certificate, by your route</li>
+<li>Caste, OBC, EWS or disability certificate, if you claim it</li>
+<li>Discharge papers for ex-servicemen</li>
+<li>Receipt of the fee paid through SBI Collect, if you are not exempt</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">Keep one clear scan of each and check it on a phone screen before you upload it. If the marks or the date cannot be read there, scan it again.</p>
+
 <h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
 <h3 style="font-size:22px;">1. Can I apply without ITI?</h3>
 <p style="font-size:20px;line-height:1.9;">Yes, if you have the apprentice or work experience described in the notice, along with 55% in 10th with science.</p>
@@ -1059,6 +1821,17 @@ JOB_CONTENT["jkssb-various-posts-12-2026"] = `
 <li>Drivers: check that the licence is valid and that the HGV or PSV entry is on it.</li>
 <li>Scan each certificate as a PDF below 200 KB and check that it can still be read.</li>
 </ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents to Keep Ready</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>J&K domicile certificate, valid on 17 February 2027</li>
+<li>10th certificate for name and date of birth</li>
+<li>12th, ITI, diploma or degree certificate for your post</li>
+<li>HGV or PSV driving licence for driver posts</li>
+<li>Category, EWS or PwBD certificate, if you claim it</li>
+<li>Photo ID, such as Aadhaar, PAN, voter ID or driving licence</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">The original papers are checked later, and a certificate that was not valid on the last date does not help then.</p>
 
 <h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
 <h3 style="font-size:22px;">1. Can I apply now?</h3>
@@ -1619,6 +2392,18 @@ JOB_CONTENT["crpf-paramedical-staff-recruitment-2027"] = `
 <h2 style="font-size:36px;margin-top:40px;">Which Post Should You Choose?</h2>
 <p style="font-size:20px;line-height:1.9;">You can send only one application, so match the post to your exact certificate first and look at the seat count after that. For example, a 12th pass candidate with a two-year physiotherapy course can look at Physiotherapy Assistant, which has 79 posts. The Physiotherapist (ASI) post pays more, but it has only one seat.</p>
 
+<h2 style="font-size:36px;margin-top:40px;">Documents to Keep Ready</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>10th and 12th certificates</li>
+<li>Certificate of the course for your post, such as GNM, lab technology or radio diagnosis</li>
+<li>Nursing council registration for Staff Nurse</li>
+<li>First Aid certificate for Ward Boy or Girl</li>
+<li>Experience letter for cook and washerman posts</li>
+<li>Caste certificate, if you claim age relaxation or the fee exemption</li>
+<li>Photo and signature</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">This list is made from the qualification rules on this page. The upload page and the official notice have the final word on file sizes.</p>
+
 <h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
 <h3 style="font-size:22px;">1. When does the form open?</h3>
 <p style="font-size:20px;line-height:1.9;">On 1 January 2027.</p>
@@ -1753,6 +2538,16 @@ JOB_CONTENT["bank-of-maharashtra-generalist-officer-2026"] = `
 <li>Day 4: fill in the form and pay. Do not wait for 31 December, because editing also closes on that day.</li>
 <li>After that: start with banking awareness, credit and KYC topics.</li>
 </ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents to Keep Ready</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Degree or CA certificate with mark sheets</li>
+<li>Service certificate from your bank that shows your grade and joining date</li>
+<li>Latest non-creamy layer certificate for OBC candidates</li>
+<li>Caste, EWS or PwBD certificate, if you claim it</li>
+<li>Photo and signature</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">The service certificate takes the longest, because your HR office has to sign it. Ask for it before you start the form.</p>
 
 <h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
 <h3 style="font-size:22px;">1. Can freshers apply?</h3>
