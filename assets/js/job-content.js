@@ -1,5 +1,681 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
+JOB_CONTENT["pspcl-lineman-apprentice-recruitment-2026-27"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-25">Published: 25 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Punjab State Power Corporation (PSPCL) is taking <strong>2,500 Lineman Apprentices</strong> for one year of training. The seats are for people of Punjab who hold an ITI certificate as an Electrician or a Wireman. Of these, 2,400 seats are in PSPCL and 100 in the sister company PSTCL, which runs the transmission lines.</p>
+
+<p style="font-size:20px;line-height:1.9;">Registration closes on <strong>29 December 2026</strong>. There is an online test of 100 questions, no mark is cut for a wrong answer, and 70 questions come straight from your trade.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Organisation</th><td>Punjab State Power Corporation Limited, Patiala</td></tr>
+<tr><th>Notification No.</th><td>01/Apprenticelineman/2026-27, dated 30 November 2026</td></tr>
+<tr><th>Seats</th><td>2,500 (PSPCL 2,400 and PSTCL 100)</td></tr>
+<tr><th>Registration Opened</th><td>1 December 2026</td></tr>
+<tr><th>Last Date to Register</th><td><strong>29 December 2026</strong></td></tr>
+<tr><th>Last Date for the Fee</th><td>31 December 2026</td></tr>
+<tr><th>Qualification</th><td>ITI in Electrician or Wireman, and Punjabi up to matric level</td></tr>
+<tr><th>Age</th><td>At least 18 years on 1 January 2026</td></tr>
+<tr><th>Stipend</th><td>Rs. 10,560 a month</td></tr>
+<tr><th>Official Website</th><td><a href="https://www.pspcl.in/" target="_blank" rel="nofollow noopener">pspcl.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Seats for Each Category</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>PSPCL</th><th>PSTCL</th><th>Total</th></tr>
+<tr><td>General</td><td>1,416</td><td>59</td><td>1,475</td></tr>
+<tr><td>SC</td><td>600</td><td>25</td><td>625</td></tr>
+<tr><td>BC</td><td>288</td><td>12</td><td>300</td></tr>
+<tr><td>PwD</td><td>96</td><td>4</td><td>100</td></tr>
+<tr><td><strong>Total</strong></td><td><strong>2,400</strong></td><td><strong>100</strong></td><td><strong>2,500</strong></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Women and men can apply for every seat. The PwD seats are for the disabilities named in the notice: deaf and hard of hearing, mild autism, specific learning disability and mental illness, with a disability of 40% or more.</p>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You have an NCVT or SCVT certificate as an Electrician or Wireman, you passed Punjabi in matric, and you live in Punjab.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You need a permanent job now. This is a one-year apprenticeship. The notice says plainly that it does not promise a job at the end.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Three Conditions People Miss</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>New domicile certificate.</strong> It must be issued on or after 1 January 2026. An older one is not enough, and this holds for every category.</li>
+<li><strong>Punjabi.</strong> You need Punjabi at least up to matric level, or an equal exam, by the last date.</li>
+<li><strong>Result awaited.</strong> You may fill in the form while you wait for your ITI result, but you must hold the qualification by the last date of registration.</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">The Last Days Before 29 December: A Safe Order</h2>
+
+<p style="font-size:20px;line-height:1.9;">The two dates look like you get extra time for the fee, but the notice also says that the fee must be paid with the form, and a form without a fee is rejected. A safe plan:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Day</th><th>What to do</th></tr>
+<tr><td>First</td><td>Find your ITI certificate and matric mark sheet with Punjabi. Look at the issue date of your domicile certificate.</td></tr>
+<tr><td>By 27 December</td><td>If the domicile certificate is older than 1 January 2026, apply for a new one at once.</td></tr>
+<tr><td>By 28 December</td><td>Fill in the form in English and pay the fee in the same sitting.</td></tr>
+<tr><td>29 December</td><td>Registration closes. Keep this day only for a payment or website problem.</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">The Online Test</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Part</th><th>Questions and marks</th></tr>
+<tr><td>Wireman or Electrician trade</td><td>70</td></tr>
+<tr><td>Punjabi grammar</td><td>10</td></tr>
+<tr><td>General knowledge</td><td>10</td></tr>
+<tr><td>Reasoning and arithmetic</td><td>10</td></tr>
+<tr><td><strong>Total</strong></td><td><strong>100 in 120 minutes</strong></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Every right answer gives 1 mark and nothing is cut for a wrong one, so do not leave any question empty. You need at least 20%, which is 20 marks, only to stay in the race. The real cut-off comes from the merit list. The paper is in English and Punjabi, and the Punjabi grammar part is only in Punjabi. If the test runs in several shifts, the marks are adjusted between them. When two people have the same marks, the older one is placed higher.</p>
+
+<p style="font-size:20px;line-height:1.9;">A simple study plan follows from the table: seven out of ten marks are in wiring, motors, transformers, earthing, tools and safety from your ITI theory book. The three smaller parts together are worth less than half of that.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What the Year Pays</h2>
+
+<p style="font-size:20px;line-height:1.9;">The stipend is Rs. 10,560 a month, which is Rs. 1,26,720 over twelve months. The form costs Rs. 1,416 for General and BC candidates (Rs. 1,200 plus GST) and Rs. 708 for SC and PwD candidates (Rs. 600 plus GST). The fee does not come back, even if you do not take the test. No travel money is paid for the test or for the document check.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open pspcl.in and go to the <strong>HRD Activities</strong> tab.</li>
+<li>Read the notice for Apprentice Lineman and start the registration.</li>
+<li>Fill in the form in English. Choose your category with care, because a wrong category leads to rejection.</li>
+<li>Pay the fee online and save the receipt.</li>
+<li>Keep the same mobile number and email working until the selection is over.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">If you send more than one form, only the latest one counts. After selection you must also register on apprenticeshipindia.gov.in before you join.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online</td><td><a href="https://www.pspcl.in/" target="_blank" rel="nofollow noopener">Open Official Page</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://home.pspcl.in/LatestNewsDoc/Advertisement2026-27-FINAL%281%29-30_11_2026_04_32_11.pdf" target="_blank" rel="nofollow noopener">Open Notice</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://www.pspcl.in/" target="_blank" rel="nofollow noopener">pspcl.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents for the Check</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>ITI certificate (NCVT or SCVT) as an Electrician or Wireman</li>
+<li>Matric certificate that shows Punjabi</li>
+<li>Punjab domicile certificate issued on or after 1 January 2026</li>
+<li>SC, BC or PwD certificate in the Punjab government format, if you claim it</li>
+<li>Originals and one self-attested copy of each</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">You must come to the document check yourself. The notice gives one more and final chance to those who miss the first call.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. Can people from other states apply?</h3>
+<p style="font-size:20px;line-height:1.9;">No. Every category needs a Punjab domicile certificate.</p>
+<h3 style="font-size:22px;">2. Is there an upper age limit?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice gives only the minimum age of 18 years on 1 January 2026. We found no maximum in it.</p>
+<h3 style="font-size:22px;">3. Is there a physical test or pole climbing test?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice describes an online test and a document check. It does not mention a physical test.</p>
+<h3 style="font-size:22px;">4. Will I get a lineman job after one year?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice does not promise it. It speaks only of one year of training.</p>
+<h3 style="font-size:22px;">5. Where will the test be?</h3>
+<p style="font-size:20px;line-height:1.9;">In Punjab or Chandigarh. The centre is printed on the admit card.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notice as available on 25 December 2026. Please match dates, fee and eligibility with the <a href="https://home.pspcl.in/LatestNewsDoc/Advertisement2026-27-FINAL%281%29-30_11_2026_04_32_11.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
+JOB_CONTENT["tata-memorial-ward-boy-ayah-recruitment-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-25">Published: 25 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Tata Memorial Hospital in Mumbai, one of the best known cancer hospitals in India, has <strong>30 regular posts for 10th pass candidates</strong>: 20 Multiskilled (Ward Boy) and 10 Multiskilled (Ayah). The hospital comes under the Department of Atomic Energy.</p>
+
+<p style="font-size:20px;line-height:1.9;">The post is for people who have already worked in a hospital or a diagnostic centre for at least one year. Online forms close on <strong>31 December 2026 at 5:30 PM</strong>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Organisation</th><td>Tata Memorial Centre, Mumbai</td></tr>
+<tr><th>Advertisement No.</th><td>TMC/AD/183/2026</td></tr>
+<tr><th>Posts</th><td>Ward Boy 20, Ayah 10</td></tr>
+<tr><th>Forms Opened</th><td>9 December 2026</td></tr>
+<tr><th>Last Date</th><td><strong>31 December 2026 (5:30 PM)</strong></td></tr>
+<tr><th>Qualification</th><td>10th pass (SSC or equal) and one year of work</td></tr>
+<tr><th>Age</th><td>Up to 30 years on 31 December 2026</td></tr>
+<tr><th>Pay</th><td>Level 1, from Rs. 18,000 plus allowances</td></tr>
+<tr><th>Fee</th><td>Rs. 300; nil for SC, ST, women, PwD and ex-servicemen</td></tr>
+<tr><th>Official Website</th><td><a href="https://tmc.gov.in" target="_blank" rel="nofollow noopener">tmc.gov.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Posts by Category</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Open (UR)</th><th>OBC</th><th>SC</th><th>ST</th><th>EWS</th><th>Total</th></tr>
+<tr><td>Ward Boy</td><td>9</td><td>5</td><td>3</td><td>1</td><td>2</td><td>20</td></tr>
+<tr><td>Ayah</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td><td>10</td></tr>
+<tr><td><strong>Total</strong></td><td>13</td><td>8</td><td>4</td><td>2</td><td>3</td><td><strong>30</strong></td></tr>
+</table>
+
+<div style="background:#fff7e6;border-left:4px solid #c98a1b;padding:18px 20px;margin:30px 0;border-radius:6px;"><p style="font-size:18px;line-height:1.8;margin:0;"><strong>Read the corrigendum about age.</strong> The advertisement page gives 30 years as the upper age limit. It also carries a corrigendum and asks candidates to check it for the upper age limit. We could not open that file, so please read it on the <a href="https://tmc.gov.in/postmaster/Details.aspx?adv=OsX5lpDriRD7SpubuG+Bjg==" target="_blank" rel="nofollow noopener">official page</a> before you decide that you are too old or young enough.</p></div>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You passed 10th and have a paper that proves one year of work as a ward boy, ayah, housekeeper or equipment cleaner in a hospital.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You have never worked in a hospital or a diagnostic centre. The one year is a condition, not a bonus.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Which Work Counts as Experience?</h2>
+
+<p style="font-size:20px;line-height:1.9;">The advertisement asks for at least one year in a hospital or a diagnostic centre. It names this kind of work:</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Work as a ward boy or an ayah</li>
+<li>Housekeeping in a hospital</li>
+<li>Cleaning of equipment in an operation theatre, ICU, laboratory or engineering section</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">The year is counted up to 31 December 2026. If you finish twelve months in January, you are not eligible this time. Ask your hospital for a letter with your post, your joining date and your last working day. A letter that says only "worked with us" will not show that one year is complete.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Extra Years of Age</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>Extra years on 30</th></tr>
+<tr><td>SC and ST</td><td>5</td></tr>
+<tr><td>OBC</td><td>3</td></tr>
+<tr><td>PwD</td><td>10 (SC and ST PwD 15, OBC PwD 13)</td></tr>
+<tr><td>Ex-servicemen</td><td>Years of service plus 3</td></tr>
+<tr><td>People who already work at TMC, also on contract</td><td>Up to 5</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Selection: The Written Paper Decides Everything</h2>
+
+<p style="font-size:20px;line-height:1.9;">There are two steps, but they do not have the same value:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Step</th><th>Marks</th><th>Needed to pass</th><th>Counts for merit?</th></tr>
+<tr><td>Written exam, 1 hour, multiple choice</td><td>100</td><td>50 (Open, EWS) or 40 (SC, ST, OBC, PwD)</td><td>Yes</td></tr>
+<tr><td>Skill test</td><td>50</td><td>25</td><td>No, you only have to pass</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Take two candidates. Asha has 72 in the written paper and 26 in the skill test. Ravi has 68 in the written paper and 48 in the skill test. In total Ravi has more marks, but Asha is placed higher, because only the written marks make the merit list. So use the days before the exam for the written part: <strong>basic English, general knowledge and current affairs, and basic maths</strong>. The paper is in Hindi, Marathi and English.</p>
+
+<p style="font-size:20px;line-height:1.9;">When two candidates have equal marks, the older one comes first.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open the advertisement on tmc.gov.in and read the corrigendum.</li>
+<li>Press <strong>Click to Apply</strong> and register.</li>
+<li>Fill in the form and upload your documents.</li>
+<li>Pay Rs. 300 by debit or credit card, if you are not exempt.</li>
+<li>Submit before 5:30 PM on 31 December 2026 and save a copy. A form that is saved but not submitted is rejected.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">Do not call the hospital about the form. TMC answers only by email, at recruitment-hrd.tmh@tmc.gov.in.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online</td><td><a href="https://tmc.gov.in/non_medical/frm_Registration.aspx" target="_blank" rel="nofollow noopener">Open Official Page</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://tmc.gov.in/postmaster/Details.aspx?adv=OsX5lpDriRD7SpubuG+Bjg==" target="_blank" rel="nofollow noopener">Open Notice</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://tmc.gov.in" target="_blank" rel="nofollow noopener">tmc.gov.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents to Keep Ready</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Proof of date of birth</li>
+<li>10th mark sheet and passing certificate</li>
+<li>Experience certificates that add up to one year</li>
+<li>Caste certificate in the central format; OBC candidates need the non-creamy layer paper</li>
+<li>EWS or disability certificate, if you claim it</li>
+<li>Permission of your office, if you work for a government body now</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">Originals and one copy of each are checked at the time of the skill test.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Before You Accept the Post</h2>
+
+<p style="font-size:20px;line-height:1.9;">The place of work is Parel in Mumbai, but TMC can move staff between its units. The advertisement also says that you must serve five years at your place before you can ask for a transfer. If your family lives far from Mumbai, think about this before you apply.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. Can a fresh 10th pass candidate apply?</h3>
+<p style="font-size:20px;line-height:1.9;">No. One year of work in a hospital or diagnostic centre is needed.</p>
+<h3 style="font-size:22px;">2. Do women pay the fee?</h3>
+<p style="font-size:20px;line-height:1.9;">No. Women, SC, ST, PwD and ex-servicemen (for their first civil post) are exempt.</p>
+<h3 style="font-size:22px;">3. Is this a contract job?</h3>
+<p style="font-size:20px;line-height:1.9;">The official list of TMC shows it as a permanent recruitment.</p>
+<h3 style="font-size:22px;">4. When is the written exam?</h3>
+<p style="font-size:20px;line-height:1.9;">The date was not given on the page. TMC will inform candidates.</p>
+<h3 style="font-size:22px;">5. Is the fee paid back?</h3>
+<p style="font-size:20px;line-height:1.9;">No, the Rs. 300 is not refunded.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notice as available on 25 December 2026. Please match dates, fee and eligibility with the <a href="https://tmc.gov.in/postmaster/Details.aspx?adv=OsX5lpDriRD7SpubuG+Bjg==" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
+JOB_CONTENT["tata-memorial-varanasi-recruitment-2026-27"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-25">Published: 25 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">The two Tata Memorial cancer hospitals in Varanasi, Homi Bhabha Cancer Hospital and Mahamana Pandit Madanmohan Malaviya Cancer Centre, want <strong>48 people for medical and non-medical posts</strong>. The notice has 36 post numbers: 26 posts for doctors, 4 for medical physicists and 18 for technicians, scientific assistants, a pharmacist and an engineer.</p>
+
+<p style="font-size:20px;line-height:1.9;">Most of the non-medical posts are single posts, and many of them are kept for one category. So the first thing to check is not your degree but the word next to your post number. Forms close on <strong>8 January 2027 at 5:30 PM</strong>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Organisation</th><td>Tata Memorial Centre, units at Varanasi</td></tr>
+<tr><th>Advertisement No.</th><td>TMC/AD/191/2026</td></tr>
+<tr><th>Total Posts</th><td>48</td></tr>
+<tr><th>Forms Opened</th><td>15 December 2026</td></tr>
+<tr><th>Last Date</th><td><strong>8 January 2027 (5:30 PM)</strong></td></tr>
+<tr><th>Age</th><td>27 to 55 years, by post, counted on 8 January 2027</td></tr>
+<tr><th>Fee</th><td>Rs. 300; nil for SC, ST, women, PwD and ex-servicemen</td></tr>
+<tr><th>Pay</th><td>Rs. 19,900 (Technician A) to Rs. 1,31,100 (Medical Officer G) at the start</td></tr>
+<tr><th>Official Website</th><td><a href="https://tmc.gov.in" target="_blank" rel="nofollow noopener">tmc.gov.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Non-Medical Posts and Who They Are For</h2>
+
+<p style="font-size:20px;line-height:1.9;">Where the notice prints a category beside the number, it is shown here. Where it prints only a number, we have written "not printed"; read the notice for those.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>No.</th><th>Post</th><th>Posts</th><th>Category</th></tr>
+<tr><td>21</td><td>Scientific Assistant C, Radiation Oncology</td><td>1</td><td>ST</td></tr>
+<tr><td>22</td><td>Junior Engineer (Electrical)</td><td>1</td><td>Not printed</td></tr>
+<tr><td>23</td><td>Scientific Assistant B, Dosimetry</td><td>2</td><td>SC 1, ST 1</td></tr>
+<tr><td>24</td><td>Scientific Assistant B, Physiotherapy</td><td>1</td><td>EWS</td></tr>
+<tr><td>25</td><td>Scientific Assistant B, Haemato-Pathology</td><td>1</td><td>SC</td></tr>
+<tr><td>26</td><td>Scientific Assistant B, IT Programmer</td><td>1</td><td>Not printed</td></tr>
+<tr><td>27</td><td>Scientific Assistant B, Biochemistry</td><td>1</td><td>Not printed</td></tr>
+<tr><td>28</td><td>Scientific Assistant B, Radio Diagnosis</td><td>1</td><td>ST</td></tr>
+<tr><td>29</td><td>Scientific Assistant B, Pathology</td><td>1</td><td>Not printed</td></tr>
+<tr><td>30</td><td>Pharmacist B</td><td>1</td><td>ST</td></tr>
+<tr><td>31</td><td>Technician C, General Medicine</td><td>1</td><td>Not printed</td></tr>
+<tr><td>32</td><td>Technician C, Endoscopy</td><td>1</td><td>OBC</td></tr>
+<tr><td>33</td><td>Technician C, Networking</td><td>2</td><td>EWS 1, ST 1</td></tr>
+<tr><td>34</td><td>Technician C, Radiation Oncology</td><td>1</td><td>SC</td></tr>
+<tr><td>35</td><td>Technician A, Housekeeping</td><td>1</td><td>Not printed</td></tr>
+<tr><td>36</td><td>Technician A, ICU and OT</td><td>1</td><td>ST</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Posts for Doctors and Medical Physicists</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Departments</th><th>Posts</th></tr>
+<tr><td>Medical Officer G</td><td>Surgical Oncology</td><td>1</td></tr>
+<tr><td>Medical Officer F</td><td>Surgical Oncology, Radio Diagnosis</td><td>2</td></tr>
+<tr><td>Medical Officer E</td><td>Radiodiagnosis 4; one each in Paediatric Oncology, Adult Hematolymphoid, Medical Oncology, Nuclear Medicine, Plastic Surgery, Bone and Soft Tissue, Neuro Surgery, Preventive Oncology, Head and Neck</td><td>13</td></tr>
+<tr><td>Medical Officer D</td><td>Medical Oncology 2, Haemato-Pathology 2, Radiation Oncology 2, Radiodiagnosis 2, General Medicine 1, Biochemistry 1</td><td>10</td></tr>
+<tr><td>Medical Physicist C</td><td>SC 2, ST 1, EWS 1</td><td>4</td></tr>
+</table>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> Your category and your diploma or degree match one post number exactly, and you have the experience asked for it.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You plan to apply for a post kept for another category. That form cannot help you, whatever your marks are.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Age Limit and Starting Pay</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Upper age</th><th>Starting pay</th></tr>
+<tr><td>Medical Officer G / F</td><td>55 / 50</td><td>Rs. 1,31,100 / Rs. 1,23,100</td></tr>
+<tr><td>Medical Officer E / D</td><td>45 / 40</td><td>Rs. 78,800 / Rs. 67,700</td></tr>
+<tr><td>Medical Physicist C</td><td>35</td><td>Rs. 56,100</td></tr>
+<tr><td>Scientific Assistant C</td><td>35</td><td>Rs. 44,900</td></tr>
+<tr><td>Junior Engineer, Scientific Assistant B</td><td>30</td><td>Rs. 35,400</td></tr>
+<tr><td>Pharmacist B</td><td>30</td><td>Rs. 29,200</td></tr>
+<tr><td>Technician C</td><td>See the notice</td><td>Rs. 25,500</td></tr>
+<tr><td>Technician A</td><td>27</td><td>Rs. 19,900</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Allowances are added to these figures. SC and ST candidates get 5 more years, OBC candidates 3, and PwD candidates 10 or more, on posts kept for them.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Qualification: Two Examples</h2>
+
+<p style="font-size:20px;line-height:1.9;">Every post number has its own qualification and experience, so read the full line in the notice. Two examples show how exact the wording is:</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Technician A, ICU and OT (no. 36):</strong> B.Sc in ICU or operation theatre technology, or 12th with science, a one-year diploma and one year of experience.</li>
+<li><strong>Medical Officer E, Paediatric Oncology (no. 4):</strong> DM or DNB in paediatric or medical oncology, or MD or DNB in Paediatrics with three years of experience.</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Interview, Exam or Skill Test? It Depends on Your Number</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post numbers</th><th>How you are selected</th></tr>
+<tr><td>1 to 20 (doctors, medical physicists)</td><td>Interview only</td></tr>
+<tr><td>21 to 29 (Scientific Assistants, Junior Engineer)</td><td>Written exam and interview</td></tr>
+<tr><td>30 to 36 (Pharmacist, Technicians)</td><td>Written exam and a skill test that you only have to pass</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">So a pharmacist or a technician has no interview. The written paper of 100 marks makes the difference, and the skill test only has to be cleared. A scientific assistant should prepare for both a paper and an interview. TMC may change the method if it has to.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open the advertisement TMC/AD/191/2026 on tmc.gov.in.</li>
+<li>Note your post number, its category, qualification and experience.</li>
+<li>Use the right link: there is one for <strong>medical posts</strong> and another for <strong>non-medical posts</strong>.</li>
+<li>Fill in the form, upload the documents and name three referees who have trained or supervised you.</li>
+<li>Pay Rs. 300 if you are not exempt, submit, and save a copy.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">TMC warns that the website gets slow near the last date. Finish a day or two earlier. For questions, write to recruitment-hrd.tmh@tmc.gov.in; phone calls are not answered.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online</td><td><a href="https://tmc.gov.in/postmaster/Details.aspx?adv=d/TUXDZJ7Fr7PZ4XGTTqyQ==" target="_blank" rel="nofollow noopener">Open Official Page</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://tmc.gov.in/postmaster/Details.aspx?adv=d/TUXDZJ7Fr7PZ4XGTTqyQ==" target="_blank" rel="nofollow noopener">Open Notice</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://tmc.gov.in" target="_blank" rel="nofollow noopener">tmc.gov.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents to Keep Ready</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Proof of date of birth, mark sheets and certificates</li>
+<li>Experience certificates; for your present job the appointment letter, last pay slip, ID card and no-objection certificate</li>
+<li>Caste certificate, with non-creamy layer status for OBC</li>
+<li>EWS or disability certificate, if you claim it</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. Can a 12th pass candidate apply?</h3>
+<p style="font-size:20px;line-height:1.9;">Only with the diploma and experience named for the post, as in the ICU and OT Technician post.</p>
+<h3 style="font-size:22px;">2. Is there an interview for technicians?</h3>
+<p style="font-size:20px;line-height:1.9;">No. Post numbers 30 to 36 have a written exam and a skill test.</p>
+<h3 style="font-size:22px;">3. Is the fee refunded?</h3>
+<p style="font-size:20px;line-height:1.9;">No.</p>
+<h3 style="font-size:22px;">4. Is the date for age and experience the same?</h3>
+<p style="font-size:20px;line-height:1.9;">Age is counted on 8 January 2027. Check your post in the notice for how experience is counted.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notice as available on 25 December 2026. Please match dates, fee and eligibility with the <a href="https://tmc.gov.in/postmaster/Details.aspx?adv=d/TUXDZJ7Fr7PZ4XGTTqyQ==" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
+JOB_CONTENT["csir-nml-technician-recruitment-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-25">Published: 25 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">The National Metallurgical Laboratory (CSIR-NML) in Jamshedpur studies metals and minerals, and it needs hands that can run its workshops and labs. It has <strong>28 posts of Technician (I)</strong> in 12 trades, from fitter and turner to plumber, driver and computer operator.</p>
+
+<p style="font-size:20px;line-height:1.9;">Seven of the 28 posts are kept for ST candidates, which is a large share for such a small notice. The online form closes on <strong>8 January 2027 at 5:00 PM</strong>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Organisation</th><td>CSIR National Metallurgical Laboratory, Burmamines, Jamshedpur</td></tr>
+<tr><th>Advertisement No.</th><td>01/2026, dated 27 November 2026</td></tr>
+<tr><th>Post</th><td>Technician (I), Group C</td></tr>
+<tr><th>Total Posts</th><td>28 (UR 14, ST 7, EWS 5, OBC 1, SC 1)</td></tr>
+<tr><th>Form Opened</th><td>15 December 2026, 10 AM</td></tr>
+<tr><th>Last Date</th><td><strong>8 January 2027 (5:00 PM)</strong></td></tr>
+<tr><th>Age</th><td>18 to 28 years on the last day</td></tr>
+<tr><th>Fee</th><td>Rs. 500; nil for women, SC, ST, PwBD, CSIR staff and eligible ex-servicemen</td></tr>
+<tr><th>Pay</th><td>Level 2, Rs. 19,900 to Rs. 63,200; about Rs. 37,000 a month in total at Jamshedpur</td></tr>
+<tr><th>Official Website</th><td><a href="https://nml.res.in" target="_blank" rel="nofollow noopener">nml.res.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Posts in Every Trade</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Code</th><th>Trade</th><th>Posts</th><th>Open to</th></tr>
+<tr><td>T-01</td><td>Fitter</td><td>3</td><td>UR 1, EWS 1, ST 1</td></tr>
+<tr><td>T-02</td><td>Turner</td><td>3</td><td>UR 2, ST 1</td></tr>
+<tr><td>T-03</td><td>Electrician</td><td>3</td><td>UR 1, EWS 1, ST 1</td></tr>
+<tr><td>T-04</td><td>Laboratory Assistant (Chemical Plant)</td><td>7</td><td>UR 3, EWS 1, OBC 1, ST 2</td></tr>
+<tr><td>T-05</td><td>Foundryman</td><td>1</td><td>UR</td></tr>
+<tr><td>T-06</td><td>Welder</td><td>1</td><td>UR</td></tr>
+<tr><td>T-07</td><td>Draughtsman (Civil)</td><td>2</td><td>UR 1, ST 1</td></tr>
+<tr><td>T-08</td><td>Computer Operator and Programming Assistant (COPA)</td><td>3</td><td>UR 1, SC 1, ST 1</td></tr>
+<tr><td>T-09</td><td>Computer Hardware and Networking Maintenance</td><td>1</td><td>UR</td></tr>
+<tr><td>T-10</td><td>Driver-cum-Mechanic (Light Motor Vehicle)</td><td>1</td><td>UR</td></tr>
+<tr><td>T-11</td><td>Hospital Housekeeping</td><td>2</td><td>UR 1, EWS 1</td></tr>
+<tr><td>T-12</td><td>Plumber</td><td>1</td><td>EWS</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Of the seven Laboratory Assistant posts, two are for the Digha centre and two for the Madras centre. One Laboratory Assistant post is kept for a person with a locomotor disability and one COPA post for a person with low vision or blindness. Three posts are for ex-servicemen.</p>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You have science and 55% in 10th, and an ITI in one of the twelve trades. ST candidates can try six different codes: T-01, T-02, T-03, T-04, T-07 and T-08.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You are an OBC candidate in a trade other than Laboratory Assistant, or an SC candidate in a trade other than COPA. There is no reserved post for you there, so read the age rule in the notice before you count on extra years.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Who Is Eligible</h2>
+
+<p style="font-size:20px;line-height:1.9;">Everybody needs 10th or an equal exam with science subjects and at least 55% marks. Along with it, <strong>one</strong> of these three is enough:</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>An ITI certificate, or a national or state trade certificate, in that trade</li>
+<li>Two years of full-time apprentice training in the trade at a recognised institute</li>
+<li>Three years of work in the trade in a government department, public sector company or autonomous body</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">Work in a private workshop is not in this list. A candidate with only private experience needs the ITI certificate or the apprentice training.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age: Who Gets More Years</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>Relaxation</th></tr>
+<tr><td>SC and ST, on posts kept for them</td><td>5 years</td></tr>
+<tr><td>OBC Non-Creamy Layer, on the post kept for them</td><td>3 years</td></tr>
+<tr><td>PwBD</td><td>10 years (OBC 13, SC and ST 15)</td></tr>
+<tr><td>Widows, divorced and legally separated women who have not married again</td><td>Up to 35 years of age, 40 for SC and ST</td></tr>
+<tr><td>CSIR and government employees</td><td>Up to 5 years</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Selection: How the 300 Merit Marks Are Made</h2>
+
+<p style="font-size:20px;line-height:1.9;">A screening committee first checks the forms. Then comes a trade test, which you only have to pass, and after it a written exam of two and a half hours.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Paper</th><th>Questions</th><th>Marks</th><th>Time</th><th>Wrong answer</th></tr>
+<tr><td>Paper I: Mental ability</td><td>50</td><td>100</td><td>1 hour</td><td>No deduction</td></tr>
+<tr><td>Paper II: General awareness</td><td>25</td><td>75</td><td>30 minutes for both parts</td><td>1 mark cut</td></tr>
+<tr><td>Paper II: English</td><td>25</td><td>75</td><td>Same 30 minutes</td><td>1 mark cut</td></tr>
+<tr><td>Paper III: Your trade</td><td>50</td><td>150</td><td>1 hour</td><td>1 mark cut</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Paper I is only a gate. If you reach its minimum marks, your Papers II and III are checked, and the merit list uses only those two: 150 + 150 = <strong>300 marks</strong>.</p>
+
+<p style="font-size:20px;line-height:1.9;">This makes Paper II more important than many ITI candidates think. It gives as many marks as the whole trade paper, but in half the time: 50 questions in 30 minutes, or 36 seconds for each. An example: 35 right and 10 wrong in Paper III gives 105 - 10 = 95. If you reach only 15 right and 5 wrong in Paper II, you add 45 - 5 = 40. Ten more right answers in Paper II would add 30 marks, the same as ten more in your trade.</p>
+
+<p style="font-size:20px;line-height:1.9;">One right answer gives 3 marks and one wrong answer takes away 1. If a question has four options and you can rule out even one of them, a guess helps you on average. A blind guess brings nothing.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open nml.res.in and go to the notice for Technician, Advertisement 01/2026.</li>
+<li>Register once, and choose your post code.</li>
+<li>Fill in name and date of birth as in your 10th certificate.</li>
+<li>Pay Rs. 500 through SBI Collect, if you are not exempt.</li>
+<li>Upload the photo (up to 50 KB, not older than three months), the signature (up to 30 KB) and your certificates.</li>
+<li>Submit before 5:00 PM on 8 January 2027 and save a copy.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">Send only one application for each post code. For a second trade you need a second application and a second fee. More than one application for the same code can lead to rejection. Help is available at 0657-2345158.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online</td><td><a href="https://nml.res.in" target="_blank" rel="nofollow noopener">Open Official Page</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://nml.res.in/sites/default/files/Gr%20II%20Advertisement%20Bilingual_0.pdf" target="_blank" rel="nofollow noopener">Open Notice</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://nml.res.in" target="_blank" rel="nofollow noopener">nml.res.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents to Keep Ready</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>10th certificate and mark sheet with science subjects and 55%</li>
+<li>ITI certificate, or proof of apprentice training or government work experience</li>
+<li>Caste or OBC certificate in the central format</li>
+<li>EWS certificate valid for 2026-27, based on the income of 2025-26</li>
+<li>Disability certificate of 40% or more, or discharge papers, if you claim them</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">A paper in a language other than Hindi or English needs a certified translation.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. Is the post permanent?</h3>
+<p style="font-size:20px;line-height:1.9;">It is a regular Group C post in Level 2, with two years of probation.</p>
+<h3 style="font-size:22px;">2. Can I choose Jamshedpur only?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice names Digha and Madras for four Laboratory Assistant posts. Read the notice for that code before you apply.</p>
+<h3 style="font-size:22px;">3. Do women pay the fee?</h3>
+<p style="font-size:20px;line-height:1.9;">No.</p>
+<h3 style="font-size:22px;">4. When is the exam?</h3>
+<p style="font-size:20px;line-height:1.9;">The date is not in the notice. It will be put on the NML website.</p>
+<h3 style="font-size:22px;">5. Is the paper in Hindi?</h3>
+<p style="font-size:20px;line-height:1.9;">Questions are in Hindi and English, except in the English part.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notice as available on 25 December 2026. Please match dates, fee and eligibility with the <a href="https://nml.res.in/sites/default/files/Gr%20II%20Advertisement%20Bilingual_0.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
+JOB_CONTENT["goa-ssc-veterinary-assistant-food-safety-officer-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-25">Published: 25 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Goa Staff Selection Commission has a small notice with two very different posts: <strong>27 Veterinary Assistants</strong> for the Animal Husbandry department and <strong>5 Food Safety Officers</strong> for the Food and Drugs Administration. It is Advertisement No. 6 of 2026, separate from the big one for MTS and drivers.</p>
+
+<p style="font-size:20px;line-height:1.9;">Konkani is compulsory for both, and it is also a part of the exam. The last date is <strong>5 January 2027</strong>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Organisation</th><td>Goa Staff Selection Commission, Panaji</td></tr>
+<tr><th>Advertisement No.</th><td>6 of 2026, dated 15 December 2026</td></tr>
+<tr><th>Total Posts</th><td>32 (Group C)</td></tr>
+<tr><th>Last Date</th><td><strong>5 January 2027</strong></td></tr>
+<tr><th>Age</th><td>Up to 45 years</td></tr>
+<tr><th>Pay</th><td>Level 4 (Veterinary Assistant), Level 5 (Food Safety Officer)</td></tr>
+<tr><th>Selection</th><td>Two computer tests; no negative marking</td></tr>
+<tr><th>Official Website</th><td><a href="https://gssc.goa.gov.in" target="_blank" rel="nofollow noopener">gssc.goa.gov.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Posts by Category</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>UR</th><th>OBC</th><th>ST</th><th>SC</th><th>EWS</th><th>Total</th></tr>
+<tr><td>Veterinary Assistant</td><td>13</td><td>7</td><td>4</td><td>1</td><td>2</td><td>27</td></tr>
+<tr><td>Food Safety Officer</td><td>2</td><td>2</td><td>1</td><td>0</td><td>0</td><td>5</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">One of the Veterinary Assistant posts is kept for a person with a locomotor disability.</p>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You speak Konkani and have done the Stock Assistant or Stockman course after 12th, or you have a degree in food, dairy, veterinary or life sciences.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You have 12th but not the Stock Assistant certificate. The course is an essential condition for Veterinary Assistant, and 12th alone is not enough.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Qualification</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Veterinary Assistant:</strong> 12th (HSSC), or an AICTE-approved diploma, or an equal course; and a certificate of the Stock Assistant or Stockman training course; and Konkani.</li>
+<li><strong>Food Safety Officer:</strong> a degree in Food Technology, Dairy Technology, Biotechnology, Oil Technology, Agricultural Science, Veterinary Science, Biochemistry or Microbiology, or a Master's degree in Chemistry, or a degree in Medicine; or another qualification notified by the central government; and Konkani. Selected people also complete a training set by the Food Authority.</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">Marathi is desirable for both posts, but not compulsory. All conditions are checked for the last date of the form.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age Relaxation</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>Extra years on 45</th></tr>
+<tr><td>SC and ST</td><td>5</td></tr>
+<tr><td>OBC</td><td>3</td></tr>
+<tr><td>PwD</td><td>10 (OBC 13, SC and ST 15)</td></tr>
+<tr><td>Government servants</td><td>Up to 5</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">With all relaxations, nobody can be older than 56 years.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Fee</h2>
+
+<p style="font-size:20px;line-height:1.9;">The notice gives this fee for the Veterinary Assistant post: UR Rs. 400, OBC and EWS Rs. 200, SC and ST Rs. 100, PwD nil. It is paid online by card, net banking or UPI. We did not find a clear fee line for Food Safety Officer in the notice, so check the amount in the online form before you pay.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Two Computer Tests</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Part</th><th>CBT-I (60 marks, 75 min)</th><th>CBT-II (80 marks, 100 min)</th></tr>
+<tr><td>English</td><td>20</td><td>20</td></tr>
+<tr><td>Numerical ability</td><td>10</td><td>10</td></tr>
+<tr><td>Reasoning</td><td>20</td><td>10</td></tr>
+<tr><td>Konkani</td><td>10</td><td>-</td></tr>
+<tr><td>Your subject</td><td>-</td><td>40</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">CBT-I only decides who goes to the second test. The final selection is made on the marks of <strong>CBT-II</strong>, and half of that paper is your own subject. For Food Safety Officer it means food law, microbiology, food chemistry, testing and packaging. Veterinary Assistants also take a computer proficiency test in which they make a document and a table in MS Word. It has 25 marks and 12.5 are enough to pass.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How Many Marks Do You Need? The Numbers Worked Out</h2>
+
+<p style="font-size:20px;line-height:1.9;">The notice gives pass marks in per cent. In real marks they look like this:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Pass mark</th><th>CBT-I, out of 60</th><th>CBT-II, out of 80</th></tr>
+<tr><td>UR</td><td>45%</td><td>27</td><td>36</td></tr>
+<tr><td>OBC</td><td>40%</td><td>24</td><td>32</td></tr>
+<tr><td>SC, ST, PwD</td><td>35%</td><td>21</td><td>28</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">There is one more line to cross: <strong>at least 4 out of 10 in Konkani</strong>. A candidate with 45 out of 60 but only 3 in Konkani is out of the merit list. If you speak Konkani at home but have not read or written it for years, practise it first.</p>
+
+<p style="font-size:20px;line-height:1.9;">Passing CBT-I is also not enough by itself. For Veterinary Assistant, five times the number of posts are called to CBT-II, by category. With 13 UR posts that is about 65 UR candidates, and with 7 OBC posts about 35. For Food Safety Officer it is 15 times: about 30 candidates for the 2 UR posts. As nothing is cut for a wrong answer, answer every question.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open gssc.goa.gov.in and read the instructions for candidates.</li>
+<li>Choose Advertisement No. 6 and your post.</li>
+<li>Fill in the form and upload a recent passport photo and your papers.</li>
+<li>Pay the fee online.</li>
+<li>Submit by 5 January 2027 and save a copy.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online</td><td><a href="https://gssc.goa.gov.in" target="_blank" rel="nofollow noopener">Open Official Page</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://gssc.goa.gov.in/docs/recruitment/candidates/advertisements/advt-no-6-year-2026-dated-15-12-2026.pdf" target="_blank" rel="nofollow noopener">Open Notice</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://gssc.goa.gov.in" target="_blank" rel="nofollow noopener">gssc.goa.gov.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents</h2>
+
+<p style="font-size:20px;line-height:1.9;">The notice lists these for Veterinary Assistant. For Food Safety Officer, match the list in the notice with your own papers.</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>12th or diploma certificate and the Stock Assistant course certificate</li>
+<li>Residence certificate that shows 15 years in Goa</li>
+<li>Goa Employment Exchange registration, still valid</li>
+<li>Birth certificate</li>
+<li>Caste, OBC, EWS or disability certificate, if you claim it</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">Without a valid OBC certificate you have to apply as UR. The residence certificate usually takes the longest to get, so begin with that one.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. Can people from outside Goa apply?</h3>
+<p style="font-size:20px;line-height:1.9;">Veterinary Assistant needs a residence certificate of 15 years in Goa. Konkani is compulsory for both posts.</p>
+<h3 style="font-size:22px;">2. Is there negative marking?</h3>
+<p style="font-size:20px;line-height:1.9;">No, not in the computer tests.</p>
+<h3 style="font-size:22px;">3. Can I apply here and also for the MTS or driver posts?</h3>
+<p style="font-size:20px;line-height:1.9;">That is a separate notice, Advertisement No. 5, with its own form. It closes on 4 January 2027. See our <a href="/jobs/goa-ssc-mts-driver-recruitment-2026.html">page on the 676 posts</a>.</p>
+<h3 style="font-size:22px;">4. When is the exam?</h3>
+<p style="font-size:20px;line-height:1.9;">The date is not fixed. The Commission will give it on its website and in a local newspaper.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notice as available on 25 December 2026. Please match dates, fee and eligibility with the <a href="https://gssc.goa.gov.in/docs/recruitment/candidates/advertisements/advt-no-6-year-2026-dated-15-12-2026.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
 JOB_CONTENT["rcfl-officer-finance-2026"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-24">Published: 24 December 2026</time>
