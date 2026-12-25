@@ -1,6 +1,41 @@
 // Auto structure: one object per job. Newest first.
 const JOBS_DATA = [
   {
+    "id": "upsc-veterinary-officer-psychology-officer-16-2026",
+    "shortName": "UPSC Veterinary Officer",
+    "needShort": "Vet degree, or MA/M.Sc Psychology",
+    "title": "UPSC Veterinary Officer and Junior Scientific Officer Recruitment 2027 – 17 Posts",
+    "organization": "Union Public Service Commission (UPSC)",
+    "image": "UPSC-Veterinary-Officer-2027.jpg",
+    "totalPosts": 17,
+    "lastDate": "2027-02-03",
+    "lastDateDisplay": "3 February 2027 (6:00 PM)",
+    "validThrough": "2027-02-03T18:00:00+05:30",
+    "employmentType": "FULL_TIME",
+    "salary": "Level 10 plus NPA (Veterinary Officer), Level 8 (Psychology)",
+    "location": "Delhi",
+    "addressLocality": "New Delhi",
+    "addressRegion": "Delhi",
+    "qualification": "Veterinary Degree with Council Registration, or Master's in Psychology + 2 Years of Experience",
+    "ageLimit": "Up to 35 Years (Veterinary) / 30 Years (Psychology), General",
+    "fee": "Rs. 25 | Women/SC/ST/PwBD: Nil",
+    "description": "UPSC has 17 posts: 14 Veterinary Officers for the Delhi Government and 3 Psychology officers for the Railway Board. Apply from 14 January to 3 February 2027.",
+    "category": "Central Government Jobs",
+    "advertisementNo": "16/2026",
+    "applicationStartDate": "2027-01-14",
+    "applyLink": "https://upsconline.nic.in",
+    "officialNotification": "https://www.upsc.gov.in/uploads/2026/12/AdvtNo-16-2026-Engl-241226.pdf",
+    "officialWebsite": "https://upsc.gov.in",
+    "fits": [
+      "pg",
+      "med"
+    ],
+    "datePosted": "2026-12-25",
+    "addressCountry": "IN",
+    "status": "open",
+    "isNew": true
+  },
+  {
     "id": "pspcl-lineman-apprentice-recruitment-2026-27",
     "shortName": "PSPCL Lineman Apprentice",
     "needShort": "ITI Electrician or Wireman, Punjab",

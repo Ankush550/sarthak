@@ -1,5 +1,138 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
+JOB_CONTENT["upsc-veterinary-officer-psychology-officer-16-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-25">Published: 25 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">UPSC Advertisement 16/2026 has <strong>17 posts</strong> for two very different kinds of people. The Delhi Government needs 14 Veterinary Officers to treat animals. The Railway Board needs 3 Junior Scientific Officers who know psychology and can test railway staff.</p>
+<p style="font-size:20px;line-height:1.9;">You cannot fill in the form yet. It opens on <strong>14 January 2027</strong> and closes on <strong>3 February 2027 at 6 PM</strong>. That leaves time to collect certificates, and for the psychology post the experience certificate is the paper that can take longest.</p>
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Organisation</th><td>Union Public Service Commission</td></tr>
+<tr><th>Advertisement No.</th><td>16/2026</td></tr>
+<tr><th>Total Posts</th><td>17</td></tr>
+<tr><th>Form Opens</th><td>14 January 2027</td></tr>
+<tr><th>Last Date</th><td><strong>3 February 2027 (6:00 PM)</strong></td></tr>
+<tr><th>Application Fee</th><td>Rs. 25 | Women, SC, ST and PwBD: Nil</td></tr>
+<tr><th>How to Apply</th><td>Online only</td></tr>
+<tr><th>Official Website</th><td><a href="https://upsc.gov.in" target="_blank" rel="nofollow noopener">upsc.gov.in</a></td></tr>
+</table>
+<h2 style="font-size:36px;margin-top:40px;">The Two Posts Side by Side</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th></th><th>Veterinary Officer</th><th>Junior Scientific Officer (Psychology)</th></tr>
+<tr><td>Posts</td><td>14</td><td>3</td></tr>
+<tr><td>Department</td><td>Development Department, Delhi Government</td><td>Railway Board, Ministry of Railways</td></tr>
+<tr><td>Vacancy No.</td><td>26121602126</td><td>26121601426</td></tr>
+<tr><td>Pay</td><td>Level 10 plus NPA</td><td>Level 8</td></tr>
+<tr><td>Service</td><td>Group A Gazetted</td><td>Group B Gazetted</td></tr>
+<tr><td>Experience</td><td>Not compulsory</td><td>2 years, compulsory</td></tr>
+<tr><td>Age (General)</td><td>Up to 35 years</td><td>Up to 30 years</td></tr>
+<tr><td>Probation</td><td>1 year</td><td>2 years</td></tr>
+<tr><td>Place</td><td>Delhi</td><td>New Delhi, can be sent anywhere in India</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">NPA is an extra allowance paid to doctors in Government service because they do not run a private clinic. The rule is strict here: a Veterinary Officer may not do any private practice, and the notice counts consultation and laboratory work as practice too.</p>
+<h2 style="font-size:36px;margin-top:40px;">Vacancies by Category</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Veterinary Officer</th><th>Psychology</th></tr>
+<tr><td>Unreserved</td><td>9</td><td>3</td></tr>
+<tr><td>EWS</td><td>2</td><td>0</td></tr>
+<tr><td>SC</td><td>3</td><td>0</td></tr>
+<tr><td>Total</td><td>14</td><td>3</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">One of the 3 psychology posts is for a candidate who is deaf or hard of hearing. It is counted inside the 3. No Veterinary post is kept for PwBD candidates, but the notice lists the post as suitable for several types of disability, including low vision, hard of hearing, and one arm or one leg affected. The disability must be 40% or more. No post in this notice is reserved for OBC or ST.</p>
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Veterinary Officer:</strong> A good chance for a young vet, because the notice does not ask for work experience as a condition. Six months with dairy animals, cattle or poultry is only preferred.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Psychology post:</strong> Only for people who already have two years of work after or along with their studies in this field. A fresh MA or M.Sc does not meet the condition.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> UPSC may call only some of the eligible people to the interview, and it can use higher qualification or more experience to choose them.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Qualification</h2>
+<p style="font-size:20px;line-height:1.9;"><strong>Veterinary Officer.</strong> You need two things: a veterinary degree that is recognised under the Indian Veterinary Council Act, 1984, and registration with a State Veterinary Council or the Veterinary Council of India. The degree alone is not enough.</p>
+<p style="font-size:20px;line-height:1.9;"><strong>Junior Scientific Officer (Psychology).</strong> You need a Master's degree in Psychology and two years of practical work in psychology, or in giving intelligence, aptitude and personality tests. Two years of research on accidents is preferred, not compulsory.</p>
+<p style="font-size:20px;line-height:1.9;">Your eligibility is judged on the closing date, 3 February 2027. A registration or a second year of experience that is completed after that day will not help you.</p>
+<h2 style="font-size:36px;margin-top:40px;">Will Your Psychology Experience Count?</h2>
+<p style="font-size:20px;line-height:1.9;">The notice names the kind of work and also the kind of employer. Use this table to check your own case.</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Your Work</th><th>What the Notice Says</th></tr>
+<tr><td>Career guidance or job placement tests in a Government office</td><td>Fits the wording</td></tr>
+<tr><td>HR work with aptitude tests in a research or semi-government body</td><td>Fits the wording</td></tr>
+<tr><td>Psychology work in a college or university</td><td>Fits, if it was regular work</td></tr>
+<tr><td>Guest or visiting faculty, part-time or daily-wage work</td><td>Not counted when UPSC makes the shortlist</td></tr>
+<tr><td>Private clinic or private company</td><td>Not named in the notice. Read the PDF and ask the UPSC helpline before you apply</td></tr>
+</table>
+<h2 style="font-size:36px;margin-top:40px;">Age Limit</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Veterinary Officer</th><th>Psychology</th></tr>
+<tr><td>Unreserved and EWS</td><td>35 years</td><td>30 years</td></tr>
+<tr><td>SC</td><td>40 years (for the 3 SC posts)</td><td>No reserved post</td></tr>
+<tr><td>PwBD</td><td>Up to 10 years more</td><td>Up to 10 years more</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">Age is also counted on 3 February 2027. Central Government employees with three years of continuous service, and ex-servicemen, can get up to 5 years more if they meet the conditions. SC, ST and OBC limits in UPSC notices are meant for posts reserved for that group, so do not count on them for an unreserved post.</p>
+<h2 style="font-size:36px;margin-top:40px;">What the Work Is Like</h2>
+<p style="font-size:20px;line-height:1.9;">A <strong>Veterinary Officer</strong> treats sick cattle, other livestock and pets, gives vaccines, writes health certificates and does postmortems in legal cases. When there is a flood or another disaster, the officer helps animals there. Running State schemes and teaching animal owners is also part of the job.</p>
+<p style="font-size:20px;line-height:1.9;">The <strong>Junior Scientific Officer</strong> gives aptitude tests to railway staff, studies the cases of employees who were involved in accidents, and does research on the human side of accidents: why a trained person makes a mistake.</p>
+<h2 style="font-size:36px;margin-top:40px;">Selection</h2>
+<p style="font-size:20px;line-height:1.9;">UPSC first makes a shortlist from the online forms. It may hold a recruitment test before the interview, but the notice does not fix a test for these two posts. The interview is out of 100 marks.</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Minimum Marks in the Interview</th></tr>
+<tr><td>Unreserved</td><td>50</td></tr>
+<tr><td>OBC</td><td>45</td></tr>
+<tr><td>SC, ST and PwBD</td><td>40</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">If a test is held, you must reach the minimum marks in both the test and the interview. The interview date will be told separately.</p>
+<h2 style="font-size:36px;margin-top:40px;">What to Do Before 14 January</h2>
+<p style="font-size:20px;line-height:1.9;">The form asks for a separate PDF for each claim, and nothing can be corrected after you submit. Use the waiting time like this:</p>
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Now:</strong> ask your present and old employers for experience certificates in the UPSC format. Each one must show the dates, the pay and your duties, and must come from the head of the organisation.</li>
+<li><strong>Vets:</strong> check that your council registration is still valid and that the name on it matches your 10th certificate.</li>
+<li><strong>First week of January:</strong> make your account and Universal Registration on upsconline.nic.in, if the site lets you. The number you get, called URN, stays the same for every UPSC form.</li>
+<li><strong>Government employees:</strong> tell your head of office in writing that you are applying.</li>
+<li><strong>Scan early:</strong> sign three times, one below the other, in black ink on plain white paper. That is the signature UPSC wants.</li>
+</ul>
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open upsconline.nic.in on or after 14 January 2027 and sign in.</li>
+<li>Complete the Universal Registration if you have not done it before.</li>
+<li>Fill in the Common Application Form. The site takes a live photo at this step, so sit in good light.</li>
+<li>Choose the right vacancy number, fill in its own part and upload your documents.</li>
+<li>Pay Rs. 25 by card, UPI or net banking, unless you are exempt. The fee is not returned.</li>
+<li>Submit and keep a printout. You carry it to the interview if you are called.</li>
+</ol>
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online (from 14 January)</td><td><a href="https://upsconline.nic.in" target="_blank" rel="nofollow noopener">upsconline.nic.in</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://www.upsc.gov.in/uploads/2026/12/AdvtNo-16-2026-Engl-241226.pdf" target="_blank" rel="nofollow noopener">Open PDF</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://upsc.gov.in" target="_blank" rel="nofollow noopener">upsc.gov.in</a></td></tr>
+</table>
+<h2 style="font-size:36px;margin-top:40px;">Documents Required</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>10th certificate or mark sheet that shows your date of birth</li>
+<li>Degree, or provisional certificate with mark sheets of all years</li>
+<li>Veterinary Council registration (Veterinary Officer)</li>
+<li>Experience certificate in the UPSC format (Psychology, and vets who want their experience to be seen)</li>
+<li>SC, EWS or PwBD certificate, if you claim it</li>
+<li>Proof of a name change, if your papers show two names</li>
+<li>One photo ID, such as Aadhaar, voter card, PAN, passport or driving licence</li>
+</ul>
+<h2 style="font-size:36px;margin-top:40px;">Help</h2>
+<p style="font-size:20px;line-height:1.9;">UPSC helpline: 011-24041001 and 011-40303444, or upscsoap@nic.in, from 10 AM to 5:30 PM on working days.</p>
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. Can a fresh veterinary graduate apply?</h3>
+<p style="font-size:20px;line-height:1.9;">Yes, if you are already registered with a State Veterinary Council or the Veterinary Council of India by 3 February 2027. Experience is preferred, not compulsory.</p>
+<h3 style="font-size:22px;">2. Can a Veterinary Officer run a clinic in the evening?</h3>
+<p style="font-size:20px;line-height:1.9;">No. The notice does not allow private practice of any kind.</p>
+<h3 style="font-size:22px;">3. Do OBC and EWS men pay the fee?</h3>
+<p style="font-size:20px;line-height:1.9;">Yes, they pay Rs. 25. Women of every category, and SC, ST and PwBD candidates, pay nothing.</p>
+<h3 style="font-size:22px;">4. Are these permanent jobs?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice says that the Veterinary Officer posts are permanent. For the psychology post it gives two years of probation, but we did not find the word permanent there.</p>
+<h3 style="font-size:22px;">5. Can I correct the form later?</h3>
+<p style="font-size:20px;line-height:1.9;">No. A submitted form cannot be changed or taken back, so read every page before the last click.</p>
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notification, read on 25 December 2026. Please match dates, fee and eligibility with the <a href="https://www.upsc.gov.in/uploads/2026/12/AdvtNo-16-2026-Engl-241226.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
 JOB_CONTENT["pspcl-lineman-apprentice-recruitment-2026-27"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-25">Published: 25 December 2026</time>
