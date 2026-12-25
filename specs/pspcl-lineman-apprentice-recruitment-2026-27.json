@@ -1,0 +1,84 @@
+{
+ "picture": "power",
+ "theme": 0,
+ "scenes": [
+  {
+   "type": "hook",
+   "tag": "Punjab, PSPCL",
+   "line1": "ITI Electrician or Wireman?",
+   "line2": "2,500 seats.",
+   "sub": "Lineman Apprentice, one year"
+  },
+  {
+   "type": "cards",
+   "title": "Check this paper first",
+   "items": [
+    [
+     "Punjab domicile",
+     "Issued on or after 1 January 2026"
+    ],
+    [
+     "Punjabi",
+     "Passed up to matric level"
+    ],
+    [
+     "ITI certificate",
+     "NCVT or SCVT"
+    ]
+   ],
+   "warn": "An older domicile is not enough"
+  },
+  {
+   "type": "number",
+   "n": 100,
+   "label": "questions in the test",
+   "bars": [
+    [
+     "Your trade",
+     70
+    ],
+    [
+     "Punjabi grammar",
+     10
+    ],
+    [
+     "GK and reasoning",
+     20
+    ]
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Good to know",
+   "items": [
+    [
+     "No negative marking",
+     "Answer every question"
+    ],
+    [
+     "Rs. 10,560 a month",
+     "Stipend for one year"
+    ],
+    [
+     "Training only",
+     "No promise of a job after it"
+    ]
+   ]
+  },
+  {
+   "type": "dates",
+   "title": "Register by",
+   "days": [
+    [
+     "December",
+     "29",
+     "2026"
+    ]
+   ],
+   "note": "Pay the fee with the form.\nRs. 1,416, or Rs. 708 for SC and PwD"
+  },
+  {
+   "type": "end"
+  }
+ ]
+}

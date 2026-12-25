@@ -1,0 +1,76 @@
+{
+ "picture": "medical",
+ "theme": 3,
+ "scenes": [
+  {
+   "type": "hook",
+   "tag": "Tata Memorial, Mumbai",
+   "line1": "10th pass, and you work in a hospital?",
+   "line2": "Read this.",
+   "sub": "30 regular posts",
+   "sec": 3.8
+  },
+  {
+   "type": "number",
+   "n": 30,
+   "label": "posts for 10th pass",
+   "bars": [
+    [
+     "Ward Boy",
+     20
+    ],
+    [
+     "Ayah",
+     10
+    ]
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "One year of this work",
+   "items": [
+    [
+     "Ward boy or ayah"
+    ],
+    [
+     "Hospital housekeeping"
+    ],
+    [
+     "Cleaning equipment",
+     "in OT, ICU or laboratory"
+    ]
+   ],
+   "warn": "You need this one year"
+  },
+  {
+   "type": "steps",
+   "title": "How they select",
+   "items": [
+    [
+     "Written exam",
+     "Only these marks make the merit list"
+    ],
+    [
+     "Skill test",
+     "You only have to pass"
+    ]
+   ],
+   "warn": "Study English, GK and basic maths"
+  },
+  {
+   "type": "dates",
+   "title": "Last date",
+   "days": [
+    [
+     "December",
+     "31",
+     "5:30 PM"
+    ]
+   ],
+   "note": "Fee Rs. 300. No fee for women, SC, ST and PwD."
+  },
+  {
+   "type": "end"
+  }
+ ]
+}

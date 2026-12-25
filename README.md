@@ -8,7 +8,7 @@ This branch is not part of the website. `make.py` turns one small JSON file into
 Needs: ffmpeg, Python with playwright, numpy, scipy, Pillow.
 
 ## The JSON
-- `picture`: railway, bank, police, navy, factory, medical, science, law, farm, office, fire, forest. `theme`: 0 to 3 (colours; not the same as the last video).
+- `picture`: railway, bank, police, navy, factory, medical, science, law, farm, office, fire, forest, power (electric poles). `theme`: 0 to 3 (colours; not the same as the last video).
 - `scenes`: 5 or 6 of these, first `hook`, last `end`:
   - `hook`: `tag`, `line1`, `line2`, `sub`. Speak to the viewer. Do not start two videos in the same way.
   - `number`: `n`, `label`, `bars` [[name, number], ...] (at most 3)

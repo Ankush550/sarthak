@@ -1,0 +1,83 @@
+{
+ "picture": "factory",
+ "theme": 2,
+ "scenes": [
+  {
+   "type": "hook",
+   "tag": "NLC India, Neyveli",
+   "line1": "From South India?",
+   "line2": "544 seats for you.",
+   "sub": "Engineering degree or diploma"
+  },
+  {
+   "type": "cards",
+   "title": "Who can apply?",
+   "items": [
+    [
+     "Five states",
+     "Tamil Nadu, Andhra Pradesh, Telangana, Karnataka, Kerala"
+    ],
+    [
+     "And Puducherry"
+    ],
+    [
+     "Passed 2022 to 2026",
+     "Regular full-time course"
+    ]
+   ],
+   "sec": 5.6
+  },
+  {
+   "type": "cards",
+   "title": "Selection on marks",
+   "items": [
+    [
+     "Merit list",
+     "From your degree or diploma marks"
+    ],
+    [
+     "Rs. 16,678 a month",
+     "Graduates, 394 seats"
+    ],
+    [
+     "Rs. 13,974 a month",
+     "Diploma holders, 150 seats"
+    ]
+   ]
+  },
+  {
+   "type": "number",
+   "n": 544,
+   "label": "seats for one year",
+   "bars": [
+    [
+     "Mechanical",
+     135
+    ],
+    [
+     "Electrical",
+     130
+    ],
+    [
+     "Computer Science",
+     68
+    ]
+   ]
+  },
+  {
+   "type": "dates",
+   "title": "Last date",
+   "days": [
+    [
+     "January",
+     "6",
+     "5 PM"
+    ]
+   ],
+   "note": "It is training. It does not give\na right to a job at NLC."
+  },
+  {
+   "type": "end"
+  }
+ ]
+}
