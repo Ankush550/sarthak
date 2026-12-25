@@ -1,5 +1,193 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
+JOB_CONTENT["jkssb-junior-assistant-recruitment-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-25">Published: 25 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">A degree in any subject and a good typing speed: that is what JKSSB asks for in this notice. It has <strong>409 office posts</strong> in 11 departments of Jammu and Kashmir. The form opens on <strong>5 January 2027</strong> and closes on <strong>3 February 2027</strong>.</p>
+<p style="font-size:20px;line-height:1.9;">There are 334 posts of Junior Assistant and 75 posts of Junior Secretariat Assistant. The pay level is the same for both. Selection is by a written exam of 80 marks and a typing test of 20 marks.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Organisation</th><td>Jammu and Kashmir Services Selection Board (JKSSB)</td></tr>
+<tr><th>Posts</th><td>Junior Assistant 334, Junior Secretariat Assistant 75</td></tr>
+<tr><th>Advertisement No.</th><td>13 of 2026, dated 24 December 2026</td></tr>
+<tr><th>Form Opens</th><td>5 January 2027</td></tr>
+<tr><th>Last Date</th><td><strong>3 February 2027</strong></td></tr>
+<tr><th>Who Can Apply</th><td>Graduates with a J&K domicile certificate</td></tr>
+<tr><th>Pay</th><td>Level 4, Rs. 25,500 to 81,100</td></tr>
+<tr><th>Application Fee</th><td>Rs. 700 | SC, ST-1, ST-2, EWS and PwBD: Rs. 600</td></tr>
+<tr><th>Official Website</th><td><a href="https://www.jkssb.nic.in" target="_blank" rel="nofollow noopener">jkssb.nic.in</a></td></tr>
+</table>
+
+
+<h2 style="font-size:36px;margin-top:40px;">Vacancies by Department</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Department</th><th>Posts</th></tr>
+<tr><td>Public Works (R&B)</td><td>110</td></tr>
+<tr><td>Finance (Excise and State Tax)</td><td>89</td></tr>
+<tr><td>General Administration</td><td>75</td></tr>
+<tr><td>Jal Shakti</td><td>61</td></tr>
+<tr><td>Health and Medical Education</td><td>25</td></tr>
+<tr><td>Food, Civil Supplies and Consumer Affairs</td><td>17</td></tr>
+<tr><td>Higher Education</td><td>12</td></tr>
+<tr><td>Tourism</td><td>10</td></tr>
+<tr><td>Transport (State Motor Garages)</td><td>4</td></tr>
+<tr><td>Agriculture Production</td><td>3</td></tr>
+<tr><td>Home (Forensic Lab and Prisons)</td><td>3</td></tr>
+<tr><td>Total</td><td>409</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">All 75 posts of the General Administration Department are for Junior Secretariat Assistant. Every other department has Junior Assistant posts.</p>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You have a J&K domicile, a degree in any subject, and you can type 35 words a minute or can reach that speed with practice. No work experience is asked for.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> If you are still waiting for your final-year result, be careful. JKSSB checks your papers against the last date, 3 February 2027. People without a J&K domicile cannot apply.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Jammu, Kashmir or the Whole UT: Where Are the Seats?</h2>
+
+<p style="font-size:20px;line-height:1.9;">The notice has 23 separate items, numbered 320 to 342. Each item belongs to one cadre. We added up the seats, so you can see where most of them are.</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Cadre</th><th>Seats</th><th>Biggest Item</th></tr>
+<tr><td>Kashmir division</td><td>158</td><td>Public Works, 63 (item 340)</td></tr>
+<tr><td>UT cadre</td><td>128</td><td>Junior Secretariat Assistant, 75 (item 327)</td></tr>
+<tr><td>Jammu division</td><td>117</td><td>Public Works, 47 (item 339)</td></tr>
+<tr><td>District cadre</td><td>6</td><td>One seat in each of six items</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Six items hold 308 of the 409 seats. If you do not want to fill in many forms, start with these:</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Item</th><th>Office</th><th>Seats</th></tr>
+<tr><td>327</td><td>General Administration, UT</td><td>75</td></tr>
+<tr><td>340</td><td>Public Works, Kashmir</td><td>63</td></tr>
+<tr><td>339</td><td>Public Works, Jammu</td><td>47</td></tr>
+<tr><td>325</td><td>Excise and State Tax, Jammu</td><td>41</td></tr>
+<tr><td>326</td><td>Excise and State Tax, Kashmir</td><td>41</td></tr>
+<tr><td>337</td><td>Jal Shakti (PHE), Kashmir</td><td>41</td></tr>
+</table>
+
+
+<h2 style="font-size:36px;margin-top:40px;">Seats by Category</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Seats</th></tr>
+<tr><td>Open Merit</td><td>168</td></tr>
+<tr><td>ST-1</td><td>42</td></tr>
+<tr><td>ST-2</td><td>42</td></tr>
+<tr><td>RBA</td><td>41</td></tr>
+<tr><td>EWS</td><td>36</td></tr>
+<tr><td>SC</td><td>31</td></tr>
+<tr><td>OBC</td><td>30</td></tr>
+<tr><td>ALC/IB</td><td>19</td></tr>
+<tr><td>Total</td><td>409</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Small items do not have a seat for every category. For example, the three Agriculture items have one Open Merit seat each, and item 329 in Anantnag has a single seat for ST-2. Look at the row of your item in the notice before you pay the fee.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Qualification and Typing Speed</h2>
+
+<p style="font-size:20px;line-height:1.9;">You need a graduate degree from a recognised university and a typing speed of at least 35 words per minute. The note at the end of the notice adds one more condition for Junior Assistants: an accuracy of <strong>90 percent or more</strong>.</p>
+<p style="font-size:20px;line-height:1.9;">For the posts in SKIMS Soura and the State Motor Garages, the notice speaks of computer typing. It does not name any separate computer certificate for these posts.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What 35 Words a Minute Means</h2>
+
+<p style="font-size:20px;line-height:1.9;">Typing teachers usually count five key presses as one word. So 35 words is about 175 key presses in a minute, or nearly three every second. This is our example, not a rule from the notice:</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Practice Time</th><th>Words to Type</th><th>Mistakes Allowed at 90%</th></tr>
+<tr><td>1 minute</td><td>35</td><td>About 3</td></tr>
+<tr><td>5 minutes</td><td>175</td><td>About 17</td></tr>
+<tr><td>10 minutes</td><td>350</td><td>About 35</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The notice does not say how long the typing test will be, so practise for 10 minutes at a time. First bring your mistakes down, then work on speed. Fast typing with many mistakes will not help you here.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Selection: 80 Marks + 20 Marks</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Stage</th><th>What It Is</th><th>Marks</th></tr>
+<tr><td>1</td><td>Written exam, objective questions, on an OMR sheet</td><td>80</td></tr>
+<tr><td>2</td><td>Typing test</td><td>20</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The question paper is in English only. A wrong answer costs one-fourth of the marks of that question. For example, if each question has 1 mark, four wrong answers take away one full mark. JKSSB will put the syllabus and the exam date on its website later. The notice mentions no interview for these posts.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age Limit on 1 January 2026</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Oldest Age</th><th>Born Between</th></tr>
+<tr><td>Open Merit</td><td>40 years</td><td>1 January 1986 and 1 January 2008</td></tr>
+<tr><td>SC, ST-1, ST-2, RBA, ALC/IB, EWS, OBC</td><td>43 years</td><td>1 January 1983 and 1 January 2008</td></tr>
+<tr><td>PwBD</td><td>42 years</td><td>1 January 1984 and 1 January 2008</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Ex-servicemen can subtract their years of service from their age, within the limit given in the notice.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply from 5 January</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open jkssb.nic.in and go to the online application.</li>
+<li>Pick the item number from the notice. Send only one form for one item.</li>
+<li>You may apply for more than one item. Put your preferences in the right order, because they cannot be changed later.</li>
+<li>Type your name, parents' names and date of birth exactly as in your 10th certificate.</li>
+<li>Take the live photo. Upload your signature (10 to 20 KB) and the certificates (PDF, up to 200 KB each).</li>
+<li>Pay by net banking, credit card or debit card, and save the form.</li>
+</ol>
+
+<div style="background:#fff4f0;border-left:4px solid #c0392b;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#a93226;margin-top:0;">Mistakes That Cannot Be Repaired</h3>
+<ul style="font-size:18px;line-height:1.8;">
+<li>There is no correction after you submit the form. Read it twice before the last click.</li>
+<li>The fee does not come back, and it cannot be used for another exam.</li>
+<li>A form without the fee is rejected.</li>
+<li>Domicile and category certificates must be valid on 3 February 2027 and in the format that JKSSB asks for.</li>
+<li>Sitting in the exam twice for the same item can get you debarred.</li>
+</ul>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents to Keep Ready</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>J&K domicile certificate</li>
+<li>10th certificate for name and date of birth</li>
+<li>Degree certificate and mark sheets</li>
+<li>Category, EWS or PwBD certificate, if you claim it</li>
+<li>Photo ID and two recent passport-size photos for the document check</li>
+<li>If your degree is from outside J&K: a bonafide certificate from the university. Central universities are exempt.</li>
+<li>If you already have a government job: a certificate from your head of department</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online (from 5 January 2027)</td><td><a href="https://www.jkssb.nic.in" target="_blank" rel="nofollow noopener">jkssb.nic.in</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://jkssb.nic.in/Pdf/ADVT_13OF2026_24122026.pdf" target="_blank" rel="nofollow noopener">Open PDF</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://www.jkssb.nic.in" target="_blank" rel="nofollow noopener">jkssb.nic.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Your qualification is 10th, 12th or ITI? See the <a href="/jobs/jkssb-various-posts-12-2026.html">JKSSB notice 12 of 2026</a> with 178 posts for drivers, X-ray technicians and field staff.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+
+<h3 style="font-size:22px;">1. Can I apply now?</h3>
+<p style="font-size:20px;line-height:1.9;">No. The form opens on 5 January 2027.</p>
+<h3 style="font-size:22px;">2. Do I need a computer diploma?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice does not ask for one. It asks for a degree and typing speed.</p>
+<h3 style="font-size:22px;">3. Can I apply for both Jammu and Kashmir division posts?</h3>
+<p style="font-size:20px;line-height:1.9;">You can apply for more than one item, with one form for each item. The J&K domicile rule is the same for all items.</p>
+<h3 style="font-size:22px;">4. When is the exam?</h3>
+<p style="font-size:20px;line-height:1.9;">The date is not fixed yet. Admit cards usually open on the website about one week before the exam and are not sent by post.</p>
+<h3 style="font-size:22px;">5. Is the typing test in English or Hindi?</h3>
+<p style="font-size:20px;line-height:1.9;">The part of the notice about the typing test does not name the language. Wait for the JKSSB instructions, and practise in English for now, because the written paper is in English.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notification, read on 25 December 2026. Please match dates, fee and eligibility with the <a href="https://jkssb.nic.in/Pdf/ADVT_13OF2026_24122026.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
 JOB_CONTENT["upsc-veterinary-officer-psychology-officer-16-2026"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-25">Published: 25 December 2026</time>
