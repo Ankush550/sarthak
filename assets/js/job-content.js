@@ -1,5 +1,370 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
+JOB_CONTENT["csir-nml-technician-recruitment-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-25">Published: 25 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">The National Metallurgical Laboratory (CSIR-NML) in Jamshedpur is filling <strong>28 Technician posts in 12 trades</strong>. The largest group is Laboratory Assistant (Chemical Plant) with 7 posts, and two of those seats are at the laboratory’s Madras Centre.</p>
+<p style="font-size:20px;line-height:1.9;">You need 10th with science and a trade certificate. The form is open until <strong>8 January 2027, 5:00 PM</strong>. Before you pay, look at the category table below: many trades have no seat for OBC or SC candidates, and that changes your age limit.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Organisation</th><td>CSIR National Metallurgical Laboratory, Jamshedpur</td></tr>
+<tr><th>Advertisement No.</th><td>01/2026, dated 27 November 2026</td></tr>
+<tr><th>Post</th><td>Technician (1), Group C</td></tr>
+<tr><th>Total Posts</th><td>28</td></tr>
+<tr><th>Form Opened</th><td>15 December 2026, 10:00 AM</td></tr>
+<tr><th>Last Date</th><td><strong>8 January 2027 (5:00 PM)</strong></td></tr>
+<tr><th>Qualification</th><td>10th with science (55%) and ITI, or apprentice training, or work experience</td></tr>
+<tr><th>Age</th><td>18 to 28 years on 8 January 2027</td></tr>
+<tr><th>Fee</th><td>Rs. 500; nil for women, SC, ST, PwBD, CSIR staff and eligible ex-servicemen</td></tr>
+<tr><th>Pay</th><td>Level 2 (Rs. 19,900 to Rs. 63,200), about Rs. 37,000 a month in total at Jamshedpur</td></tr>
+</table>
+
+
+<h2 style="font-size:36px;margin-top:40px;">Trades and Seats</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Code</th><th>Trade</th><th>Posts</th><th>Seats</th></tr>
+<tr><td>T-01</td><td>Fitter</td><td>3</td><td>UR 1, EWS 1, ST 1</td></tr>
+<tr><td>T-02</td><td>Turner</td><td>3</td><td>UR 2, ST 1</td></tr>
+<tr><td>T-03</td><td>Electrician</td><td>3</td><td>UR 1, EWS 1, ST 1</td></tr>
+<tr><td>T-04</td><td>Laboratory Assistant (Chemical Plant)</td><td>7</td><td>UR 3, ST 2, EWS 1, OBC 1</td></tr>
+<tr><td>T-05</td><td>Foundryman</td><td>1</td><td>UR</td></tr>
+<tr><td>T-06</td><td>Welder</td><td>1</td><td>UR</td></tr>
+<tr><td>T-07</td><td>Draughtsman (Civil)</td><td>2</td><td>UR 1, ST 1</td></tr>
+<tr><td>T-08</td><td>Computer Operator (COPA)</td><td>3</td><td>UR 1, SC 1, ST 1</td></tr>
+<tr><td>T-09</td><td>Computer Hardware and Network Maintenance</td><td>1</td><td>UR</td></tr>
+<tr><td>T-10</td><td>Driver cum Mechanic (Light Vehicle)</td><td>1</td><td>UR</td></tr>
+<tr><td>T-11</td><td>Hospital Housekeeping</td><td>2</td><td>UR 1, EWS 1</td></tr>
+<tr><td>T-12</td><td>Plumber</td><td>1</td><td>EWS</td></tr>
+<tr><td></td><td><strong>Total</strong></td><td><strong>28</strong></td><td>UR 14, ST 7, EWS 5, OBC 1, SC 1</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Three of the 28 posts are kept for ex-servicemen. One post in T-04 and one in T-08 are kept for persons with disabilities. In T-04, two posts are for the Digha centre and two for the Madras Centre. The rest are normally at Jamshedpur, but the laboratory can send you to any CSIR laboratory.</p>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You are 28 or younger, you had science in 10th with at least 55%, and you hold an ITI in one of these 12 trades.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> Your 10th marks are below 55%, or your ITI is in a trade that is not in the table. A higher degree does not repair a low 10th mark here.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Check Your Category Before You Pay</h2>
+<p style="font-size:20px;line-height:1.9;">The notice gives the SC, ST and OBC age relaxation <strong>only when the post itself is reserved for that group</strong>. With so few reserved seats, this rule shuts out many people who think they are eligible. Some examples:</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Candidate</th><th>Trade</th><th>Can apply?</th></tr>
+<tr><td>OBC, 30 years, ITI Fitter</td><td>T-01 has no OBC seat</td><td>No. The normal limit of 28 applies</td></tr>
+<tr><td>OBC, 30 years, Lab Assistant (Chemical Plant)</td><td>T-04 has one OBC seat</td><td>Yes, up to 31 years</td></tr>
+<tr><td>SC, 32 years, COPA</td><td>T-08 has one SC seat</td><td>Yes, up to 33 years</td></tr>
+<tr><td>SC, 32 years, Electrician</td><td>T-03 has no SC seat</td><td>No</td></tr>
+<tr><td>OBC, 26 years, Welder</td><td>T-06 is unreserved</td><td>Yes, like every other candidate</td></tr>
+<tr><td>General, 25 years, Plumber</td><td>T-12 is only for EWS</td><td>Only with a valid EWS certificate</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Persons with disabilities are treated differently: they get 10 extra years (13 for OBC, 15 for SC and ST) even when the post is not reserved. Widows and divorced women who have not married again can apply up to 35 years, or 40 for SC and ST on reserved posts. Ex-servicemen get 3 years after their military service is deducted.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Three Ways to Meet the Trade Condition</h2>
+<p style="font-size:20px;line-height:1.9;">Along with 10th, any one of these is enough:</p>
+<ul style="font-size:18px;line-height:1.8;">
+<li>An ITI certificate, or a national or state trade certificate, in that trade</li>
+<li>A two-year full-time apprentice or trainee certificate in that trade from a recognised institute</li>
+<li>Three years of work in that trade in a government department, public company or autonomous body</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">Work in a private workshop is not mentioned in the third route. If that is all you have, you need the certificate.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Selection</h2>
+<p style="font-size:20px;line-height:1.9;">Applications are first checked and shortlisted. Then comes a trade test, which you must pass. Those who pass write three papers, two and a half hours in total:</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Paper</th><th>Questions</th><th>Marks</th><th>Time</th><th>Wrong answer</th></tr>
+<tr><td>Paper I: Mental ability</td><td>50</td><td>100</td><td>1 hour</td><td>No deduction</td></tr>
+<tr><td>Paper II: General awareness</td><td>25</td><td>75</td><td>30 minutes for both parts</td><td>1 mark cut</td></tr>
+<tr><td>Paper II: English</td><td>25</td><td>75</td><td>(same 30 minutes)</td><td>1 mark cut</td></tr>
+<tr><td>Paper III: Your trade</td><td>50</td><td>150</td><td>1 hour</td><td>1 mark cut</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Paper I is a gate: your other papers are checked only if you reach the minimum in it. The notice does not say what that minimum is. The merit list then uses Paper II and Paper III, 300 marks in all, so your trade book is worth exactly half. If two people are equal, the higher mark in the trade paper wins.</p>
+<p style="font-size:20px;line-height:1.9;">Watch the clock in Paper II. Fifty questions in 30 minutes leaves 36 seconds for each. Questions are in Hindi and English, except in the English part. Practise with a timer, because English and general awareness together carry as many marks as your trade.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open the application page from nml.res.in and register once with your own email address.</li>
+<li>Choose the post code of your trade. Each code needs its own form and its own fee, so two trades cost Rs. 1,000 if you are not exempt.</li>
+<li>Upload a photo not older than three months (up to 50 KB, both ears visible, no cap or goggles) and your signature in black ink (up to 30 KB, not in capital letters).</li>
+<li>Pay through the SBI Collect link in the form. The fee is not returned.</li>
+<li>Submit before 5 PM on 8 January and save the PDF. No paper copy has to be posted.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Did you apply before 15 December?</strong> The page was on a trial run until 10 AM that day. An official notice of 11 December says that those trial applications were deleted, so you must fill in the form again. Do not send two forms for the same code: that can cancel your candidature.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents to Keep Ready</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>10th certificate and mark sheet that show science subjects, 55% and your date of birth</li>
+<li>ITI, apprentice or experience certificate, depending on your route</li>
+<li>SC, ST, OBC, EWS or disability certificate in the form given in the notice</li>
+<li>Discharge papers for ex-servicemen</li>
+<li>No Objection Certificate if you already work for the government</li>
+</ul>
+
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online</td><td><a href="https://tiru.ngri.res.in/nml_tech/" target="_blank" rel="nofollow noopener">Open Application Page</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://nml.res.in/sites/default/files/Gr%20II%20Advertisement%20Bilingual.pdf" target="_blank" rel="nofollow noopener">Open Notice (PDF)</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://nml.res.in" target="_blank" rel="nofollow noopener">nml.res.in</a></td></tr>
+</table>
+
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. Can I ask for the Madras Centre?</h3>
+<p style="font-size:20px;line-height:1.9;">Only T-04 has seats marked for it, two of them. We did not find a promise that you can choose, and staff can be moved to any CSIR laboratory.</p>
+<h3 style="font-size:22px;">2. Is there an interview?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice describes a trade test and a written exam. It does not mention an interview.</p>
+<h3 style="font-size:22px;">3. When is the exam?</h3>
+<p style="font-size:20px;line-height:1.9;">No date is given yet. Updates come only on nml.res.in.</p>
+<h3 style="font-size:22px;">4. How long is probation?</h3>
+<p style="font-size:20px;line-height:1.9;">Two years.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notice as available on 25 December 2026. The notice says that the number of posts can still change. Please match dates, fee and eligibility with the <a href="https://nml.res.in/sites/default/files/Gr%20II%20Advertisement%20Bilingual.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
+JOB_CONTENT["tmc-varanasi-recruitment-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-25">Published: 25 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">The two Tata Memorial cancer hospitals in Varanasi are hiring for <strong>48 permanent posts</strong>. The list goes from a hotel management diploma holder at Rs. 19,900 to a senior cancer surgeon at Rs. 1,31,100.</p>
+<p style="font-size:20px;line-height:1.9;">The number 48 can mislead you, though. More than half are for doctors, and most of the others are kept for one category. This page sorts the list so that you can see in a minute whether there is a post for you. The form closes on <strong>8 January 2027 at 5:30 PM</strong>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Organisation</th><td>Tata Memorial Centre (Homi Bhabha Cancer Hospital and Mahamana Pandit Madan Mohan Malaviya Cancer Centre, Varanasi)</td></tr>
+<tr><th>Advertisement No.</th><td>TMC/AD/191/2026</td></tr>
+<tr><th>Total Posts</th><td>48 in 36 post numbers</td></tr>
+<tr><th>Type</th><td>Permanent</td></tr>
+<tr><th>Form Opened</th><td>15 December 2026</td></tr>
+<tr><th>Last Date</th><td><strong>8 January 2027 (5:30 PM)</strong></td></tr>
+<tr><th>Upper Age</th><td>27 to 55 years by post, counted on 8 January 2027</td></tr>
+<tr><th>Fee</th><td>Rs. 300; nil for women, SC, ST, PwBD and ex-servicemen applying for the first time</td></tr>
+<tr><th>Selection</th><td>Interview, or written exam with interview or skill test</td></tr>
+</table>
+
+
+<h2 style="font-size:36px;margin-top:40px;">Which Posts Are Really Open to You?</h2>
+<p style="font-size:20px;line-height:1.9;">We counted the seats in the official table. Doctors have 26 seats, all unreserved. The other 22 are split like this:</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Seats (not doctors)</th><th>Posts</th></tr>
+<tr><td>Unreserved</td><td>6</td><td>Junior Engineer Electrical, Programmer, Biochemistry, Pathology, ECG Technician, Housekeeping</td></tr>
+<tr><td>ST</td><td>7</td><td>Physicist, Radiation Oncology, Dosimetry, Radio Diagnosis, Pharmacist, Networking, ICU/OT</td></tr>
+<tr><td>SC</td><td>5</td><td>Physicist (2), Dosimetry, Haemato-Pathology, Radiotherapy Technician</td></tr>
+<tr><td>EWS</td><td>3</td><td>Physicist, Physiotherapy, Networking</td></tr>
+<tr><td>OBC</td><td>1</td><td>Endoscopy Technician</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">So an unreserved pharmacist or physiotherapist has nothing to apply for this time: the pharmacist seat is for ST and the physiotherapy seat is for EWS. An OBC candidate can try for the six unreserved posts, but without extra years of age. OBC men also pay the fee.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Posts for 12th, Diploma and Degree Holders</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>No.</th><th>Post</th><th>Seat</th><th>Main qualification</th><th>Experience</th><th>Age</th><th>Pay from</th></tr>
+<tr><td>21</td><td>Scientific Assistant C (Radiation Oncology)</td><td>ST</td><td>B.Sc Physics + PG Diploma in Radiotherapy, or B.Sc Radiotherapy</td><td>3 or 5 years</td><td>35</td><td>Rs. 44,900</td></tr>
+<tr><td>22</td><td>Junior Engineer (Electrical)</td><td>UR</td><td>First class diploma in Electrical</td><td>3 years</td><td>30</td><td>Rs. 35,400</td></tr>
+<tr><td>23</td><td>Scientific Assistant B (Dosimetry)</td><td>SC 1, ST 1</td><td>B.Sc Physics + PG Diploma in Radiotherapy, or B.Sc Radiotherapy</td><td>1 or 3 years</td><td>30</td><td>Rs. 35,400</td></tr>
+<tr><td>24</td><td>Scientific Assistant B (Physiotherapy)</td><td>EWS</td><td>BPT with 50%</td><td>1 year</td><td>30</td><td>Rs. 35,400</td></tr>
+<tr><td>25</td><td>Scientific Assistant B (Haemato-Pathology)</td><td>SC</td><td>B.Sc + lab technology course, or B.Sc MLT</td><td>1 or 2 years</td><td>30</td><td>Rs. 35,400</td></tr>
+<tr><td>26</td><td>Scientific Assistant B (Programmer)</td><td>UR</td><td>B.E., B.Sc IT or BCA; .NET, C# and MVC</td><td>2 years</td><td>30</td><td>Rs. 35,400</td></tr>
+<tr><td>27</td><td>Scientific Assistant B (Biochemistry)</td><td>UR</td><td>B.Sc + DMLT, or B.Sc MLT</td><td>1 or 2 years</td><td>30</td><td>Rs. 35,400</td></tr>
+<tr><td>28</td><td>Scientific Assistant B (Radio Diagnosis)</td><td>ST</td><td>B.Sc in imaging, or degree + 2-year imaging diploma</td><td>1 year</td><td>30</td><td>Rs. 35,400</td></tr>
+<tr><td>29</td><td>Scientific Assistant B (Pathology)</td><td>UR</td><td>B.Sc + lab technology course, or B.Sc MLT</td><td>1 or 2 years</td><td>30</td><td>Rs. 35,400</td></tr>
+<tr><td>30</td><td>Pharmacist B</td><td>ST</td><td>B.Pharm or D.Pharm, registered</td><td>1 or 3 years</td><td>30</td><td>Rs. 29,200</td></tr>
+<tr><td>31</td><td>Technician C (General Medicine)</td><td>UR</td><td>12th science</td><td>3 years of ECG work</td><td>30</td><td>Rs. 25,500</td></tr>
+<tr><td>32</td><td>Technician C (Endoscopy)</td><td>OBC</td><td>12th science + endoscopy diploma</td><td>3 years</td><td>30</td><td>Rs. 25,500</td></tr>
+<tr><td>33</td><td>Technician C (Networking)</td><td>EWS 1, ST 1</td><td>Electronics or computer diploma, or degree + course + CCNA</td><td>3 years</td><td>30</td><td>Rs. 25,500</td></tr>
+<tr><td>34</td><td>Technician C (Radiation Oncology)</td><td>SC</td><td>12th science + radiotherapy diploma</td><td>3 years</td><td>30</td><td>Rs. 25,500</td></tr>
+<tr><td>35</td><td>Technician A (Housekeeping)</td><td>UR</td><td>12th in any stream + hotel management</td><td>1 year</td><td>27</td><td>Rs. 19,900</td></tr>
+<tr><td>36</td><td>Technician A (ICU/OT)</td><td>ST</td><td>B.Sc in ICU or OT technology, or 12th science + diploma</td><td>1 year with the diploma</td><td>27</td><td>Rs. 19,900</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Post 20, Medical Physicist, has 4 seats (SC 2, ST 1, EWS 1). It needs M.Sc Physics with a Diploma in Radiological Physics, an AERB safety officer certificate and one year of work. The age limit is 35 and pay starts at Rs. 56,100. All pay figures are the basic pay; allowances come on top.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Posts for Doctors</h2>
+<p style="font-size:20px;line-height:1.9;">Posts 1 to 19 are Medical Officer posts. The largest are Radiodiagnosis (7 seats in three grades), and Medical Oncology, Haemato-Pathology and Radiation Oncology.</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Grade</th><th>Seats</th><th>Age up to</th><th>Basic pay</th></tr>
+<tr><td>Medical Officer D</td><td>10</td><td>40</td><td>Rs. 67,700</td></tr>
+<tr><td>Medical Officer E</td><td>13</td><td>45</td><td>Rs. 78,800</td></tr>
+<tr><td>Medical Officer F</td><td>2</td><td>50</td><td>Rs. 1,23,100</td></tr>
+<tr><td>Medical Officer G</td><td>1</td><td>55</td><td>Rs. 1,31,100</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Several D grade posts ask for an MD or DNB and name no experience, for example General Medicine, Biochemistry, Radiodiagnosis and Medical Oncology. MBBS alone is not enough for any post on this list.</p>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> Your category matches the seat, and you can prove the years of work with letters that show the joining and leaving dates.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You have just finished your course. Nearly every post outside the doctors’ list needs one to three years of work, counted only <strong>after</strong> the qualification.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Selection</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Posts 1 to 20:</strong> interview only</li>
+<li><strong>Posts 21 to 29:</strong> written exam of 100 marks, then interview</li>
+<li><strong>Posts 30 to 36:</strong> written exam of 100 marks, then a skill test that you only have to pass</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">The hospital can change the method if very many or very few people are shortlisted.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age Relaxation</h2>
+<p style="font-size:20px;line-height:1.9;">SC and ST get 5 years, OBC 3 years and persons with disabilities 10 years. The SC, ST and OBC years do not count for an unreserved seat. Ex-servicemen can deduct their service and add 3 years. People already working at Tata Memorial can get up to 5 years.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open advertisement TMC/AD/191/2026 on tmc.gov.in and note your post number.</li>
+<li>Click the apply button under Medical Posts or Non-Medical Posts.</li>
+<li>Upload your documents in the form. A form that is not submitted fully is rejected.</li>
+<li>Pay Rs. 300 by debit or credit card if you are not exempt. It is not returned.</li>
+<li>Use an email address and mobile number that will still work in a few months, because the call comes only there.</li>
+</ol>
+
+
+<h2 style="font-size:36px;margin-top:40px;">Documents to Keep Ready</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Birth certificate, or 10th or school leaving certificate</li>
+<li>All mark sheets and the passing certificate</li>
+<li>Old jobs: a letter with joining and leaving dates</li>
+<li>Present job: appointment letter, last pay slip and identity card</li>
+<li>Category, EWS or disability certificate in the central government form</li>
+<li>Permission of your office, if you work for the government</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">One more point to think about: you are expected to serve five years at your place before you ask for a transfer, while the hospital itself may move staff to any of its centres.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online</td><td><a href="https://tmc.gov.in/postmaster/Details.aspx?adv=d/TUXDZJ7Fr7PZ4XGTTqyQ==" target="_blank" rel="nofollow noopener">Open Application Page</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://tmc.gov.in/postmaster/Details.aspx?adv=d/TUXDZJ7Fr7PZ4XGTTqyQ==" target="_blank" rel="nofollow noopener">Open the Official Advertisement</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://tmc.gov.in" target="_blank" rel="nofollow noopener">tmc.gov.in</a></td></tr>
+</table>
+
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. Is there a post for 10th pass?</h3>
+<p style="font-size:20px;line-height:1.9;">No. The lowest qualification on this list is 12th, always with a course or experience.</p>
+<h3 style="font-size:22px;">2. Do women pay the fee?</h3>
+<p style="font-size:20px;line-height:1.9;">No.</p>
+<h3 style="font-size:22px;">3. Does an internship count as experience?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice accepts an internship for Scientific Assistant B (Radio Diagnosis). For other posts it speaks of experience after the qualification.</p>
+<h3 style="font-size:22px;">4. When is the written exam?</h3>
+<p style="font-size:20px;line-height:1.9;">The date is not in the advertisement.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notice as available on 25 December 2026. Please match dates, fee and eligibility with the <a href="https://tmc.gov.in/postmaster/Details.aspx?adv=d/TUXDZJ7Fr7PZ4XGTTqyQ==" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
+JOB_CONTENT["kerala-junior-overseer-civil-222-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-25">Published: 25 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Kerala PSC is looking for <strong>4 Junior Overseers (Civil)</strong> for the Kerala Livestock Development Board, a state company. A diploma in Civil Engineering is enough, with no experience. ITI Draughtsman (Civil) holders can also apply, if they have two years of work behind them.</p>
+<p style="font-size:20px;line-height:1.9;">There is no application fee. You can apply until the midnight of <strong>20 January 2027</strong>, a Wednesday.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Recruiting Body</th><td>Kerala Public Service Commission</td></tr>
+<tr><th>Employer</th><td>Kerala Livestock Development Board Limited</td></tr>
+<tr><th>Category No.</th><td>222/2026</td></tr>
+<tr><th>Total Posts</th><td>4</td></tr>
+<tr><th>Last Date</th><td><strong>20 January 2027</strong>, midnight</td></tr>
+<tr><th>Qualification</th><td>Diploma in Civil Engineering, or NTC Draughtsman (Civil) + 2 years of work</td></tr>
+<tr><th>Age</th><td>18 to 40; born from 2 January 1986 to 1 January 2008</td></tr>
+<tr><th>Fee</th><td>None</td></tr>
+<tr><th>Pay</th><td>Rs. 26,500 to Rs. 60,700</td></tr>
+<tr><th>Appointment</th><td>Direct recruitment</td></tr>
+</table>
+
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You have a civil diploma, even a fresh one, or an ITI certificate in Draughtsman (Civil) and can prove two years in civil engineering work.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You have only an ITI certificate and no experience paper, or your trade is a different one, such as Surveyor or Mason. The notice names Draughtsman (Civil).</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Diploma or ITI: What You Must Show</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th></th><th>Diploma holder</th><th>ITI (NTC) holder</th></tr>
+<tr><td>Certificate</td><td>Diploma in Civil Engineering</td><td>NTC in Draughtsman (Civil)</td></tr>
+<tr><td>Experience</td><td>Not needed</td><td>2 years in the field of civil engineering</td></tr>
+<tr><td>Experience certificate</td><td>Not needed</td><td>Needed, in the form printed in the notice</td></tr>
+<tr><td>Extra advantage</td><td>None named</td><td>A National Apprenticeship Certificate (NAC) holder is preferred to an NTC holder</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Three examples make it clear:</p>
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Anu</strong> passed her civil diploma in 2026 and has never worked. She can apply.</li>
+<li><strong>Rahul</strong> passed ITI Draughtsman (Civil) in 2023 and worked for a building contractor for two and a half years. He can apply if the contractor signs the experience certificate in the PSC form.</li>
+<li><strong>Suresh</strong> has the same ITI certificate but only 14 months of work. He is not eligible yet, because the two years must be complete.</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">If you are on the ITI route, get the certificate first and fill in the form afterwards. The signature of an old employer often takes longer than the form itself.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Four Posts, but a List That Lasts</h2>
+<p style="font-size:20px;line-height:1.9;">Four is a small number. But the ranked list of Kerala PSC stays alive for at least one year and at most three years. If the Board gets new vacancies in that time, they can be filled from the same list. A place just below the top four is therefore not lost, though nobody can promise you a call.</p>
+<p style="font-size:20px;line-height:1.9;">The notice also mentions a 4% reservation for differently abled candidates in the total of new vacancies.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age: Check Your Date of Birth</h2>
+<p style="font-size:20px;line-height:1.9;">You must be born between 2 January 1986 and 1 January 2008, both days included. If you were born on 1 January 1986, you are one day too old for the general limit. SC, ST and OBC candidates get the usual relaxation of Kerala PSC. People who worked in this company on a provisional basis can get relaxation for that service, up to five years. Nobody can be older than 50, and regular employees of the company cannot use the provisional service rule.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Selection</h2>
+<p style="font-size:20px;line-height:1.9;">The notice does not fix one method. PSC may hold a written, OMR or online test. If it does, you will be asked in your profile to <strong>confirm</strong> that you will write it. Many good candidates drop out here only because they do not log in, so open your profile once every week.</p>
+<p style="font-size:20px;line-height:1.9;">No syllabus is printed in the notice. Until PSC publishes one, the basics of your diploma or trade are the safest start: building materials, reading drawings, estimating quantities, surveying, concrete and site supervision.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open <a href="https://www.keralapsc.gov.in" target="_blank" rel="nofollow noopener">keralapsc.gov.in</a> and finish One Time Registration, if you are new.</li>
+<li>Log in, find Category No. 222/2026 and click Apply Now.</li>
+<li>Check that your name, date of birth and community are the same as in your SSLC book. A difference in community has to be corrected with a Gazette notification later.</li>
+<li>Look at your profile photo. It must be taken within the last six months, with your name and the date printed on it.</li>
+<li>Save or print the application from "My applications".</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">Never make a second profile because you forgot the password. PSC treats that as a serious breach of its rules.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents to Keep Ready</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Diploma certificate and mark lists, or the NTC (and NAC, if you have it)</li>
+<li>Experience certificate in the PSC form, for the ITI route</li>
+<li>SSLC book for age and community</li>
+<li>Community certificate, and non-creamy-layer certificate for OBC</li>
+<li>Aadhaar card, which you can add to your profile as identity proof</li>
+</ul>
+
+
+<h2 style="font-size:36px;margin-top:40px;">After You Join</h2>
+<p style="font-size:20px;line-height:1.9;">Probation is two years of duty within a period of three years. This is a job in a state company, not in a government department, so ask about pension and transfer rules before you join. The notice we read does not explain them.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online</td><td><a href="https://www.keralapsc.gov.in" target="_blank" rel="nofollow noopener">Open Application Page</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-222-26.pdf" target="_blank" rel="nofollow noopener">Open Notice (PDF)</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://www.keralapsc.gov.in" target="_blank" rel="nofollow noopener">keralapsc.gov.in</a></td></tr>
+</table>
+
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. Can a B.Tech (Civil) graduate apply?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice names only the diploma and the NTC. If you have a B.Tech but no diploma, ask Kerala PSC before you apply.</p>
+<h3 style="font-size:22px;">2. Can candidates from other states apply?</h3>
+<p style="font-size:20px;line-height:1.9;">We did not find a residence condition in the English notice. It does not say how much Malayalam you need, so please confirm both points with Kerala PSC.</p>
+<h3 style="font-size:22px;">3. Is there a fee?</h3>
+<p style="font-size:20px;line-height:1.9;">No.</p>
+<h3 style="font-size:22px;">4. In which district is the job?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice does not name a district for these four posts.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notice as available on 25 December 2026. Please match dates, fee and eligibility with the <a href="https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-222-26.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
 JOB_CONTENT["rcfl-officer-finance-2026"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-24">Published: 24 December 2026</time>

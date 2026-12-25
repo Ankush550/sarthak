@@ -1,5 +1,27 @@
 [
  {
+  "id": "kerala-junior-overseer-civil-222-2026",
+  "added": "2026-12-25",
+  "title": "Kerala Junior Overseer (Civil), Livestock Development Board",
+  "org": "Kerala Public Service Commission",
+  "posts": 4,
+  "need": "Diploma in Civil Engineering, or NTC Draughtsman (Civil) with 2 years of work",
+  "level": "Diploma",
+  "state": "Kerala",
+  "last": "2027-01-20",
+  "age": "Born from 2 January 1986 to 1 January 2008",
+  "pay": "Rs. 26,500 to Rs. 60,700",
+  "fee": "None",
+  "apply": "Online on keralapsc.gov.in, in your One Time Registration profile",
+  "note": "Category No. 222/2026. ITI holders need the experience certificate in the PSC form.",
+  "link": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-222-26.pdf",
+  "page": "/jobs/kerala-junior-overseer-civil-222-2026.html",
+  "fits": [
+   "iti",
+   "dip"
+  ]
+ },
+ {
   "id": "pspcl-lineman-apprentice-2026-27",
   "added": "2026-12-25",
   "title": "PSPCL Lineman Apprentice, one-year training",
@@ -55,7 +77,8 @@
    "bsc",
    "be",
    "med"
-  ]
+  ],
+  "page": "/jobs/tmc-varanasi-recruitment-2026.html"
  },
  {
   "id": "csir-nml-technician-01-2026",
@@ -72,7 +95,8 @@
   "fee": "Rs. 500; nil for women, SC, ST, PwBD and eligible ex-servicemen",
   "apply": "Online on nml.res.in till 5 PM on the last day",
   "note": "Two posts are for the Digha centre and two for the Madras centre.",
-  "link": "https://nml.res.in/sites/default/files/Gr%20II%20Advertisement%20Bilingual_0.pdf"
+  "link": "https://nml.res.in/sites/default/files/Gr%20II%20Advertisement%20Bilingual.pdf",
+  "page": "/jobs/csir-nml-technician-recruitment-2026.html"
  },
  {
   "id": "goa-ssc-veterinary-assistant-fso-6-2026",
