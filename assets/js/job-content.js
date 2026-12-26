@@ -1,5 +1,479 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
+JOB_CONTENT["ladakh-lssssb-technical-posts-recruitment-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-26">Published: 26 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Ladakh has opened <strong>150 technical posts</strong> in one notice, from Junior Engineer and Health Educator to weaving and spinning staff. The Ladakh Subordinate Services Staff Selection Board (LSSSSB) will choose people through two objective papers on a tablet.</p>
+<p style="font-size:20px;line-height:1.9;">Two things decide quickly whether this notice is for you: a <strong>Ladakh Domicile Certificate</strong>, and your category. 136 of the 150 posts are for Scheduled Tribe candidates. The form closes on <strong>22 January 2027 at 6 PM</strong>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Recruiting Body</th><td>Ladakh Subordinate Services Staff Selection Board</td></tr>
+<tr><th>Advertisement No.</th><td>LSSSSB/2026/02, dated 23 December 2026</td></tr>
+<tr><th>Total Posts</th><td>150, in 19 kinds of posts</td></tr>
+<tr><th>Form Opened</th><td>23 December 2026, 12 noon</td></tr>
+<tr><th>Last Date</th><td><strong>22 January 2027, 6 PM</strong></td></tr>
+<tr><th>Last Date for Fee</th><td>23 January 2027, 6 PM</td></tr>
+<tr><th>Age</th><td>18 to 40 years on 1 January 2026</td></tr>
+<tr><th>Fee</th><td>Rs. 200 for each post; nil for PwBD</td></tr>
+<tr><th>Pay</th><td>Level 2 to Level 6E</td></tr>
+<tr><th>Exam Date</th><td>Not announced yet</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">All 19 Posts, With Seats and Pay Level</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Code</th><th>Post</th><th>Seats</th><th>Pay Level</th></tr>
+<tr><td>LSB2641</td><td>Foreman</td><td>1</td><td>6E</td></tr>
+<tr><td>LSB2642</td><td>Demonstrator, Computer Engineering</td><td>2</td><td>6D</td></tr>
+<tr><td>LSB2643</td><td>Motor Vehicle Inspector</td><td>1</td><td>6D</td></tr>
+<tr><td>LSB2644</td><td>Junior Engineer (Civil)</td><td>31</td><td>6</td></tr>
+<tr><td>LSB2645</td><td>Extension Educator / Health Educator</td><td>26</td><td>6</td></tr>
+<tr><td>LSB2646</td><td>Junior Physiotherapist</td><td>6</td><td>6</td></tr>
+<tr><td>LSB2647</td><td>Junior Engineer (Mechanical)</td><td>9</td><td>6</td></tr>
+<tr><td>LSB2648</td><td>Junior Engineer (Electric)</td><td>19</td><td>6</td></tr>
+<tr><td>LSB2649</td><td>Head Weaver / Weaving Instructor</td><td>5</td><td>6</td></tr>
+<tr><td>LSB2650</td><td>Supervisor, Handloom</td><td>4</td><td>6</td></tr>
+<tr><td>LSB2651</td><td>Assistant Extension Officer / Craftsman, Handloom</td><td>3</td><td>6</td></tr>
+<tr><td>LSB2652</td><td>Knitting Instructor</td><td>3</td><td>6</td></tr>
+<tr><td>LSB2653</td><td>ECG Technician</td><td>1</td><td>6</td></tr>
+<tr><td>LSB2654</td><td>Draftsman, Power</td><td>6</td><td>4</td></tr>
+<tr><td>LSB2655</td><td>Informatics Assistant</td><td>5</td><td>4</td></tr>
+<tr><td>LSB2656</td><td>Warper, Carder, Miller, Weaving Assistant</td><td>11</td><td>2</td></tr>
+<tr><td>LSB2657</td><td>Spinning Assistant</td><td>11</td><td>2</td></tr>
+<tr><td>LSB2658</td><td>Sanitary Supervisor</td><td>3</td><td>2</td></tr>
+<tr><td>LSB2659</td><td>Khilafwarzi Assistant</td><td>3</td><td>2</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">In rupees, Level 2 is 19,900 to 63,200. Level 4 is 25,500 to 81,100. Level 6 is 35,400 to 1,12,400. Level 6D starts at 35,800 and Level 6E at 35,900.</p>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You have a Ladakh domicile and one of the listed courses, and you belong to the ST category. You then have a seat in every one of the 19 posts.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You belong to the open or SC category. Look at the seat table below before you pay, because most posts have no seat for you.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Where Each Category Has a Seat</h2>
+<p style="font-size:20px;line-height:1.9;">This is the part that many people will miss. The list looks long, but the seats for candidates outside the ST category are in a few posts only:</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Total</th><th>Posts where the seats are</th></tr>
+<tr><td>ST</td><td>136</td><td>All 19 posts</td></tr>
+<tr><td>EWS</td><td>10</td><td>Junior Engineer Civil 3, Health Educator 3, and one each in Junior Physiotherapist, Junior Engineer Electric, Warper group and Spinning Assistant</td></tr>
+<tr><td>ALC (Actual Line of Control)</td><td>2</td><td>Junior Engineer Civil 1, Health Educator 1</td></tr>
+<tr><td>Open to all (UR)</td><td>2</td><td>Junior Engineer Civil 1, Health Educator 1</td></tr>
+<tr><td>SC</td><td>0</td><td>No seat in this notice</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">Seats for PwBD (3) and ex-servicemen (2) are counted inside these totals. If you fit two groups, for example ST and ALC, you must choose one in the form. You cannot change the choice later.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Which Course Fits Which Post</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Diploma or B.Tech in Civil, Mechanical, Electrical or Electronic Engineering:</strong> the Junior Engineer post of your branch. A Mechanical or Electrical diploma also fits Foreman.</li>
+<li><strong>12th and a one-year diploma in Health Promotion and Education, or in Nutrition and Health Education:</strong> Health Educator.</li>
+<li><strong>BPT, or 12th and a Diploma in Physiotherapy:</strong> Junior Physiotherapist.</li>
+<li><strong>Diploma or B.Tech in Handloom and Textile Technology, or B.Des or B.A. in Fashion Design:</strong> the four Level 6 handloom posts.</li>
+<li><strong>12th and a two-year NCVT or SCVT certificate as Spinning or Weaving Technician, or a one-year handloom diploma:</strong> the two Level 2 handloom posts, 22 seats together.</li>
+<li><strong>Computer diploma, B.Tech, MCA or a similar degree:</strong> Informatics Assistant.</li>
+<li><strong>Two-year Draftsman course:</strong> Draftsman (Electrical) or Khilafwarzi Assistant (Civil).</li>
+<li><strong>12th and a one-year sanitation diploma:</strong> Sanitary Supervisor.</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">Your result must be out by 22 January 2027. If you are still waiting for it on that day, you are not eligible.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age</h2>
+<p style="font-size:20px;line-height:1.9;">You must be born between 1 January 1986 and 1 January 2008. The upper limit is 45 years for SC, ST and ALC, 50 for PwBD, and 55 for PwBD who are also SC, ST or ALC.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Exam</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Paper</th><th>Questions</th><th>Marks</th><th>Time</th></tr>
+<tr><td>Paper 1: reasoning, general awareness, maths, English</td><td>100</td><td>100</td><td>1 hour 30 minutes</td></tr>
+<tr><td>Paper 2: the subject of your post</td><td>100</td><td>100</td><td>1 hour 30 minutes</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">The questions are objective and in English. Each wrong answer costs 0.25 marks. You must pass each paper separately: 35% for UR, 30% for EWS and 25% for the other categories. The merit list adds both papers.</p>
+<p style="font-size:20px;line-height:1.9;">An example: Stanzin (ST) scores 24 in Paper 1 and 80 in Paper 2. Her total of 104 looks strong, but she is out, because 24 is below the 25 she needs in Paper 1. Give the general paper its own hour every day.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Register on <a href="https://lssssb.ladakh.gov.in" target="_blank" rel="nofollow noopener">lssssb.ladakh.gov.in</a>. Use one registration for all posts. Two registrations can give you two roll numbers.</li>
+<li>Fill in a separate form for each post. Two posts cost Rs. 400.</li>
+<li>Upload a recent colour photo without cap or glasses, and your signature.</li>
+<li>Pay online by card, UPI or net banking and check that the payment is complete.</li>
+<li>Save the printout. Forms sent by post, by hand or by email are not accepted.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents to Arrange Now</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Ladakh Domicile Certificate in the format of the notice</li>
+<li>Category certificate (ST, ALC or EWS). The EWS paper must be for the year 2026-27</li>
+<li>10th certificate, with your name and date of birth exactly as in the form</li>
+<li>Course certificate and mark sheets</li>
+<li>No Objection Certificate, if you already work for the government</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">The certificates must be valid by 22 January 2027. The domicile paper can take time at the Tehsil office, so begin with it. ST and ALC reservation also depends on the type of domicile you hold; the notice explains it in clause 8.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online</td><td><a href="https://lssssb.ladakh.gov.in" target="_blank" rel="nofollow noopener">Open Application Page</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://cdnbbsr.s3waas.gov.in/s395192c98732387165bf8e396c0f2dad2/uploads/2026/12/202612231426731978.pdf" target="_blank" rel="nofollow noopener">Open Notice (PDF)</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://lssssb.ladakh.gov.in" target="_blank" rel="nofollow noopener">lssssb.ladakh.gov.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. Can people from other states apply?</h3>
+<p style="font-size:20px;line-height:1.9;">Only if they hold a Ladakh Domicile Certificate under the 2025 rules. For example, the rules cover people with 15 years of residence in Ladakh, counted from 31 October 2019.</p>
+<h3 style="font-size:22px;">2. Is there an interview?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice describes a written test and then a check of documents. It does not mention an interview. It speaks of a skill test “wherever applicable”, but does not name the posts.</p>
+<h3 style="font-size:22px;">3. How much is it to challenge an answer?</h3>
+<p style="font-size:20px;line-height:1.9;">Rs. 100 for each question, after the first answer key is out.</p>
+<h3 style="font-size:22px;">4. Where will I work?</h3>
+<p style="font-size:20px;line-height:1.9;">Anywhere in the Union Territory of Ladakh.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notice as available on 26 December 2026. Please match dates, fee and eligibility with the <a href="https://cdnbbsr.s3waas.gov.in/s395192c98732387165bf8e396c0f2dad2/uploads/2026/12/202612231426731978.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
+JOB_CONTENT["gndu-amritsar-clerk-security-guard-recruitment-2026-27"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-26">Published: 26 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Guru Nanak Dev University in Amritsar wants <strong>25 Clerk-cum-Junior Data Entry Operators and 25 Security Guards</strong>, and it is filling teaching posts in the same notice. In all there are 66 posts.</p>
+<p style="font-size:20px;line-height:1.9;">The two big groups have rules that surprise many people. The clerk post is not open to every graduate: you need a computer degree. The guard post is only for ex-servicemen. The online form closes on <strong>8 January 2027</strong>, and the printed form has its own last date, 18 January.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>University</th><td>Guru Nanak Dev University (GNDU), Amritsar</td></tr>
+<tr><th>Advertisement No.</th><td>15/2026</td></tr>
+<tr><th>Form Opened</th><td>22 December 2026</td></tr>
+<tr><th>Last Date Online</th><td><strong>8 January 2027</strong></td></tr>
+<tr><th>Last Date for the Printed Form</th><td>18 January 2027</td></tr>
+<tr><th>Total Posts</th><td>66</td></tr>
+<tr><th>How to Apply</th><td>Online, and then the printout by post</td></tr>
+<tr><th>Selection</th><td>Written and practical test for office and guard posts; score and interview for teachers</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Posts and Starting Pay</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Seats</th><th>Starting pay</th></tr>
+<tr><td>Clerk-cum-Junior Data Entry Operator</td><td>25</td><td>Rs. 19,900 (Level 2)</td></tr>
+<tr><td>Security Guard</td><td>25</td><td>Rs. 18,000 (Level 1)</td></tr>
+<tr><td>Assistant Professor</td><td>10</td><td>Rs. 57,700 (Level 10)</td></tr>
+<tr><td>Associate Professor</td><td>3</td><td>Rs. 1,31,400 (Level 13A)</td></tr>
+<tr><td>Professor, Agriculture</td><td>1</td><td>Rs. 1,44,200 (Level 14)</td></tr>
+<tr><td>Assistant Editor, Public Relations</td><td>1</td><td>Rs. 35,400 (Level 6)</td></tr>
+<tr><td>Conductor, contract, walk-in</td><td>1</td><td>Rs. 9,500 a month, fixed</td></tr>
+</table>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You hold a BCA, B.Sc (IT) or a similar computer degree with 50% and you passed Punjabi in Matric, or you are an ex-serviceman up to 52 years with Matric.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> Your degree is a B.A. or B.Com without computer science, or you never studied Punjabi up to Matric. The notice asks for both.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Clerk: Does Your Degree Count?</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Your degree</th><th>Can you apply?</th></tr>
+<tr><td>BCA, B.Sc (IT), B.Sc (Computer Science), 50% or more</td><td>Yes</td></tr>
+<tr><td>Graduation with Computer Science, treated as equal, 50% or more</td><td>Yes</td></tr>
+<tr><td>B.Tech or B.E. in Computer Science, 50% or more</td><td>Yes</td></tr>
+<tr><td>Master’s in Computer Science, Computer Applications or IT, 50% or more</td><td>Yes</td></tr>
+<tr><td>B.A., B.Com or B.Sc without Computer Science</td><td>No, the notice does not list it</td></tr>
+<tr><td>Computer degree with 48%</td><td>No, 50% is the minimum</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">A six-month computer course does not replace the degree. In every case you also need Punjabi up to Matric.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Clerk and Guard Seats by Category</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Clerk</th><th>Security Guard</th></tr>
+<tr><td>General</td><td>6</td><td>6</td></tr>
+<tr><td>General, women</td><td>3</td><td>3</td></tr>
+<tr><td>General EWS</td><td>2</td><td>1</td></tr>
+<tr><td>General EWS, women</td><td>1</td><td>2</td></tr>
+<tr><td>General, ex-servicemen and their women’s quota</td><td>2</td><td>2</td></tr>
+<tr><td>SC (all groups)</td><td>6</td><td>6</td></tr>
+<tr><td>BC (all groups)</td><td>3</td><td>3</td></tr>
+<tr><td>Sports</td><td>1</td><td>2</td></tr>
+<tr><td>PwD, women (hearing)</td><td>1</td><td>0</td></tr>
+<tr><td>Total</td><td>25</td><td>25</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">Women have reserved seats in both posts. Reservation is only for people with Punjab domicile. If you are from another state, count yourself in the General group.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Security Guard: Only for Ex-Servicemen</h2>
+<p style="font-size:20px;line-height:1.9;">You must have served in the Defence Forces, a Central Armed Police Force or the Police. Other conditions are Matric with Punjabi as a subject, a very good service record, and an age of up to 52 years. A private security job does not count as service.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Teaching Posts</h2>
+<p style="font-size:20px;line-height:1.9;">The 10 Assistant Professor seats are in Agriculture, German, Hindi, Microbiology, History, Computer Science, Computer Engineering, Hotel Management or Tourism, and two in the Centre for Studies in Sri Guru Granth Sahib. Most seats are reserved for one category, so read that line first. The general rule is a Master’s degree with 55% and NET, SLET or SET, or a PhD that gives exemption. Associate Professors need a PhD, 8 years of work and 7 publications.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Fee</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>General</th><th>SC, ST, PwD of Punjab</th></tr>
+<tr><td>Teaching posts</td><td>Rs. 1,180</td><td>Rs. 590</td></tr>
+<tr><td>Assistant Editor, Security Guard</td><td>Rs. 944</td><td>Rs. 472</td></tr>
+<tr><td>Clerk</td><td>We did not find the amount in the notice; check the form</td><td>Check the form</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Two Last Dates, Two Steps</h2>
+<p style="font-size:20px;line-height:1.9;">Many people finish the online form and relax. Here that is only half of the work. Take this as your plan:</p>
+<ol style="font-size:18px;line-height:1.8;">
+<li><strong>By 8 January:</strong> register and submit the form on <a href="https://digital.gndu.ac.in" target="_blank" rel="nofollow noopener">digital.gndu.ac.in</a>. Do not wait for the last evening.</li>
+<li><strong>The same day:</strong> take two printouts. Put your photo on them and keep one for yourself.</li>
+<li><strong>By 11 January:</strong> send the other one with self-attested copies of your certificates by speed post. This is our advice, so that the post has a week.</li>
+<li><strong>By 18 January:</strong> it must be with The Registrar, Guru Nanak Dev University, Amritsar 143005.</li>
+</ol>
+<p style="font-size:20px;line-height:1.9;">Candidates for Professor and Associate Professor send more papers: the score card, five sets of the bio-data and five sets of their publications.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How the Selection Works</h2>
+<p style="font-size:20px;line-height:1.9;">For Clerk, Security Guard and Assistant Editor there is a written and a practical test. The notice does not print the pattern. It says that the guidelines are on the university website. For the Clerk post it makes sense to practise typing and basic office software from now on. Teachers are first ranked by a score card and then called for an interview.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Conductor: Walk-In on 31 December</h2>
+<p style="font-size:20px;line-height:1.9;">This single contract job has no long form process. Bring your papers to the Registrar Office on 31 December 2026 between 10 and 11 AM. The interview starts at 11 AM. You need Matric with Punjabi, and a conductor licence or six months of work as a conductor.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Degree and mark sheets with the percentage</li>
+<li>Matric certificate that shows Punjabi</li>
+<li>Punjab domicile and category certificate, if you want reservation</li>
+<li>Discharge papers for ex-servicemen</li>
+<li>Photo and signature</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online</td><td><a href="https://digital.gndu.ac.in" target="_blank" rel="nofollow noopener">Open Application Page</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://digital.gndu.ac.in/pdf/news/Advt._No._15(2026)_Final_20261222141640526.pdf" target="_blank" rel="nofollow noopener">Open Notice (PDF)</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://digital.gndu.ac.in" target="_blank" rel="nofollow noopener">digital.gndu.ac.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. Is there an age limit for the Clerk post?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice gives an age limit only for Security Guard (52 years). Please ask the university about the other posts.</p>
+<h3 style="font-size:22px;">2. Can I apply from outside Punjab?</h3>
+<p style="font-size:20px;line-height:1.9;">We did not find a line that closes the form to other states. But the office and guard posts need Punjabi up to Matric, and you pay the full fee and get no reservation.</p>
+<h3 style="font-size:22px;">3. I applied under Advertisement 10/2026. Do I pay again?</h3>
+<p style="font-size:20px;line-height:1.9;">Candidates for Professor and Associate Professor who paid then do not pay again. They must attach the proof.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notice as available on 26 December 2026. Please match dates, fee and eligibility with the <a href="https://digital.gndu.ac.in/pdf/news/Advt._No._15(2026)_Final_20261222141640526.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
+JOB_CONTENT["iiit-lucknow-non-teaching-recruitment-2026-27"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-26">Published: 26 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">IIIT Lucknow is a small institute, and its new notice is small too: <strong>15 non-teaching posts</strong>. For a fresh graduate the important line is the last but one. Four Junior Assistant seats need a degree and computer knowledge, and the notice asks for no work experience.</p>
+<p style="font-size:20px;line-height:1.9;">Most other posts ask for experience. You have more time than usual, as the form is open until <strong>31 January 2027, 11:59 PM</strong>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Institute</th><td>Indian Institute of Information Technology, Lucknow</td></tr>
+<tr><th>Advertisement No.</th><td>IIITL/NT/2026, dated 1 December 2026</td></tr>
+<tr><th>Total Posts</th><td>15, in 8 kinds of posts</td></tr>
+<tr><th>Last Date</th><td><strong>31 January 2027, 11:59 PM</strong> (form and fee)</td></tr>
+<tr><th>Age</th><td>Up to 27 to 55 years, depending on the post</td></tr>
+<tr><th>Fee</th><td>Group B and C: Rs. 1,000. Group A: Rs. 1,500. Half for SC, ST, PwD and women</td></tr>
+<tr><th>How to Apply</th><td>Online on the Samarth portal</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Posts, Pay Level and Age</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Seats</th><th>Pay Level</th><th>Upper Age</th></tr>
+<tr><td>Registrar</td><td>1</td><td>14</td><td>55</td></tr>
+<tr><td>Deputy Registrar</td><td>2</td><td>12</td><td>55</td></tr>
+<tr><td>Assistant Registrar</td><td>3</td><td>10</td><td>45</td></tr>
+<tr><td>Junior Superintendent</td><td>2</td><td>6</td><td>32</td></tr>
+<tr><td>Junior Engineer (Civil)</td><td>1</td><td>6</td><td>32</td></tr>
+<tr><td>Junior Engineer (Electrical)</td><td>1</td><td>6</td><td>32</td></tr>
+<tr><td>Junior Assistant</td><td>4</td><td>3</td><td>27</td></tr>
+<tr><td>Junior Technician</td><td>1</td><td>3</td><td>27</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">The seats are divided by category, and some posts have only one seat. Open the table in the notice and look for your category before you pay. The age limit is relaxed under government rules.</p>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You are a graduate up to 27 years who works well on a computer, or an engineer with a diploma and five years on site.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You have just finished a diploma or ITI. Junior Engineer and Junior Technician both ask for experience, and it must be complete.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Find Your Post by Qualification and Experience</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>You have</th><th>Years of work needed</th><th>Post</th></tr>
+<tr><td>Bachelor’s degree and computer knowledge</td><td>None named</td><td>Junior Assistant</td></tr>
+<tr><td>Engineering diploma, bachelor’s degree or ITI</td><td>2</td><td>Junior Technician</td></tr>
+<tr><td>Engineering degree (Civil or Electrical)</td><td>2</td><td>Junior Engineer</td></tr>
+<tr><td>Engineering diploma (Civil or Electrical)</td><td>5</td><td>Junior Engineer</td></tr>
+<tr><td>First-class bachelor’s degree</td><td>6</td><td>Junior Superintendent</td></tr>
+<tr><td>Master’s degree with 55% and a very good record</td><td>None named</td><td>Assistant Registrar</td></tr>
+<tr><td>Master’s degree with 55%</td><td>5 in administration, at Level 10 or above</td><td>Deputy Registrar</td></tr>
+<tr><td>Master’s degree with 55%</td><td>15, of the kind listed in the notice</td><td>Registrar</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">Two examples. <strong>Neha</strong>, 24, has a B.Com and types letters and Excel sheets in a shop. She can apply for Junior Assistant. <strong>Imran</strong>, 26, has an electrical diploma and three years with a contractor. He is two years short for Junior Engineer. With the diploma and more than two years of work he can check Junior Technician instead, if his field matches the notice.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Which Test Will You Face?</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Selection</th></tr>
+<tr><td>Registrar</td><td>Interview</td></tr>
+<tr><td>Deputy Registrar, Assistant Registrar</td><td>Written test and interview</td></tr>
+<tr><td>All other posts</td><td>Written test and skill test, no interview named</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">For the Junior Assistant post this is good news: your marks decide, not how well you speak in an interview room. The skill test will most likely be about office work on a computer, but the notice we read does not give a syllabus. Practise typing, letters in Word, and simple formulas in Excel until the institute says more.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What the Fee Really Costs You</h2>
+<p style="font-size:20px;line-height:1.9;">The fee is high for a small number of seats, and it is not returned. So decide first and pay afterwards:</p>
+<ul style="font-size:18px;line-height:1.8;">
+<li>General, OBC or EWS man, Junior Assistant: Rs. 1,000</li>
+<li>Woman of any category, Junior Assistant: Rs. 500</li>
+<li>SC, ST or PwD candidate, Assistant Registrar: Rs. 750</li>
+<li>General man, Deputy Registrar: Rs. 1,500</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">Pay through SBI Collect. The fee has the same last date as the form. A form without a paid fee is not complete, so do not leave the payment for the last night.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Read the <a href="https://iiitl.ac.in/wp-content/uploads/2026/11/Non-Teaching-Advt.pdf" target="_blank" rel="nofollow noopener">notice</a> and mark the row of your post and category.</li>
+<li>Register on the portal <a href="https://iiitlnt.samarth.edu.in" target="_blank" rel="nofollow noopener">iiitlnt.samarth.edu.in</a>.</li>
+<li>Pay the fee through SBI Collect and keep the receipt.</li>
+<li>Enter your education and work exactly as in the certificates, and upload the papers.</li>
+<li>Submit and save the form as a PDF.</li>
+<li>If you apply on deputation, send a hard copy through your office as well. It must arrive within 10 days after the last date.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents to Keep Ready</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>10th certificate for your date of birth</li>
+<li>Degree, diploma or ITI certificate with all mark sheets</li>
+<li>Experience certificates with joining date, leaving date and kind of work</li>
+<li>Category or PwD certificate</li>
+<li>Payment receipt</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">Write to your old employers this week. A certificate without clear dates does not prove that you have completed the years.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Is a Post in a Small Institute a Good Choice?</h2>
+<p style="font-size:20px;line-height:1.9;">In a big university a Junior Assistant often sits in one section for years. In a young institute a small team does everything: admissions, accounts, hostel, purchase. You learn faster, but the work is less fixed and there are fewer higher posts to move up to. Level 3 starts at a basic pay of Rs. 21,700 in the central pay table; allowances are extra.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online</td><td><a href="https://iiitlnt.samarth.edu.in" target="_blank" rel="nofollow noopener">Open Application Page</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://iiitl.ac.in/wp-content/uploads/2026/11/Non-Teaching-Advt.pdf" target="_blank" rel="nofollow noopener">Open Notice (PDF)</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://iiitl.ac.in" target="_blank" rel="nofollow noopener">iiitl.ac.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. Can final-year students apply?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice asks for the degree. We did not find a line that allows candidates without a result, so please ask the institute first.</p>
+<h3 style="font-size:22px;">2. Can I apply for two posts?</h3>
+<p style="font-size:20px;line-height:1.9;">We did not find a rule on this in the notice. Ask the institute before you pay twice.</p>
+<h3 style="font-size:22px;">3. Is the job permanent?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice also speaks of deputation for some posts. Read the line of your own post to see the kind of appointment.</p>
+<h3 style="font-size:22px;">4. When is the exam?</h3>
+<p style="font-size:20px;line-height:1.9;">No date has been given yet.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notice as available on 26 December 2026. Please match dates, fee and eligibility with the <a href="https://iiitl.ac.in/wp-content/uploads/2026/11/Non-Teaching-Advt.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
+JOB_CONTENT["kerala-junior-overseer-civil-222-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-26">Published: 26 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Kerala PSC is looking for <strong>4 Junior Overseers (Civil)</strong> for the Kerala Livestock Development Board, a state company. A diploma in Civil Engineering is enough, with no experience. ITI Draughtsman (Civil) holders can also apply, if they have two years of work behind them.</p>
+<p style="font-size:20px;line-height:1.9;">There is no application fee. You can apply until the midnight of <strong>20 January 2027</strong>, a Wednesday.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Recruiting Body</th><td>Kerala Public Service Commission</td></tr>
+<tr><th>Employer</th><td>Kerala Livestock Development Board Limited</td></tr>
+<tr><th>Category No.</th><td>222/2026</td></tr>
+<tr><th>Total Posts</th><td>4</td></tr>
+<tr><th>Last Date</th><td><strong>20 January 2027</strong>, midnight</td></tr>
+<tr><th>Qualification</th><td>Diploma in Civil Engineering, or NTC Draughtsman (Civil) + 2 years of work</td></tr>
+<tr><th>Age</th><td>18 to 40; born from 2 January 1986 to 1 January 2008</td></tr>
+<tr><th>Fee</th><td>None</td></tr>
+<tr><th>Pay</th><td>Rs. 26,500 to Rs. 60,700</td></tr>
+<tr><th>Appointment</th><td>Direct recruitment</td></tr>
+</table>
+
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You have a civil diploma, even a fresh one, or an ITI certificate in Draughtsman (Civil) and can prove two years in civil engineering work.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You have only an ITI certificate and no experience paper, or your trade is a different one, such as Surveyor or Mason. The notice names Draughtsman (Civil).</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Diploma or ITI: What You Must Show</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th></th><th>Diploma holder</th><th>ITI (NTC) holder</th></tr>
+<tr><td>Certificate</td><td>Diploma in Civil Engineering</td><td>NTC in Draughtsman (Civil)</td></tr>
+<tr><td>Experience</td><td>Not needed</td><td>2 years in the field of civil engineering</td></tr>
+<tr><td>Experience certificate</td><td>Not needed</td><td>Needed, in the form printed in the notice</td></tr>
+<tr><td>Extra advantage</td><td>None named</td><td>A National Apprenticeship Certificate (NAC) holder is preferred to an NTC holder</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Three examples make it clear:</p>
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Anu</strong> passed her civil diploma in 2026 and has never worked. She can apply.</li>
+<li><strong>Rahul</strong> passed ITI Draughtsman (Civil) in 2023 and worked for a building contractor for two and a half years. He can apply if the contractor signs the experience certificate in the PSC form.</li>
+<li><strong>Suresh</strong> has the same ITI certificate but only 14 months of work. He is not eligible yet, because the two years must be complete.</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">If you are on the ITI route, get the certificate first and fill in the form afterwards. The signature of an old employer often takes longer than the form itself.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Four Posts, but a List That Lasts</h2>
+<p style="font-size:20px;line-height:1.9;">Four is a small number. But the ranked list of Kerala PSC stays alive for at least one year and at most three years. If the Board gets new vacancies in that time, they can be filled from the same list. A place just below the top four is therefore not lost, though nobody can promise you a call.</p>
+<p style="font-size:20px;line-height:1.9;">The notice also mentions a 4% reservation for differently abled candidates in the total of new vacancies.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age: Check Your Date of Birth</h2>
+<p style="font-size:20px;line-height:1.9;">You must be born between 2 January 1986 and 1 January 2008, both days included. If you were born on 1 January 1986, you are one day too old for the general limit. SC, ST and OBC candidates get the usual relaxation of Kerala PSC. People who worked in this company on a provisional basis can get relaxation for that service, up to five years. Nobody can be older than 50, and regular employees of the company cannot use the provisional service rule.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Selection</h2>
+<p style="font-size:20px;line-height:1.9;">The notice does not fix one method. PSC may hold a written, OMR or online test. If it does, you will be asked in your profile to <strong>confirm</strong> that you will write it. Many good candidates drop out here only because they do not log in, so open your profile once every week.</p>
+<p style="font-size:20px;line-height:1.9;">No syllabus is printed in the notice. Until PSC publishes one, the basics of your diploma or trade are the safest start: building materials, reading drawings, estimating quantities, surveying, concrete and site supervision.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open <a href="https://www.keralapsc.gov.in" target="_blank" rel="nofollow noopener">keralapsc.gov.in</a> and finish One Time Registration, if you are new.</li>
+<li>Log in, find Category No. 222/2026 and click Apply Now.</li>
+<li>Check that your name, date of birth and community are the same as in your SSLC book. A difference in community has to be corrected with a Gazette notification later.</li>
+<li>Look at your profile photo. It must be taken within the last six months, with your name and the date printed on it.</li>
+<li>Save or print the application from "My applications".</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">Never make a second profile because you forgot the password. PSC treats that as a serious breach of its rules.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents to Keep Ready</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Diploma certificate and mark lists, or the NTC (and NAC, if you have it)</li>
+<li>Experience certificate in the PSC form, for the ITI route</li>
+<li>SSLC book for age and community</li>
+<li>Community certificate, and non-creamy-layer certificate for OBC</li>
+<li>Aadhaar card, which you can add to your profile as identity proof</li>
+</ul>
+
+
+<h2 style="font-size:36px;margin-top:40px;">After You Join</h2>
+<p style="font-size:20px;line-height:1.9;">Probation is two years of duty within a period of three years. This is a job in a state company, not in a government department, so ask about pension and transfer rules before you join. The notice we read does not explain them.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online</td><td><a href="https://www.keralapsc.gov.in" target="_blank" rel="nofollow noopener">Open Application Page</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-222-26.pdf" target="_blank" rel="nofollow noopener">Open Notice (PDF)</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://www.keralapsc.gov.in" target="_blank" rel="nofollow noopener">keralapsc.gov.in</a></td></tr>
+</table>
+
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. Can a B.Tech (Civil) graduate apply?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice names only the diploma and the NTC. If you have a B.Tech but no diploma, ask Kerala PSC before you apply.</p>
+<h3 style="font-size:22px;">2. Can candidates from other states apply?</h3>
+<p style="font-size:20px;line-height:1.9;">We did not find a residence condition in the English notice. It does not say how much Malayalam you need, so please confirm both points with Kerala PSC.</p>
+<h3 style="font-size:22px;">3. Is there a fee?</h3>
+<p style="font-size:20px;line-height:1.9;">No.</p>
+<h3 style="font-size:22px;">4. In which district is the job?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice does not name a district for these four posts.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notice as available on 26 December 2026. Please match dates, fee and eligibility with the <a href="https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-222-26.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
 JOB_CONTENT["jkssb-junior-assistant-recruitment-2027"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-25">Published: 25 December 2026</time>
