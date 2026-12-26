@@ -1,0 +1,79 @@
+{
+ "picture": "refinery",
+ "theme": 3,
+ "scenes": [
+  {
+   "type": "hook",
+   "tag": "Indian Oil, Haldia",
+   "line1": "75 seats.",
+   "line2": "No written test.",
+   "sub": "For B.Sc (PCM) and Mechanical\ndiploma holders. Marks decide."
+  },
+  {
+   "type": "cards",
+   "title": "Find your code",
+   "items": [
+    [
+     "101: Chemical Plant",
+     "B.Sc, 29 seats, 12 months"
+    ],
+    [
+     "103: Boiler",
+     "B.Sc, 7 seats, 24 months"
+    ],
+    [
+     "105: Mechanical",
+     "Diploma, 39 seats, 12 months"
+    ]
+   ],
+   "warn": "B.Sc: 101 or 103. A form for both is rejected",
+   "sec": 6
+  },
+  {
+   "type": "steps",
+   "title": "The form has two parts",
+   "items": [
+    [
+     "NAPS or NATS",
+     "NAPS for B.Sc, NATS for diploma"
+    ],
+    [
+     "Microsoft Form",
+     "Given with the notice on iocl.com"
+    ]
+   ],
+   "warn": "Without part 2 it is not complete"
+  },
+  {
+   "type": "cards",
+   "title": "Who cannot apply",
+   "items": [
+    [
+     "B.Tech, MBA, LLB, MCA"
+    ],
+    [
+     "Passed over 5 years ago"
+    ],
+    [
+     "Result still awaited",
+     "It had to be out by 30 November 2026"
+    ]
+   ]
+  },
+  {
+   "type": "dates",
+   "title": "Last date",
+   "days": [
+    [
+     "December",
+     "31",
+     "5 PM"
+    ]
+   ],
+   "note": "Age 18 to 24, more for OBC, SC, ST.\nTraining only, no promise of a job."
+  },
+  {
+   "type": "end"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "picture": "office",
+ "theme": 1,
+ "scenes": [
+  {
+   "type": "hook",
+   "tag": "ITPO, New Delhi",
+   "line1": "Your old SSC marks",
+   "line2": "can still work.",
+   "sub": "46 posts. ITPO holds no\nwritten exam of its own"
+  },
+  {
+   "type": "cards",
+   "title": "The list is made from",
+   "items": [
+    [
+     "SSC marks and rank"
+    ],
+    [
+     "Or your GATE score"
+    ]
+   ],
+   "warn": "No such score? Then this form will not help you",
+   "sec": 4.8
+  },
+  {
+   "type": "number",
+   "n": 46,
+   "label": "posts in New Delhi",
+   "bars": [
+    [
+     "Junior Assistant",
+     19
+    ],
+    [
+     "Accounts",
+     10
+    ],
+    [
+     "Senior Assistant, Civil",
+     7
+    ]
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Work experience",
+   "items": [
+    [
+     "Junior Assistant",
+     "Degree, typing and 2 years of office work"
+    ],
+    [
+     "Assistant (Accounts)",
+     "B.Com and 2 years in accounts"
+    ],
+    [
+     "Junior Stenographer",
+     "Degree and shorthand 80 wpm. No experience mentioned"
+    ]
+   ],
+   "sec": 6
+  },
+  {
+   "type": "dates",
+   "title": "Last date",
+   "days": [
+    [
+     "December",
+     "29",
+     "Extended date"
+    ]
+   ],
+   "note": "Fee Rs. 1,000. No fee for SC, ST,\nPwBD and ex-servicemen."
+  },
+  {
+   "type": "end"
+  }
+ ]
+}

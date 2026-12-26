@@ -1,0 +1,68 @@
+{
+ "picture": "ferry",
+ "theme": 2,
+ "scenes": [
+  {
+   "type": "hook",
+   "tag": "Goa SSC",
+   "line1": "Do you know Konkani?",
+   "line2": "676 posts in Goa.",
+   "sub": "10th pass or ITI"
+  },
+  {
+   "type": "cards",
+   "title": "Two papers decide",
+   "items": [
+    [
+     "15-year residence",
+     "Certificate from the authority in Goa"
+    ],
+    [
+     "Employment Exchange card",
+     "Registration in Goa"
+    ]
+   ],
+   "warn": "Without them, do not spend money on the form"
+  },
+  {
+   "type": "cards",
+   "title": "Which post fits you?",
+   "items": [
+    [
+     "MTS, 507 posts",
+     "One year of work experience needed"
+    ],
+    [
+     "Light Vehicle Driver, 52",
+     "Licence. No past work asked"
+    ],
+    [
+     "Sailor, 42",
+     "Maritime School course and swimming"
+    ]
+   ],
+   "sec": 6
+  },
+  {
+   "type": "number",
+   "n": 4,
+   "label": "out of 10 in Konkani\nis the minimum for\nthe merit list",
+   "sec": 4
+  },
+  {
+   "type": "dates",
+   "title": "Last date",
+   "days": [
+    [
+     "January",
+     "4",
+     "2027"
+    ]
+   ],
+   "note": "No negative marking in the test.\nFee Rs. 200, OBC and EWS Rs. 100,\nSC and ST Rs. 50, PwD nil."
+  },
+  {
+   "type": "end"
+  }
+ ]
+}
