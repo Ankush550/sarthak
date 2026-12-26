@@ -1,5 +1,122 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
+JOB_CONTENT["ncs-young-professional-recruitment-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-26">Published: 26 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">The government runs Model Career Centres, where job seekers get counselling and meet employers. It now needs <strong>140 Young Professionals</strong> to run them, in 34 States and Union Territories. The pay is <strong>Rs. 60,000 a month</strong>. The work comes under the National Career Service (NCS) scheme of the Directorate General of Employment, Ministry of Labour and Employment.</p>
+<p style="font-size:20px;line-height:1.9;">You may choose only one State or UT, and you compete only with the people who chose the same one. So this page spends extra time on that choice. The online form closes on <strong>25 January 2027</strong>.</p>
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Organisation</th><td>Directorate General of Employment (DGE), Ministry of Labour and Employment</td></tr>
+<tr><th>Post</th><td>Young Professional (YP), NCS Scheme 2026</td></tr>
+<tr><th>Total Posts</th><td>140 (tentative)</td></tr>
+<tr><th>Last Date</th><td><strong>25 January 2027</strong></td></tr>
+<tr><th>Qualification</th><td>Postgraduate degree, or a bachelor’s degree of four years or more</td></tr>
+<tr><th>Experience</th><td>At least one year</td></tr>
+<tr><th>Age</th><td>22 to 35 years on the closing date</td></tr>
+<tr><th>Pay</th><td>Rs. 60,000 a month, and Rs. 2,000 for local travel</td></tr>
+<tr><th>Type of Job</th><td>Contract: 3 years, up to 5 in total</td></tr>
+<tr><th>Selection</th><td>Computer test (70%) and interview (30%)</td></tr>
+<tr><th>Fee</th><td>No fee is mentioned on the official page</td></tr>
+</table>
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You hold an M.A., M.Sc, MSW, MBA, B.Tech or another degree that fits, you have worked full time for a year, and you like dealing with people. Career guidance, placement or training work is close to these duties.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You want a permanent government post. This contract gives no right to one. A three-year B.A., B.Com or B.Sc alone is also not enough.</p>
+</div>
+<h2 style="font-size:36px;margin-top:40px;">Seats in Each State and UT</h2>
+<p style="font-size:20px;line-height:1.9;">These numbers are from Annexure-I. The department calls them tentative, so they can still change.</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Seats</th><th>States and UTs</th></tr>
+<tr><td>11</td><td>Odisha</td></tr>
+<tr><td>9 each</td><td>Rajasthan, Uttar Pradesh</td></tr>
+<tr><td>8</td><td>Andhra Pradesh</td></tr>
+<tr><td>7 each</td><td>Karnataka, Maharashtra, Tamil Nadu</td></tr>
+<tr><td>6 each</td><td>Jammu &amp; Kashmir, Telangana, West Bengal</td></tr>
+<tr><td>5 each</td><td>Assam, Bihar, Gujarat, Jharkhand, Madhya Pradesh</td></tr>
+<tr><td>4 each</td><td>Chhattisgarh, Nagaland</td></tr>
+<tr><td>3 each</td><td>Arunachal Pradesh, Kerala, Punjab</td></tr>
+<tr><td>2 each</td><td>Haryana, Ladakh, Meghalaya, Mizoram, Puducherry, Sikkim, Tripura, Uttarakhand</td></tr>
+<tr><td>1 each</td><td>Andaman &amp; Nicobar Islands, Delhi, Goa, Himachal Pradesh, Lakshadweep, Manipur</td></tr>
+</table>
+<h2 style="font-size:36px;margin-top:40px;">How to Choose Your One State</h2>
+<p style="font-size:20px;line-height:1.9;">A separate merit list is made for each State and UT. A good score in one place cannot be used in another. Ask yourself these three questions in this order:</p>
+<ol style="font-size:18px;line-height:1.8;">
+<li><strong>Which local language can I read, write and speak?</strong> The notice asks for the local language of the place you choose. This removes most options at once. Odisha has the most seats, but it is no use to you without Odia.</li>
+<li><strong>How many people can reach the interview?</strong> Up to five candidates are called for each seat. That means up to 55 in Odisha, up to 25 in Bihar and only up to 5 in Delhi.</li>
+<li><strong>Can I live anywhere in that State?</strong> You pick the State, but the department picks the city. It can also move you to another centre in the same State later.</li>
+</ol>
+<p style="font-size:20px;line-height:1.9;">An example: Neha lives in Delhi and speaks Hindi and Punjabi. Delhi has one seat, Punjab three and Rajasthan nine. If she reads and writes Punjabi well, Punjab is a real option. If she only speaks it, a Hindi-speaking State such as Rajasthan or Uttar Pradesh is safer. More seats do not promise less competition, because nobody knows yet how many people will apply where.</p>
+<h2 style="font-size:36px;margin-top:40px;">Who Can Apply</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Degree:</strong> a postgraduate degree, or a bachelor’s degree of at least four years, from a recognised university.</li>
+<li><strong>Marks:</strong> at least 50% in Class 10, in Class 12, in graduation and in post-graduation, wherever they apply to you. One weak result can stop you, even an old one from Class 10.</li>
+<li><strong>Experience:</strong> at least one year of relevant work. Internships, part-time work and work done as a part of a course do not count. For PhD holders, relevant research of up to three years may count.</li>
+<li><strong>Age:</strong> 22 to 35 years on the closing date for applications. The registration page mentions no age relaxation.</li>
+<li><strong>Skills:</strong> good English, Hindi or a regional language, and MS Office, mainly Excel and PowerPoint.</li>
+</ul>
+<h2 style="font-size:36px;margin-top:40px;">What You Will Do</h2>
+<p style="font-size:20px;line-height:1.9;">A Young Professional looks after a Model Career Centre or a Career Lounge. On a normal day this can mean counselling a student, calling local employers for vacancies, planning a job fair or helping people to register on the NCS portal. You also study the local job market and send reports. A few people may be placed at DGE or at the National Institute for Career Service instead.</p>
+<h2 style="font-size:36px;margin-top:40px;">Pay, Leave and Contract</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Rs. 60,000 a month. This already includes Rs. 500 for phone and internet.</li>
+<li>Rs. 2,000 a month for local travel.</li>
+<li>An annual increment of Rs. 5,000 if your work is satisfactory.</li>
+<li>18 days of leave in a year (1.5 days for each month), and the gazetted holidays of your place. Unused leave does not pass to the next year.</li>
+<li>Maternity leave as the law provides.</li>
+<li>The first contract is for three years, with three months of probation. It can be extended two times by one year.</li>
+</ul>
+<h2 style="font-size:36px;margin-top:40px;">The Computer Test</h2>
+<p style="font-size:20px;line-height:1.9;">The test has 100 marks and multiple-choice questions. All five parts carry 20 marks each:</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Part</th><th>What to study</th></tr>
+<tr><td>Computer knowledge</td><td>MS Office, internet, networking, cyber security, cloud, basics of AI</td></tr>
+<tr><td>English</td><td>Reading passage, grammar, vocabulary, error detection, para-jumbles</td></tr>
+<tr><td>General awareness and the field of work</td><td>Current affairs, NCS scheme, Model Career Centres, employment and skill schemes, Digital India, gig economy</td></tr>
+<tr><td>Data and maths</td><td>Tables and charts, percentage, ratio, average, interest, time and work</td></tr>
+<tr><td>Reasoning</td><td>Series, coding, blood relations, directions, syllogism, ranking</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">Reading about the NCS scheme helps you twice: it is in the third part of the test, and you can expect to need it in the interview too. The page does not give the test date, the time limit, the number of questions or a rule for wrong answers.</p>
+<p style="font-size:20px;line-height:1.9;">How the final score works: suppose you get 70 out of 100 in the test and 60 out of 100 in the interview. The test gives 49 points (70% of 70) and the interview gives 18 points (30% of 60). Your total is 67. Ten more marks in the test add 7 points, while ten more in the interview add only 3.</p>
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Read the guidelines on <a href="https://dge.gov.in" target="_blank" rel="nofollow noopener">dge.gov.in</a> first. The registration page itself asks you to do this.</li>
+<li>Open the <a href="https://ncs.gov.in/yp-registration" target="_blank" rel="nofollow noopener">Young Professional page of the NCS portal</a> and press “Apply Online”.</li>
+<li>Choose your State or UT with care, because only one is allowed.</li>
+<li>Enter your marks and work periods exactly as they are on your papers. A wrong detail can cancel your selection even after you join.</li>
+<li>Complete every part before you submit. Incomplete and late forms are rejected.</li>
+<li>Save a copy of the form. Do not wait for the last evening.</li>
+</ol>
+<h2 style="font-size:36px;margin-top:40px;">Papers to Keep Ready</h2>
+<p style="font-size:20px;line-height:1.9;">The page does not print a full list of papers, but it says that originals will be checked. From the conditions, you should have these at hand:</p>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Class 10 and Class 12 mark sheets, and proof of your date of birth</li>
+<li>Degree and mark sheets of all years</li>
+<li>Experience letters that show the start date, the end date and your work</li>
+<li>Later, a medical fitness certificate. Selected people must give it before they join</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">If your old employer gave no letter, ask for one this week. It can take an office some time to write one.</p>
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Details and Online Form</td><td><a href="https://ncs.gov.in/yp-registration" target="_blank" rel="nofollow noopener">NCS Young Professional Page</a></td></tr>
+<tr><td>Seats by State (PDF)</td><td><a href="https://ncs.gov.in/assets/pdf/yp-annexure-i-state-wise-vacancies.pdf" target="_blank" rel="nofollow noopener">Open Annexure-I</a></td></tr>
+<tr><td>Guidelines</td><td><a href="https://dge.gov.in" target="_blank" rel="nofollow noopener">dge.gov.in</a></td></tr>
+</table>
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. I have a three-year degree and five years of work. Can I apply?</h3>
+<p style="font-size:20px;line-height:1.9;">No, not with that degree alone. You need a postgraduate degree or a bachelor’s degree of four years or more.</p>
+<h3 style="font-size:22px;">2. Will this job become permanent?</h3>
+<p style="font-size:20px;line-height:1.9;">No. The page says clearly that it is a contract and gives no right to a regular government post. The longest period is five years.</p>
+<h3 style="font-size:22px;">3. Will I get money to travel to the interview?</h3>
+<p style="font-size:20px;line-height:1.9;">Yes, up to the sleeper-class train fare.</p>
+<h3 style="font-size:22px;">4. Can I ask for a posting in my own city?</h3>
+<p style="font-size:20px;line-height:1.9;">You can choose the State or UT only. DGE and its career institute decide the centre.</p>
+<p style="font-size:15px;color:#555;">Details on this page are based on the official NCS registration page and Annexure-I as available on 26 December 2026. We could not open the separate guidelines file on dge.gov.in, so points such as age relaxation, reservation and notice period are not covered here. Please check them in the <a href="https://dge.gov.in" target="_blank" rel="nofollow noopener">official guidelines</a> before you apply.</p>
+`;
+
 JOB_CONTENT["ladakh-lssssb-technical-posts-recruitment-2027"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-26">Published: 26 December 2026</time>

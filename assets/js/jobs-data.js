@@ -1,6 +1,39 @@
 // Auto structure: one object per job. Newest first.
 const JOBS_DATA = [
   {
+    "id": "ncs-young-professional-recruitment-2027",
+    "shortName": "NCS Young Professional",
+    "needShort": "PG or 4-year degree + 1 year of work",
+    "title": "NCS Young Professional Recruitment 2027 – 140 Posts",
+    "organization": "Directorate General of Employment, Ministry of Labour and Employment",
+    "image": "NCS-Young-Professional-2027.jpg",
+    "totalPosts": 140,
+    "lastDate": "2027-01-25",
+    "lastDateDisplay": "25 January 2027",
+    "validThrough": "2027-01-25T23:59:00+05:30",
+    "employmentType": "CONTRACTOR",
+    "salary": "Rs. 60,000 a month + Rs. 2,000 for local travel",
+    "location": "34 States and UTs",
+    "addressRegion": "India",
+    "qualification": "Postgraduate degree, or bachelor's degree of 4 years or more, with 50% marks and 1 year of experience",
+    "ageLimit": "22 to 35 Years",
+    "fee": "No fee is mentioned on the official page",
+    "description": "140 Young Professionals for Model Career Centres in 34 States and UTs. Rs. 60,000 a month, contract up to 5 years. Choose one State. Apply by 25 January 2027.",
+    "category": "Central Government Jobs",
+    "applyLink": "https://ncs.gov.in/yp-registration",
+    "officialNotification": "https://ncs.gov.in/yp-registration",
+    "officialWebsite": "https://ncs.gov.in",
+    "fits": [
+      "be",
+      "pg",
+      "mba"
+    ],
+    "addressCountry": "IN",
+    "status": "open",
+    "isNew": true,
+    "datePosted": "2026-12-26"
+  },
+  {
     "id": "ladakh-lssssb-technical-posts-recruitment-2027",
     "shortName": "Ladakh Technical Posts",
     "needShort": "12th + course, diploma or degree, Ladakh",
