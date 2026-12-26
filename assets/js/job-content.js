@@ -1,5 +1,240 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
+JOB_CONTENT["kerala-assistant-personnel-officer-223-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-26">Published: 26 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">The Kerala State Cashew Development Corporation needs <strong>one Assistant Personnel Officer</strong>, and Kerala PSC is taking the applications. This is an office job about workers: attendance, leave, wages, complaints and labour law are the usual subjects of a personnel department.</p>
+<p style="font-size:20px;line-height:1.9;">The notice asks for a degree plus one more qualification: MSW, M.A. Sociology or LL.B. It does not ask for any work experience, and there is no fee. The last date is <strong>20 January 2027</strong>, up to midnight.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Recruiting Body</th><td>Kerala Public Service Commission</td></tr>
+<tr><th>Employer</th><td>Kerala State Cashew Development Corporation Limited</td></tr>
+<tr><th>Category No.</th><td>223/2026</td></tr>
+<tr><th>Total Posts</th><td>1</td></tr>
+<tr><th>Last Date</th><td><strong>20 January 2027</strong> (Wednesday), midnight</td></tr>
+<tr><th>Education</th><td>Degree + MSW, M.A. Sociology or LL.B.</td></tr>
+<tr><th>Experience</th><td>None asked for</td></tr>
+<tr><th>Age</th><td>18 to 40; born from 2 January 1986 to 1 January 2008</td></tr>
+<tr><th>Pay Scale</th><td>Rs. 17,550 to Rs. 35,450</td></tr>
+<tr><th>Fee</th><td>None</td></tr>
+</table>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You studied social work with labour or personnel subjects, sociology, or law with labour law, and you want a job in the human resources side of a state company.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You need a job soon. There is a single post, no test date is given, and a selection through PSC can take long. Treat this form as one of several, not as your only plan.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Three Ways to Be Eligible</h2>
+<p style="font-size:20px;line-height:1.9;">Everybody needs a degree from a recognised university. On top of that, one of these three is enough:</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Course</th><th>What the notice wants</th><th>What to check on your papers</th></tr>
+<tr><td>MSW</td><td>Specialisation in Personnel Management, Industrial Relations and Labour Welfare</td><td>The specialisation on your mark list or certificate</td></tr>
+<tr><td>M.A.</td><td>Sociology</td><td>The subject name; no specialisation is asked for</td></tr>
+<tr><td>LL.B.</td><td>Specialisation in Labour Laws</td><td>Papers or a certificate that show labour law</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">Qualifications that the Government has accepted as equal or higher can also count. In that case PSC can ask you for the Government order, so find it before you apply.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Check Your Case With These Examples</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Meera</strong> has a B.A. and an M.A. in Sociology. She finished last year and has never worked. She fits the notice.</li>
+<li><strong>Joseph</strong> has an MSW in Medical and Psychiatric Social Work. The notice names another specialisation, so he should ask PSC before he applies.</li>
+<li><strong>Fathima</strong> has a B.Com and an LL.B. She studied labour law as papers, but her certificate does not show a specialisation. She should ask PSC whether her mark lists are enough.</li>
+<li><strong>Arun</strong> has an MBA in Human Resources. An MBA is not in the list. He would need a Government order that treats it as equal.</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">A wrong claim is not a small matter. PSC can take action against a candidate whose claim is false. If your case is like that of Joseph, Fathima or Arun, a written reply from PSC is worth more than advice from a friend.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age Limit</h2>
+<p style="font-size:20px;line-height:1.9;">The youngest candidate can be born on 1 January 2008 and the oldest on 2 January 1986. Both days are included. SC, ST and OBC candidates get the usual PSC relaxation. A person who worked in this Corporation on a provisional basis can get back the length of that service, up to five years, with a certificate. Its regular employees do not get this benefit.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Is One Vacancy Worth a Form?</h2>
+<p style="font-size:20px;line-height:1.9;">It costs nothing to apply, and the ranked list has a life of its own. It stays valid for at least one year and at most three years, and PSC can use it for new vacancies that the Corporation reports in that time. So the second or third person on the list also has some chance. How many vacancies will come, nobody can say today.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Selection and What to Study</h2>
+<p style="font-size:20px;line-height:1.9;">The notice speaks of a written, OMR or online test, if PSC decides to hold one. You will then have to <strong>confirm</strong> in your PSC profile that you will write it. Without this confirmation the application is rejected. The admission ticket can be downloaded in the last 15 days before the test.</p>
+<p style="font-size:20px;line-height:1.9;">We did not see a syllabus in the notice. This is our own suggestion for a start, not an official list:</p>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Wages, bonus, gratuity, provident fund and employees’ state insurance</li>
+<li>Factories, working hours, leave and safety of workers</li>
+<li>Trade unions, disputes and how they are settled</li>
+<li>Recruitment, training, discipline and welfare in an office or factory</li>
+<li>Kerala general knowledge and current affairs</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Go to <a href="https://www.keralapsc.gov.in" target="_blank" rel="nofollow noopener">keralapsc.gov.in</a>. New candidates must first complete One Time Registration.</li>
+<li>Log in and look for Category No. 223/2026.</li>
+<li>Add your degree and your MSW, M.A. or LL.B. to the profile before you press Apply Now. A submitted application cannot be changed.</li>
+<li>See that your photo carries your name and the date at the bottom. For a new profile, use a photo from the last six months.</li>
+<li>Open "My applications" and save a copy for your records. Note your User ID too.</li>
+</ol>
+<p style="font-size:20px;line-height:1.9;">Do this a few days before 20 January. Later, look at the messages in your profile: if PSC asks for a document there, it must be uploaded in the time given.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents to Keep Ready</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Degree certificate and mark lists</li>
+<li>MSW, M.A. or LL.B. certificate, with mark lists that show the specialisation</li>
+<li>SSLC book, for age and community</li>
+<li>Community certificate; non-creamy-layer certificate for OBC</li>
+<li>Aadhaar card, if you have one, as identity proof in the profile</li>
+<li>Government order on equal qualification, only if you need it</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Pay and Probation</h2>
+<p style="font-size:20px;line-height:1.9;">The scale printed in the notice is Rs. 17,550 to Rs. 35,450. The notice does not give the full monthly salary with allowances, so we cannot tell you the amount in hand. Probation follows the recruitment rules of the Corporation; its length is not printed.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online</td><td><a href="https://www.keralapsc.gov.in" target="_blank" rel="nofollow noopener">Open Kerala PSC</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-223-26.pdf" target="_blank" rel="nofollow noopener">Open Notice (PDF)</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. Can a fresher apply?</h3>
+<p style="font-size:20px;line-height:1.9;">Yes. The notice does not ask for experience.</p>
+<h3 style="font-size:22px;">2. Can I apply with only a B.A. in Sociology?</h3>
+<p style="font-size:20px;line-height:1.9;">No. The notice asks for a degree and, in addition, an M.A. in Sociology, an MSW or an LL.B.</p>
+<h3 style="font-size:22px;">3. Can people from other states apply?</h3>
+<p style="font-size:20px;line-height:1.9;">We found no residence condition in the English text. PSC also has General Conditions, and the notice does not say how much Malayalam is needed. Ask PSC about both.</p>
+<h3 style="font-size:22px;">4. Where will the office be?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice does not name the place of posting.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page come from the Kerala PSC notice for Category 223/2026, as available on 26 December 2026. Please match them with the <a href="https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-223-26.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
+JOB_CONTENT["kerala-rubbermark-recruitment-224-226-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-26">Published: 26 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">RUBBERMARK, the co-operative federation that markets rubber in Kerala, needs people for its <strong>fertilizer business</strong>. Kerala PSC has put out three notices with <strong>4 posts</strong>: three Mixingyard Supervisors and one Deputy Manager.</p>
+<p style="font-size:20px;line-height:1.9;">For the supervisor post, a 10th pass (SSLC) is enough on paper. But there is a condition that decides everything: <strong>five years in a fertilizer mixing unit</strong>, with a certificate uploaded along with the form. The last date is <strong>20 January 2027</strong>, and there is no fee.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Recruiting Body</th><td>Kerala Public Service Commission</td></tr>
+<tr><th>Employer</th><td>Kerala State Co-operative Rubber Marketing Federation Limited (RUBBERMARK)</td></tr>
+<tr><th>Category Numbers</th><td>224/2026, 225/2026 and 226/2026</td></tr>
+<tr><th>Total Posts</th><td>4</td></tr>
+<tr><th>Last Date</th><td><strong>20 January 2027</strong> (Wednesday), midnight</td></tr>
+<tr><th>Experience</th><td>5 years for every post</td></tr>
+<tr><th>Fee</th><td>None</td></tr>
+<tr><th>Selection Area</th><td>Whole state</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Mixingyard Supervisor: Two Notices</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th></th><th>225/2026</th><th>226/2026</th></tr>
+<tr><td>Who can apply</td><td>General category</td><td>Staff of RUBBERMARK member societies</td></tr>
+<tr><td>Posts</td><td>2</td><td>1</td></tr>
+<tr><td>Education</td><td>SSLC</td><td>SSLC</td></tr>
+<tr><td>Experience</td><td>5 years in a fertilizer mixing unit</td><td>The same, and 3 years of regular service in the society</td></tr>
+<tr><td>Age</td><td>18 to 44</td><td>18 to 50</td></tr>
+<tr><td>Born from</td><td>2 January 1982</td><td>2 January 1976</td></tr>
+<tr><td>Born up to</td><td>1 January 2008</td><td>1 January 2008</td></tr>
+<tr><td>Pay scale printed</td><td>Rs. 4,820 to 12,260</td><td>Rs. 4,820 to 12,260</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Deputy Manager (Fertilizer): 224/2026</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Posts</th><td>1 (general category)</td></tr>
+<tr><th>Education</th><td>PG in Commerce, Chemistry or Business Administration, or a degree in Agriculture</td></tr>
+<tr><th>Experience</th><td>5 years at supervisor level in marketing fertilizer and farm inputs</td></tr>
+<tr><th>Age</th><td>18 to 44; born from 2 January 1982 to 1 January 2008</td></tr>
+<tr><th>Pay scale printed</th><td>Rs. 9,540 to Rs. 23,500</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">"General category" here does not mean the unreserved class. It means that you do not have to work in a member society. The reservation rules of Kerala apply to both lists.</p>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You already work, or have worked, in a unit that mixes or sells fertilizer, and the owner or manager will sign your certificate.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You are 10th pass without this experience. Work in a shop, on a farm or in another factory is not what the notice describes. A form without the right certificate will be rejected.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">The Experience Certificate, Step by Step</h2>
+<p style="font-size:20px;line-height:1.9;">Most forms for these posts will succeed or fail on one sheet of paper. PSC has printed its own format in the notice. An ordinary letter on company paper may not cover all the points, so print the format and take it with you.</p>
+<ol style="font-size:18px;line-height:1.8;">
+<li><strong>Fill in the unit.</strong> The sheet asks for the name of the firm, its registration number and date, and the office that registered it.</li>
+<li><strong>Fill in your work.</strong> It needs the name of your post, your pay for a day or a month, and the exact dates from and to.</li>
+<li><strong>Mark the kind of work.</strong> Regular, temporary, apprentice, trainee and casual are all printed as choices. Strike off those that do not apply.</li>
+<li><strong>Get the first signature.</strong> The employer signs with date, name, post and office seal.</li>
+<li><strong>Get the second signature.</strong> An officer who has the legal power to inspect the registers of that unit must also certify the entry, with a seal.</li>
+<li><strong>Scan and upload it</strong> together with the application. Sending it later does not help.</li>
+</ol>
+<p style="font-size:20px;line-height:1.9;">The second signature is the slow one, because an officer has to compare your entry with a register. If you start in the second week of January, you may not finish by the 20th. Go to the unit this week and ask which officer inspects it.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Count Your Five Years</h2>
+<p style="font-size:20px;line-height:1.9;">Add up only the time that a register can prove. Two examples:</p>
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Biju</strong> worked in a mixing unit from 1 March 2019 to 30 June 2022, which is 3 years and 4 months. He joined another unit on 1 April 2024 and is still there. By 1 January 2027 that adds 2 years and 9 months. His total is 6 years and 1 month, and he needs a certificate from <strong>each</strong> unit.</li>
+<li><strong>Latha</strong> has worked in one unit since 1 June 2022. By 20 January 2027 she has about 4 years and 7 months. She is short of five years and is not eligible this time.</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Extra Rules for Society Staff (226/2026)</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>You need three years of regular service, in any post, in a society that is a member of RUBBERMARK. This is counted on the day you apply.</li>
+<li>You must still be working in a member society on the day you are appointed. Do not resign while you wait.</li>
+<li>A service certificate from the Assistant Registrar (General) of the Co-operative Department must go up with the form, next to the experience certificate.</li>
+<li>The upper age is already 50 here, and the usual age relaxation does not apply to this notice.</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Age Relaxation for 224 and 225</h2>
+<p style="font-size:20px;line-height:1.9;">SC, ST and OBC candidates get the usual PSC relaxation in these two notices, but nobody can be older than 50. Provisional staff of some co-operative institutions, who came through the Employment Exchange, can also get up to five years. The notice names the Government order for this.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Selection</h2>
+<p style="font-size:20px;line-height:1.9;">PSC may call candidates for a written, OMR or online test. The message comes to your PSC profile, and you must confirm there that you will write the test. Those who do not confirm are rejected. The admission ticket opens in the last 15 days before the test. No date or syllabus is given in the notices.</p>
+<p style="font-size:20px;line-height:1.9;">The ranked lists stay in force for one to three years. New vacancies in that time are shared equally between the general and the society list.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open <a href="https://www.keralapsc.gov.in" target="_blank" rel="nofollow noopener">keralapsc.gov.in</a> and log in, or complete One Time Registration.</li>
+<li>Choose the right category number. The two supervisor notices have the same post name, so look at the number and not only at the name.</li>
+<li>Upload the experience certificate. For 226/2026, add the service certificate.</li>
+<li>Read everything again and submit. You cannot change or delete the form afterwards.</li>
+<li>Save a copy from "My applications".</li>
+</ol>
+<p style="font-size:20px;line-height:1.9;">Use one PSC profile only. Candidates with more than one profile can lose their claim.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>SSLC book</li>
+<li>For Deputy Manager: PG or Agriculture degree certificate and mark lists</li>
+<li>Experience certificate in the PSC format, one from each unit</li>
+<li>Service certificate, only for 226/2026</li>
+<li>Community certificate, and non-creamy-layer certificate for OBC</li>
+<li>Aadhaar card, if you have one</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">A Word About the Pay</h2>
+<p style="font-size:20px;line-height:1.9;">The scales in these notices look small. We have written them exactly as PSC has printed them. The notices do not explain which allowances are added or whether a new scale is planned, so ask RUBBERMARK about the real monthly salary before you leave a job. Probation is one year on duty within two years.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online</td><td><a href="https://www.keralapsc.gov.in" target="_blank" rel="nofollow noopener">Open Kerala PSC</a></td></tr>
+<tr><td>Deputy Manager, 224/2026</td><td><a href="https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-224-26-.pdf" target="_blank" rel="nofollow noopener">Open Notice (PDF)</a></td></tr>
+<tr><td>Supervisor, general, 225/2026</td><td><a href="https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-225-26.pdf" target="_blank" rel="nofollow noopener">Open Notice (PDF)</a></td></tr>
+<tr><td>Supervisor, society staff, 226/2026</td><td><a href="https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-226-26.pdf" target="_blank" rel="nofollow noopener">Open Notice (PDF)</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. Can a 10th pass fresher apply?</h3>
+<p style="font-size:20px;line-height:1.9;">No. Five years in a fertilizer mixing unit are needed.</p>
+<h3 style="font-size:22px;">2. Does casual work in a mixing unit count?</h3>
+<p style="font-size:20px;line-height:1.9;">The PSC format has "casual" as one of its choices. But the work must be found in the register of the unit, and an officer must certify it.</p>
+<h3 style="font-size:22px;">3. Can society staff apply under 225/2026 too?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice for 225/2026 is open to all qualified candidates. Each category number needs its own application.</p>
+<h3 style="font-size:22px;">4. Is there an application fee?</h3>
+<p style="font-size:20px;line-height:1.9;">No, for none of the three.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page come from the Kerala PSC notices for Category <a href="https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-224-26-.pdf" target="_blank" rel="nofollow noopener">224/2026</a>, <a href="https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-225-26.pdf" target="_blank" rel="nofollow noopener">225/2026</a> and <a href="https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-226-26.pdf" target="_blank" rel="nofollow noopener">226/2026</a>, as available on 26 December 2026. Please read the notice of your post before you apply.</p>
+`;
+
 JOB_CONTENT["ladakh-lssssb-technical-posts-recruitment-2027"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-26">Published: 26 December 2026</time>
