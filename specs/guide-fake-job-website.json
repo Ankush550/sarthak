@@ -1,0 +1,91 @@
+{
+ "picture": "website",
+ "theme": 2,
+ "scenes": [
+  {
+   "type": "hook",
+   "tag": "2-minute check",
+   "line1": "Is this job website",
+   "line2": "real or fake?",
+   "sub": "Look at four things\nbefore you pay"
+  },
+  {
+   "type": "cards",
+   "title": "1. Read the address",
+   "items": [
+    [
+     ".gov.in or .nic.in",
+     "Most government sites"
+    ],
+    [
+     ".bank.in, .co.in or .in",
+     "Many banks and PSUs"
+    ],
+    [
+     "gov-in.com, govt.org",
+     "Not government addresses"
+    ]
+   ],
+   "warn": "A lock sign does not prove a site is real",
+   "sec": 6
+  },
+  {
+   "type": "cards",
+   "title": "Three more checks",
+   "items": [
+    [
+     "2. Is it on the main site?",
+     "Search the department's own website"
+    ],
+    [
+     "3. Is there a number?",
+     "Advertisement number, date, signature"
+    ],
+    [
+     "4. Where does the fee go?",
+     "Personal UPI ID? Stop"
+    ]
+   ],
+   "sec": 6
+  },
+  {
+   "type": "cards",
+   "title": "Words that cheats use",
+   "items": [
+    [
+     "\"Pay by this evening\""
+    ],
+    [
+     "\"Permanent job, only Rs. 2,500\""
+    ],
+    [
+     "\"Download this app\""
+    ]
+   ],
+   "warn": "They want you to hurry. Do not.",
+   "sec": 5
+  },
+  {
+   "type": "cards",
+   "title": "Already lost money?",
+   "items": [
+    [
+     "Call 1930 at once"
+    ],
+    [
+     "cybercrime.gov.in",
+     "File a complaint"
+    ],
+    [
+     "Do not delete the chat",
+     "It is your evidence"
+    ]
+   ],
+   "sec": 5
+  },
+  {
+   "type": "end",
+   "title": "Full guide and\nofficial links"
+  }
+ ]
+}

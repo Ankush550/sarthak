@@ -1,0 +1,99 @@
+{
+ "picture": "dam",
+ "theme": 1,
+ "scenes": [
+  {
+   "type": "hook",
+   "tag": "NHPC, Faridabad",
+   "line1": "Your 10th marks",
+   "line2": "count here too.",
+   "sub": "136 apprentice seats for\nITI, diploma and degree"
+  },
+  {
+   "type": "steps",
+   "title": "ITI: find your score",
+   "items": [
+    [
+     "30% of your 10th marks",
+     "62% in 10th gives 18.6"
+    ],
+    [
+     "70% of your ITI marks",
+     "80% in ITI gives 56"
+    ]
+   ],
+   "warn": "This example: 74.6. No interview",
+   "sec": 5.6
+  },
+  {
+   "type": "number",
+   "n": 136,
+   "label": "seats, one year",
+   "bars": [
+    [
+     "ITI Computer Operator",
+     25
+    ],
+    [
+     "ITI Draughtsman, Civil",
+     15
+    ],
+    [
+     "HR (MBA or MSW)",
+     15
+    ]
+   ],
+   "sec": 3.8
+  },
+  {
+   "type": "steps",
+   "title": "Two portals, in this order",
+   "items": [
+    [
+     "NAPS or NATS",
+     "NAPS for ITI, NATS for diploma and degree"
+    ],
+    [
+     "nhpcindia.com",
+     "Career, then Engagement of Apprentice"
+    ]
+   ],
+   "warn": "Step 1 alone is not an application",
+   "sec": 5.4
+  },
+  {
+   "type": "cards",
+   "title": "Who cannot apply",
+   "items": [
+    [
+     "Already did an apprenticeship"
+    ],
+    [
+     "Final result still awaited"
+    ],
+    [
+     "Passed over 5 years ago",
+     "For degree and diploma holders"
+    ]
+   ],
+   "sec": 4.4
+  },
+  {
+   "type": "dates",
+   "title": "Last date",
+   "days": [
+    [
+     "January",
+     "5",
+     "5 PM"
+    ]
+   ],
+   "note": "Rs. 12,000 to Rs. 15,000 a month.\nFaridabad first, then Haryana, then others.\nTraining only, not a permanent job.",
+   "sec": 4.6
+  },
+  {
+   "type": "end",
+   "sec": 3.2
+  }
+ ]
+}

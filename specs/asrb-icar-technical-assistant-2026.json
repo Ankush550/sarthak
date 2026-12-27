@@ -1,0 +1,89 @@
+{
+ "picture": "farm",
+ "theme": 0,
+ "scenes": [
+  {
+   "type": "hook",
+   "tag": "ICAR Technical Assistant",
+   "line1": "Missed this form?",
+   "line2": "You get a second chance.",
+   "sub": "1,393 posts. The last date\nhas moved."
+  },
+  {
+   "type": "dates",
+   "title": "The new last date",
+   "days": [
+    [
+     "December",
+     "17",
+     "Old date"
+    ],
+    [
+     "January",
+     "6",
+     "11:59 PM"
+    ]
+   ],
+   "note": "Your age and degree are still\ncounted on 17 December 2026.",
+   "sec": 4.6
+  },
+  {
+   "type": "number",
+   "n": 1393,
+   "label": "posts across India",
+   "bars": [
+    [
+     "Agriculture",
+     772
+    ],
+    [
+     "Computers and IT",
+     181
+    ],
+    [
+     "Animal Science",
+     124
+    ]
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Not from agriculture?",
+   "items": [
+    [
+     "BCA or B.Sc IT",
+     "Information Technology group"
+    ],
+    [
+     "Library Science degree",
+     "59 posts"
+    ],
+    [
+     "Engineering diploma",
+     "Civil, Electrical, Mechanical, Electronics"
+    ]
+   ],
+   "warn": "A plain B.A. or B.Com is not accepted",
+   "sec": 6
+  },
+  {
+   "type": "steps",
+   "title": "Two exams, no interview",
+   "items": [
+    [
+     "Prelims, February 2027",
+     "25 of 100 questions are on agriculture"
+    ],
+    [
+     "Mains",
+     "Only your own subject"
+    ]
+   ],
+   "warn": "IT or diploma? Learn basic crops and soil too",
+   "sec": 5.6
+  },
+  {
+   "type": "end"
+  }
+ ]
+}
