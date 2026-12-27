@@ -7499,3 +7499,263 @@ JOB_CONTENT["sbi-market-research-process-analyst-2026"] = `
 <p style="font-size:15px;color:#555;">Details on this page are based on the recruitment notice and public listings available on 23 December 2026. Please match dates, fee and eligibility with the <a href="https://sbi.bank.in/documents/77530/57941334/22122026_DRAFT+ADVT+_SCO+_37.pdf/56b7f3dc-3371-9845-cd5b-1315ed4ba13b?t=1797933817281" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
 `;
 
+JOB_CONTENT["isi-apprentice-recruitment-2026-27"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-27">Published: 27 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">The Indian Statistical Institute (ISI) will take <strong>52 apprentices</strong> for one year. You do not need to be a statistics student. Fourteen places are open to graduates of any subject, and there are places for B.Com, library science, computer, civil and electrical candidates too.</p>
+<p style="font-size:20px;line-height:1.9;">This is paid training, not a permanent job. The online form closes on <strong>21 January 2027</strong>, but a printed copy must also reach the centre, and the notice gives two different dates for it. We explain below how to stay safe.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Institute</th><td>Indian Statistical Institute (ISI)</td></tr>
+<tr><th>Advertisement No.</th><td>ISI/Apprenticeship/2026-27/01, dated 8 December 2026</td></tr>
+<tr><th>Total Places</th><td>52 (the institute can change the number)</td></tr>
+<tr><th>Training Period</th><td>12 months from the day the contract is signed</td></tr>
+<tr><th>Online Form</th><td>Until <strong>21 January 2027</strong></td></tr>
+<tr><th>Printed Copy</th><td>17 or 28 January 2027: see the warning below</td></tr>
+<tr><th>Age</th><td>18 to 25 years on the last day of application</td></tr>
+<tr><th>Stipend</th><td>Rs. 12,300 a month (degree) or Rs. 10,900 a month (diploma)</td></tr>
+<tr><th>Fee</th><td>No fee is mentioned in the notice</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Places by Subject and City</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Code and section</th><th>Kolkata</th><th>Delhi</th><th>Bengaluru</th><th>Chennai</th><th>North-East</th><th>Total</th></tr>
+<tr><td>A-01 Library, Museum, Archive</td><td>7</td><td>2</td><td>3</td><td>1</td><td>1</td><td>14</td></tr>
+<tr><td>A-02 Accounts and Audit</td><td>5</td><td>-</td><td>-</td><td>1</td><td>1</td><td>7</td></tr>
+<tr><td>A-03 Administrative Services</td><td>9</td><td>2</td><td>1</td><td>1</td><td>1</td><td>14</td></tr>
+<tr><td>A-04 Computer Networking, IT</td><td>-</td><td>-</td><td>-</td><td>2</td><td>3</td><td>5</td></tr>
+<tr><td>A-05 Civil Engineering</td><td>2</td><td>2</td><td>-</td><td>-</td><td>-</td><td>4</td></tr>
+<tr><td>A-06 Electrical Engineering</td><td>6</td><td>2</td><td>-</td><td>-</td><td>-</td><td>8</td></tr>
+<tr><td><strong>Total</strong></td><td>29</td><td>8</td><td>4</td><td>5</td><td>6</td><td>52</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">The notice writes “ISI NE” for the North-East centre, and names ISI Tezpur (Assam) in the list of centres for the printed form. It does not show how many places are for SC, ST, OBC, EWS or PwBD candidates.</p>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You passed your degree or diploma in 2024, 2025 or 2026, you are not older than 25, and you want one year of office or technical experience in a known national institute.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You passed in 2023 or earlier, you have already done an apprenticeship, or you need a hostel. The first two are not allowed, and the institute gives no room.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Who Can Apply for Which Code</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Your qualification</th><th>Code</th></tr>
+<tr><td>Any bachelor’s degree (B.A., B.Sc, B.Com and others)</td><td>A-03</td></tr>
+<tr><td>Bachelor’s degree in Commerce</td><td>A-02 or A-03</td></tr>
+<tr><td>Bachelor’s or master’s degree in Library Science, Museology or Archives</td><td>A-01</td></tr>
+<tr><td>BCA, B.Sc (CS or IT) or Diploma in IT</td><td>A-04</td></tr>
+<tr><td>B.E., B.Tech or Diploma in Civil Engineering</td><td>A-05</td></tr>
+<tr><td>B.E., B.Tech or Diploma in Electrical Engineering</td><td>A-06</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">These rules are for everybody:</p>
+<ul style="font-size:18px;line-height:1.8;">
+<li>You must be a citizen of India.</li>
+<li>The degree or diploma must be completed in 2024, 2025 or 2026.</li>
+<li>You must not have done an apprenticeship before, and must not be doing one now.</li>
+<li>Apply for <strong>one code only</strong>. If you apply for two, the institute rejects you.</li>
+<li>SC, ST, OBC (non-creamy layer) and PwBD candidates get age relaxation under central government rules. Attach a copy of the certificate.</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Warning: Two Dates for the Printed Form</h2>
+<p style="font-size:20px;line-height:1.9;">The first page of the notice says that the printed form must reach the centre by <strong>28 January 2027</strong>. The “How to Apply” part says that it should be sent by <strong>17 January 2027</strong>. The second date is even before the last date of the online form.</p>
+<p style="font-size:20px;line-height:1.9;">Until the institute corrects this, work with the earlier date. 17 January is a Sunday, so try to have your envelope at the centre by Friday, 15 January. A simple plan:</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Day</th><th>What to do</th></tr>
+<tr><td>By 2 January</td><td>Choose the code and city, collect mark sheets and photos</td></tr>
+<tr><td>By 5 January</td><td>Fill in the online form and print it</td></tr>
+<tr><td>By 7 January</td><td>Sign the copies and send the envelope by Speed Post</td></tr>
+<tr><td>15 January</td><td>Check on the India Post website that it has arrived</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">Late forms are rejected even when the post office is at fault. If you read this after 15 January, write to the institute before you give up, because the first page still says 28 January.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Can You Live on the Stipend?</h2>
+<p style="font-size:20px;line-height:1.9;">A graduate gets Rs. 12,300 a month, which is Rs. 1,47,600 in the year. A diploma apprentice gets Rs. 10,900, or Rs. 1,30,800 in the year. Half of it is the government share, and it goes straight to your bank account. That account must be in your own name and linked with Aadhaar for direct benefit transfer (DBT).</p>
+<p style="font-size:20px;line-height:1.9;">There is no hostel, no quarters and no travel money. So the city matters more than the code. <strong>Priya</strong>, a B.A. graduate who lives with her parents in Kolkata, can save a part of the stipend. <strong>Karthik</strong>, a B.Com graduate from Madurai, would have to pay rent in Chennai. He should ask about room rents first and then decide.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How the Selection Works</h2>
+<p style="font-size:20px;line-height:1.9;">The merit list is made from your percentage in the qualifying degree or diploma. If two people have the same percentage, the one with the better marks in the course before it is placed higher. The notice also has the words “written test / skill test (if any)”, but it does not describe a test.</p>
+<p style="font-size:20px;line-height:1.9;">Selected people are called for a check of their original papers. You also need a medical fitness certificate from a doctor of a government or municipal hospital. After the engagement letter you have only <strong>7 days</strong> to join.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Read the <a href="https://www.isical.ac.in/isical_web/admin/uploads/jobs/20261211_180522_168ed5_Detailed_advertisement-for-website.pdf" target="_blank" rel="nofollow noopener">official notice</a> and choose one code.</li>
+<li>Fill in the <a href="https://forms.gle/DPwrUNHgfgiQT5Db8" target="_blank" rel="nofollow noopener">Google Form</a> given in the notice, by 21 January 2027. A form cannot be changed after you submit it.</li>
+<li>Print the filled form. Paste a recent passport photo on the first page and sign it.</li>
+<li>Add self-attested copies of your certificates, mark sheets, age proof and category certificate.</li>
+<li>Write “Application for the engagement of Apprentices” and your post code, for example A-03, on the envelope.</li>
+<li>Send it to the ISI centre concerned. The notice does not print the postal addresses, so take the address from the website of the institute.</li>
+<li>Keep the postal receipt and use the same email and mobile number until the process is over.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Papers for the Document Check</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>10th and 12th certificates and mark sheets</li>
+<li>Degree or diploma certificate and mark sheets</li>
+<li>Caste certificate, if you use one</li>
+<li>Aadhaar card and a passport photo</li>
+<li>Two copies of your bank passbook or cheque book</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Online Form</td><td><a href="https://forms.gle/DPwrUNHgfgiQT5Db8" target="_blank" rel="nofollow noopener">Open Google Form</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://www.isical.ac.in/isical_web/admin/uploads/jobs/20261211_180522_168ed5_Detailed_advertisement-for-website.pdf" target="_blank" rel="nofollow noopener">Open Notice (PDF)</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://www.isical.ac.in" target="_blank" rel="nofollow noopener">isical.ac.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. Will ISI give me a job after the year?</h3>
+<p style="font-size:20px;line-height:1.9;">No promise is made. The notice says clearly that the institute has no duty to offer regular or contract work after the training.</p>
+<h3 style="font-size:22px;">2. Can final-year students apply?</h3>
+<p style="font-size:20px;line-height:1.9;">The course must be completed in 2024, 2025 or 2026. A student who will pass in 2027 does not fit this rule.</p>
+<h3 style="font-size:22px;">3. Can ITI holders apply?</h3>
+<p style="font-size:20px;line-height:1.9;">No code in this notice is for ITI. The lowest qualification is a diploma in IT, Civil or Electrical.</p>
+<h3 style="font-size:22px;">4. Whom can I ask?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice gives one email address for questions: ksatpathy@isical.ac.in. It gives no phone number, and it says that questions about results in between will not be answered.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notice as available on 27 December 2026. Please match dates, places and eligibility with the <a href="https://www.isical.ac.in/isical_web/admin/uploads/jobs/20261211_180522_168ed5_Detailed_advertisement-for-website.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
+JOB_CONTENT["jkssb-various-posts-04-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-27">Published: 27 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">A notice from May 2026 has come back to life. JKSSB has opened the form for <strong>130 posts</strong> of Advertisement 04 of 2026 again, from 16 December 2026 to <strong>14 January 2027</strong>. If you open the old PDF you will see 21 July 2026 as the last date. That date is over, but the new one is official.</p>
+<p style="font-size:20px;line-height:1.9;">Most of the seats are for people who work with their hands: printing press staff, weavers, electricians and plumbers. Library, laboratory and horticulture graduates have seats too. You need a Jammu and Kashmir domicile certificate.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Organisation</th><td>Jammu and Kashmir Services Selection Board (JKSSB)</td></tr>
+<tr><th>Advertisement No.</th><td>04 of 2026, dated 25 May 2026</td></tr>
+<tr><th>New Dates</th><td>Notice of 19 November 2026</td></tr>
+<tr><th>Total Posts</th><td>130 (the number can go up or down)</td></tr>
+<tr><th>Form and Fee</th><td>16 December 2026 to <strong>14 January 2027, 11:59 PM</strong></td></tr>
+<tr><th>Fee</th><td>Rs. 600 | SC, ST-1, ST-2, EWS and PwBD: Rs. 500</td></tr>
+<tr><th>Selection</th><td>One written exam</td></tr>
+<tr><th>Who Can Apply</th><td>People with a J&K domicile certificate</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Seats by Department</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Department</th><th>Posts</th></tr>
+<tr><td>ARI and Trainings (Government Presses)</td><td>42</td></tr>
+<tr><td>Industries and Commerce</td><td>34</td></tr>
+<tr><td>Home</td><td>21</td></tr>
+<tr><td>Agriculture Production</td><td>17</td></tr>
+<tr><td>Higher Education</td><td>15</td></tr>
+<tr><td>Law, Justice and Parliamentary Affairs</td><td>1</td></tr>
+<tr><td><strong>Total</strong></td><td><strong>130</strong></td></tr>
+</table>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You have a J&K domicile and a trade: press work, weaving, electrical, plumbing, library or laboratory. These are special posts, so a general graduate cannot apply for most of them.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You want a post in your own district. Most seats belong to the Jammu division, the Kashmir division or the whole Union Territory, and many posts have a single seat.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Find Your Trade in the List</h2>
+<p style="font-size:20px;line-height:1.9;">We have put similar posts together, so that you do not have to read the whole table of the notice.</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Your trade</th><th>Posts</th><th>Seats</th></tr>
+<tr><td>Printing press</td><td>Machineman or Assistant Machineman 21, Binder 18, Press Mechanic, Lathe Runner, Copy Holder</td><td>42</td></tr>
+<tr><td>Weaving</td><td>Head Weaver 15, Weaver 4</td><td>19</td></tr>
+<tr><td>Laboratory</td><td>Laboratory Assistant 13, Laboratory Attendant 1</td><td>14</td></tr>
+<tr><td>Library</td><td>Library Assistant</td><td>10</td></tr>
+<tr><td>Electrical</td><td>Electrician 4, Electrician Grade II 4</td><td>8</td></tr>
+<tr><td>Horticulture</td><td>Senior Horticulture Technician, Kashmir division</td><td>6</td></tr>
+<tr><td>Machine repair</td><td>Boiler Mechanic 1, Incubator Mechanic 2, Refrigerator Mechanic 2</td><td>5</td></tr>
+<tr><td>Plumbing</td><td>Plumber, Plumber II and Plumber Grade II</td><td>4</td></tr>
+<tr><td>Textile</td><td>Assistant Extension Officer 3, Dyeing Instructor 1, Dyeing Master 1</td><td>5</td></tr>
+<tr><td>Office and computer</td><td>Caretaker 3 (Srinagar), Computer Assistant 2</td><td>5</td></tr>
+<tr><td>Others</td><td>Mistry 2, and one seat each for Fitter, Tailor, Junior Grader, Loan Inspector, Junior Storekeeper and five more</td><td>12</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Qualification for the Main Posts</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>What the notice asks for</th><th>Pay Level</th></tr>
+<tr><td>Machineman, Assistant Machineman</td><td>10th with a one-year ITI or diploma in a listed trade, or 10th with 7 years of printing work</td><td>2</td></tr>
+<tr><td>Electrician (Sheep and Animal Husbandry)</td><td>10th with ITI in the electrical line</td><td>4</td></tr>
+<tr><td>Plumber (Sheep Husbandry, Kashmir)</td><td>Middle pass with ITI in the line</td><td>2</td></tr>
+<tr><td>Head Weaver</td><td>10th with ITI in Weaving</td><td>6</td></tr>
+<tr><td>Weaver</td><td>ITI in Weaving</td><td>SL-1</td></tr>
+<tr><td>Library Assistant</td><td>Bachelor of Library Science</td><td>2 or 4</td></tr>
+<tr><td>Laboratory Assistant (Home)</td><td>Bachelor’s degree in Forensic Science or a listed subject</td><td>4</td></tr>
+<tr><td>Senior Horticulture Technician</td><td>B.Sc Horticulture, or B.Sc Agriculture with Horticulture as a major subject</td><td>6E</td></tr>
+<tr><td>Boiler or Incubator Mechanic</td><td>Three-year diploma in Mechanical Engineering</td><td>6B or 6</td></tr>
+<tr><td>Refrigerator Mechanic</td><td>Three-year diploma in Electrical or Mechanical, with six months of refrigeration</td><td>6E</td></tr>
+<tr><td>Computer Assistant</td><td>BCA, or a degree with a two-year computer diploma, or DOEACC O Level</td><td>4</td></tr>
+<tr><td>Caretaker</td><td>Graduate</td><td>4</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">Level 2 is Rs. 19,900 to 63,200, Level 4 is Rs. 25,500 to 81,100 and Level 6 is Rs. 35,400 to 1,12,400. Posts that are not in this table have their own line in Annexure A. Please read that line before you pay.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">No ITI, but Years in a Printing Press?</h2>
+<p style="font-size:20px;line-height:1.9;">This is the most interesting line of the notice. For Machineman and Assistant Machineman, 7 years of printing experience after 10th can stand in place of the ITI. There are 12 seats at the Ranbir Government Press, Jammu and 9 in the Kashmir division.</p>
+<p style="font-size:20px;line-height:1.9;">An example: <strong>Bashir</strong> passed 10th and has worked on an offset machine in a private press for eight years. He has no ITI certificate, but he can look at this post. His first job today is not the online form. It is a letter from the press with his joining date, his work and his total years. <strong>Sunita</strong> has the same 10th certificate and four years in a press. She is three years short, so the fee would be lost.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age Limit on 1 January 2026</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Oldest age</th><th>Born on or after</th></tr>
+<tr><td>Open Merit</td><td>40</td><td>1 January 1986</td></tr>
+<tr><td>SC, ST-1, ST-2, RBA, ALC/IB, EWS, OBC</td><td>43</td><td>1 January 1983</td></tr>
+<tr><td>PwBD</td><td>42</td><td>1 January 1984</td></tr>
+<tr><td>Ex-servicemen</td><td>48</td><td>1 January 1978</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">Nobody born after 1 January 2008 can apply. The new form dates did not change the day on which the age is counted.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Written Exam</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Objective questions, and the paper is in English only.</li>
+<li>One-fourth of the marks of a question are cut for a wrong answer.</li>
+<li>The syllabus, the exam date and the centre will be published later on the JKSSB website.</li>
+<li>For the rows we read in full, selection is by marks in the written exam only. After the exam your papers are checked.</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">Weavers and machine operators who studied in Urdu or Hindi should start with the English words of their own trade. Learn the names of tools, parts and safety rules first.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Find the item number of your post in Annexure A of the notice.</li>
+<li>Open <a href="https://www.jkssb.nic.in" target="_blank" rel="nofollow noopener">jkssb.nic.in</a> and go to the online application.</li>
+<li>Fill in one form for one item number. If you send two for the same item, the Board looks at the latest one.</li>
+<li>Take the live photo in good light. A blurred photo or signature leads to rejection.</li>
+<li>Upload the signature (10 to 20 KB) and the certificates as PDF files of up to 100 KB each.</li>
+<li>Pay online by net banking or card before 14 January 2027, 11:59 PM. The fee is not returned.</li>
+<li>Print the form and keep it for the document check. Do not post it to the office.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Two Things the New Notice Does Not Say</h2>
+<p style="font-size:20px;line-height:1.9;">First, it does not say if people who applied earlier must apply again. If you did, log in and look for your old form, or ask the Board. Second, it does not give a new cut-off day for domicile and category certificates. The old notice links it to the last date of the form, “unless otherwise extended”. A certificate issued before 21 July 2026 is the safest. If yours is newer, ask the Board before you pay.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents to Keep Ready</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Domicile certificate of Jammu and Kashmir</li>
+<li>10th certificate for the date of birth</li>
+<li>ITI, diploma or degree certificate with mark sheets</li>
+<li>Experience certificate, if you use the 7-year rule</li>
+<li>Category certificate, uploaded with the form. It is not accepted later</li>
+<li>Two recent passport photos and an original photo ID</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online</td><td><a href="https://www.jkssb.nic.in" target="_blank" rel="nofollow noopener">jkssb.nic.in</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://jkssb.nic.in/Pdf/Advt_04OF2026_25052026.pdf" target="_blank" rel="nofollow noopener">Advertisement 04 of 2026 (PDF)</a></td></tr>
+<tr><td>New Dates</td><td><a href="https://jkssb.nic.in/Pdf/Notice_04OF2026_19112026.pdf" target="_blank" rel="nofollow noopener">Notice of 19 November 2026 (PDF)</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. Can people from other States apply?</h3>
+<p style="font-size:20px;line-height:1.9;">No. A valid J&K domicile certificate is needed.</p>
+<h3 style="font-size:22px;">2. Is 14 January really the last date?</h3>
+<p style="font-size:20px;line-height:1.9;">Yes, for the form and the fee. It is in the notice of 19 November 2026, which is linked above.</p>
+<h3 style="font-size:22px;">3. Is this the same as the 178 posts of JKSSB?</h3>
+<p style="font-size:20px;line-height:1.9;">No. That is <a href="/jobs/jkssb-various-posts-12-2026.html">Advertisement 12 of 2026</a> for drivers, X-ray technicians and field staff. Its form opens on 19 January 2027.</p>
+<h3 style="font-size:22px;">4. Can I change my form after I submit it?</h3>
+<p style="font-size:20px;line-height:1.9;">No. The notice says that corrections are not accepted after submission, so check every line first.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notices as available on 27 December 2026. Please match the item number, qualification and dates with the <a href="https://jkssb.nic.in/Pdf/Advt_04OF2026_25052026.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
