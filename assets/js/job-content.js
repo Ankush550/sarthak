@@ -1,5 +1,778 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
+JOB_CONTENT["jkssb-junior-engineer-mechanical-10-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-27">Published: 27 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">JKSSB has given mechanical engineers of Jammu and Kashmir ten more days. The form for <strong>127 Junior Engineer (Mechanical)</strong> posts in the Public Works (R&amp;B) Department was to close on 22 December 2026. It now closes on <strong>1 January 2027</strong>.</p>
+<p style="font-size:20px;line-height:1.9;">A three-year diploma is enough, and the pay is Level 6. No experience is asked for. There is one written exam and no interview is named. If you missed the first date, or if you thought your automobile diploma did not count, read on.</p>
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Recruiting Body</th><td>Jammu and Kashmir Services Selection Board (JKSSB)</td></tr>
+<tr><th>Department</th><td>Public Works (Roads and Buildings)</td></tr>
+<tr><th>Post</th><td>Junior Engineer (Mechanical), item number 265</td></tr>
+<tr><th>Total Posts</th><td>127, UT cadre</td></tr>
+<tr><th>Advertisement No.</th><td>10 of 2026, dated 21 October 2026</td></tr>
+<tr><th>New Last Date</th><td><strong>1 January 2027</strong></td></tr>
+<tr><th>Pay</th><td>Level 6, Rs. 35,400 to Rs. 1,12,400</td></tr>
+<tr><th>Fee</th><td>Rs. 600 | SC, ST-1, ST-2, EWS and PwBD: Rs. 500</td></tr>
+<tr><th>Selection</th><td>Written exam only</td></tr>
+</table>
+<h2 style="font-size:36px;margin-top:40px;">How the Last Date Moved</h2>
+<p style="font-size:20px;line-height:1.9;">Three papers on the JKSSB website give a last date for this one job, and two of the dates are old. This is the order:</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Paper</th><th>Last date in it</th></tr>
+<tr><td>Main notice, 21 October 2026</td><td>15 December 2026</td></tr>
+<tr><td>Corrigendum, 19 November 2026</td><td>22 December 2026</td></tr>
+<tr><td>Extension notice, 22 December 2026</td><td><strong>1 January 2027</strong></td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">The corrigendum also cleared up the qualification. The extension notice changes only the date. The Board itself says that the website can become slow in the last hours, so please do not plan your form for New Year’s Eve.</p>
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You have a J&amp;K domicile certificate and a diploma or degree in mechanical engineering or in one of the three equal branches below.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You live outside J&amp;K, or your result is still to come. The notice wants the qualification to be complete by the cut-off date, and a domicile certificate is compulsory.</p>
+</div>
+<h2 style="font-size:36px;margin-top:40px;">Which Diploma or Degree Is Accepted?</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Your course</th><th>Accepted?</th></tr>
+<tr><td>Three-year diploma in Mechanical Engineering, government-recognised institute</td><td>Yes</td></tr>
+<tr><td>Degree in Mechanical Engineering</td><td>Yes</td></tr>
+<tr><td>AMIE, Section A and B (India)</td><td>Yes</td></tr>
+<tr><td>Degree or three-year diploma in Automobile Engineering</td><td>Yes, counted as equal</td></tr>
+<tr><td>Degree or three-year diploma in Aeronautical Engineering</td><td>Yes, counted as equal</td></tr>
+<tr><td>Degree or three-year diploma in Production Engineering</td><td>Yes, counted as equal</td></tr>
+<tr><td>Any other branch</td><td>Only with an equivalence certificate, and the Board decides</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">For example, Sajad from Anantnag has a diploma in Automobile Engineering. He can apply like any mechanical candidate. His friend with a Mechatronics degree should first look for an equivalence certificate, because this branch is not named.</p>
+<h2 style="font-size:36px;margin-top:40px;">Seats by Category</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Seats</th><th>Oldest age on 1 January 2026</th></tr>
+<tr><td>Open Merit</td><td>51</td><td>40 years</td></tr>
+<tr><td>ST-1</td><td>13</td><td>43 years</td></tr>
+<tr><td>ST-2</td><td>13</td><td>43 years</td></tr>
+<tr><td>RBA</td><td>13</td><td>43 years</td></tr>
+<tr><td>EWS</td><td>12</td><td>43 years</td></tr>
+<tr><td>SC</td><td>10</td><td>43 years</td></tr>
+<tr><td>OBC</td><td>10</td><td>43 years</td></tr>
+<tr><td>ALC/IB</td><td>5</td><td>43 years</td></tr>
+<tr><td>Total</td><td>127</td><td></td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">PwBD candidates can be up to 42 years old. Nobody born after 1 January 2008 can apply. Ex-servicemen may take away their service years from their age, within the limit in the notice. The number of posts can still go up or down.</p>
+<h2 style="font-size:36px;margin-top:40px;">The Exam, and When a Guess Is Worth It</h2>
+<p style="font-size:20px;line-height:1.9;">The paper has objective questions in English. A wrong answer costs one-fourth of the marks of that question. The notice does not give the number of questions, the time or the syllabus yet.</p>
+<p style="font-size:20px;line-height:1.9;">Think of a paper where every question has one mark and four choices. If you guess blindly on 20 questions, you can expect about 5 right and 15 wrong. That is 5 marks minus 3.75, so a gain of only 1.25. If you can first rule out two of the four choices, about 10 will be right and 10 wrong: 10 minus 2.5 gives 7.5. So guess when you can strike out something, and leave the question when all four look the same to you.</p>
+<p style="font-size:20px;line-height:1.9;">Until the syllabus comes, the subjects of any mechanical diploma are a safe start: thermodynamics, strength of materials, machines, fluid mechanics, workshop practice and engines. This list is our suggestion, not an official one.</p>
+<h2 style="font-size:36px;margin-top:40px;">A Plan for the Days That Are Left</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li><strong>27 December:</strong> register on jkssb.nic.in and check that the code reaches your phone and email. Look at the date on your domicile and category certificates.</li>
+<li><strong>28 December:</strong> scan the certificates as PDF files below 200 KB, and your signature between 10 and 20 KB. Check that every word can still be read.</li>
+<li><strong>30 December at the latest:</strong> fill in the form for item 265, pay, and see that the payment has gone through.</li>
+<li><strong>31 December and 1 January:</strong> keep these two days only for trouble with the bank or the website.</li>
+</ol>
+<h2 style="font-size:36px;margin-top:40px;">Points to Check Before You Submit</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Your name, your parents’ names and your date of birth must be the same as in the 10th certificate.</li>
+<li>A blurred photo or signature can lead to rejection.</li>
+<li>Category certificates go up with the form. They are not taken later.</li>
+<li>The form cannot be changed after you submit it, and the fee is not returned.</li>
+<li>Send one form only. If there are two, the Board looks at the latest.</li>
+<li>If you already have a government job, your head of department must certify a printout.</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">One thing is not clear in the papers. The main notice wanted the domicile certificate to be valid on 15 December 2026, the first last date. The later notices do not say if this day has moved too. If your certificate is newer than that, ask the JKSSB helpdesk: 0191-2461335 (Jammu) or 0194-2435089 (Srinagar).</p>
+<h2 style="font-size:36px;margin-top:40px;">Papers for the Document Check</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>J&amp;K domicile certificate and birth proof</li>
+<li>Diploma or degree certificate with mark sheets</li>
+<li>Category, EWS or PwBD certificate, if you claim one</li>
+<li>A bonafide certificate, if your degree is from outside J&amp;K and not from a central university</li>
+<li>Two photos less than six months old, and an original photo ID</li>
+</ul>
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online</td><td><a href="https://www.jkssb.nic.in" target="_blank" rel="nofollow noopener">jkssb.nic.in</a></td></tr>
+<tr><td>Main Notice</td><td><a href="https://jkssb.nic.in/Pdf/Advt_notification_10OF2026_21102026.pdf" target="_blank" rel="nofollow noopener">Open PDF</a></td></tr>
+<tr><td>Corrigendum on Qualification</td><td><a href="https://jkssb.nic.in/Pdf/Corrigendum_Advt_10OF2026_19112026.pdf" target="_blank" rel="nofollow noopener">Open PDF</a></td></tr>
+<tr><td>New Last Date</td><td><a href="https://jkssb.nic.in/Pdf/Extension_Notice_10OF2026_22122026.pdf" target="_blank" rel="nofollow noopener">Open PDF</a></td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">Do you have an ITI certificate, a B.Lib or a science degree instead? Look at the <a href="/jobs/jkssb-electrician-plumber-library-assistant-04-2026.html">130 posts of JKSSB notice 04 of 2026</a>, open until 14 January.</p>
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. I applied in November. Must I apply again?</h3>
+<p style="font-size:20px;line-height:1.9;">The extension notice only gives a new last date. It does not ask old candidates for a second form.</p>
+<h3 style="font-size:22px;">2. Can a degree holder and a diploma holder apply for the same post?</h3>
+<p style="font-size:20px;line-height:1.9;">Yes. Both write the same exam, and the notice gives no extra marks for a degree.</p>
+<h3 style="font-size:22px;">3. Where will I be posted?</h3>
+<p style="font-size:20px;line-height:1.9;">These are UT cadre posts. The notice does not list the places.</p>
+<h3 style="font-size:22px;">4. When does the admit card come?</h3>
+<p style="font-size:20px;line-height:1.9;">About one week before the exam, on the JKSSB website. It is not sent by post. The exam date is not fixed yet.</p>
+<p style="font-size:15px;color:#555;">Details on this page are based on JKSSB notification 10 of 2026, its corrigendum and the extension notice of 22 December 2026, read on 27 December 2026. Please match them with the <a href="https://jkssb.nic.in/Pdf/Advt_notification_10OF2026_21102026.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
+JOB_CONTENT["jkssb-electrician-plumber-library-assistant-04-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-27">Published: 27 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Can you weave, bind books, fix wiring or run a printing machine? A government notice for hand skills like these does not come often. JKSSB has <strong>130 posts of 47 kinds</strong> in Jammu and Kashmir, and the form is open until <strong>14 January 2027</strong>.</p>
+<p style="font-size:20px;line-height:1.9;">The biggest group is in the two Government Presses, with 39 seats for machine and binding staff. There are also seats for library, science and commerce graduates. Every post is filled by one written exam.</p>
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Recruiting Body</th><td>Jammu and Kashmir Services Selection Board (JKSSB)</td></tr>
+<tr><th>Advertisement No.</th><td>04 of 2026, dated 25 May 2026</td></tr>
+<tr><th>Total Posts</th><td>130 (item numbers 45 to 91)</td></tr>
+<tr><th>Form Open</th><td>16 December 2026 to <strong>14 January 2027</strong>, 11:59 PM</td></tr>
+<tr><th>Age</th><td>Up to 40 years on 1 January 2026; reserved categories more</td></tr>
+<tr><th>Fee</th><td>Rs. 600 | SC, ST-1, ST-2, EWS and PwBD: Rs. 500</td></tr>
+<tr><th>Who Can Apply</th><td>People with a J&amp;K domicile certificate</td></tr>
+<tr><th>Selection</th><td>Marks of the written exam only</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;"><strong>Do not be confused by July 2026.</strong> The main notice prints 21 July 2026 as the last date. The Board later gave new dates in a notice of 19 November and repeated them on 15 December. The form is open now.</p>
+<h2 style="font-size:36px;margin-top:40px;">Start With Your Certificate</h2>
+<p style="font-size:20px;line-height:1.9;">The notice is a long list by department. We have sorted all 130 seats by what you have studied:</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>What you have</th><th>Posts</th><th>Seats</th></tr>
+<tr><td>10th + one-year ITI or diploma in a listed trade, or 10th + 7 years in printing</td><td>Machineman / Assistant Machineman (21), Binder (18)</td><td>39</td></tr>
+<tr><td>ITI in Weaving</td><td>Head Weaver (15, with 10th), Weaver (4)</td><td>19</td></tr>
+<tr><td>Science, forensic, electronics, computer or IT degree</td><td>Laboratory Assistant, Forensic Science Laboratory</td><td>13</td></tr>
+<tr><td>Bachelor of Library Science</td><td>Library Assistant</td><td>10</td></tr>
+<tr><td>10th + ITI Electrician</td><td>Electrician, Electrician Grade II</td><td>8</td></tr>
+<tr><td>B.Sc Horticulture, or B.Sc Agriculture with Horticulture</td><td>Senior Horticulture Technician</td><td>6</td></tr>
+<tr><td>Diploma in Textile, Handloom, Wool or Wood Technology</td><td>Assistant Extension Officer, Dyeing Master, Quality Control Supervisor, Technical Assistant</td><td>6</td></tr>
+<tr><td>Diploma in Mechanical or Electrical Engineering</td><td>Boiler and Incubator Mechanic; Refrigerator Mechanic also needs six months of refrigeration training</td><td>5</td></tr>
+<tr><td>Any degree</td><td>Caretaker (3), Copy Holder, Supervisor of a Common Facility Centre</td><td>5</td></tr>
+<tr><td>ITI or trade training in plumbing</td><td>Plumber, Plumber II, Plumber Grade II</td><td>4</td></tr>
+<tr><td>B.Com, with one more condition</td><td>Loan Inspector, Inspector Induscos</td><td>2</td></tr>
+<tr><td>BCA, or a degree with a computer diploma or O Level</td><td>Computer Assistant</td><td>2</td></tr>
+<tr><td>10th + trade training as a mistry</td><td>Mistry</td><td>2</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">The other nine seats are single posts: Lathe Runner, Press Mechanic, Assistant Jobber, Dyeing Instructor, Fitter, Tailor, Junior Grader (10th with Science), Junior Storekeeper (degree and six months of computer course) and Laboratory Attendant (12th with Maths or Biology).</p>
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You have a J&amp;K domicile and a trade certificate that fits a row above. Weaving and printing people should look twice, because these posts are rare.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You have only a 10th certificate without a trade. Then almost nothing here fits. Also, almost every post with a single seat is an Open Merit seat, so look at the category table of your item before you pay.</p>
+</div>
+<h2 style="font-size:36px;margin-top:40px;">Seven Years in a Printing Press? You May Not Need an ITI</h2>
+<p style="font-size:20px;line-height:1.9;">This is the part that many people will miss. For Machineman and Binder, the notice gives two separate roads:</p>
+<ol style="font-size:18px;line-height:1.8;">
+<li>10th and at least one year of ITI or diploma in a listed trade. The list has more than printing: machinist, mechanical, computer operator (COPA), desktop publishing, IT or electronic maintenance and computer hardware are in it.</li>
+<li>10th and <strong>seven years of experience in printing</strong>, in a government press or a recognised private one.</li>
+</ol>
+<p style="font-size:20px;line-height:1.9;">Take Rafiq from Srinagar. He passed the 10th class and has worked at a private press since 2017. He has no ITI. On the second road he can still apply, if his press is recognised and writes a certificate with the dates. He should ask for this letter now, since certificates go up with the form.</p>
+<p style="font-size:20px;line-height:1.9;">The 39 seats are split like this:</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Press</th><th>Machineman</th><th>Binder</th></tr>
+<tr><td>Ranbir Government Press, Jammu</td><td>12 (item 58)</td><td>11 (item 59)</td></tr>
+<tr><td>Government Press, Srinagar</td><td>9 (item 61)</td><td>7 (item 60)</td></tr>
+</table>
+<h2 style="font-size:36px;margin-top:40px;">Where the Seats Are</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Cadre</th><th>Seats</th></tr>
+<tr><td>Kashmir division</td><td>59</td></tr>
+<tr><td>Jammu division</td><td>45</td></tr>
+<tr><td>UT cadre (forensic lab, prisons, law department)</td><td>22</td></tr>
+<tr><td>Srinagar and Anantnag</td><td>4</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">By category there are 75 seats for Open Merit, 14 for SC, 11 for ST-1, 9 for ST-2, 7 for RBA, 6 for OBC, 6 for EWS and 2 for ALC/IB.</p>
+<h2 style="font-size:36px;margin-top:40px;">Age and Pay</h2>
+<p style="font-size:20px;line-height:1.9;">The age is counted on 1 January 2026. Open Merit candidates can be up to 40, PwBD up to 42, and SC, ST-1, ST-2, RBA, ALC/IB, EWS and OBC up to 43. The notice gives 48 for ex-servicemen. Nobody born after 1 January 2008 can apply.</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Pay level</th><th>Pay range</th><th>Examples</th></tr>
+<tr><td>SL1</td><td>Rs. 14,800 to 47,100</td><td>Weaver</td></tr>
+<tr><td>Level 2</td><td>Rs. 19,900 to 63,200</td><td>Machineman, Binder, Plumber</td></tr>
+<tr><td>Level 4</td><td>Rs. 25,500 to 81,100</td><td>Electrician, Laboratory Assistant, Caretaker</td></tr>
+<tr><td>Level 6</td><td>Rs. 35,400 to 1,12,400</td><td>Head Weaver, Assistant Extension Officer</td></tr>
+<tr><td>Level 6E</td><td>Rs. 35,900 to 1,13,500</td><td>Senior Horticulture Technician</td></tr>
+<tr><td>Level 6F</td><td>Rs. 40,800 to 1,29,200</td><td>Dyeing Master</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">Look at the two weaving posts: a 10th certificate next to the ITI takes you from the lowest level to Level 6. The pay of Library Assistants also differs. Nine seats are in Level 2, and the one in the Law Department is in Level 4.</p>
+<h2 style="font-size:36px;margin-top:40px;">The Written Exam</h2>
+<p style="font-size:20px;line-height:1.9;">The questions are objective and in English. One-fourth of the marks of a question is cut for a wrong answer. No trade test, typing test or interview is named. The Board will put the syllabus and the exam date on its website later. If you learned your trade in Urdu, Hindi or Kashmiri, start now with the English names of your tools and materials.</p>
+<h2 style="font-size:36px;margin-top:40px;">Filling In the Form</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Go to jkssb.nic.in and open "Log-in (Apply on Various Posts)". Sign up with your email and mobile number.</li>
+<li>Complete the one-time registration (OTR). Then open "Active Advertisement" and press Apply.</li>
+<li><strong>Your photo is taken live by the camera.</strong> A saved photo or a screenshot is not allowed. Sit facing a light, take off cap and sunglasses, and see that no other person is in the picture.</li>
+<li>Upload your signature (10 to 20 KB) and certificates (PDF, up to 200 KB each).</li>
+<li>Press "Pay Now" and pay by card, UPI or net banking.</li>
+<li>Look at your dashboard. Only the word "Submitted" means that you are finished.</li>
+</ol>
+<p style="font-size:20px;line-height:1.9;">You may apply for more than one item, with one form for each. A submitted form cannot be edited. Keep a printout for the document check; do not post it to the Board.</p>
+<h2 style="font-size:36px;margin-top:40px;">Papers You Will Need</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>J&amp;K domicile certificate</li>
+<li>10th certificate; names and birth date in the form must match it</li>
+<li>ITI, diploma or degree certificate, or the printing experience certificate</li>
+<li>Category certificate, valid and in the right format</li>
+<li>Bonafide certificate, if your degree is from outside J&amp;K and not from a central university</li>
+</ul>
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online</td><td><a href="https://www.jkssb.nic.in" target="_blank" rel="nofollow noopener">jkssb.nic.in</a></td></tr>
+<tr><td>Main Notice With All Posts</td><td><a href="https://jkssb.nic.in/Pdf/Advt_04OF2026_25052026.pdf" target="_blank" rel="nofollow noopener">Open PDF</a></td></tr>
+<tr><td>New Dates</td><td><a href="https://jkssb.nic.in/Pdf/Notice_04OF2026_19112026.pdf" target="_blank" rel="nofollow noopener">Open PDF</a></td></tr>
+<tr><td>How to Fill In the Form</td><td><a href="https://jkssb.nic.in/Pdf/Instructions_Notice_04OF2026_15122026.pdf" target="_blank" rel="nofollow noopener">Open PDF</a></td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">Mechanical engineers have a separate notice with an earlier date: <a href="/jobs/jkssb-junior-engineer-mechanical-10-2026.html">127 Junior Engineer posts, until 1 January</a>.</p>
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. I passed 10th only. Is there a post for me?</h3>
+<p style="font-size:20px;line-height:1.9;">One post asks for 10th with Science and nothing more: Junior Grader in Sheep Husbandry, Jammu. It has a single seat, for Open Merit.</p>
+<h3 style="font-size:22px;">2. Is my ITI Electrician certificate good for all eight Electrician seats?</h3>
+<p style="font-size:20px;line-height:1.9;">It fits the trade in all of them. But the four prison seats say "minimum Matric and maximum 10+2", so a graduate should ask JKSSB before paying for item 88.</p>
+<h3 style="font-size:22px;">3. Can people from other states apply?</h3>
+<p style="font-size:20px;line-height:1.9;">No. A J&amp;K domicile certificate is needed.</p>
+<h3 style="font-size:22px;">4. What if the payment fails?</h3>
+<p style="font-size:20px;line-height:1.9;">A form without the fee does not count. Write to ssbjk-grievance@jk.gov.in or call 0191-2461335 (Jammu) or 0194-2435089 (Srinagar).</p>
+<p style="font-size:15px;color:#555;">Details on this page are based on JKSSB notification 04 of 2026 and the notices of 19 November and 15 December 2026, read on 27 December 2026. The table by qualification and the sums are ours. Please check your item in the <a href="https://jkssb.nic.in/Pdf/Advt_04OF2026_25052026.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
+JOB_CONTENT["ranchi-university-graduate-apprentice-2026-27"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-27">Published: 27 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">A year of office experience, a certificate, and <strong>Rs. 13,650 a month</strong> while you learn: that is the offer of Ranchi University to graduates of Jharkhand. It wants <strong>123 Graduate Apprentices</strong> for its head office and 18 colleges.</p>
+<p style="font-size:20px;line-height:1.9;">The time is short. The form opened on 22 December 2026 and closes on <strong>5 January 2027</strong>, and you need an ID from another website before you can even begin.</p>
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Organisation</th><td>Ranchi University, Ranchi, and its constituent colleges</td></tr>
+<tr><th>Post</th><td>Graduate Apprentice, under the Apprentices Act, 1961</td></tr>
+<tr><th>Total Seats</th><td>123</td></tr>
+<tr><th>Form Open</th><td>22 December 2026 to <strong>5 January 2027</strong></td></tr>
+<tr><th>Education</th><td>Bachelor’s degree from a university or college in Jharkhand</td></tr>
+<tr><th>Passing Session</th><td>2021 to 2025</td></tr>
+<tr><th>Stipend</th><td>Rs. 13,650 a month</td></tr>
+<tr><th>Training</th><td>One year</td></tr>
+<tr><th>Age Limit and Fee</th><td>Not mentioned in the notice</td></tr>
+</table>
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Training Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You finished a B.A., B.Sc, B.Com or another bachelor’s degree in Jharkhand in the last few years, and you have no work experience to show yet.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You want a permanent post. The training ends by itself after one year, and the notice says clearly that it gives no claim to a regular job. If you have done an apprenticeship before, or are doing one now, you cannot apply.</p>
+</div>
+<h2 style="font-size:36px;margin-top:40px;">Seats in the University Office and the Colleges</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Place</th><th>Seats</th></tr>
+<tr><td>Ranchi University head office</td><td>13</td></tr>
+<tr><td>Karam Chand Bhagat College</td><td>10</td></tr>
+<tr><td>College at Mandar, Ranchi</td><td>10</td></tr>
+<tr><td>Marwari College, Ranchi</td><td>8</td></tr>
+<tr><td>B.S. College, Lohardaga</td><td>8</td></tr>
+<tr><td>Doranda College</td><td>7</td></tr>
+<tr><td>Jagannath Nagar College</td><td>7</td></tr>
+<tr><td>Ranchi Women’s College</td><td>7</td></tr>
+<tr><td>S.S. Memorial College</td><td>7</td></tr>
+<tr><td>P.P.K. College, Bundu</td><td>7</td></tr>
+<tr><td>Simdega College</td><td>7</td></tr>
+<tr><td>Ram Lakhan Singh Yadav College, Ranchi</td><td>6</td></tr>
+<tr><td>B.N. Jalan College, Sisai, Gumla</td><td>5</td></tr>
+<tr><td>Model Degree College, Ghaghra, Bishunpur, Gumla</td><td>5</td></tr>
+<tr><td>Women’s College, Simdega</td><td>4</td></tr>
+<tr><td>Birsa College, Khunti</td><td>3</td></tr>
+<tr><td>Kartik Oraon College</td><td>3</td></tr>
+<tr><td>Mahila Mahavidyalaya</td><td>3</td></tr>
+<tr><td>Model College, Bano</td><td>3</td></tr>
+<tr><td>Total</td><td>123</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">Seats are also divided by category under the rules of Jharkhand. That part of the scanned notice was not readable for us, so please look at it in the original before you apply.</p>
+<h2 style="font-size:36px;margin-top:40px;">Two Websites, in This Order</h2>
+<p style="font-size:20px;line-height:1.9;">Most mistakes will happen here. The state’s form asks for your <strong>NATS ID</strong>, and you get that ID only from the national apprenticeship portal.</p>
+<ol style="font-size:18px;line-height:1.8;">
+<li><strong>First, NATS.</strong> Open <a href="https://nats.education.gov.in" target="_blank" rel="nofollow noopener">nats.education.gov.in</a> and register as a student. Fill in your profile and write down the ID.</li>
+<li><strong>Second, the Jharkhand portal.</strong> Open <a href="https://dhteapprenticeship.jharkhand.gov.in" target="_blank" rel="nofollow noopener">dhteapprenticeship.jharkhand.gov.in</a>, enter the NATS ID and fill in the application.</li>
+<li>Enter the final percentage of your degree, not the percentage of the last year.</li>
+<li>Upload your category certificate if you claim a reserved seat. BC-I and BC-II candidates need a certificate that says non-creamy layer.</li>
+<li>Save a copy. The notice gives the date 5 January but no hour, so finish by the evening of the 4th.</li>
+</ol>
+<p style="font-size:20px;line-height:1.9;">An ID from NATS alone is not an application to Ranchi University. If you stop after step one, your name will not be on the list.</p>
+<h2 style="font-size:36px;margin-top:40px;">How the List Is Made: Your Degree Marks</h2>
+<p style="font-size:20px;line-height:1.9;">The first list is made from the total percentage in all subjects of your degree. If two people have the same percentage, the older one comes first. The people on the list are then called for the selection process with original papers. The notice does not say if there will be a test or an interview there.</p>
+<p style="font-size:20px;line-height:1.9;"><strong>Marks example:</strong> Anjali scored 1,248 out of 2,000 in her three years. That is 1,248 ÷ 2,000 × 100 = 62.4%. This is the number for the form.</p>
+<p style="font-size:20px;line-height:1.9;"><strong>CGPA example:</strong> Rohit has a CGPA of 7.1 and no percentage on his mark sheet. He must not simply multiply it by 10 or 9.5. He needs the formula of his own university, and he must show proof of it when the papers are checked. If your college has closed for the holidays, look for the formula on the back of the mark sheet or on the university’s website.</p>
+<h2 style="font-size:36px;margin-top:40px;">Who Pays the Stipend?</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Share</th><th>Amount a month</th></tr>
+<tr><td>Board of Practical Training (central government)</td><td>About Rs. 6,150</td></tr>
+<tr><td>Government of Jharkhand</td><td>About Rs. 7,500</td></tr>
+<tr><td>Total</td><td>Rs. 13,650</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">With two payers, the two parts may not reach your account on the same day. For the full year the total is Rs. 1,63,800. The notice does not mention a hostel or travel money, so a college near your home may be worth more than one in the city.</p>
+<h2 style="font-size:36px;margin-top:40px;">Why a Year Like This Can Help</h2>
+<p style="font-size:20px;line-height:1.9;">Many office jobs ask for one or two years of experience, and new graduates cannot show any. After this training you get a certificate through NATS. The notice does not describe your daily work. Before you join, ask the college which section you will be in: accounts, examination, library or admission work each teach you something different.</p>
+<h2 style="font-size:36px;margin-top:40px;">Papers to Keep Ready</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>NATS ID and a print of the application</li>
+<li>Degree or provisional certificate, and mark sheets of all years</li>
+<li>Proof of the CGPA formula, only if you need it</li>
+<li>Category certificate, if you claim a reserved seat</li>
+<li>10th certificate for your date of birth, and a photo ID (the notice does not list these two, but they are usually asked for)</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">A false or missing detail can end the training even after you have joined.</p>
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Step 1: NATS Registration</td><td><a href="https://nats.education.gov.in" target="_blank" rel="nofollow noopener">nats.education.gov.in</a></td></tr>
+<tr><td>Step 2: Application</td><td><a href="https://dhteapprenticeship.jharkhand.gov.in" target="_blank" rel="nofollow noopener">dhteapprenticeship.jharkhand.gov.in</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://ranchiuniversity.ac.in/assets/notification/advertisement-online-applications-graduate-apprenticeship-training-ranchi-university.pdf" target="_blank" rel="nofollow noopener">Open PDF</a></td></tr>
+<tr><td>University Website</td><td><a href="https://ranchiuniversity.ac.in" target="_blank" rel="nofollow noopener">ranchiuniversity.ac.in</a></td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">Is your degree from another state? The <a href="/jobs/isi-apprentice-recruitment-2026-27.html">apprentice notice of the Indian Statistical Institute</a> has no such rule and is open until 21 January.</p>
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. I live in Jharkhand but my degree is from Bihar. Can I apply?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice asks for a degree from a recognised university or college in Jharkhand. A degree from outside does not fit.</p>
+<h3 style="font-size:22px;">2. I passed in 2020. Can I apply?</h3>
+<p style="font-size:20px;line-height:1.9;">No. The notice names the sessions 2021 to 2025.</p>
+<h3 style="font-size:22px;">3. Is there an upper age limit?</h3>
+<p style="font-size:20px;line-height:1.9;">We found none in the notice. If you are much older than a usual graduate, ask the university first.</p>
+<h3 style="font-size:22px;">4. Can I choose my college?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice shows the seats of each college but does not explain how a place is given.</p>
+<p style="font-size:15px;color:#555;">Details on this page are based on the notice of Ranchi University, read on 27 December 2026. It is a scanned paper, and a few words in it, such as the category columns, could not be read. Please check the <a href="https://ranchiuniversity.ac.in/assets/notification/advertisement-online-applications-graduate-apprenticeship-training-ranchi-university.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
+JOB_CONTENT["isi-apprentice-recruitment-2026-27"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-27">Published: 27 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">The Indian Statistical Institute (ISI) is known for mathematics, but these <strong>52 apprentice seats</strong> are not for statisticians. They are for its library, accounts section, offices, computer network and buildings, in five cities.</p>
+<p style="font-size:20px;line-height:1.9;">A graduate in any subject has 14 seats here. You need to have finished your course in 2024, 2025 or 2026. The online form closes on <strong>21 January 2027</strong>, and a paper copy must follow by post.</p>
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Organisation</th><td>Indian Statistical Institute, head office in Kolkata</td></tr>
+<tr><th>Advertisement No.</th><td>ISI/Apprenticeship/2026-27/01, dated 8 December 2026</td></tr>
+<tr><th>Total Seats</th><td>52 (may change)</td></tr>
+<tr><th>Online Form Until</th><td><strong>21 January 2027</strong></td></tr>
+<tr><th>Age</th><td>18 to 25 years on the last date</td></tr>
+<tr><th>Course Finished In</th><td>2024, 2025 or 2026</td></tr>
+<tr><th>Training</th><td>12 months</td></tr>
+<tr><th>Stipend</th><td>Rs. 12,300 a month (degree), Rs. 10,900 (diploma)</td></tr>
+<tr><th>Selection</th><td>Marks of the degree or diploma</td></tr>
+</table>
+<h2 style="font-size:36px;margin-top:40px;">Seats by Trade and City</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Trade and code</th><th>Course</th><th>Seats</th></tr>
+<tr><td>Library, Museum, Archive (A-01)</td><td>Bachelor’s or Master’s in Library Science, Museology or Archives</td><td>14</td></tr>
+<tr><td>Accounts and Audit (A-02)</td><td>B.Com</td><td>7</td></tr>
+<tr><td>Administrative Services (A-03)</td><td>Any degree</td><td>14</td></tr>
+<tr><td>Computer Networking, IT (A-04)</td><td>BCA, B.Sc (CS/IT) or diploma in IT</td><td>5</td></tr>
+<tr><td>Civil (A-05)</td><td>B.E., B.Tech or diploma</td><td>4</td></tr>
+<tr><td>Electrical (A-06)</td><td>B.E., B.Tech or diploma</td><td>8</td></tr>
+<tr><td>Total</td><td></td><td>52</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">And this is where the seats are:</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>City</th><th>A-01</th><th>A-02</th><th>A-03</th><th>A-04</th><th>A-05</th><th>A-06</th><th>All</th></tr>
+<tr><td>Kolkata</td><td>7</td><td>5</td><td>9</td><td>0</td><td>2</td><td>6</td><td>29</td></tr>
+<tr><td>Delhi</td><td>2</td><td>0</td><td>2</td><td>0</td><td>2</td><td>2</td><td>8</td></tr>
+<tr><td>Bengaluru</td><td>3</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>4</td></tr>
+<tr><td>Chennai</td><td>1</td><td>1</td><td>1</td><td>2</td><td>0</td><td>0</td><td>5</td></tr>
+<tr><td>Tezpur</td><td>1</td><td>1</td><td>1</td><td>3</td><td>0</td><td>0</td><td>6</td></tr>
+</table>
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Training Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You are 25 or younger, finished your degree or diploma in the last three years, and want the name of a national institute on your first certificate.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You would have to move to another city for it. ISI gives no hostel, no guest house and no travel money, and there is no promise of a job after the year.</p>
+</div>
+<h2 style="font-size:36px;margin-top:40px;">B.Com Holders: Choose Between Two Trades</h2>
+<p style="font-size:20px;line-height:1.9;">You may apply for <strong>one trade only</strong>. A second application means that you are rejected. A commerce graduate fits both Accounts and Administrative Services, so this choice needs a minute of thought.</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th></th><th>Accounts and Audit</th><th>Administrative Services</th></tr>
+<tr><td>Seats</td><td>7</td><td>14</td></tr>
+<tr><td>Who competes with you</td><td>Only B.Com graduates</td><td>Graduates of every subject</td></tr>
+<tr><td>Cities</td><td>Kolkata, Chennai, Tezpur</td><td>All five</td></tr>
+<tr><td>Useful later for</td><td>Accounts, audit and tax work</td><td>Office and clerk work</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">For example, Priya in Delhi has a B.Com with 71%. For Accounts she would have to go to Kolkata, Chennai or Tezpur. If she must stay in Delhi, Administrative Services with two seats is her only way. If she can move, Accounts keeps the B.A. and B.Sc graduates out of her list.</p>
+<p style="font-size:20px;line-height:1.9;">BCA graduates have a similar question. The five IT seats are only in Tezpur and Chennai. Those who want Kolkata, Delhi or Bengaluru can look at Administrative Services instead.</p>
+<h2 style="font-size:36px;margin-top:40px;">What Is Left After the Rent?</h2>
+<p style="font-size:20px;line-height:1.9;">A degree apprentice gets Rs. 12,300. If a shared room and food cost Rs. 9,000 a month, Rs. 3,300 is left for travel and everything else. In Delhi or Bengaluru the room alone may take most of the stipend. If you already live near the centre, the same amount goes much further. These costs are our example; ask people in the city for real prices.</p>
+<p style="font-size:20px;line-height:1.9;">Half of the stipend, Rs. 6,150 for graduates and Rs. 5,450 for diploma holders, is the government’s share. It is paid straight to your bank account. For this the account must be in your own name and linked to Aadhaar. A joint account with a parent will not do.</p>
+<h2 style="font-size:36px;margin-top:40px;">Who Can Apply</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Indian citizens from 18 to 25 years. SC, ST, OBC (non-creamy layer) and PwBD candidates get age relaxation by central rules; the notice does not print the years.</li>
+<li>People who have never been an apprentice under the Apprentices Act and are not one now.</li>
+<li>People with a course from a recognised university or institute. A result of 2023 or earlier is too old.</li>
+</ul>
+<h2 style="font-size:36px;margin-top:40px;">How the Selection Works</h2>
+<p style="font-size:20px;line-height:1.9;">A committee makes the list from the percentage in the degree or diploma. If two people are equal, the marks of the earlier qualification decide, so a good 12th result can help you. The notice describes no written test. People on the list are called to show their papers, and the date will come later on the ISI website.</p>
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open the official notice and use the Google Form link printed in it. Type or click it from the notice itself, not from a forwarded message.</li>
+<li>Choose one trade code, for example A-03, and check the form twice. It cannot be sent again.</li>
+<li>Submit it by 21 January 2027.</li>
+<li>Print the filled form. Paste a recent photo on the first page and sign it.</li>
+<li>Add signed copies of your certificates, mark sheets, age proof and category certificate.</li>
+<li>Write "Application for the engagement of Apprentices" and the trade code on the envelope, and post it to the ISI centre named in the notice.</li>
+</ol>
+<h2 style="font-size:36px;margin-top:40px;">Send the Paper Copy by 17 January</h2>
+<p style="font-size:20px;line-height:1.9;">The notice contradicts itself on this point. On the first page it says that the paper copy must reach the centre by 28 January 2027. In the steps for applying it says that the copy must be sent on or before 17 January. Nobody can fault you if you keep the earlier date. So fill in the online form in the first ten days of January and send the envelope by Speed Post right after it. A letter that comes late is rejected, even when the post office is to blame. For questions, the notice gives this address: ksatpathy@isical.ac.in.</p>
+<h2 style="font-size:36px;margin-top:40px;">If You Are Selected</h2>
+<p style="font-size:20px;line-height:1.9;">You have seven days to join after the engagement letter. You also need a medical fitness certificate from a doctor of a government or municipal hospital. Keep these papers together: 10th and 12th certificates, degree or diploma with mark sheets, category certificate, Aadhaar, one photo like the one on the form, and two copies of the bank passbook.</p>
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Official Notification, With the Form Link</td><td><a href="https://www.isical.ac.in/isical_web/admin/uploads/jobs/20261211_180522_168ed5_Detailed_advertisement-for-website.pdf" target="_blank" rel="nofollow noopener">Open PDF</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://www.isical.ac.in" target="_blank" rel="nofollow noopener">isical.ac.in</a></td></tr>
+</table>
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. Do I need to know statistics?</h3>
+<p style="font-size:20px;line-height:1.9;">No. None of the six trades asks for it.</p>
+<h3 style="font-size:22px;">2. I finished my B.A. in 2023. Can I apply?</h3>
+<p style="font-size:20px;line-height:1.9;">No. Only the years 2024, 2025 and 2026 are accepted.</p>
+<h3 style="font-size:22px;">3. Is there a fee?</h3>
+<p style="font-size:20px;line-height:1.9;">We found no fee in the notice.</p>
+<h3 style="font-size:22px;">4. Can an ITI holder apply?</h3>
+<p style="font-size:20px;line-height:1.9;">No. The six trades ask for a degree, and in IT, Civil and Electrical a diploma is also accepted.</p>
+<p style="font-size:15px;color:#555;">Details on this page are based on the ISI apprenticeship notice of 8 December 2026, read on 27 December 2026. Please match dates and conditions with the <a href="https://www.isical.ac.in/isical_web/admin/uploads/jobs/20261211_180522_168ed5_Detailed_advertisement-for-website.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
+JOB_CONTENT["central-university-punjab-non-teaching-recruitment-2026-27"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-27">Published: 27 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">At the Central University of Punjab in Bathinda, a 12th pass with good typing can get a regular central post. The university has <strong>11 non-teaching posts</strong>: six Lower Division Clerks, two Technical Assistants, two Cooks and one Upper Division Clerk.</p>
+<p style="font-size:20px;line-height:1.9;">The form closes on <strong>9 January 2027 at 5 PM</strong>. The exam has an unusual rule: you must pass two written papers, but only the second one decides who gets the job.</p>
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Organisation</th><td>Central University of Punjab (CUP), Bathinda</td></tr>
+<tr><th>Advertisement No.</th><td>CUPB/26-27/017, dated 10 December 2026</td></tr>
+<tr><th>Total Posts</th><td>11, Group C, regular</td></tr>
+<tr><th>Last Date</th><td><strong>9 January 2027, 5 PM</strong></td></tr>
+<tr><th>Age</th><td>Up to 30 or 32 years, by post</td></tr>
+<tr><th>Fee</th><td>Rs. 600 for each post | SC, ST, PwD and women: Nil</td></tr>
+<tr><th>Selection</th><td>Two written papers and a skill test</td></tr>
+<tr><th>Apply At</th><td>cupnt.samarth.edu.in</td></tr>
+</table>
+<h2 style="font-size:36px;margin-top:40px;">The Four Posts</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Seats</th><th>Starting pay</th><th>Oldest age</th></tr>
+<tr><td>Lower Division Clerk (LDC)</td><td>6</td><td>Rs. 19,900 (Level 2)</td><td>30</td></tr>
+<tr><td>Cook</td><td>2</td><td>Rs. 19,900 (Level 2)</td><td>32</td></tr>
+<tr><td>Technical Assistant: one computer lab, one science lab</td><td>2</td><td>Rs. 29,200 (Level 5)</td><td>32</td></tr>
+<tr><td>Upper Division Clerk (UDC)</td><td>1</td><td>Rs. 25,500 (Level 4)</td><td>32</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">The UDC post and one of the LDC posts are lien vacancies. This means that the seat belongs to an employee who is away and may come back. Ask the university what this means for you before you leave another job for it.</p>
+<h2 style="font-size:36px;margin-top:40px;">LDC Seats by Category</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Seats</th></tr>
+<tr><td>SC</td><td>2</td></tr>
+<tr><td>Unreserved</td><td>1</td></tr>
+<tr><td>ST</td><td>1</td></tr>
+<tr><td>OBC</td><td>1</td></tr>
+<tr><td>EWS</td><td>1</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">The Cook, Technical Assistant and UDC posts are all unreserved. SC, ST and OBC candidates can apply for them too, but then without any relaxation in age or marks.</p>
+<h2 style="font-size:36px;margin-top:40px;">Education and Experience</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>What you need</th></tr>
+<tr><td>LDC</td><td>12th; typing 35 words a minute in English or 30 in Hindi; computer work such as MS Office. No experience is asked for.</td></tr>
+<tr><td>Cook</td><td>10th, a one-year ITI certificate in Bakery and Confectionery, and two years of cooking in a hostel, guest house, hotel, restaurant or similar place</td></tr>
+<tr><td>UDC</td><td>Any bachelor’s degree, two years as LDC or in an equal post, the same typing speed as LDC, and computer skills</td></tr>
+<tr><td>Technical Assistant, Science</td><td>Bachelor’s degree in Biology or Life Sciences, and three years with scientific instruments in a lab</td></tr>
+<tr><td>Technical Assistant, Computer</td><td>Bachelor’s degree in Computer Science, IT, Computer Applications, Electronics or a listed branch, and three years of lab work</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">For UDC and Technical Assistant, work in a private company counts only if it is a reputed one with a yearly turnover of Rs. 200 crore or more, and you must prove this with its balance sheets. A small private lab or shop will not do.</p>
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You are 12th pass, under 30, belong to a category with an LDC seat, and can type. Or you are a cook with an ITI paper in bakery, which few cooks have.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You are in the open category and want LDC. There is one seat for the whole country. With a fee of Rs. 600, decide if you have time to prepare for a paper on office rules.</p>
+</div>
+<h2 style="font-size:36px;margin-top:40px;">How the Marks Work, With an Example</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Stage</th><th>What it is</th><th>What it does</th></tr>
+<tr><td>Paper 1</td><td>100 objective questions, 100 marks, 2 hours</td><td>You only have to pass</td></tr>
+<tr><td>Paper 2</td><td>Written answers, 5 to 10 questions, 100 marks, 2 hours</td><td><strong>Makes the merit list</strong></td></tr>
+<tr><td>Skill test</td><td>Typing, computer, lab or cooking, by post</td><td>You only have to pass</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">To pass, you need 50% in each paper. For seats kept for SC, ST, OBC, EWS, PwD and ex-servicemen it is 45%.</p>
+<p style="font-size:20px;line-height:1.9;">Now look at two candidates for the same seat:</p>
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Harpreet</strong> gets 88 in Paper 1 and 54 in Paper 2.</li>
+<li><strong>Suman</strong> gets 52 in Paper 1 and 61 in Paper 2.</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">Harpreet has 142 marks in total and Suman only 113. But Suman stands above him, because Paper 1 is forgotten once you pass it. So bring Paper 1 to a safe level, and give the rest of your time to Paper 2. If two people are equal there, the older one comes first.</p>
+<h2 style="font-size:36px;margin-top:40px;">What to Study for LDC and UDC</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Paper 1:</strong> reasoning, maths, general knowledge, general science, current affairs, English, Hindi and basic computer knowledge.</li>
+<li><strong>Paper 2:</strong> computer knowledge, the Central Universities Act, the General Financial Rules (GFR), the CCS service rules and office procedure.</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">Paper 2 wants written answers. Reading alone is not enough. Take one topic a day, for example "What is a noting and what is a draft?", close the book and write half a page by hand. Class 12 students who have only done multiple-choice tests feel this difference the most.</p>
+<p style="font-size:20px;line-height:1.9;">The typing test for LDC lasts ten minutes. At 35 words a minute that is 350 words of English, and at 30 words it is 300 words of Hindi. A second skill test on MS Office has 50 marks, and you need 25.</p>
+<h2 style="font-size:36px;margin-top:40px;">For Cooks</h2>
+<p style="font-size:20px;line-height:1.9;">There is a written exam for you too. The first paper has simple reasoning, arithmetic, general knowledge and language. The second is about buying food, cooking, food safety and kitchen stock. After that comes a practical test of 50 marks, where half is enough.</p>
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Check each condition yourself. The university calls everybody to the first paper and checks the papers only later, so a call letter does not prove that you are eligible.</li>
+<li>Register at <a href="https://cupnt.samarth.edu.in" target="_blank" rel="nofollow noopener">cupnt.samarth.edu.in</a> and fill in one form for each post.</li>
+<li>Pay the fee online. It is not returned. The notice frees SC, ST, PwD and women candidates; it does not say the same for OBC or EWS.</li>
+<li>Upload your certificates. OBC and EWS certificates must be issued on or after 1 April 2026.</li>
+<li>Submit before 5 PM on 9 January. Paper copies are not accepted.</li>
+</ol>
+<p style="font-size:20px;line-height:1.9;">Did you apply for Technical Assistant under the notice of 10 November 2025? That post was withdrawn. You have to apply again here, but without a fee.</p>
+<h2 style="font-size:36px;margin-top:40px;">Papers to Keep Ready</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>10th, 12th, ITI or degree certificates and mark sheets</li>
+<li>Experience letters with joining date, leaving date, post and pay, and one salary slip for each financial year</li>
+<li>Category, EWS or PwD certificate in the central format</li>
+<li>If you are in a government job: an application through your office, or a no-objection certificate</li>
+</ul>
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online</td><td><a href="https://cupnt.samarth.edu.in" target="_blank" rel="nofollow noopener">cupnt.samarth.edu.in</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://www.cup.edu.in/sites/default/files/Advt%20details%2026_27_017%20Dec%2026.pdf" target="_blank" rel="nofollow noopener">Open PDF</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://www.cup.edu.in" target="_blank" rel="nofollow noopener">cup.edu.in</a></td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">Computer graduates in Punjab can also look at the <a href="/jobs/gndu-amritsar-clerk-security-guard-recruitment-2026-27.html">clerk posts of GNDU Amritsar</a>, open until 8 January.</p>
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. Is there an interview?</h3>
+<p style="font-size:20px;line-height:1.9;">The stages of these posts do not include one.</p>
+<h3 style="font-size:22px;">2. Can I apply for LDC and UDC together?</h3>
+<p style="font-size:20px;line-height:1.9;">Yes, if you fit both. You need two forms and pay two fees.</p>
+<h3 style="font-size:22px;">3. Can people from outside Punjab apply?</h3>
+<p style="font-size:20px;line-height:1.9;">It is a central university, and we found no rule that keeps other states out.</p>
+<h3 style="font-size:22px;">4. When is the exam?</h3>
+<p style="font-size:20px;line-height:1.9;">The date will be put on the university’s website. For questions write to recruitment@cup.edu.in.</p>
+<p style="font-size:15px;color:#555;">Details on this page are based on notice CUPB/26-27/017 of the Central University of Punjab, read on 27 December 2026. Please match them with the <a href="https://www.cup.edu.in/sites/default/files/Advt%20details%2026_27_017%20Dec%2026.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
+JOB_CONTENT["kerala-rubbermark-recruitment-224-226-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-27">Published: 27 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">RUBBERMARK, the co-operative federation that markets rubber in Kerala, needs people for its <strong>fertilizer business</strong>. Kerala PSC has put out three notices with <strong>4 posts</strong>: three Mixingyard Supervisors and one Deputy Manager.</p>
+<p style="font-size:20px;line-height:1.9;">For the supervisor post, a 10th pass (SSLC) is enough on paper. But there is a condition that decides everything: <strong>five years in a fertilizer mixing unit</strong>, with a certificate uploaded along with the form. The last date is <strong>20 January 2027</strong>, and there is no fee.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Recruiting Body</th><td>Kerala Public Service Commission</td></tr>
+<tr><th>Employer</th><td>Kerala State Co-operative Rubber Marketing Federation Limited (RUBBERMARK)</td></tr>
+<tr><th>Category Numbers</th><td>224/2026, 225/2026 and 226/2026</td></tr>
+<tr><th>Total Posts</th><td>4</td></tr>
+<tr><th>Last Date</th><td><strong>20 January 2027</strong> (Wednesday), midnight</td></tr>
+<tr><th>Experience</th><td>5 years for every post</td></tr>
+<tr><th>Fee</th><td>None</td></tr>
+<tr><th>Selection Area</th><td>Whole state</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Mixingyard Supervisor: Two Notices</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th></th><th>225/2026</th><th>226/2026</th></tr>
+<tr><td>Who can apply</td><td>General category</td><td>Staff of RUBBERMARK member societies</td></tr>
+<tr><td>Posts</td><td>2</td><td>1</td></tr>
+<tr><td>Education</td><td>SSLC</td><td>SSLC</td></tr>
+<tr><td>Experience</td><td>5 years in a fertilizer mixing unit</td><td>The same, and 3 years of regular service in the society</td></tr>
+<tr><td>Age</td><td>18 to 44</td><td>18 to 50</td></tr>
+<tr><td>Born from</td><td>2 January 1982</td><td>2 January 1976</td></tr>
+<tr><td>Born up to</td><td>1 January 2008</td><td>1 January 2008</td></tr>
+<tr><td>Pay scale printed</td><td>Rs. 4,820 to 12,260</td><td>Rs. 4,820 to 12,260</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Deputy Manager (Fertilizer): 224/2026</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Posts</th><td>1 (general category)</td></tr>
+<tr><th>Education</th><td>PG in Commerce, Chemistry or Business Administration, or a degree in Agriculture</td></tr>
+<tr><th>Experience</th><td>5 years at supervisor level in marketing fertilizer and farm inputs</td></tr>
+<tr><th>Age</th><td>18 to 44; born from 2 January 1982 to 1 January 2008</td></tr>
+<tr><th>Pay scale printed</th><td>Rs. 9,540 to Rs. 23,500</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">"General category" here does not mean the unreserved class. It means that you do not have to work in a member society. The reservation rules of Kerala apply to both lists.</p>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You already work, or have worked, in a unit that mixes or sells fertilizer, and the owner or manager will sign your certificate.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You are 10th pass without this experience. Work in a shop, on a farm or in another factory is not what the notice describes. A form without the right certificate will be rejected.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">The Experience Certificate, Step by Step</h2>
+<p style="font-size:20px;line-height:1.9;">Most forms for these posts will succeed or fail on one sheet of paper. PSC has printed its own format in the notice. An ordinary letter on company paper may not cover all the points, so print the format and take it with you.</p>
+<ol style="font-size:18px;line-height:1.8;">
+<li><strong>Fill in the unit.</strong> The sheet asks for the name of the firm, its registration number and date, and the office that registered it.</li>
+<li><strong>Fill in your work.</strong> It needs the name of your post, your pay for a day or a month, and the exact dates from and to.</li>
+<li><strong>Mark the kind of work.</strong> Regular, temporary, apprentice, trainee and casual are all printed as choices. Strike off those that do not apply.</li>
+<li><strong>Get the first signature.</strong> The employer signs with date, name, post and office seal.</li>
+<li><strong>Get the second signature.</strong> An officer who has the legal power to inspect the registers of that unit must also certify the entry, with a seal.</li>
+<li><strong>Scan and upload it</strong> together with the application. Sending it later does not help.</li>
+</ol>
+<p style="font-size:20px;line-height:1.9;">The second signature is the slow one, because an officer has to compare your entry with a register. If you start in the second week of January, you may not finish by the 20th. Go to the unit this week and ask which officer inspects it.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Count Your Five Years</h2>
+<p style="font-size:20px;line-height:1.9;">Add up only the time that a register can prove. Two examples:</p>
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Biju</strong> worked in a mixing unit from 1 March 2019 to 30 June 2022, which is 3 years and 4 months. He joined another unit on 1 April 2024 and is still there. By 1 January 2027 that adds 2 years and 9 months. His total is 6 years and 1 month, and he needs a certificate from <strong>each</strong> unit.</li>
+<li><strong>Latha</strong> has worked in one unit since 1 June 2022. By 20 January 2027 she has about 4 years and 7 months. She is short of five years and is not eligible this time.</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Extra Rules for Society Staff (226/2026)</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>You need three years of regular service, in any post, in a society that is a member of RUBBERMARK. This is counted on the day you apply.</li>
+<li>You must still be working in a member society on the day you are appointed. Do not resign while you wait.</li>
+<li>A service certificate from the Assistant Registrar (General) of the Co-operative Department must go up with the form, next to the experience certificate.</li>
+<li>The upper age is already 50 here, and the usual age relaxation does not apply to this notice.</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Age Relaxation for 224 and 225</h2>
+<p style="font-size:20px;line-height:1.9;">SC, ST and OBC candidates get the usual PSC relaxation in these two notices, but nobody can be older than 50. Provisional staff of some co-operative institutions, who came through the Employment Exchange, can also get up to five years. The notice names the Government order for this.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Selection</h2>
+<p style="font-size:20px;line-height:1.9;">PSC may call candidates for a written, OMR or online test. The message comes to your PSC profile, and you must confirm there that you will write the test. Those who do not confirm are rejected. The admission ticket opens in the last 15 days before the test. No date or syllabus is given in the notices.</p>
+<p style="font-size:20px;line-height:1.9;">The ranked lists stay in force for one to three years. New vacancies in that time are shared equally between the general and the society list.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open <a href="https://www.keralapsc.gov.in" target="_blank" rel="nofollow noopener">keralapsc.gov.in</a> and log in, or complete One Time Registration.</li>
+<li>Choose the right category number. The two supervisor notices have the same post name, so look at the number and not only at the name.</li>
+<li>Upload the experience certificate. For 226/2026, add the service certificate.</li>
+<li>Read everything again and submit. You cannot change or delete the form afterwards.</li>
+<li>Save a copy from "My applications".</li>
+</ol>
+<p style="font-size:20px;line-height:1.9;">Use one PSC profile only. Candidates with more than one profile can lose their claim.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>SSLC book</li>
+<li>For Deputy Manager: PG or Agriculture degree certificate and mark lists</li>
+<li>Experience certificate in the PSC format, one from each unit</li>
+<li>Service certificate, only for 226/2026</li>
+<li>Community certificate, and non-creamy-layer certificate for OBC</li>
+<li>Aadhaar card, if you have one</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">A Word About the Pay</h2>
+<p style="font-size:20px;line-height:1.9;">The scales in these notices look small. We have written them exactly as PSC has printed them. The notices do not explain which allowances are added or whether a new scale is planned, so ask RUBBERMARK about the real monthly salary before you leave a job. Probation is one year on duty within two years.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online</td><td><a href="https://www.keralapsc.gov.in" target="_blank" rel="nofollow noopener">Open Kerala PSC</a></td></tr>
+<tr><td>Deputy Manager, 224/2026</td><td><a href="https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-224-26-.pdf" target="_blank" rel="nofollow noopener">Open Notice (PDF)</a></td></tr>
+<tr><td>Supervisor, general, 225/2026</td><td><a href="https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-225-26.pdf" target="_blank" rel="nofollow noopener">Open Notice (PDF)</a></td></tr>
+<tr><td>Supervisor, society staff, 226/2026</td><td><a href="https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-226-26.pdf" target="_blank" rel="nofollow noopener">Open Notice (PDF)</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. Can a 10th pass fresher apply?</h3>
+<p style="font-size:20px;line-height:1.9;">No. Five years in a fertilizer mixing unit are needed.</p>
+<h3 style="font-size:22px;">2. Does casual work in a mixing unit count?</h3>
+<p style="font-size:20px;line-height:1.9;">The PSC format has "casual" as one of its choices. But the work must be found in the register of the unit, and an officer must certify it.</p>
+<h3 style="font-size:22px;">3. Can society staff apply under 225/2026 too?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice for 225/2026 is open to all qualified candidates. Each category number needs its own application.</p>
+<h3 style="font-size:22px;">4. Is there an application fee?</h3>
+<p style="font-size:20px;line-height:1.9;">No, for none of the three.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page come from the Kerala PSC notices for Category <a href="https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-224-26-.pdf" target="_blank" rel="nofollow noopener">224/2026</a>, <a href="https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-225-26.pdf" target="_blank" rel="nofollow noopener">225/2026</a> and <a href="https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-226-26.pdf" target="_blank" rel="nofollow noopener">226/2026</a>, as available on 27 December 2026. Please read the notice of your post before you apply.</p>
+`;
+
+JOB_CONTENT["kerala-assistant-personnel-officer-223-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-27">Published: 27 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">The Kerala State Cashew Development Corporation needs <strong>one Assistant Personnel Officer</strong>, and Kerala PSC is taking the applications. This is an office job about workers: attendance, leave, wages, complaints and labour law are the usual subjects of a personnel department.</p>
+<p style="font-size:20px;line-height:1.9;">The notice asks for a degree plus one more qualification: MSW, M.A. Sociology or LL.B. It does not ask for any work experience, and there is no fee. The last date is <strong>20 January 2027</strong>, up to midnight.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Recruiting Body</th><td>Kerala Public Service Commission</td></tr>
+<tr><th>Employer</th><td>Kerala State Cashew Development Corporation Limited</td></tr>
+<tr><th>Category No.</th><td>223/2026</td></tr>
+<tr><th>Total Posts</th><td>1</td></tr>
+<tr><th>Last Date</th><td><strong>20 January 2027</strong> (Wednesday), midnight</td></tr>
+<tr><th>Education</th><td>Degree + MSW, M.A. Sociology or LL.B.</td></tr>
+<tr><th>Experience</th><td>None asked for</td></tr>
+<tr><th>Age</th><td>18 to 40; born from 2 January 1986 to 1 January 2008</td></tr>
+<tr><th>Pay Scale</th><td>Rs. 17,550 to Rs. 35,450</td></tr>
+<tr><th>Fee</th><td>None</td></tr>
+</table>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You studied social work with labour or personnel subjects, sociology, or law with labour law, and you want a job in the human resources side of a state company.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You need a job soon. There is a single post, no test date is given, and a selection through PSC can take long. Treat this form as one of several, not as your only plan.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Three Ways to Be Eligible</h2>
+<p style="font-size:20px;line-height:1.9;">Everybody needs a degree from a recognised university. On top of that, one of these three is enough:</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Course</th><th>What the notice wants</th><th>What to check on your papers</th></tr>
+<tr><td>MSW</td><td>Specialisation in Personnel Management, Industrial Relations and Labour Welfare</td><td>The specialisation on your mark list or certificate</td></tr>
+<tr><td>M.A.</td><td>Sociology</td><td>The subject name; no specialisation is asked for</td></tr>
+<tr><td>LL.B.</td><td>Specialisation in Labour Laws</td><td>Papers or a certificate that show labour law</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">Qualifications that the Government has accepted as equal or higher can also count. In that case PSC can ask you for the Government order, so find it before you apply.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Check Your Case With These Examples</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Meera</strong> has a B.A. and an M.A. in Sociology. She finished last year and has never worked. She fits the notice.</li>
+<li><strong>Joseph</strong> has an MSW in Medical and Psychiatric Social Work. The notice names another specialisation, so he should ask PSC before he applies.</li>
+<li><strong>Fathima</strong> has a B.Com and an LL.B. She studied labour law as papers, but her certificate does not show a specialisation. She should ask PSC whether her mark lists are enough.</li>
+<li><strong>Arun</strong> has an MBA in Human Resources. An MBA is not in the list. He would need a Government order that treats it as equal.</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">A wrong claim is not a small matter. PSC can take action against a candidate whose claim is false. If your case is like that of Joseph, Fathima or Arun, a written reply from PSC is worth more than advice from a friend.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age Limit</h2>
+<p style="font-size:20px;line-height:1.9;">The youngest candidate can be born on 1 January 2008 and the oldest on 2 January 1986. Both days are included. SC, ST and OBC candidates get the usual PSC relaxation. A person who worked in this Corporation on a provisional basis can get back the length of that service, up to five years, with a certificate. Its regular employees do not get this benefit.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Is One Vacancy Worth a Form?</h2>
+<p style="font-size:20px;line-height:1.9;">It costs nothing to apply, and the ranked list has a life of its own. It stays valid for at least one year and at most three years, and PSC can use it for new vacancies that the Corporation reports in that time. So the second or third person on the list also has some chance. How many vacancies will come, nobody can say today.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Selection and What to Study</h2>
+<p style="font-size:20px;line-height:1.9;">The notice speaks of a written, OMR or online test, if PSC decides to hold one. You will then have to <strong>confirm</strong> in your PSC profile that you will write it. Without this confirmation the application is rejected. The admission ticket can be downloaded in the last 15 days before the test.</p>
+<p style="font-size:20px;line-height:1.9;">We did not see a syllabus in the notice. This is our own suggestion for a start, not an official list:</p>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Wages, bonus, gratuity, provident fund and employees’ state insurance</li>
+<li>Factories, working hours, leave and safety of workers</li>
+<li>Trade unions, disputes and how they are settled</li>
+<li>Recruitment, training, discipline and welfare in an office or factory</li>
+<li>Kerala general knowledge and current affairs</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Go to <a href="https://www.keralapsc.gov.in" target="_blank" rel="nofollow noopener">keralapsc.gov.in</a>. New candidates must first complete One Time Registration.</li>
+<li>Log in and look for Category No. 223/2026.</li>
+<li>Add your degree and your MSW, M.A. or LL.B. to the profile before you press Apply Now. A submitted application cannot be changed.</li>
+<li>See that your photo carries your name and the date at the bottom. For a new profile, use a photo from the last six months.</li>
+<li>Open "My applications" and save a copy for your records. Note your User ID too.</li>
+</ol>
+<p style="font-size:20px;line-height:1.9;">Do this a few days before 20 January. Later, look at the messages in your profile: if PSC asks for a document there, it must be uploaded in the time given.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents to Keep Ready</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Degree certificate and mark lists</li>
+<li>MSW, M.A. or LL.B. certificate, with mark lists that show the specialisation</li>
+<li>SSLC book, for age and community</li>
+<li>Community certificate; non-creamy-layer certificate for OBC</li>
+<li>Aadhaar card, if you have one, as identity proof in the profile</li>
+<li>Government order on equal qualification, only if you need it</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Pay and Probation</h2>
+<p style="font-size:20px;line-height:1.9;">The scale printed in the notice is Rs. 17,550 to Rs. 35,450. The notice does not give the full monthly salary with allowances, so we cannot tell you the amount in hand. Probation follows the recruitment rules of the Corporation; its length is not printed.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online</td><td><a href="https://www.keralapsc.gov.in" target="_blank" rel="nofollow noopener">Open Kerala PSC</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-223-26.pdf" target="_blank" rel="nofollow noopener">Open Notice (PDF)</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. Can a fresher apply?</h3>
+<p style="font-size:20px;line-height:1.9;">Yes. The notice does not ask for experience.</p>
+<h3 style="font-size:22px;">2. Can I apply with only a B.A. in Sociology?</h3>
+<p style="font-size:20px;line-height:1.9;">No. The notice asks for a degree and, in addition, an M.A. in Sociology, an MSW or an LL.B.</p>
+<h3 style="font-size:22px;">3. Can people from other states apply?</h3>
+<p style="font-size:20px;line-height:1.9;">We found no residence condition in the English text. PSC also has General Conditions, and the notice does not say how much Malayalam is needed. Ask PSC about both.</p>
+<h3 style="font-size:22px;">4. Where will the office be?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice does not name the place of posting.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page come from the Kerala PSC notice for Category 223/2026, as available on 27 December 2026. Please match them with the <a href="https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-223-26.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
 JOB_CONTENT["ncs-young-professional-recruitment-2027"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-26">Published: 26 December 2026</time>

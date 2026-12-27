@@ -22,7 +22,8 @@
    "bcom",
    "bsc",
    "bca"
-  ]
+  ],
+  "page": "/jobs/jkssb-electrician-plumber-library-assistant-04-2026.html"
  },
  {
   "id": "jkssb-junior-engineer-mechanical-10-2026",
@@ -43,7 +44,8 @@
   "fits": [
    "dip",
    "be"
-  ]
+  ],
+  "page": "/jobs/jkssb-junior-engineer-mechanical-10-2026.html"
  },
  {
   "id": "ranchi-university-graduate-apprentice-2026-12",
@@ -64,7 +66,8 @@
    "bcom",
    "bsc",
    "bca"
-  ]
+  ],
+  "page": "/jobs/ranchi-university-graduate-apprentice-2026-27.html"
  },
  {
   "id": "isi-apprentice-01-2026-27",
@@ -88,7 +91,8 @@
    "bsc",
    "bca",
    "be"
-  ]
+  ],
+  "page": "/jobs/isi-apprentice-recruitment-2026-27.html"
  },
  {
   "id": "cup-bathinda-non-teaching-017-2026",
@@ -115,7 +119,8 @@
    "bsc",
    "bca",
    "be"
-  ]
+  ],
+  "page": "/jobs/central-university-punjab-non-teaching-recruitment-2026-27.html"
  },
  {
   "id": "raichur-court-typist-peon-2026-12",
@@ -143,6 +148,41 @@
   "apply": "Online at joinindiannavy.gov.in from 1 January to 4 February 2027",
   "note": "We could not open the detailed notice, so branches, seats, age and marks are not given here. The dates are from the event page of the Navy’s own website.",
   "link": "https://www.joinindiannavy.gov.in/en/event/online-application-window-for-ssc-various-entries-for-jan-28-course-will-be-live-from-01-jan-to-04-feb-27.html"
+ },
+ {
+  "id": "kerala-psc-rubbermark-224-226-2026",
+  "title": "Kerala RUBBERMARK Mixingyard Supervisor (3) and Deputy Manager, Fertilizer (1)",
+  "posts": 4,
+  "need": "SSLC and 5 years in a fertilizer mixing unit; Deputy Manager: PG or Agriculture degree and 5 years",
+  "level": "10th",
+  "age": "18 to 44 years; staff of member societies up to 50",
+  "pay": "Supervisor Rs. 4,820 to Rs. 12,260; Deputy Manager Rs. 9,540 to Rs. 23,500 (as printed)",
+  "note": "The experience certificate in the PSC format must be uploaded with the form.",
+  "link": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-225-26.pdf",
+  "page": "/jobs/kerala-rubbermark-recruitment-224-226-2026.html",
+  "added": "2026-12-27",
+  "org": "Kerala Public Service Commission",
+  "state": "Kerala",
+  "last": "2027-01-20",
+  "fee": "No fee",
+  "apply": "Online at keralapsc.gov.in through One Time Registration"
+ },
+ {
+  "id": "kerala-psc-assistant-personnel-officer-223-2026",
+  "title": "Kerala Assistant Personnel Officer, Cashew Development Corporation",
+  "posts": 1,
+  "need": "Degree and MSW (Personnel Management), M.A. Sociology or LL.B. (Labour Laws)",
+  "level": "PG",
+  "age": "18 to 40 years (born 2 January 1986 to 1 January 2008)",
+  "pay": "Rs. 17,550 to Rs. 35,450",
+  "link": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-223-26.pdf",
+  "page": "/jobs/kerala-assistant-personnel-officer-223-2026.html",
+  "added": "2026-12-27",
+  "org": "Kerala Public Service Commission",
+  "state": "Kerala",
+  "last": "2027-01-20",
+  "fee": "No fee",
+  "apply": "Online at keralapsc.gov.in through One Time Registration"
  },
  {
   "id": "dge-ncs-young-professional-2026",
