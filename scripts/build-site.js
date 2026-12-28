@@ -264,6 +264,12 @@ for (const t of Object.keys(KIND)) {
   report[t] = [G[t].length, G[t].filter(x => detailPage(t, x)).length];
   for (const f of fs.readdirSync(dir)) if (f.endsWith('.html') && !keep.has(f)) fs.unlinkSync(path.join(dir, f));
 }
+// old addresses of pages taken off the site: visitors go to the list, Google drops them
+const MOVED = { result: ['rpsc-aso-marks-2026', 'rpsc-aso-main-merit-list-2026', 'rssb-4th-grade-revised-result-2026', 'tnpsc-group-2-mains-result-2026', 'upsssc-aso-mains-result-2026'], answer: ['mpsc-group-b-prelims-final-answer-key-2026'] };
+for (const [t, ids] of Object.entries(MOVED)) for (const id of ids) if (!has[t].has(id)) {
+  const to = KIND[t].list;
+  fs.writeFileSync(path.join(ROOT, KIND[t].dir, id + '.html'), `<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="UTF-8">\n<title>SarthakYojana.in</title>\n<meta name="robots" content="noindex, follow">\n<meta http-equiv="refresh" content="0; url=${to}">\n</head>\n<body><p>This page is no longer here. <a href="${to}">Open ${KIND[t].listName}</a></p></body>\n</html>\n`);
+}
 
 // ---- every new government job in one short list (data/daily-jobs.json). No ads on this page: it is a list of links.
 const daily = require('./daily-jobs.js').load();
