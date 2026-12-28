@@ -52,9 +52,18 @@ async function send(m) {
   throw new Error('OneSignal did not accept the alert: ' + err);
 }
 
+// is the key right? This only reads the list of old alerts and sends nothing
+async function checkKey() {
+  if (!KEY) return console.log('::warning::ONESIGNAL_API_KEY is not set.');
+  const r = await fetch(`https://api.onesignal.com/notifications?app_id=${APP}&limit=1`, { headers: { Authorization: 'Key ' + KEY } });
+  const j = await r.json().catch(() => ({}));
+  console.log(r.ok ? `::notice::OneSignal key works. Alerts so far: ${j.total_count}` : `::warning::OneSignal refused the key: ${r.status} ${JSON.stringify(j.errors || '').slice(0, 200)}`);
+}
+
 module.exports = { build };
 if (require.main === module) (async () => {
   const state = JSON.parse(fs.readFileSync(FILE, 'utf8')), m = build(Date.now(), state);
+  if (!DRY) await checkKey();
   if (m.why) return console.log('No alert: ' + m.why);
   console.log(`${m.head}\n${m.text}\n${m.url}`);
   if (DRY) return;
