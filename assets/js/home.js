@@ -22,5 +22,3 @@ put('homeForm', guideLines('form'));
 put('homeAi', guideLines('ai'));
 put('homeApp', guideLines('app'));
 put('homeSchemes', SCHEMES_DATA.slice(0, 5).map(s => `<a href="/pages/schemes.html#scheme-${s.id}">${s.title || s.name}</a>`).join(''));
-put('homeStates', ['Uttar Pradesh', 'Rajasthan', 'Bihar', 'Madhya Pradesh', 'Maharashtra', 'Punjab', 'Haryana', 'Gujarat', 'Jharkhand', 'Chhattisgarh', 'Karnataka', 'Assam', 'West Bengal', 'Tamil Nadu', 'Telangana', 'Kerala', 'Delhi']
-  .filter(st => openJobs.some(j => matchState(j, st))).map(st => `<a href="/pages/jobs.html?state=${encodeURIComponent(st)}">${st}</a>`).join(''));

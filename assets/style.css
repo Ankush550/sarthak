@@ -352,6 +352,9 @@ a[href*="whatsapp.com/"]::before,a[href*="wa.me/"]::before{background-image:url(
 .topic-side{display:none}
 .topic-bar{display:flex;gap:8px;overflow-x:auto;padding:10px 14px;background:#fff;border-bottom:1px solid var(--line);scrollbar-width:none}
 .topic-bar::-webkit-scrollbar{display:none}
+.chip-row{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 8px}
+.chip-row a{min-height:44px;display:inline-flex;align-items:center;gap:6px;padding:5px 15px 3px;border:1.5px solid var(--green);border-radius:99px;background:#fff;color:var(--green);font-weight:600}
+.chip-row b{font-weight:600;color:var(--grey);font-size:16px}
 .topic-bar a{flex:none;min-height:44px;display:inline-flex;align-items:center;gap:6px;padding:5px 15px 3px;border:1.5px solid var(--green);border-radius:99px;color:var(--green);font-weight:600}
 .topic-bar b,.topic-side b{font-weight:600;color:var(--grey);font-size:16px}
 .topic-bar a.on{background:var(--green);color:#fff}.topic-bar a.on b{color:#fff}
