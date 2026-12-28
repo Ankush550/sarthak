@@ -4,8 +4,12 @@ const SITE = {
   tagline: 'Ab Har Sarkari Yojana Hogi Aasan',
   url: 'https://sarthakyojana.in',
   waLink: 'https://whatsapp.com/channel/0029Vb8H18cCHDydoevviH1f',
+  tgLink: 'https://t.me/sarthakyojana',
+  fbLink: 'https://www.facebook.com/1044489558750323',
   root: '/'
 };
+// the three channels, the icons come from style.css
+const followLinks = () => [[SITE.waLink, 'WhatsApp'], [SITE.tgLink, 'Telegram'], [SITE.fbLink, 'Facebook']].map(l => `<a class="so" href="${l[0]}" rel="nofollow noopener" target="_blank">${l[1]}</a>`).join('');
 
 function renderHeader(activeNav) {
   const R = SITE.root;
@@ -26,7 +30,7 @@ function renderHeader(activeNav) {
     <a class="brand" href="${R}">SarthakYojana</a>
     <button class="menu" type="button" aria-label="Menu" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('site-nav').classList.toggle('on'))"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M3 7h20M3 13h20M3 19h20"></path></svg></button>
     <nav id="site-nav" aria-label="Main menu">${links.map(l =>
-      `<a href="${R}${l[2]}"${l[0] === activeNav ? ' class="active"' : l[3] ? ' class="more"' : ''}>${l[1]}</a>`).join('')}<a class="acc" href="/#account">Sign up / Sign in</a></nav>
+      `<a href="${R}${l[2]}"${l[0] === activeNav ? ' class="active"' : l[3] ? ' class="more"' : ''}>${l[1]}</a>`).join('')}<a class="acc" href="/#account">Sign up / Sign in</a><div class="nav-so"><span>Free job alerts</span>${followLinks()}</div></nav>
   </div>`;
 }
 
@@ -35,7 +39,7 @@ function renderTicker() {}          // the moving line is not part of this desig
 function renderFooter() {
   const R = SITE.root, a = (u, t) => `<a href="${R}${u}">${t}</a><br>`;
   document.getElementById('site-footer').innerHTML = `<div class="in"><div class="fcols">
-    <div><strong>${SITE.fullName}</strong><p>This is not a government website. Before you apply, check every detail on the official website.</p><p>Independent information website, not affiliated with any government body.</p><p><a href="https://t.me/sarthakyojana" rel="nofollow noopener" target="_blank">Telegram channel</a> | <a href="https://www.facebook.com/1044489558750323" rel="nofollow noopener" target="_blank">Facebook page</a></p></div>
+    <div><strong>${SITE.fullName}</strong><p>This is not a government website. Before you apply, check every detail on the official website.</p><p>Independent information website, not affiliated with any government body.</p><p class="follow">${followLinks()}</p></div>
     <div><strong>Jobs</strong>${a('pages/jobs.html', 'All jobs')}${a('pages/new-jobs.html', 'New jobs today')}${a('pages/jobs.html?cat=Railway', 'Railway')}${a('pages/jobs.html?cat=Banking', 'Banking')}${a('pages/jobs.html?cat=Defence', 'Defence')}${a('pages/jobs.html?cat=PSU', 'PSU')}${a('pages/job-finder.html', 'Job Finder')}</div>
     <div><strong>Exams and help</strong>${a('pages/results.html', 'Results')}${a('pages/results.html#admit', 'Admit cards')}${a('pages/results.html#answer', 'Answer keys')}${a('pages/form-help.html', 'Form Help')}${a('pages/job-guides.html', 'Job Guides')}${a('pages/ai-taiyari.html', 'Study with AI')}${a('pages/sarkari-app.html', 'Government apps')}</div>
     <div><strong>Website</strong>${a('pages/about-us.html', 'About Us')}${a('pages/contact.html', 'Contact Us')}${a('pages/privacy-policy.html', 'Privacy Policy')}${a('pages/disclaimer.html', 'Disclaimer')}${a('pages/terms-conditions.html', 'Terms &amp; Conditions')}${a('pages/sitemap.html', 'Sitemap')}</div>

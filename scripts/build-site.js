@@ -36,7 +36,7 @@ const D = sandbox('/');
   .forEach(f => D.run(read(`assets/js/${f}.js`), f + '.js'));
 const G = D.run(`({ job: JOBS_DATA, result: RESULTS_DATA, admit: ADMIT_CARDS_DATA, answer: ANSWER_KEYS_DATA, guides: GUIDES_DATA, sections: GUIDE_SECTIONS,
   content: { job: JOB_CONTENT, result: RESULT_CONTENT, admit: ADMIT_CARD_CONTENT, answer: ANSWER_KEY_CONTENT },
-  itemUrl, shortName, lastDateOf, daysLeft, months: MONTHS, cleanArticle, resolveJobStatus, statusBadge, renderHeader, renderFooter, jobSchema: _buildJobPostingSchema })`);
+  itemUrl, shortName, lastDateOf, daysLeft, months: MONTHS, cleanArticle, resolveJobStatus, statusBadge, renderHeader, renderFooter, followLinks, jobSchema: _buildJobPostingSchema })`);
 const has = Object.fromEntries(['job', 'result', 'admit', 'answer'].map(t => [t, new Set(G[t].map(x => x.id))]));
 const exists = (t, id) => !!has[t] && has[t].has(id);
 
@@ -82,6 +82,15 @@ function related(t, x) {
 const MONTH_FULL = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 const calendar = (x, status) => { const d = G.lastDateOf(x); return d ? `<div class="cal${status === 'expired' ? ' off' : ''}"><b>${MONTH_FULL[d.getMonth()]} ${d.getFullYear()}</b><i>${d.getDate()}</i><span>${status === 'expired' ? 'Applications are closed' : 'Last date to apply'}</span></div>` : ''; };
 const sideLine = y => { const d = G.lastDateOf(y), n = Number(String(y.totalPosts || '').replace(/,/g, '')); return [n ? n.toLocaleString('en-IN') + ' posts' : '', d ? (G.daysLeft(y) < 0 ? 'closed' : `till ${d.getDate()} ${MONTH_FULL[d.getMonth()]}`) : ''].filter(Boolean).join(', '); };
+
+// share this page + follow the channels
+function shareBox(t, x, url) {
+  const u = encodeURIComponent(DOMAIN + url), live = t === 'job' && G.resolveJobStatus(x) !== 'expired' && x.lastDateDisplay;
+  const text = encodeURIComponent(x.title + (live ? `\nLast date: ${x.lastDateDisplay}` : ''));
+  const a = (href, name) => `<a class="so" href="${href}" rel="nofollow noopener" target="_blank" aria-label="Share on ${name}">${name}</a>`;
+  return `<div class="share"><div><strong>${t === 'job' ? 'Share this job with a friend' : 'Share this page with a friend'}</strong><p class="follow">${a(`https://wa.me/?text=${text}%0A${u}`, 'WhatsApp')}${a(`https://t.me/share/url?url=${u}&amp;text=${text}`, 'Telegram')}${a(`https://www.facebook.com/sharer/sharer.php?u=${u}`, 'Facebook')}</p></div>
+<div><strong>Get new jobs free on your phone</strong><p class="follow">${G.followLinks()}</p></div></div>`;
+}
 
 const pages = [];                 // for sitemap and feed
 function detailPage(t, x) {
@@ -146,6 +155,7 @@ ${status === 'expired' ? `<div class="closed-note"><strong>Applications closed.<
 <table class="jd-meta"><tbody>
 ${rowsFor(t, x).map(([k, v]) => `<tr><td>${k}</td><td>${v}</td></tr>`).join('\n')}${status ? `\n<tr><td>Status</td><td>${G.statusBadge(status)}</td></tr>` : ''}
 </tbody></table>
+${shareBox(t, x, url)}
 ${img && (t === 'job' || t === 'admit') ? `<div class="job-banner"><img src="${img}" width="1200" height="675" loading="lazy" alt="${esc(x.title)}"></div>\n` : ''}<article class="content-article">
 ${article}
 </article>
@@ -154,7 +164,7 @@ ${article}
 <aside>
 <div class="tip"><h2>${t === 'job' ? 'Help with this form' : 'Useful guides'}</h2>${helpFor(t, x).map(g => `<a href="${G.itemUrl('guide', g.id)}">${esc(g.title)}</a>`).join('')}</div>
 <div class="list"><h2>${{ job: 'More jobs', result: 'More results', admit: 'More admit cards', answer: 'More answer keys' }[t]}</h2>${related(t, x).map(y => `<a href="${G.itemUrl(t, y.id)}">${t === 'job' ? `<strong>${esc(G.shortName(y))}</strong><small>${sideLine(y)}</small>` : esc(y.title)}</a>`).join('')}<a class="all" href="${K.list}">See all</a></div>
-<div class="list"><h2>New jobs on your phone</h2><a href="https://t.me/sarthakyojana" rel="nofollow noopener" target="_blank">Telegram channel</a><a href="https://www.facebook.com/1044489558750323" rel="nofollow noopener" target="_blank">Facebook page</a><a href="https://whatsapp.com/channel/0029Vb8H18cCHDydoevviH1f" rel="nofollow noopener" target="_blank">WhatsApp channel</a></div>
+<div class="list"><h2>New jobs on your phone</h2><p class="follow" style="padding:6px 0 10px">${G.followLinks()}</p></div>
 </aside>
 </div>
 <div id="site-footer">${C.footer}</div>
@@ -222,7 +232,8 @@ ${g.body.map(block).join('\n')}
 <h2>Frequently asked questions</h2>
 ${g.faq.map(f => `<h3>${f[0]}</h3><p>${f[1]}</p>`).join('\n')}
 ${g.src.length ? `<h2>Official links</h2><ul>${g.src.map(s => `<li>${link(s[1], esc(s[0]))}</li>`).join('')}</ul>` : ''}
-</article></main>
+</article>
+<div class="share"><div><strong>Get new jobs free on your phone</strong><p class="follow">${G.followLinks()}</p></div></div></main>
 <aside><div class="tip"><h2>Free tools</h2><a href="/tools/image-resizer.html">Photo resizer</a><a href="/tools/signature-resizer.html">Signature resizer</a><a href="/tools/jpg-to-pdf.html">JPG to PDF</a></div>
 <div class="list"><h2>More guides</h2>${[...G.guides.filter(x => x.sec === g.sec && x.id !== g.id), ...G.guides.filter(x => x.sec !== g.sec)].slice(0, 6).map(y => `<a href="${G.itemUrl('guide', y.id)}">${esc(y.title)}</a>`).join('')}</div></aside></div>` }));
 }
