@@ -87,7 +87,10 @@ const pages = [];                 // for sitemap and feed
 function detailPage(t, x) {
   const K = KIND[t], url = G.itemUrl(t, x.id), status = t === 'job' ? G.resolveJobStatus(x) : '';
   const raw = G.content[t][x.id] || `<h2>About ${esc(x.title)}</h2><p>${esc(x.description || x.shortDescription || '')}</p>`;
-  const article = G.cleanArticle(raw, { expired: status === 'expired', exists });
+  let article = G.cleanArticle(raw, { expired: status === 'expired', exists });
+  // the author line: "Content by Ankush Jain" on every job page (he asked for it on 28 December 2026)
+  article = article.replace('<strong>By Ankush Jain</strong>', '<strong>Content by Ankush Jain</strong>');
+  if (t === 'job' && !article.includes('Content by Ankush Jain')) article = `<p class="guide-meta"><strong>Content by Ankush Jain</strong></p>\n${article}`;
   const index = words(article) >= MIN_WORDS;
   let desc = plain(x.seoDescription || x.description || x.shortDescription || x.title);
   if (desc.length > 158) desc = desc.slice(0, 155).replace(/\s+\S*$/, '') + '...';
@@ -234,9 +237,9 @@ for (const [k, S] of Object.entries(G.sections)) {
 }
 { const keep = new Set(G.guides.map(g => g.id + '.html')); for (const f of fs.readdirSync(path.join(ROOT, 'guide'))) if (!keep.has(f)) fs.unlinkSync(path.join(ROOT, 'guide', f)); }
 // guides that help on a job or admit card page
-const helpFor = (t, x) => (t === 'admit' ? ['admit-card-nahi-khul-raha', 'aadhaar-app-biometric-unlock', 'ai-prompts-sarkari-exam']
-  : t === 'job' ? [/police/i.test(x.title + x.organization) && /uttar pradesh/i.test(x.organization) ? 'up-police-otr-kaise-kare' : 'digilocker-marksheet-kaise-nikale', 'photo-signature-size-kb-kaise-kare', 'obc-ncl-ews-certificate-antar']
-  : ['farzi-naukri-website-pehchan', 'ai-se-exam-taiyari']).map(id => G.guides.find(g => g.id === id)).filter(Boolean);
+const helpFor = (t, x) => (t === 'admit' ? ['admit-card-nahi-khul-raha', 'aadhaar-app-biometric-unlock', 'negative-marking-guess-karein-ya-nahi', 'ai-prompts-sarkari-exam']
+  : t === 'job' ? [/police/i.test(x.title + x.organization) && /uttar pradesh/i.test(x.organization) ? 'up-police-otr-kaise-kare' : 'digilocker-marksheet-kaise-nikale', 'photo-signature-size-kb-kaise-kare', 'obc-ncl-ews-certificate-antar', /apprentice/i.test(x.title) ? 'apprentice-aur-naukri-mein-antar' : 'sarkari-naukri-in-hand-salary', 'age-limit-chhoot-kaise-gine', 'form-bharne-ki-galtiyan-payment-failed']
+  : ['normalisation-aur-percentile-kya-hai', 'document-verification-checklist', 'farzi-naukri-website-pehchan']).map(id => G.guides.find(g => g.id === id)).filter(Boolean);
 
 const report = {};
 for (const t of Object.keys(KIND)) {
@@ -289,7 +292,7 @@ write('404.html', `<!DOCTYPE html>
 
 // ---- fill the lists, header and footer of the normal pages
 const S = '<!--auto-->', E = '<!--/auto-->';
-const normal = ['index.html', ...fs.readdirSync(path.join(ROOT, 'pages')).filter(f => f.endsWith('.html') && !/-detail\.html$|^(terms|alerts|scholarships|private-jobs|private-jobs-list|form-help|ai-taiyari|sarkari-app|new-jobs)\.html$/.test(f)).map(f => 'pages/' + f)];
+const normal = ['index.html', ...fs.readdirSync(path.join(ROOT, 'pages')).filter(f => f.endsWith('.html') && !/-detail\.html$|^(terms|alerts|scholarships|private-jobs|private-jobs-list|form-help|job-guides|ai-taiyari|sarkari-app|new-jobs)\.html$/.test(f)).map(f => 'pages/' + f)];
 const tools = fs.readdirSync(path.join(ROOT, 'tools')).filter(f => f.endsWith('.html')).map(f => 'tools/' + f);
 for (const f of tools) {
   const C = chrome('');
