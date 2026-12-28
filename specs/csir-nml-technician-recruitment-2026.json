@@ -1,0 +1,84 @@
+{
+ "picture": "science",
+ "theme": 3,
+ "scenes": [
+  {
+   "type": "hook",
+   "tag": "CSIR-NML, Jamshedpur",
+   "line1": "10th and ITI?",
+   "line2": "Try this metals lab.",
+   "sub": "28 regular posts,\n12 trades"
+  },
+  {
+   "type": "number",
+   "n": 28,
+   "label": "Technician posts",
+   "bars": [
+    [
+     "Laboratory Assistant",
+     7
+    ],
+    [
+     "Fitter",
+     3
+    ],
+    [
+     "Electrician",
+     3
+    ]
+   ],
+   "sec": 4
+  },
+  {
+   "type": "cards",
+   "title": "10th with science, 55%",
+   "items": [
+    [
+     "ITI in your trade"
+    ],
+    [
+     "Or 2 years of apprentice training",
+     "Full time, recognised institute"
+    ],
+    [
+     "Or 3 years of work in the trade",
+     "Government, PSU or autonomous body"
+    ]
+   ],
+   "warn": "Private workshop work alone does not count",
+   "sec": 6
+  },
+  {
+   "type": "cards",
+   "title": "Do not skip English",
+   "items": [
+    [
+     "Your trade: 150 marks",
+     "1 hour"
+    ],
+    [
+     "GK and English: 150 marks",
+     "Only 30 minutes"
+    ]
+   ],
+   "warn": "Both count the same for merit",
+   "sec": 5.2
+  },
+  {
+   "type": "dates",
+   "title": "Last date",
+   "days": [
+    [
+     "January",
+     "8",
+     "5 PM"
+    ]
+   ],
+   "note": "Age 18 to 28 years.\nPay: Rs. 19,900 to 63,200 (Level 2).\nFee Rs. 500. Women, SC, ST, PwBD: nil.",
+   "sec": 4.6
+  },
+  {
+   "type": "end"
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "picture": "forge",
+ "theme": 1,
+ "scenes": [
+  {
+   "type": "hook",
+   "tag": "MIDHANI, Hyderabad",
+   "line1": "Only for SC,",
+   "line2": "ST and OBC.",
+   "sub": "17 posts in a company that\nmakes metal for defence and space"
+  },
+  {
+   "type": "cards",
+   "title": "No experience needed",
+   "items": [
+    [
+     "Welder trainee, 4 posts",
+     "10th, ITI and NAC. OBC 1, SC 2, ST 1"
+    ],
+    [
+     "Civil trainee, 3 posts",
+     "Diploma in Civil with 50%. ST only"
+    ]
+   ],
+   "warn": "Notice: absorbed after one year of training",
+   "sec": 5.6
+  },
+  {
+   "type": "cards",
+   "title": "With experience",
+   "items": [
+    [
+     "Crane Operator, 2 posts",
+     "10th and 5 years on a 30-ton crane"
+    ],
+    [
+     "Refractory Mason, 1 post",
+     "10th and 2 years in a steel plant"
+    ],
+    [
+     "Managers, 6 posts",
+     "Engineering degree, 2 to 10 years"
+    ]
+   ],
+   "sec": 5.4
+  },
+  {
+   "type": "steps",
+   "title": "There is no online form",
+   "items": [
+    [
+     "Download the form",
+     "midhani-india.in, careers page"
+    ],
+    [
+     "Attach your certificates",
+     "OBC: also a Rs. 500 demand draft"
+    ],
+    [
+     "Send it by post or courier",
+     "Forms brought by hand are not taken"
+    ]
+   ],
+   "sec": 5.6
+  },
+  {
+   "type": "dates",
+   "title": "It must reach them by",
+   "days": [
+    [
+     "January",
+     "8",
+     "2027"
+    ]
+   ],
+   "note": "That is the arrival date, not the\nposting date. Holidays are in between.\nTry to send it by 31 December.",
+   "sec": 4.8
+  },
+  {
+   "type": "end"
+  }
+ ]
+}

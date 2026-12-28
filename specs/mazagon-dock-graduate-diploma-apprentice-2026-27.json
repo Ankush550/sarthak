@@ -1,0 +1,71 @@
+{
+ "picture": "navy",
+ "theme": 2,
+ "scenes": [
+  {
+   "type": "hook",
+   "tag": "Mazagon Dock, Mumbai",
+   "line1": "B.Com or BBA?",
+   "line2": "Train at a shipyard.",
+   "sub": "200 apprentice seats.\nNo application fee"
+  },
+  {
+   "type": "cards",
+   "title": "Who can apply?",
+   "items": [
+    [
+     "General graduates, 60 seats",
+     "B.Com, BBA, BCA, BSW, Event Management"
+    ],
+    [
+     "Engineers, 110 seats",
+     "Six groups of branches"
+    ],
+    [
+     "Diploma holders, 30 seats",
+     "Civil, Computer, Electrical, Mechanical"
+    ]
+   ],
+   "warn": "Passed on or after 1 April 2022",
+   "sec": 6
+  },
+  {
+   "type": "number",
+   "n": 80,
+   "label": "out of 100 points come\nfrom your course marks.\n20 from the interview.",
+   "sec": 4.2
+  },
+  {
+   "type": "steps",
+   "title": "Two websites, in this order",
+   "items": [
+    [
+     "NATS 2.0 portal",
+     "Register and note your number"
+    ],
+    [
+     "MDL Apprentice Portal",
+     "Fill in the form with that number"
+    ]
+   ],
+   "warn": "Did an apprenticeship before? Not eligible",
+   "sec": 5.4
+  },
+  {
+   "type": "dates",
+   "title": "Last date",
+   "days": [
+    [
+     "January",
+     "6",
+     "2027"
+    ]
+   ],
+   "note": "Rs. 12,300 a month for graduates,\nRs. 10,900 for diploma. One year of\ntraining, not a permanent job.",
+   "sec": 4.8
+  },
+  {
+   "type": "end"
+  }
+ ]
+}
