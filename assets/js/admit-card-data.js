@@ -98,6 +98,7 @@ const ADMIT_CARDS_DATA = [
   },
   {
     "id": "admit-cards-out-january-2027",
+    "noindex": true,
     "title": "Admit Cards Out: UPSC, J&K Bank PO, CG Power, AP DSC, HPRCA and More",
     "organization": "Many boards, in one list",
     "image": "Admit-Cards-January-2027.jpg",

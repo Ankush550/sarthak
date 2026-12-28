@@ -39,6 +39,7 @@ const RESULTS_DATA = [
   },
   {
     "id": "results-december-2026",
+    "noindex": true,
     "title": "Results of December 2026: RVUNL JE, RAS Prelims, RRB, UP TGT and More",
     "organization": "Many boards, in one list",
     "image": "Results-December-2026.jpg",

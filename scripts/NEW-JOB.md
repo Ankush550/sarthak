@@ -32,13 +32,23 @@ Everything on the website is in simple English, for readers in all of India.
 - `link` is the official PDF or official website that the listing names. `note` must end with: "We could not open the official notice ourselves. These details are as reported by a job portal, so match them with the notice before you apply."
 - Leave the job out if the listing gives no last date, gives two different ones, or calls it tentative; if it is only for serving staff; or if it is a private job.
 - **Full page too** (Ankush, 28 December 2026: "always full update, full details"): every such job also gets its own page, if the article of the listing site gives enough facts (posts, qualification, last date and at least two of age, fee, pay, selection, way to apply). The same for admit cards, results and answer keys. Rules for these pages:
-  - The page is open for Google, no `noindex` (Ankush decided this on 28 December 2026, after he was told that it can be a risk for the AdSense review). So quality counts: 450 to 700 useful words. If the facts are not enough for that, make no page. Use `"noindex": true` only if he asks for it.
+  - The page is open for Google, no `noindex` (Ankush decided this on 28 December 2026, after he was told that it can be a risk for the AdSense review). So quality counts: 450 to 700 useful words. If the facts are not enough for that, make no page. Only the three list pages (rows of links) carry `"noindex": true`.
   - The "Please note: we could not open the official notice ourselves..." paragraph before the first heading, and the small line at the end. Copy both from `uiic-assistant-2026-27` (job) or `jk-bank-po-prelims-admit-card-2026` (exam).
   - Own words, own order, one part that helps only for this job or exam (an example, a table of days, what to do first). Never the sentences or pictures of the listing site, never a link to it. Leave out what it does not give, and do not write "the notice says" for something we did not read in the notice.
   - Banner, `"page"` in the short list, social text and social picture as for every page.
   - When the official notice can be read later: check every fact, correct it, take out the note, and bring the page to at least 700 words.
 - If the article gives too little, the job stays in the short list only, and an exam becomes one row in the list pages `admit-cards-out-january-2027`, `results-december-2026` or `answer-keys-december-2026` (a new one for a new month, with the note). Rows of exams that have a page here link to it. Take out rows whose date is over.
 - In tables, put the official link on the name of the exam, so that the table fits on a phone of 390 px.
+
+## Always latest, and ready for the AdSense review (Ankush, 28 December 2026)
+
+He said: all the latest jobs of India, admit cards, answer keys and results must come every day, from any source, always fresh, and the website must be built so that Google AdSense approves it. He left the way to do it to us and gave his yes for the changes this needs. So in every run:
+
+1. **Any source for the news.** Not only freejobalert.com. If its page is an old stored copy or does not open, look at other listing sites and news sites with a search, for example "recruitment notification" plus today's date, the state or the organisation. Two sources that agree on the last date are better than one. The facts still come from the official notice first, always in our own words, never with a link to the listing site.
+2. **Nothing old.** Correct or close what is over: exams that are finished, objection windows that are closed, "new", "today" and "in a few days" in old texts, extended last dates.
+3. **Make weak pages better before you add many new ones.** In every run take 2 or 3 pages under 600 words or with the "Please note" paragraph, first those of jobs that are open the longest. Try the official notice again, check every fact, and add what really helps the reader: a worked example, a table, an answer to a real question. No filler, no sentence that also stands on another page.
+4. **At most about 10 new pages a day** over all runs, first the ones that help the most people. The rest goes into the short list and gets its page later.
+5. Two pages about the same job are never allowed: extend the one that exists.
 
 ## Telling Google about new job pages
 

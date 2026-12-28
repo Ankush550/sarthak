@@ -38,6 +38,7 @@ const ANSWER_KEYS_DATA = [
   },
   {
     "id": "answer-keys-december-2026",
+    "noindex": true,
     "title": "Answer Keys of December 2026: UP TGT, CGSSB, BEL, UPSSSC, SSC JHT and More",
     "organization": "Many boards, in one list",
     "image": "Answer-Keys-December-2026.jpg",
