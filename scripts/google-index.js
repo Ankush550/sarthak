@@ -26,12 +26,12 @@ async function main() {
   console.log(`${list.length} job pages to send`);
   if (DRY) return list.forEach(x => console.log(x.url));
   if (!RAW) return console.log('No GOOGLE_INDEXING_KEY yet: nothing sent.');
-  if (!list.length) return;
   let key;
   try { key = JSON.parse(RAW); if (!key.client_email || !key.private_key) throw 0; } catch { throw new Error('GOOGLE_INDEXING_KEY is not the complete JSON key file.'); }
   const t = await fetch('https://oauth2.googleapis.com/token', { method: 'POST', headers: { 'content-type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams({ grant_type: 'urn:ietf:params:oauth:grant-type:jwt-bearer', assertion: assertion(key, Math.floor(Date.now() / 1000)) }) });
   const tok = await t.json();
   if (!tok.access_token) throw new Error(`Google login failed (${t.status}): ${tok.error || ''} ${tok.error_description || ''}`);
+  console.log('Google login ok, key ' + String(key.private_key_id).slice(0, 4) + '...');   // also checked when there is nothing to send
   let ok = 0;
   try {
     for (const x of list) {
