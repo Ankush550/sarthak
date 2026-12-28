@@ -1,4 +1,381 @@
 const ANSWER_KEY_CONTENT = {};
+ANSWER_KEY_CONTENT["jkssb-si-telecommunication-answer-key-2026"] = `
+<div class="article-meta">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p>JKSSB held the OMR exam for <strong>Sub-Inspector (Telecommunication)</strong> in the Home Department on 23 December 2026 and published the provisional answer key with a notice of the same date.</p>
+
+<p>Two things are different from most other exams. You need <strong>no login</strong>, because the key is an open PDF. And you <strong>cannot object online</strong>: JKSSB takes objections only on paper, at its office in Jammu or Srinagar.</p>
+
+<h2>Key Facts</h2>
+
+<table class="detail-table">
+<tr><th>Point</th><th>Detail</th></tr>
+<tr><td>Post</td><td>Sub-Inspector (Telecommunication), Home Department</td></tr>
+<tr><td>Advertisement</td><td>Notification No. 11 of 2025, Item No. 272</td></tr>
+<tr><td>Exam</td><td>23 December 2026, OMR based written exam</td></tr>
+<tr><td>Answer key notice</td><td>23 December 2026</td></tr>
+<tr><td>Questions in the key</td><td>100, for booklet series A, B, C and D</td></tr>
+<tr><td>Objections</td><td>Three working days from 24 December 2026, 11 AM to 5 PM</td></tr>
+<tr><td>How</td><td>On paper, by hand only</td></tr>
+<tr><td>Fee</td><td>Rs. 200 for each question, by demand draft</td></tr>
+</table>
+
+<h2>Which Day Is the Last Day?</h2>
+
+<p>The notice does not print a last date. It says "three working days starting from 24.12.2026". 25 December was Christmas, so the count depends on whether the office treats Saturday, 26 December, as a working day:</p>
+
+<table class="detail-table">
+<tr><th>If Saturday is</th><th>The three days are</th><th>Last day</th></tr>
+<tr><td>a working day</td><td>24, 26 and 28 December</td><td>28 December, 5 PM</td></tr>
+<tr><td>not a working day</td><td>24, 28 and 29 December</td><td>29 December, 5 PM</td></tr>
+</table>
+
+<p>This is our own count, not a date from JKSSB. <strong>Call the Board on 0191-2461346 before you travel.</strong> The notice says that nothing is accepted after the period is over.</p>
+
+<h2>How to Check Your Answers</h2>
+
+<ol>
+<li>Open the answer key PDF from the link below.</li>
+<li>Look at your booklet or OMR copy and find your <strong>series: A, B, C or D</strong>.</li>
+<li>Read only the column of your series. The same question number has another answer in another series.</li>
+<li>Mark each answer right, wrong or blank on a sheet of paper.</li>
+<li>Count them two times. It is easy to slip by one line in a table with 100 rows.</li>
+</ol>
+
+<p>If your marks look far too low, first check that you did not read the wrong column. We have not copied the 100 answers here on purpose, because one typing mistake would mislead you. Use the official PDF.</p>
+
+<h2>How to File an Objection</h2>
+
+<ol>
+<li>Print <strong>Annexure B</strong> from the same PDF. It is the only format that is accepted.</li>
+<li>Use a <strong>separate form for each question</strong>. If you write two questions on one form, only the first one is looked at.</li>
+<li>Fill in your name, application number, roll number, exam centre division, question number and series, and the answer you think is right.</li>
+<li>Attach a printed copy of your proof, for example the textbook page.</li>
+<li>Get a demand draft of Rs. 200 for each question in favour of <strong>Accounts Officer, J&amp;K Services Selection Board</strong>.</li>
+<li>Write the draft number, your bank account number and the IFSC code on the form. They are needed for a refund.</li>
+<li>Hand it in at one of the two offices between 11 AM and 5 PM, and ask for a receipt on your own copy.</li>
+</ol>
+
+<h2>Where to Go</h2>
+
+<table class="detail-table">
+<tr><th>Division</th><th>Office</th></tr>
+<tr><td>Jammu</td><td>JKSSB, Muthi, Akhnoor Road, Jammu</td></tr>
+<tr><td>Kashmir</td><td>JKSSB, Zamzam Building, Rambagh, Srinagar</td></tr>
+</table>
+
+<h2>What It Costs</h2>
+
+<p>The Rs. 200 comes back only if your objection is found correct. The bank may also charge for making a draft, and you have to pay for the trip.</p>
+
+<table class="detail-table">
+<tr><th>Questions</th><th>Drafts</th><th>Forms</th></tr>
+<tr><td>1</td><td>Rs. 200</td><td>1</td></tr>
+<tr><td>2</td><td>Rs. 400</td><td>2</td></tr>
+<tr><td>4</td><td>Rs. 800</td><td>4</td></tr>
+</table>
+
+<p>So pick your strongest questions. A line from a standard textbook helps more than a page from a coaching website.</p>
+
+<h2>What Happens After That</h2>
+
+<ul>
+<li>If an objection is right, the key is changed for all candidates, not only for the person who objected.</li>
+<li>JKSSB does not inform anyone personally whether an objection was accepted.</li>
+<li>The notice gives no date for the result. New notices come on the What's New page of jkssb.nic.in.</li>
+</ul>
+
+<h2>Other JKSSB Exams of December 2026</h2>
+
+<table class="detail-table">
+<tr><th>Exam</th><th>Date</th><th>Status</th></tr>
+<tr><td>Constable (Armed / IRP / SDRF)</td><td>20 December</td><td><a href="https://jkssb.nic.in/Pdf/PROV_ANSKEY_20122026.pdf" target="_blank" rel="nofollow noopener">Answer key</a> is out, objections were for three working days from 21 December</td></tr>
+<tr><td>Constable (Photographer)</td><td>30 December</td><td><a href="/admit-card/jkssb-constable-photographer-admit-card-2026.html">Admit card</a> is out</td></tr>
+</table>
+
+<h2>Important Links</h2>
+
+<table class="detail-table">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Answer key and Annexure B</td><td><a href="https://jkssb.nic.in/Pdf/Provisional_Answer_key_23122026.pdf" target="_blank" rel="nofollow noopener">PDF of 23 December 2026</a></td></tr>
+<tr><td>New notices</td><td><a href="https://jkssb.nic.in/Whatsnew.html" target="_blank" rel="nofollow noopener">What's New, jkssb.nic.in</a></td></tr>
+<tr><td>Phone</td><td>0191-2461346</td></tr>
+</table>
+
+<h2>FAQs</h2>
+
+<h3>1. Can I send my objection by email?</h3>
+<p>No. The notice accepts paper forms at the office only.</p>
+
+<h3>2. Do I need a login to see the key?</h3>
+<p>No. It is an open PDF.</p>
+
+<h3>3. Can I pay in cash or by UPI?</h3>
+<p>The notice mentions only a demand draft.</p>
+
+<h3>4. Is this the final answer key?</h3>
+<p>No, it is provisional. It can change if an objection is correct.</p>
+
+<p><small>Source: JKSSB notice of 23 December 2026. The table of possible last days is our own count. The official website is final.</small></p>
+`;
+
+ANSWER_KEY_CONTENT["supreme-court-junior-court-attendant-answer-key-2026"] = `
+<div class="article-meta">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p>The Supreme Court held the Objective Type Test for <strong>130 posts of Junior Court Attendant</strong> on Saturday, 26 December 2026. Two days later, on 28 December, the Recruitment Cell put up the answer keys.</p>
+
+<p>You have very little time to object: the link closes on <strong>29 December 2026 at 11:55 PM</strong>. If you wrote this test, check your answers today.</p>
+
+<h2>Key Facts</h2>
+
+<table class="detail-table">
+<tr><th>Point</th><th>Detail</th></tr>
+<tr><td>Advertisement</td><td>F.3/2026-SC (RC), dated 15 October 2026</td></tr>
+<tr><td>Post</td><td>Junior Court Attendant, Group C (non-clerical)</td></tr>
+<tr><td>Posts</td><td>130 (tentative)</td></tr>
+<tr><td>Pay</td><td>Level 3, basic pay Rs. 21,700, plus allowances</td></tr>
+<tr><td>Test date</td><td>26 December 2026</td></tr>
+<tr><td>Answer key</td><td>28 December 2026</td></tr>
+<tr><td>Objections</td><td>28 to 29 December 2026, until 11:55 PM, online only</td></tr>
+<tr><td>Fee</td><td>Rs. 100 for each objection</td></tr>
+<tr><td>Refund</td><td>Yes, if the objection is found valid</td></tr>
+</table>
+
+<h2>How the Marks Are Counted</h2>
+
+<p>The test had 100 questions of one mark each. The advertisement says that 0.25 mark is cut for each wrong answer. A question that you left blank costs nothing.</p>
+
+<table class="detail-table">
+<tr><th>Part</th><th>Questions</th></tr>
+<tr><td>General Intelligence and Reasoning</td><td>25</td></tr>
+<tr><td>Numerical Aptitude</td><td>25</td></tr>
+<tr><td>General English</td><td>25</td></tr>
+<tr><td>General Awareness</td><td>25</td></tr>
+<tr><td>Total</td><td>100 questions, 100 marks, one and a half hours</td></tr>
+</table>
+
+<p><strong>Your score = right answers minus (wrong answers x 0.25).</strong> Some examples:</p>
+
+<table class="detail-table">
+<tr><th>Right</th><th>Wrong</th><th>Left blank</th><th>Score</th></tr>
+<tr><td>70</td><td>20</td><td>10</td><td>70 - 5 = 65</td></tr>
+<tr><td>55</td><td>40</td><td>5</td><td>55 - 10 = 45</td></tr>
+<tr><td>55</td><td>16</td><td>29</td><td>55 - 4 = 51</td></tr>
+<tr><td>60</td><td>40</td><td>0</td><td>60 - 10 = 50</td></tr>
+</table>
+
+<p>Look at the second and third line. Both people had 55 right answers. One guessed too much and is below 50, the other is above it.</p>
+
+<h2>Is 50 Marks Enough?</h2>
+
+<p>No, not for sure. 50 is only the minimum. The advertisement says that if many people get 50 or more, candidates are called for the interview in the ratio of <strong>1:3 in order of merit</strong>. With 130 posts that is about 390 people. The interview has 25 marks and you need at least 13.</p>
+
+<table class="detail-table">
+<tr><th>Stage</th><th>Maximum</th><th>Minimum needed</th></tr>
+<tr><td>Objective Type Test</td><td>100</td><td>50</td></tr>
+<tr><td>Interview</td><td>25</td><td>13</td></tr>
+</table>
+
+<p>No cut-off has been announced. Do not believe a "safe score" that you see on social media.</p>
+
+<h2>How to Check the Key and Object</h2>
+
+<ol>
+<li>Open <a href="https://www.sci.gov.in" target="_blank" rel="nofollow noopener">sci.gov.in</a> and find the notice of 28 December 2026 for Junior Court Attendant, or use the login link in the table below.</li>
+<li>Log in with the details of your application.</li>
+<li>Compare your answers with the key and write down the questions where you do not agree.</li>
+<li>For each one, look for a source that anyone can check, such as a school textbook.</li>
+<li>Choose the question, give your reason and pay Rs. 100 for each objection.</li>
+<li>Save the receipt. You need it if there is a question about the refund.</li>
+</ol>
+
+<p>We could not log in ourselves, because that needs a candidate's own details. The buttons on your screen may have other names than in this list.</p>
+
+<h2>When Is an Objection Worth Rs. 100?</h2>
+
+<table class="detail-table">
+<tr><th>Your situation</th><th>Our suggestion</th></tr>
+<tr><td>The key gives a wrong fact and your textbook shows it</td><td>Object, and name the book and page</td></tr>
+<tr><td>Two options are both right</td><td>Object, and explain why both fit</td></tr>
+<tr><td>A calculation gives another result</td><td>Do it again on paper first, then object with the full working</td></tr>
+<tr><td>You only feel that the key is wrong</td><td>Save your money until you find a source</td></tr>
+</table>
+
+<p>One accepted objection can be worth more than one mark. If you marked an answer that the key calls wrong, you lost the mark and also 0.25. If it is corrected, you gain 1.25 marks.</p>
+
+<h2>What Happens Next</h2>
+
+<ol>
+<li>The objections go to the competent authority of the court. Its decision is final.</li>
+<li>The list of candidates for the interview comes on sci.gov.in. The date is not announced yet.</li>
+<li>Candidates also get an SMS and an email, so keep your registered number and email active.</li>
+<li>Documents are checked. People who work in a government department need a No Objection Certificate from their employer.</li>
+<li>The panel is made in order of merit. A name on the panel alone is not a promise of a job.</li>
+</ol>
+
+<h2>Papers to Keep Ready</h2>
+
+<ul>
+<li>10th certificate, and the 12th certificate if you have one</li>
+<li>Caste certificate, and the non-creamy layer certificate for OBC</li>
+<li>Disability certificate, if it applies to you</li>
+<li>Printout of your application form and admit card</li>
+</ul>
+
+<h2>Important Links</h2>
+
+<table class="detail-table">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Answer key and objections</td><td><a href="https://cdn3.digialm.com/EForms/configuredHtml/32912/102788/kPUDLqWekklIXZZ061/login.html" target="_blank" rel="nofollow noopener">Candidate login</a></td></tr>
+<tr><td>Notice of 28 December 2026</td><td><a href="https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026122863.pdf" target="_blank" rel="nofollow noopener">PDF</a></td></tr>
+<tr><td>Advertisement</td><td><a href="https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/10/2026101560.pdf" target="_blank" rel="nofollow noopener">PDF</a></td></tr>
+<tr><td>Official website</td><td><a href="https://www.sci.gov.in" target="_blank" rel="nofollow noopener">sci.gov.in</a></td></tr>
+</table>
+
+<h2>FAQs</h2>
+
+<h3>1. What is the last date for objections?</h3>
+<p>29 December 2026, 11:55 PM.</p>
+
+<h3>2. Can I send an objection by post or email?</h3>
+<p>No. The advertisement says online only.</p>
+
+<h3>3. Is there negative marking?</h3>
+<p>Yes, 0.25 mark for each wrong answer.</p>
+
+<h3>4. Is this the same as the Court Assistant exam?</h3>
+<p>No. Junior Court Attendant is a separate post with its own test and its own key.</p>
+
+<p><small>Source: Supreme Court of India, Recruitment Cell, notice of 28 December 2026 and advertisement of 15 October 2026. The official website is final.</small></p>
+`;
+
+ANSWER_KEY_CONTENT["ugc-net-december-2026-answer-key"] = `
+<div class="article-meta">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p>NTA has put up the <strong>provisional answer key of UGC NET December 2026</strong> for all 87 subjects, together with your question paper and the answers you marked. The notice is dated 27 December 2026.</p>
+
+<p>The window is short. You can challenge an answer only until <strong>29 December 2026, 11:50 PM</strong>, and the fee must also be paid by that time. A challenge that is saved but not paid does not count.</p>
+
+<h2>Dates and Fee</h2>
+
+<table class="detail-table">
+<tr><th>Point</th><th>Detail</th></tr>
+<tr><td>Exam dates</td><td>14, 15, 16, 17, 18 and 21 December 2026</td></tr>
+<tr><td>Mode</td><td>Computer based test, 87 subjects</td></tr>
+<tr><td>Answer key and response sheet</td><td>27 December 2026</td></tr>
+<tr><td>Challenge window</td><td>27 to 29 December 2026, until 11:50 PM</td></tr>
+<tr><td>Last time to pay</td><td>29 December 2026, 11:50 PM</td></tr>
+<tr><td>Fee</td><td>Rs. 200 for each question</td></tr>
+<tr><td>Payment</td><td>Credit card, debit card, net banking or UPI</td></tr>
+<tr><td>Final answer key</td><td>On the website before the result. The notice gives no date.</td></tr>
+</table>
+
+<h2>Will You Get the Rs. 200 Back?</h2>
+
+<p>The notice uses two sentences that sound different. First it calls the Rs. 200 a "non-refundable processing fee". Later it says that the fee is <strong>refunded in full for every challenge that the expert panel accepts</strong>. Read together, they mean: accepted challenge, money back; rejected challenge, money gone.</p>
+
+<table class="detail-table">
+<tr><th>You challenge</th><th>You pay</th><th>If 1 is accepted, you get back</th></tr>
+<tr><td>1 question</td><td>Rs. 200</td><td>Rs. 200</td></tr>
+<tr><td>3 questions</td><td>Rs. 600</td><td>Rs. 200</td></tr>
+<tr><td>5 questions</td><td>Rs. 1,000</td><td>Rs. 200</td></tr>
+</table>
+
+<p>So challenge only the questions for which you have a proper source in your hand.</p>
+
+<h2>How to See Your Answers and Challenge a Question</h2>
+
+<ol>
+<li>Open <a href="https://ugcnet.nta.nic.in/" target="_blank" rel="nofollow noopener">ugcnet.nta.nic.in</a> and click the answer key challenge link.</li>
+<li>Log in with your login details.</li>
+<li>Click "View Question Paper" to see the paper with your marked answers. Save it.</li>
+<li>Click "View / Challenge Answer Key".</li>
+<li>Find your question by its <strong>Question ID</strong>. The list is in the order of the IDs, not in the order in which you saw the questions.</li>
+<li>The ID under "Correct Option(s)" is the answer NTA will use. If you do not agree, tick the option ID that you think is right. You may tick more than one.</li>
+<li>Scroll down and save your claims. Use "Modify Your Claims" if you made a mistake.</li>
+<li>Upload your proof. All papers must be in one single PDF file.</li>
+<li>Click "Save your claims and Pay Fee" and pay. Your claim is final only after the payment is successful.</li>
+<li>Keep the payment receipt and a screenshot of the claims page.</li>
+</ol>
+
+<h2>Match IDs, Not Option Numbers</h2>
+
+<p>This is where most people go wrong. On your screen the options were 1, 2, 3 and 4. The answer key does not use these numbers. It shows a long <strong>Option ID</strong>. Next to each question in your response sheet you see lines like these:</p>
+
+<table class="detail-table">
+<tr><th>Line in the response sheet</th><th>What it tells you</th></tr>
+<tr><td>Question ID</td><td>Use it to find the question in the key</td></tr>
+<tr><td>Option 1 ID to Option 4 ID</td><td>The real ID of each option</td></tr>
+<tr><td>Status</td><td>Answered or not</td></tr>
+<tr><td>Chosen Option</td><td>The option you marked, for example 3</td></tr>
+</table>
+
+<p>Example: your chosen option is 3. Look at the line "Option 3 ID" and compare <em>that</em> number with the ID in the key. If both are the same, your answer is right.</p>
+
+<h2>Work Out Your Score</h2>
+
+<p>UGC NET has 50 questions in Paper 1 and 100 in Paper 2. Each right answer gives 2 marks and there is no negative marking. So count the right answers and double them.</p>
+
+<table class="detail-table">
+<tr><th>Paper</th><th>Right answers (example)</th><th>Marks</th></tr>
+<tr><td>Paper 1</td><td>34 of 50</td><td>68 of 100</td></tr>
+<tr><td>Paper 2</td><td>61 of 100</td><td>122 of 200</td></tr>
+<tr><td>Total</td><td>95 of 150</td><td>190 of 300</td></tr>
+</table>
+
+<p>This is only an estimate. The score can change when the final key comes.</p>
+
+<h2>Before You Pay: A Short Check</h2>
+
+<ul>
+<li>Is the question marked as dropped? Dropped questions cannot be challenged.</li>
+<li>Do you have a textbook page or another source that can be checked? Write the name of the book, the edition and the page number.</li>
+<li>Will it change anything for you? If the correction would help all candidates in the same way, it may not move your place.</li>
+<li>Has a friend already challenged the same question? If the experts accept it, the correction is given to all candidates of that subject. One good challenge is enough.</li>
+</ul>
+
+<h2>What NTA Will Not Accept</h2>
+
+<ul>
+<li>Challenges by email, fax or letter</li>
+<li>Challenges without the fee</li>
+<li>Anything sent after the window has closed, or after the result</li>
+</ul>
+
+<p>NTA will also not tell you separately whether your challenge was accepted. You will see it in the revised final answer key.</p>
+
+<h2>Important Links</h2>
+
+<table class="detail-table">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Answer key and challenge</td><td><a href="https://ugcnet.nta.nic.in/" target="_blank" rel="nofollow noopener">ugcnet.nta.nic.in</a></td></tr>
+<tr><td>Official notice</td><td><a href="https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/12/202612271409987623.pdf" target="_blank" rel="nofollow noopener">Notice of 27 December 2026 (PDF)</a></td></tr>
+<tr><td>Helpdesk</td><td>011-40759000, 011-69227700, ugcnet@nta.ac.in</td></tr>
+</table>
+
+<h2>FAQs</h2>
+
+<h3>1. What is the last date to challenge the UGC NET answer key?</h3>
+<p>29 December 2026, 11:50 PM. The fee must be paid by the same time.</p>
+
+<h3>2. I do not want to challenge anything. Do I have to do something?</h3>
+<p>No. But download your response sheet now, so that you can compare it with the final key later.</p>
+
+<h3>3. If someone else's challenge is accepted, do I also get the marks?</h3>
+<p>The notice says that a correction is applied to all candidates of that subject in the same way.</p>
+
+<h3>4. When will the result come?</h3>
+<p>The notice gives no date. It only says that the final key comes before the result.</p>
+
+<p><small>Source: NTA public notice of 27 December 2026 and its Annexure I. The official website is final.</small></p>
+`;
+
 ANSWER_KEY_CONTENT["rrb-ntpc-ug-answer-key-2026"] = `
 
 <div class="article-meta">

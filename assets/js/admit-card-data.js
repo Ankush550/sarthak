@@ -1,5 +1,24 @@
 const ADMIT_CARDS_DATA = [
   {
+    "id": "jkssb-constable-photographer-admit-card-2026",
+    "title": "JKSSB Constable Photographer Admit Card 2026 – Exam on 30 December",
+    "organization": "Jammu and Kashmir Services Selection Board (JKSSB)",
+    "image": "JKSSB-Constable-Photographer-Admit-2026.jpg",
+    "postName": "Constable (Photographer), Home Department",
+    "postType": "Admit Card",
+    "releaseDate": "2026-12-27",
+    "datePosted": "2026-12-28",
+    "releaseDateDisplay": "27 December 2026",
+    "examDate": "30 December 2026",
+    "officialWebsite": "https://jkssb.nic.in",
+    "admitCardLink": "https://jkssb.nic.in",
+    "notificationPdf": "https://jkssb.nic.in/Pdf/ADMIT_CARD_NOTICE_18122026.pdf",
+    "status": "Released",
+    "category": "Admit Card",
+    "isNew": true,
+    "description": "The admit card for the JKSSB Constable (Photographer) written exam of 30 December 2026 can be downloaded since 27 December. You need your username, password and an OTP."
+  },
+  {
     "id": "rrb-ntpc-graduate-cbt-1-admit-card-2026",
     "title": "RRB NTPC Graduate Level CBT 1 Admit Card and City Slip 2026",
     "organization": "Railway Recruitment Boards (RRB)",

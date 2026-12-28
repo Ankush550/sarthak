@@ -1,4 +1,136 @@
 const ADMIT_CARD_CONTENT = {};
+ADMIT_CARD_CONTENT["jkssb-constable-photographer-admit-card-2026"] = `
+<div class="article-meta">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p>JKSSB has opened the admit card for the <strong>Constable (Photographer)</strong> exam in the Home Department. The written exam is on <strong>30 December 2026</strong>, and the card can be downloaded since 27 December.</p>
+
+<p>Do not leave the download for the last evening. You need your username, your password <strong>and an OTP</strong>. If your old mobile number is switched off, you need time to sort that out.</p>
+
+<h2>Exam Details</h2>
+
+<table class="detail-table">
+<tr><th>Point</th><th>Detail</th></tr>
+<tr><td>Post</td><td>Constable (Photographer), Home Department</td></tr>
+<tr><td>Advertisement</td><td>Notification No. 15 of 2025, Item No. 326</td></tr>
+<tr><td>Exam</td><td>30 December 2026, written exam on OMR sheet</td></tr>
+<tr><td>Admit card</td><td>From 27 December 2026</td></tr>
+<tr><td>Reporting time</td><td>At least two hours before the exam</td></tr>
+<tr><td>Exam time and centre</td><td>Printed on your own admit card</td></tr>
+</table>
+
+<h2>One Notice, Three Exams</h2>
+
+<p>The same notice covers three posts. Check that you are looking at the right line:</p>
+
+<table class="detail-table">
+<tr><th>Post</th><th>Exam date</th><th>Admit card from</th></tr>
+<tr><td>Sub-Inspector (Telecommunication)</td><td>23 December 2026</td><td>20 December</td></tr>
+<tr><td>Constable (Telecommunication)</td><td>27 December 2026</td><td>24 December</td></tr>
+<tr><td><strong>Constable (Photographer)</strong></td><td><strong>30 December 2026</strong></td><td><strong>27 December</strong></td></tr>
+</table>
+
+<p>The first two exams are over. The <a href="/answer-key/jkssb-si-telecommunication-answer-key-2026.html">answer key of the Sub-Inspector exam</a> is already out.</p>
+
+<h2>How to Download the Admit Card</h2>
+
+<ol>
+<li>Open <a href="https://jkssb.nic.in" target="_blank" rel="nofollow noopener">jkssb.nic.in</a>.</li>
+<li>Click the link for the E-Admit Card on the home page.</li>
+<li>Enter your username and password.</li>
+<li>Enter the OTP that comes to your registered email and mobile number.</li>
+<li>Download the card and check every line.</li>
+<li>Print it clearly. Take a second copy for yourself.</li>
+</ol>
+
+<h2>Check These Lines First</h2>
+
+<table class="detail-table">
+<tr><th>Line</th><th>Why</th></tr>
+<tr><td>Post name</td><td>Many people applied for more than one JKSSB post</td></tr>
+<tr><td>Name and date of birth</td><td>They should match your photo ID</td></tr>
+<tr><td>Photo</td><td>If it is not yours, or cannot be recognised, contact the Board now</td></tr>
+<tr><td>Exam time</td><td>Count two hours back. That is your latest arrival time</td></tr>
+<tr><td>Centre address</td><td>Look it up on a map today, not in the morning of the exam</td></tr>
+</table>
+
+<h2>Card Does Not Open or the Photo Is Wrong?</h2>
+
+<p>Write to the grievance email of the Board, ssbjk-grievance@jk.gov.in, with all of this in one message:</p>
+
+<ul>
+<li>Your name, and the names of your father and mother</li>
+<li>Date of birth</li>
+<li>Application number</li>
+<li>Post name and advertisement number</li>
+<li>Proof that you applied and paid the fee online</li>
+</ul>
+
+<p>The notice also lets you visit the Board in person <strong>two days before the exam</strong> with the proof of your application and fee. For this exam that means 28 December. The staff at the exam centre will not solve such problems on the exam day.</p>
+
+<h2>Plan Your Morning</h2>
+
+<p>Two hours before the exam is the reporting time, because your face or fingerprints are checked at the gate. Here is how to count back. Use the time on your own card:</p>
+
+<table class="detail-table">
+<tr><th>If the exam starts at</th><th>Be at the gate by</th><th>If the trip takes 1 hour, leave by</th></tr>
+<tr><td>10:00 AM</td><td>8:00 AM</td><td>6:45 AM</td></tr>
+<tr><td>11:00 AM</td><td>9:00 AM</td><td>7:45 AM</td></tr>
+<tr><td>12:00 noon</td><td>10:00 AM</td><td>8:45 AM</td></tr>
+<tr><td>2:00 PM</td><td>12:00 noon</td><td>10:45 AM</td></tr>
+</table>
+
+<p>These are examples with 15 extra minutes. The notice does not give the start time. At the end of December, snow and fog can close or slow down roads in Jammu and Kashmir, so people from far away should reach the city one day earlier.</p>
+
+<h2>What to Take With You</h2>
+
+<ul>
+<li>Clear printed admit card</li>
+<li>Your original photo ID</li>
+<li>Whatever else the instructions on your admit card ask for</li>
+</ul>
+
+<p>The notice does not have its own list of things that are not allowed. Read the instructions on the card, and leave your phone and smartwatch at home to be safe.</p>
+
+<h2>You Have to Give the Card Back</h2>
+
+<p>This surprises many people: after the exam the admit card must be <strong>handed to the invigilator</strong>, signed by you and by the invigilator. So keep a second printout or the PDF at home. You will need the roll number later for the answer key and the result.</p>
+
+<h2>On the OMR Sheet</h2>
+
+<ul>
+<li>Write the booklet series (A, B, C or D) correctly. In other JKSSB exams of this month every series had its own answer key.</li>
+<li>Fill the circles fully and do not mark two circles for one question.</li>
+<li>Keep the last ten minutes to compare question numbers and circles.</li>
+</ul>
+
+<h2>Important Links</h2>
+
+<table class="detail-table">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Download admit card</td><td><a href="https://jkssb.nic.in" target="_blank" rel="nofollow noopener">jkssb.nic.in</a></td></tr>
+<tr><td>Official notice</td><td><a href="https://jkssb.nic.in/Pdf/ADMIT_CARD_NOTICE_18122026.pdf" target="_blank" rel="nofollow noopener">Admit card notice (PDF)</a></td></tr>
+<tr><td>Phone</td><td>0191-2461346</td></tr>
+</table>
+
+<h2>FAQs</h2>
+
+<h3>1. When is the JKSSB Constable Photographer exam?</h3>
+<p>30 December 2026.</p>
+
+<h3>2. Can I download the card without the OTP?</h3>
+<p>No. The notice asks for username, password and OTP.</p>
+
+<h3>3. How early must I reach the centre?</h3>
+<p>At least two hours before the exam starts.</p>
+
+<h3>4. Will the admit card come by post?</h3>
+<p>The notice speaks only of the download from the website.</p>
+
+<p><small>Source: JKSSB admit card notice of December 2026 for Notifications 11 and 15 of 2025. Your own admit card is final for time and centre.</small></p>
+`;
+
 ADMIT_CARD_CONTENT["rrb-ntpc-graduate-cbt-1-admit-card-2026"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-23">Published: 23 December 2026</time>
