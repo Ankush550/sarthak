@@ -1,5 +1,106 @@
 [
  {
+  "id": "iocl-gujarat-apprentice-02-2026-27",
+  "added": "2026-12-28",
+  "title": "Indian Oil Gujarat Refinery Apprentice",
+  "org": "Indian Oil Corporation Limited (IOCL)",
+  "posts": 252,
+  "need": "12th, ITI Fitter, Diploma (Chemical, Mechanical, Electrical, Instrumentation), B.Sc, B.A. or B.Com, by group; at least 50% marks",
+  "level": "Diploma",
+  "state": "Gujarat",
+  "last": "2027-01-11",
+  "age": "18 to 24 years on 30 November 2026; SC and ST 5 years more, OBC 3 years more on reserved seats",
+  "pay": "Monthly stipend under the Apprentices Act; the amount is not given",
+  "apply": "Register on the NAPS or NATS portal and also fill in the online form of the refinery, by 11 PM on 11 January",
+  "note": "No written test, merit by marks. Apply for one group only. People with B.Tech or with one year of work experience cannot apply.",
+  "link": "https://iocl.com/admin/img/Apprenticeships/Files/1121f9ee26b04c3f8504ea9c9d8bf136.pdf",
+  "page": "/jobs/iocl-gujarat-refinery-apprentice-2026-27.html",
+  "fits": [
+   "12",
+   "iti",
+   "dip",
+   "bsc",
+   "ba",
+   "bcom"
+  ]
+ },
+ {
+  "id": "gurugram-court-peon-process-server-12-2026",
+  "added": "2026-12-28",
+  "title": "Gurugram District Court Peon (83) and Process Server (11)",
+  "org": "District and Sessions Judge, Gurugram",
+  "posts": 94,
+  "need": "Peon: 8th pass. Process Server: 10th pass. Hindi or Punjabi",
+  "level": "10th",
+  "state": "Haryana",
+  "last": "2027-01-11",
+  "age": "18 to 42 years on 1 January 2027; relaxation as per Haryana rules",
+  "apply": "On the paper form in the notice, by post or by hand. It must reach the court by 5 pm on 11 January",
+  "note": "Interview only, 17 to 23 January, by the first letter of the name. No call letter. Reservation only for residents of Haryana. The notice gives no pay and mentions no fee.",
+  "link": "https://cdnbbsr.s3waas.gov.in/s3ec02326fb04c3abf030fe3f4e341f39b/uploads/2026/12/2026122868.pdf",
+  "page": "/jobs/gurugram-court-peon-process-server-2026.html",
+  "fits": [
+   "10"
+  ]
+ },
+ {
+  "id": "csir-neist-technician-07-2026-rec",
+  "added": "2026-12-28",
+  "title": "CSIR-NEIST Jorhat Technician, 17 trades",
+  "org": "CSIR North East Institute of Science and Technology",
+  "posts": 43,
+  "need": "10th with science and 55%, and ITI in the trade (or 2 years of apprentice training, or 3 years of trade work in a government body)",
+  "level": "ITI",
+  "state": "Assam",
+  "last": "2027-01-26",
+  "age": "Up to 28 years on 26 January 2027; SC and ST 5 years more, OBC 3 years more on reserved seats",
+  "pay": "Pay Level 2, about Rs 36,710 a month in all",
+  "fee": "Rs 500 for each post code; women, SC, ST, PwBD and ex-servicemen nil",
+  "apply": "Online from the notification page of neist.res.in until 5 pm on 26 January",
+  "note": "Trade test, then a written exam of 150 questions.",
+  "link": "https://www.neist.res.in/public/storage/documents/1798454264_TE_Advertisement_Full_Final.pdf",
+  "page": "/jobs/csir-neist-technician-07-2026.html",
+  "fits": [
+   "iti"
+  ]
+ },
+ {
+  "id": "becil-hospital-573-2026",
+  "added": "2026-12-28",
+  "title": "BECIL hospital staff, Delhi NCR: MTS (10), Lab Technician (5) and more, contract",
+  "org": "Broadcast Engineering Consultants India Limited",
+  "posts": 24,
+  "need": "MTS: 10th pass. Other posts: 12th with Medical Record course, lab degree, M.Sc Nutrition or PG in hospital management, with experience",
+  "level": "10th",
+  "state": "Delhi",
+  "last": "2027-01-11",
+  "age": "MTS 18 to 35 years; other posts up to 35 or 40",
+  "pay": "Rs 21,502 to 51,635 a month, by post",
+  "fee": "Rs 295 for each post; SC, ST and PwD nil",
+  "apply": "Online on becilregistration.in",
+  "link": "https://www.becil.com/sites/default/files/2026-12/advt573aiimsdelhi28ddec26.pdf",
+  "page": "/jobs/becil-hospital-staff-573-2026.html",
+  "fits": [
+   "10",
+   "12",
+   "bsc"
+  ]
+ },
+ {
+  "id": "nalco-executives-10260613-2026",
+  "added": "2026-12-28",
+  "title": "NALCO executives, various positions",
+  "org": "National Aluminium Company Limited",
+  "need": "See the official advertisement",
+  "level": "Other",
+  "state": "All India",
+  "opens": "2026-12-30",
+  "last": "2027-01-19",
+  "apply": "Online on the career page of nalcoindia.com, from 30 December 2026, 10 am, to 19 January 2027, 5 pm",
+  "note": "Advertisement 10260613. We could not open the detailed notice, so posts, qualification, age, pay and fee are not given here. Read it before you apply.",
+  "link": "https://nalcoindia.com/career/careers/"
+ },
+ {
   "id": "up-police-constable-2026-18",
   "added": "2026-12-28",
   "title": "UP Police Constable, Civil Police (2,060) and Special Security Force (894)",

@@ -1,4 +1,109 @@
 const ANSWER_KEY_CONTENT = {};
+ANSWER_KEY_CONTENT["htet-2026-answer-key"] = `
+<div class="article-meta">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p>The Board of School Education Haryana has put up the <strong>draft answer key of HTET 2026</strong> for all levels: PRT, TGT and PGT. The exam was held on 26 and 27 December 2026.</p>
+<p>If you think an answer is wrong, you have very little time. Objections are open only <strong>until 30 December 2026, 5:00 PM</strong>, and each question costs <strong>Rs. 1,000</strong>. So check carefully before you pay.</p>
+<h2>Key Facts</h2>
+<table class="detail-table">
+<tr><th>Point</th><th>Detail</th></tr>
+<tr><td>Exam</td><td>Haryana Teacher Eligibility Test 2026</td></tr>
+<tr><td>Board</td><td>Board of School Education Haryana, Bhiwani</td></tr>
+<tr><td>Exam dates</td><td>26 and 27 December 2026</td></tr>
+<tr><td>Objections</td><td>28 to 30 December 2026, until 5:00 PM</td></tr>
+<tr><td>Fee</td><td>Rs. 1,000 for each question</td></tr>
+<tr><td>How</td><td>Online only</td></tr>
+<tr><td>Final key</td><td>After the result, on the website of the Board</td></tr>
+</table>
+<h2>How to Check Your Answers</h2>
+<ol>
+<li>Open the <a href="https://bseh.org.in/levelanswerkey26" target="_blank" rel="nofollow noopener">answer key page of the Board</a>.</li>
+<li>Choose your level: PRT, TGT or PGT. For TGT and PGT also choose your subject.</li>
+<li>Look for your <strong>question set: A, B, C or D</strong>. The same question number is a different question in another set.</li>
+<li>Write "right", "wrong" or "blank" next to every number.</li>
+<li>Count again from the start. If the two totals differ, one line has slipped.</li>
+</ol>
+<p>The page speaks of an <strong>updated</strong> draft key. If you downloaded the PDF earlier, download it again and compare the questions you are unsure about.</p>
+<h2>Is an Objection Worth Rs. 1,000?</h2>
+<p>The fee is not returned, with one exception: if the Board finds a mistake in the key for that question, the money for it comes back within three months after the result. Ask yourself these questions for each doubt:</p>
+<table class="detail-table">
+<tr><th>Your situation</th><th>What makes sense</th></tr>
+<tr><td>A school textbook or an official document clearly shows another answer</td><td>A strong case</td></tr>
+<tr><td>Two of the four options are right in the textbook</td><td>A strong case, if you can show both lines</td></tr>
+<tr><td>A coaching video or a website says something else</td><td>Weak, look for the textbook first</td></tr>
+<tr><td>You only remember the answer differently</td><td>Do not pay</td></tr>
+<tr><td>You are far above or far below the pass mark</td><td>One question will not change your result</td></tr>
+</table>
+<p>This table is our own advice, not a rule of the Board.</p>
+<h2>What It Can Cost</h2>
+<table class="detail-table">
+<tr><th>Questions</th><th>You pay</th><th>If one objection is right</th><th>You lose</th></tr>
+<tr><td>1</td><td>Rs. 1,000</td><td>Rs. 1,000 back</td><td>nothing</td></tr>
+<tr><td>2</td><td>Rs. 2,000</td><td>Rs. 1,000 back</td><td>Rs. 1,000</td></tr>
+<tr><td>4</td><td>Rs. 4,000</td><td>Rs. 1,000 back</td><td>Rs. 3,000</td></tr>
+</table>
+<p>Choose your one or two best questions instead of sending many.</p>
+<h2>How to File an Objection</h2>
+<p>Have these things on your desk before you open the form:</p>
+<ul>
+<li>Roll number and your father's name</li>
+<li>Whether you wrote the OMR exam (on paper) or the computer based test, because the form asks for it</li>
+<li>Level, subject, question set and question number</li>
+<li>Bank account details, which are needed for a refund</li>
+<li>Your proof as one PDF of not more than 4 MB. It is optional, but an objection without proof is weak.</li>
+</ul>
+<ol>
+<li>Go to the <a href="https://bsehexamreview.com/" target="_blank" rel="nofollow noopener">objection portal</a>, which is linked from the page of the Board.</li>
+<li>Choose the type of your exam and fill in your details.</li>
+<li>Enter the level, subject, set and question number. Compare them with your booklet once more.</li>
+<li>Write your reason. There is room for only <strong>900 characters</strong>.</li>
+<li>Add the PDF, accept the declaration and pay the fee.</li>
+<li>Save the receipt and take a screenshot of the last page.</li>
+</ol>
+<h2>How to Write a Reason in 900 Characters</h2>
+<p>900 characters are about 150 words. Do not tell the story of your exam. Four short parts are enough:</p>
+<ol>
+<li>The question number and the set</li>
+<li>The answer in the draft key</li>
+<li>The answer you think is right</li>
+<li>The book, class, chapter and page where it stands</li>
+</ol>
+<p>An example: "Set B, question 47. The key gives option 2. Option 3 is right. See the NCERT book named in the attached PDF, page 61, second paragraph." Then mark this paragraph in your PDF, so that nobody has to look for it.</p>
+<h2>Mistakes That Waste the Money</h2>
+<ul>
+<li>Choosing the wrong set. Then your proof does not match the question.</li>
+<li>Sending the objection by email, fax or letter. The Board does not accept them.</li>
+<li>Starting at 4:45 PM on 30 December. A failed payment cannot be repaired after 5:00 PM.</li>
+<li>Typing the bank details wrongly. A refund cannot reach you.</li>
+</ul>
+<h2>Do Not Mix Up These Exams</h2>
+<p>Three HTET exams are close together, and their websites look alike:</p>
+<table class="detail-table">
+<tr><th>Exam</th><th>When</th></tr>
+<tr><td>HTET 2025</td><td>4 and 5 July 2026</td></tr>
+<tr><td><strong>HTET 2026, this page</strong></td><td><strong>26 and 27 December 2026</strong></td></tr>
+<tr><td>Special HTET for teachers already in service in Haryana</td><td>January 2027</td></tr>
+</table>
+<h2>What Happens Next</h2>
+<p>The Board checks the objections, and its decision is final. The result follows. The final answer key comes on the website only <strong>after</strong> the result, so do not wait for it to plan your next step. We found no result date in the pages we could read, and we do not guess one.</p>
+<h2>Important Links</h2>
+<table class="detail-table">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Draft answer key</td><td><a href="https://bseh.org.in/levelanswerkey26" target="_blank" rel="nofollow noopener">bseh.org.in</a></td></tr>
+<tr><td>Objection portal</td><td><a href="https://bsehexamreview.com/" target="_blank" rel="nofollow noopener">bsehexamreview.com</a></td></tr>
+<tr><td>Phone of the Board</td><td>1800 180 4171 (free)</td></tr>
+</table>
+<h2>FAQs</h2>
+<h3>1. What is the last date for HTET 2026 objections?</h3>
+<p>30 December 2026, 5:00 PM.</p>
+<h3>2. Do I get the Rs. 1,000 back?</h3>
+<p>Only if the Board finds a mistake in the key for that question.</p>
+<h3>3. Can I object without paying?</h3>
+<p>No. The fee is needed for every question.</p>
+<p><small>Source: answer key page and objection portal of the Board of School Education Haryana, read on 28 December 2026. The separate PDF notice of the Board could not be read by us. The official website is final.</small></p>
+`;
 ANSWER_KEY_CONTENT["jkssb-si-telecommunication-answer-key-2026"] = `
 <div class="article-meta">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>

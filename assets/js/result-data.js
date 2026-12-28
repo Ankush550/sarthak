@@ -1,5 +1,24 @@
 const RESULTS_DATA = [
   {
+    "id": "chandigarh-court-eligible-list-2026",
+    "title": "Chandigarh Court Eligible List 2026: Gate Keeper, Chowkidar, Parking Attendant",
+    "organization": "District and Sessions Judge, Chandigarh",
+    "image": "Chandigarh-Court-Eligible-List-2026.jpg",
+    "postName": "Gate Keeper, Chowkidar and Parking Attendant (contract)",
+    "advertisementNo": "Employment Notice No. 1 of 2026",
+    "totalPosts": "32",
+    "category": "Result",
+    "resultDate": "26 December 2026",
+    "publishedDate": "2026-12-28",
+    "datePosted": "2026-12-28",
+    "nextStage": "Interview or skill assessment test; date not announced",
+    "officialWebsite": "https://chandigarh.dcourts.gov.in",
+    "resultLink": "https://chandigarh.dcourts.gov.in/notice-category/recruitments/",
+    "isNew": true,
+    "status": "Eligible list released",
+    "description": "The Chandigarh District Court has published the eligible lists for 32 Gate Keeper, Chowkidar and Parking Attendant posts. Find your roll number and see what comes next."
+  },
+  {
     "id": "jkssb-junior-assistant-result-2026",
     "title": "JKSSB Junior Assistant Result 2026",
     "organization": "Jammu and Kashmir Services Selection Board (JKSSB)",

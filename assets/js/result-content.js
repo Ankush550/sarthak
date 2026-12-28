@@ -1,4 +1,105 @@
 const RESULT_CONTENT = {};
+RESULT_CONTENT["chandigarh-court-eligible-list-2026"] = `
+<div class="article-meta">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p>The District Court of Chandigarh has published the <strong>lists of eligible candidates</strong> for 32 contract posts at its multi level parking: Gate Keeper, Chowkidar and Parking Attendant. The lists are on the court website since 26 December 2026.</p>
+<p>Please read this correctly: it is <strong>not a selection list</strong>. A name on it only means that the form was accepted. The interview or skill assessment still comes, and its date is not announced yet.</p>
+<h2>Key Facts</h2>
+<table class="detail-table">
+<tr><th>Point</th><th>Detail</th></tr>
+<tr><td>Office</td><td>District and Sessions Judge, Chandigarh</td></tr>
+<tr><td>Notice</td><td>Employment Notice No. 1 of 2026</td></tr>
+<tr><td>Lists published</td><td>26 December 2026</td></tr>
+<tr><td>Posts</td><td>Gate Keeper 8, Chowkidar 6, Parking Attendant 18</td></tr>
+<tr><td>Next stage</td><td>Interview or skill assessment test, date not announced</td></tr>
+<tr><td>Call letter</td><td>None. Everything comes only on the website</td></tr>
+</table>
+<h2>Find Your Roll Number</h2>
+<p>The lists are sorted by post and then by category. With this table you see at once which part of which PDF you need:</p>
+<table class="detail-table">
+<tr><th>Post</th><th>List</th><th>Roll numbers</th></tr>
+<tr><td>Gate Keeper</td><td>Unreserved</td><td>2001 to 2472</td></tr>
+<tr><td></td><td>OBC</td><td>2473 to 2608</td></tr>
+<tr><td></td><td>SC</td><td>2609 to 2923</td></tr>
+<tr><td>Chowkidar</td><td>Unreserved</td><td>3001 to 3694</td></tr>
+<tr><td></td><td>OBC</td><td>3695 to 3823</td></tr>
+<tr><td>Parking Attendant</td><td>Unreserved</td><td>4001 to 4614</td></tr>
+<tr><td></td><td>OBC</td><td>4615 to 4842</td></tr>
+<tr><td></td><td>SC</td><td>4843 to 5300</td></tr>
+<tr><td></td><td>EWS</td><td>5301 to 5317</td></tr>
+</table>
+<ol>
+<li>Open the PDF of your post from the links below.</li>
+<li>Search for your name with the search function of your PDF app.</li>
+<li>Compare father's or husband's name and date of birth, because many names appear more than once.</li>
+<li><strong>Write down the roll number.</strong> You need it on the interview day.</li>
+<li>If you applied for two or three posts, look in each list. You have a different number in each.</li>
+</ol>
+<h2>How Many People for One Post?</h2>
+<p>We counted the rows in the lists. The court itself does not print totals.</p>
+<table class="detail-table">
+<tr><th>Post</th><th>Eligible entries</th><th>Posts</th><th>About</th></tr>
+<tr><td>Gate Keeper</td><td>923</td><td>8</td><td>115 for one post</td></tr>
+<tr><td>Chowkidar</td><td>823</td><td>6</td><td>137 for one post</td></tr>
+<tr><td>Parking Attendant</td><td>1,317</td><td>18</td><td>73 for one post</td></tr>
+</table>
+<p>The same person can stand in more than one list. If you are eligible for all three, do not skip Parking Attendant: it has the most posts and the fewest people for each.</p>
+<h2>Posts by Category</h2>
+<table class="detail-table">
+<tr><th>Post</th><th>UR</th><th>OBC</th><th>SC</th><th>EWS</th></tr>
+<tr><td>Gate Keeper</td><td>5</td><td>2</td><td>1</td><td>none</td></tr>
+<tr><td>Chowkidar</td><td>5</td><td>1</td><td>none</td><td>none</td></tr>
+<tr><td>Parking Attendant</td><td>11</td><td>4</td><td>2</td><td>1</td></tr>
+</table>
+<h2>You Are OBC or SC, but in the Unreserved List?</h2>
+<p>That happened to some candidates. Look at the Remarks column next to your name. One reason given there is that the category is <strong>not recognised in Chandigarh</strong>. Every state and union territory has its own list of castes, so a certificate from Punjab, Haryana or Uttar Pradesh does not always count.</p>
+<p>Your form is still accepted, but you compete for the general posts, with the general age limit.</p>
+<h2>Your Name Is in No List?</h2>
+<p>Then look at the two other PDFs:</p>
+<ul>
+<li><strong>Not eligible:</strong> 37 entries for Chowkidar, 27 for Gate Keeper and 42 for Parking Attendant. The reasons are mostly "underage", "overage", or a caste that is not on the Chandigarh list.</li>
+<li><strong>Received late:</strong> 105 forms that came after the due date.</li>
+</ul>
+<p>The age limit was 18 to 37 years on 1 January 2026, with 3 years more for OBC and 5 years more for SC. The notice gives no way to object. If you think there is a mistake, go to the court office soon and take your certificate and the proof of your form with you.</p>
+<h2>What to Expect in the Next Stage</h2>
+<p>The notice says that the selection is made <strong>only by interview or skill assessment test</strong>. There is no written exam and no cut-off. Prepare for practical questions like these (they are our own examples):</p>
+<ul>
+<li>What do you do if a driver has lost the parking slip?</li>
+<li>A car blocks the exit and the owner is not there. Whom do you call?</li>
+<li>Have you worked at a gate, in a parking or as a guard before?</li>
+<li>Can you read number plates and write a short entry in Hindi or Punjabi?</li>
+</ul>
+<h2>Take These Papers With You</h2>
+<ul>
+<li>One photo ID in original</li>
+<li>All original certificates: middle standard pass, date of birth and category</li>
+<li>One set of copies, to be safe</li>
+</ul>
+<p>Travel cost is not paid.</p>
+<h2>Know What the Job Is</h2>
+<p>The contract is for <strong>89 days</strong> at first and can be extended. The pay follows the rates of the Deputy Commissioner of Chandigarh; the notice prints no amount. So do not leave a steady job before you have asked about the pay and the extension. Our guide explains <a href="/guide/contract-aur-permanent-naukri.html">contract and permanent jobs</a>.</p>
+<h2>Important Links</h2>
+<table class="detail-table">
+<tr><th>List</th><th>Link</th></tr>
+<tr><td>Gate Keeper, eligible</td><td><a href="https://cdnbbsr.s3waas.gov.in/s3ec014db0f8b0fc895da263fd77fc8aec/uploads/2026/12/2026122680.pdf" target="_blank" rel="nofollow noopener">Open PDF</a></td></tr>
+<tr><td>Chowkidar, eligible</td><td><a href="https://cdnbbsr.s3waas.gov.in/s3ec014db0f8b0fc895da263fd77fc8aec/uploads/2026/12/2026122674.pdf" target="_blank" rel="nofollow noopener">Open PDF</a></td></tr>
+<tr><td>Parking Attendant, eligible</td><td><a href="https://cdnbbsr.s3waas.gov.in/s3ec014db0f8b0fc895da263fd77fc8aec/uploads/2026/12/2026122656.pdf" target="_blank" rel="nofollow noopener">Open PDF</a></td></tr>
+<tr><td>Not eligible, all posts</td><td><a href="https://cdnbbsr.s3waas.gov.in/s3ec014db0f8b0fc895da263fd77fc8aec/uploads/2026/12/2026122663.pdf" target="_blank" rel="nofollow noopener">Open PDF</a></td></tr>
+<tr><td>Received late</td><td><a href="https://cdnbbsr.s3waas.gov.in/s3ec014db0f8b0fc895da263fd77fc8aec/uploads/2026/12/2026122645.pdf" target="_blank" rel="nofollow noopener">Open PDF</a></td></tr>
+<tr><td>Employment notice</td><td><a href="https://cdnbbsr.s3waas.gov.in/s3ec014db0f8b0fc895da263fd77fc8aec/uploads/2026/11/2026110256.pdf" target="_blank" rel="nofollow noopener">Open PDF</a></td></tr>
+<tr><td>Interview date, when it comes</td><td><a href="https://chandigarh.dcourts.gov.in/notice-category/recruitments/" target="_blank" rel="nofollow noopener">Recruitment page of the court</a></td></tr>
+</table>
+<h2>FAQs</h2>
+<h3>1. When is the interview?</h3>
+<p>No date is announced yet. Look at the recruitment page every few days.</p>
+<h3>2. Does an eligible person get the job?</h3>
+<p>Not yet. The interview or skill assessment decides.</p>
+<h3>3. Will the court send an SMS or a letter?</h3>
+<p>The notice says that no separate letter is sent.</p>
+<p><small>Source: lists and Employment Notice No. 1 of 2026 of the District Court, Chandigarh. Totals and the numbers for one post are our own count.</small></p>
+`;
 RESULT_CONTENT["jkssb-junior-assistant-result-2026"] = `
 
 <nav class="breadcrumb">

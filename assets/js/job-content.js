@@ -1,5 +1,425 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
+JOB_CONTENT["iocl-gujarat-refinery-apprentice-2026-27"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Indian Oil has <strong>252 apprentice seats at Gujarat Refinery</strong> in 11 groups. There is no written test. Your marks decide, so the form itself is the most important step.</p>
+<p style="font-size:20px;line-height:1.9;">The form opened on 28 December 2026 and closes on <strong>11 January 2027 at 11:00 PM</strong>. You have to do two things: register on a government apprentice portal and fill in a separate form of the refinery. If you do only one of them, your application is not complete.</p>
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Company</th><td>Indian Oil Corporation Limited, Gujarat Refinery</td></tr>
+<tr><th>Advertisement</th><td>JR/02/2026-27 of 28 December 2026</td></tr>
+<tr><th>Form</th><td>28 December 2026, 10 AM to <strong>11 January 2027, 11 PM</strong></td></tr>
+<tr><th>Seats</th><td>252 (our total of the 11 groups; the numbers can change)</td></tr>
+<tr><th>Age</th><td>18 to 24 years on 30 November 2026</td></tr>
+<tr><th>Marks</th><td>At least 50%; 45% for SC, ST and PwBD on reserved seats</td></tr>
+<tr><th>Selection</th><td>Merit by marks, then documents and medical fitness</td></tr>
+<tr><th>Official Website</th><td><a href="https://iocl.com/apprenticeships" target="_blank" rel="nofollow noopener">iocl.com/apprenticeships</a></td></tr>
+</table>
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You finished a regular 12th, ITI, diploma, B.Sc, B.A. or B.Com by 30 November 2026 and you are not older than 24.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Do not apply if:</strong> You have a B.E., B.Tech, MBA, CA, LLB or MCA, your course was part-time or by distance learning, or you already have one year or more of work experience after your course.</p>
+</div>
+<h2 style="font-size:36px;margin-top:40px;">Find Your Code First</h2>
+<p style="font-size:20px;line-height:1.9;">Every group has a code. You may apply for <strong>one code only</strong>. Two applications lead to rejection.</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Code</th><th>Group</th><th>Seats</th><th>Course</th><th>Months</th></tr>
+<tr><td>101</td><td>Attendant Operator (Chemical Plant)</td><td>50</td><td>B.Sc with Maths, Physics, Chemistry or Industrial Chemistry</td><td>12</td></tr>
+<tr><td>102</td><td>Fitter</td><td>33</td><td>10th and two-year ITI in Fitter</td><td>12</td></tr>
+<tr><td>103</td><td>Boiler</td><td>8</td><td>B.Sc, same subjects as code 101</td><td>24</td></tr>
+<tr><td>104</td><td>Chemical</td><td>31</td><td>Diploma in Chemical, Petrochemical or Refinery Engineering</td><td>12</td></tr>
+<tr><td>105</td><td>Mechanical</td><td>32</td><td>Diploma in Mechanical Engineering</td><td>12</td></tr>
+<tr><td>106</td><td>Electrical</td><td>36</td><td>Diploma in Electrical, or Electrical and Electronics</td><td>12</td></tr>
+<tr><td>107</td><td>Instrumentation</td><td>20</td><td>Diploma in Instrumentation or a listed related branch</td><td>12</td></tr>
+<tr><td>108</td><td>Secretarial Assistant</td><td>27</td><td>B.A., B.Sc or B.Com</td><td>15</td></tr>
+<tr><td>109</td><td>Accountant</td><td>1</td><td>B.Com</td><td>12</td></tr>
+<tr><td>110</td><td>Data Entry Operator, fresher</td><td>7</td><td>12th pass</td><td>12</td></tr>
+<tr><td>111</td><td>Data Entry Operator, with certificate</td><td>7</td><td>12th pass and the certificate "Domestic Data Entry Operator"</td><td>12</td></tr>
+</table>
+<h2 style="font-size:36px;margin-top:40px;">Which Code Should a B.Sc or B.Com Graduate Choose?</h2>
+<p style="font-size:20px;line-height:1.9;">This is the real decision on this form, because many graduates fit more than one code.</p>
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>B.Sc with Physics, Chemistry and Maths:</strong> 101 has 50 seats and takes 12 months. 103 has 8 seats and takes 24 months. 108 is office work with 27 seats, but B.A. and B.Com graduates compete there too.</li>
+<li><strong>B.Com:</strong> 109 has a single seat, and it is unreserved. 108 has 27 seats. Unless your marks are really high, 108 gives you more room.</li>
+<li><strong>12th pass:</strong> If you hold the data entry certificate, 111 is made for you. Without it, only 110 is open.</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">More seats do not promise an easier list, because nobody knows how many people apply for each code. But one seat is one seat.</p>
+<h2 style="font-size:36px;margin-top:40px;">Two Portals, Then One More Form</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Your code</th><th>Step 1</th><th>Establishment ID</th></tr>
+<tr><td>101, 102, 103, 108, 109, 110, 111</td><td><a href="https://apprenticeshipindia.gov.in/" target="_blank" rel="nofollow noopener">NAPS portal</a></td><td>E03202408538</td></tr>
+<tr><td>104, 105, 106, 107</td><td><a href="https://nats.education.gov.in" target="_blank" rel="nofollow noopener">NATS portal</a></td><td>WGJVDS000002</td></tr>
+</table>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Register on the portal for your code and apply to Gujarat Refinery with the ID above.</li>
+<li>Print the registration. You need it later.</li>
+<li>Fill in the <a href="https://forms.cloud.microsoft/r/97hRNZZNBR" target="_blank" rel="nofollow noopener">online form of the refinery</a>. This step is compulsory, and only one response is allowed.</li>
+<li>Use the <strong>same email and mobile number</strong> in both places.</li>
+</ol>
+<p style="font-size:20px;line-height:1.9;">Portal registration can take time when many people log in. Do step 1 in the first week and do not wait for 11 January.</p>
+<h2 style="font-size:36px;margin-top:40px;">How the Merit List Works</h2>
+<p style="font-size:20px;line-height:1.9;">The refinery uses the percentage of marks of <strong>all years or semesters</strong>, not only of the last one. If two people have the same percentage, the older one comes first. After that, the 10th marks decide.</p>
+<p style="font-size:20px;line-height:1.9;">An example for a diploma with six semesters of 700 marks each: you scored 2,898 of 4,200 marks in all. That is <strong>69%</strong>. If your college gives only CGPA, get the conversion certificate from the college now, because the refinery asks for it.</p>
+<h2 style="font-size:36px;margin-top:40px;">Dates After the Form</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Step</th><th>Date (may change)</th></tr>
+<tr><td>List for document verification</td><td>18 January 2027</td></tr>
+<tr><td>Document verification</td><td>25 to 29 January 2027</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">SC, ST and PwBD candidates who live at least 30 km away get second-class rail fare for the verification.</p>
+<h2 style="font-size:36px;margin-top:40px;">Age Relaxation</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>SC and ST: 5 years, on reserved seats</li>
+<li>OBC (non-creamy layer): 3 years, on reserved seats</li>
+<li>PwBD: 10 years, and more for SC, ST and OBC</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">Only the 10th certificate counts as proof of age. PwBD candidates cannot apply under codes 101, 103 and 104.</p>
+<h2 style="font-size:36px;margin-top:40px;">What You Get, and What You Do Not</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>A monthly stipend under the Apprentices Act. <strong>The notice does not print the amount.</strong></li>
+<li>Safety shoes and a helmet for codes 101 to 107, which you return at the end</li>
+<li>Accident insurance</li>
+<li>No room and no house rent allowance. If you come from another city, count the rent before you say yes.</li>
+<li>No promise of a job afterwards. Read <a href="/guide/apprentice-aur-naukri-mein-antar.html">how an apprenticeship differs from a job</a>.</li>
+</ul>
+<h2 style="font-size:36px;margin-top:40px;">Papers to Keep Ready</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>10th certificate</li>
+<li>12th, ITI, diploma or degree mark sheets of every semester, and the certificate</li>
+<li>Proof of the result date, if the certificate does not show it</li>
+<li>Caste, EWS or PwBD certificate, if you use it</li>
+<li>Print of the NAPS or NATS registration</li>
+<li>Affidavit in the format of Annexure-A</li>
+<li>Original photo ID, for example Aadhaar, PAN or Voter ID</li>
+</ul>
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:24px;">1. Is there an exam?</h3>
+<p style="font-size:20px;line-height:1.9;">No. Selection is by marks, documents and medical fitness.</p>
+<h3 style="font-size:24px;">2. Is there a fee?</h3>
+<p style="font-size:20px;line-height:1.9;">We found no fee in the notice. Do not pay anybody who promises you a seat.</p>
+<h3 style="font-size:24px;">3. My final result came in December 2026. Can I apply?</h3>
+<p style="font-size:20px;line-height:1.9;">No. You must have passed by 30 November 2026.</p>
+<h3 style="font-size:24px;">4. Can a B.Tech graduate apply with the diploma?</h3>
+<p style="font-size:20px;line-height:1.9;">No. People who hold a B.E. or B.Tech are not eligible.</p>
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Official Notification</td><td><a href="https://iocl.com/admin/img/Apprenticeships/Files/1121f9ee26b04c3f8504ea9c9d8bf136.pdf" target="_blank" rel="nofollow noopener">Open Notification (PDF)</a></td></tr>
+<tr><td>Apprenticeship page</td><td><a href="https://iocl.com/apprenticeships" target="_blank" rel="nofollow noopener">iocl.com/apprenticeships</a></td></tr>
+<tr><td>Questions</td><td>0265-223 7169, jr-recruitment@indianoil.in</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>Details on this page are based on the official notification, read on 28 December 2026. Please match dates, fee and eligibility with the official notification before you apply.</em></p>
+`;
+JOB_CONTENT["gurugram-court-peon-process-server-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">The District Court in Gurugram is hiring <strong>83 Peons and 11 Process Servers</strong>. For Peon the 8th class is enough. There is no written exam in the notice, only an interview.</p>
+<p style="font-size:20px;line-height:1.9;">The form is on paper. It must <strong>reach the court by 11 January 2027, 5:00 PM</strong>. The date on the postal stamp does not help: a letter that comes later is refused, even if the post was slow.</p>
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Office</th><td>District and Sessions Judge, Gurugram, Haryana</td></tr>
+<tr><th>Notice</th><td>Notice of Public Employment, on the court website since 28 December 2026</td></tr>
+<tr><th>Last Date</th><td><strong>11 January 2027, 5 PM</strong>, form must have arrived</td></tr>
+<tr><th>Total Posts</th><td>94: Peon and Additional Peon 83, Process Server 11</td></tr>
+<tr><th>Age</th><td>18 to 42 years on 1 January 2027</td></tr>
+<tr><th>Interviews</th><td>17 to 23 January 2027</td></tr>
+<tr><th>Fee</th><td>The notice does not mention a fee</td></tr>
+<tr><th>Official Website</th><td><a href="https://gurugram.dcourts.gov.in" target="_blank" rel="nofollow noopener">gurugram.dcourts.gov.in</a></td></tr>
+</table>
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You passed the 8th (Peon) or the 10th (Process Server), you know Hindi or Punjabi and you can come to Gurugram in January.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You want to use a reserved seat but you do not live in Haryana. Reservation is only for residents of Haryana.</p>
+</div>
+<h2 style="font-size:36px;margin-top:40px;">Peon or Process Server?</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th></th><th>Peon, Additional Peon</th><th>Process Server</th></tr>
+<tr><td>Posts</td><td>83</td><td>11</td></tr>
+<tr><td>Education</td><td>Middle (8th) pass</td><td>Matric (10th) pass</td></tr>
+<tr><td>Language</td><td>Hindi or Punjabi</td><td>Hindi or Punjabi</td></tr>
+<tr><td>Interview marks</td><td>20</td><td>30</td></tr>
+<tr><td>Form</td><td>Page 6 of the PDF</td><td>Page 5 of the PDF</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">A process server brings summons and other court papers to people, so the work is mostly outside the office. A peon works inside the court. If you passed the 10th and both suit you, note that each post has its own form.</p>
+<h2 style="font-size:36px;margin-top:40px;">Which Day Is Your Interview?</h2>
+<p style="font-size:20px;line-height:1.9;">You will <strong>not get a call letter</strong>. The day depends on the first English letter of your name. Come at 11:30 AM; the interviews start at 2 PM.</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Your name starts with</th><th>Interview day</th></tr>
+<tr><td>A, B</td><td>Sunday, 17 January 2027</td></tr>
+<tr><td>C to J</td><td>Monday, 18 January</td></tr>
+<tr><td>K to M</td><td>Tuesday, 19 January</td></tr>
+<tr><td>N to Q</td><td>Wednesday, 20 January</td></tr>
+<tr><td>R</td><td>Thursday, 21 January</td></tr>
+<tr><td>S</td><td>Friday, 22 January</td></tr>
+<tr><td>T to Z, and people sent by the employment exchange or Zila Sainik Board</td><td>Saturday, 23 January</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">Example: Manju comes on 19 January, Sunil on 22 January. Use the spelling on your 10th or 8th certificate, not a short name.</p>
+<p style="font-size:20px;line-height:1.9;">Before you travel, look at the court website. After 11 January it shows the roll numbers of accepted people and the list of rejected forms. Nobody pays your travel cost.</p>
+<h2 style="font-size:36px;margin-top:40px;">How the Interview Marks Are Given</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Part</th><th>Peon</th><th>Process Server</th></tr>
+<tr><td>Suitability</td><td>10</td><td>15</td></tr>
+<tr><td>General behaviour</td><td>5</td><td>5</td></tr>
+<tr><td>General aptitude</td><td>5</td><td>5</td></tr>
+<tr><td>General knowledge</td><td>not asked for marks</td><td>5</td></tr>
+<tr><td>Total</td><td>20</td><td>30</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">Be ready for simple questions: who you are, what work you did, why you want this job, and what a peon or a process server does all day. For Process Server, also read the news of Haryana and the names of the main court offices.</p>
+<h2 style="font-size:36px;margin-top:40px;">Posts by Category</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Peon</th><th>Process Server</th></tr>
+<tr><td>General</td><td>23</td><td>4</td></tr>
+<tr><td>EWS</td><td>9</td><td>1</td></tr>
+<tr><td>SC (DSC)</td><td>6</td><td>1</td></tr>
+<tr><td>SC (OSC)</td><td>6</td><td>1</td></tr>
+<tr><td>BC-A</td><td>8</td><td>1</td></tr>
+<tr><td>BC-B</td><td>5</td><td>1</td></tr>
+<tr><td>Persons with disability</td><td>4</td><td>1</td></tr>
+<tr><td>ESP, all groups</td><td>9</td><td>none</td></tr>
+<tr><td>Ex-servicemen, all groups</td><td>13</td><td>1</td></tr>
+<tr><td>Total</td><td>83</td><td>11</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">If nobody fits a reserved seat, a general candidate can get it. The numbers can go up or down during the selection.</p>
+<h2 style="font-size:36px;margin-top:40px;">How to Send the Form</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Print only your page: page 5 for Process Server, page 6 for Peon.</li>
+<li>Fill it in clearly. Write down all your education. Hiding a higher degree can cost you the job later.</li>
+<li>Paste a new colour photo and get it <strong>attested by a Gazetted Officer</strong>. Do this first, because it takes the most time.</li>
+<li>Add self-attested copies of the education, caste or category, and experience certificates.</li>
+<li>Send it or bring it to: The District and Sessions Judge, Gurugram, Tower of Justice Building, near Rajiv Chowk, Gurugram.</li>
+</ol>
+<p style="font-size:20px;line-height:1.9;">If you post it, use Speed Post and send it by about 5 January. If you live near Gurugram, bring it yourself and ask for a stamp on your own copy. Forms by email are not accepted. A form with a missing paper is rejected at once.</p>
+<p style="font-size:20px;line-height:1.9;">Do you already work in a government office or public company? Then the form must come through your department.</p>
+<h2 style="font-size:36px;margin-top:40px;">What the Notice Leaves Open</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Pay:</strong> no amount is printed. Ask at the court office if you need the number.</li>
+<li><strong>Type of post:</strong> the notice calls the posts temporary, but likely to become permanent.</li>
+<li><strong>Age relaxation:</strong> it follows the rules of Haryana and the High Court; the years are not printed.</li>
+<li><strong>Disability seats:</strong> the text names three groups, the table shows four. Persons with an intellectual disability should ask the office first.</li>
+</ul>
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:24px;">1. Can I apply online?</h3>
+<p style="font-size:20px;line-height:1.9;">No. Only by post or by hand.</p>
+<h3 style="font-size:24px;">2. Can people from Rajasthan or Delhi apply?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice limits only the reservation to residents of Haryana. Others would compete in the general category.</p>
+<h3 style="font-size:24px;">3. What do I bring to the interview?</h3>
+<p style="font-size:20px;line-height:1.9;">All original certificates and a photo ID.</p>
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Official notice with both forms</td><td><a href="https://cdnbbsr.s3waas.gov.in/s3ec02326fb04c3abf030fe3f4e341f39b/uploads/2026/12/2026122868.pdf" target="_blank" rel="nofollow noopener">Open Notice (PDF, 6 pages)</a></td></tr>
+<tr><td>Roll numbers and changes</td><td><a href="https://gurugram.dcourts.gov.in" target="_blank" rel="nofollow noopener">gurugram.dcourts.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>Details on this page are based on the official notification, read on 28 December 2026. Please match dates, fee and eligibility with the official notification before you apply.</em></p>
+`;
+JOB_CONTENT["csir-neist-technician-07-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">CSIR-NEIST in Jorhat, Assam, has <strong>43 permanent posts of Technician in 17 trades</strong>. The basic requirement is 10th with science and an ITI. People without an ITI also have two ways in, which many will miss.</p>
+<p style="font-size:20px;line-height:1.9;">The online form is open from 28 December 2026 to <strong>26 January 2027, 5:00 PM</strong>. That day is Republic Day, a holiday, so finish the bank payment some days earlier.</p>
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Institute</th><td>CSIR North East Institute of Science and Technology, Jorhat</td></tr>
+<tr><th>Advertisement</th><td>07/2026-REC</td></tr>
+<tr><th>Form</th><td>28 December 2026 to <strong>26 January 2027, 5 PM</strong></td></tr>
+<tr><th>Total Posts</th><td>43: UR 19, OBC 9, EWS 6, ST 6, SC 3</td></tr>
+<tr><th>Age</th><td>Up to 28 years on 26 January 2027</td></tr>
+<tr><th>Pay</th><td>Level 2, about Rs. 36,710 a month in all at the start</td></tr>
+<tr><th>Fee</th><td>Rs. 500 for each post code; many groups pay nothing</td></tr>
+<tr><th>Official Website</th><td><a href="https://www.neist.res.in" target="_blank" rel="nofollow noopener">neist.res.in</a></td></tr>
+</table>
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You have 10th with science and at least 55% marks, and an ITI in one of the trades below.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Check first:</strong> Your 10th marks are below 55%, or the only seats in your trade are reserved for another category. Then the fee would be lost.</p>
+</div>
+<h2 style="font-size:36px;margin-top:40px;">All 17 Trades and Who Can Take the Seats</h2>
+<p style="font-size:20px;line-height:1.9;">Look at your category before you look at the number of posts. In some trades there is no general seat at all.</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Code</th><th>Trade</th><th>Posts</th><th>Seats</th></tr>
+<tr><td>TE-01</td><td>Computer Operator (COPA)</td><td>8</td><td>UR 4, OBC 2, SC 1, ST 1</td></tr>
+<tr><td>TE-02</td><td>Electrician</td><td>3</td><td>UR 1, OBC 1, EWS 1</td></tr>
+<tr><td>TE-03</td><td>Fire and Safety</td><td>1</td><td>UR 1</td></tr>
+<tr><td>TE-04</td><td>Electronics</td><td>2</td><td>EWS 1, SC 1</td></tr>
+<tr><td>TE-05</td><td>Plumbing</td><td>4</td><td>UR 1, OBC 1, ST 1, SC 1</td></tr>
+<tr><td>TE-06</td><td>Draughtsman (Civil)</td><td>2</td><td>UR 1 (PwBD), EWS 1</td></tr>
+<tr><td>TE-07</td><td>Draughtsman (Mechanical)</td><td>1</td><td>UR 1</td></tr>
+<tr><td>TE-08</td><td>Horticulture, Gardening</td><td>4</td><td>UR 2, OBC 1, ST 1</td></tr>
+<tr><td>TE-09</td><td>Instrumentation</td><td>2</td><td>EWS 1, ST 1</td></tr>
+<tr><td>TE-10</td><td>Laboratory Assistant, Chemical Plant</td><td>3</td><td>UR 1, OBC 1, EWS 1</td></tr>
+<tr><td>TE-11</td><td>Fitter</td><td>4</td><td>UR 2, OBC 1, ST 1</td></tr>
+<tr><td>TE-12</td><td>Welder</td><td>3</td><td>UR 2, OBC 1</td></tr>
+<tr><td>TE-13</td><td>Mason, Carpenter, Wood Working</td><td>1</td><td>ST 1</td></tr>
+<tr><td>TE-14</td><td>Machinist</td><td>2</td><td>EWS 1, UR 1</td></tr>
+<tr><td>TE-15</td><td>Physiotherapy</td><td>1</td><td>OBC 1</td></tr>
+<tr><td>TE-16</td><td>Electronics and Instrumentation</td><td>1</td><td>UR 1</td></tr>
+<tr><td>TE-17</td><td>Diesel Mechanic</td><td>1</td><td>UR 1</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">So a general candidate finds no seat in TE-04, TE-09, TE-13 and TE-15. Within the 43 posts, 2 are for persons with disability and 4 for ex-servicemen (one each in Electrician, Plumbing, Fitter and Welder).</p>
+<h2 style="font-size:36px;margin-top:40px;">No ITI? Two Other Ways</h2>
+<p style="font-size:20px;line-height:1.9;">Everybody needs 10th with science and 55%. After that, <strong>one</strong> of these three is enough:</p>
+<ol style="font-size:18px;line-height:1.8;">
+<li>ITI certificate, or a national or state trade certificate, in the trade of the post</li>
+<li>Two years of full-time training as an apprentice in the trade, at a recognised institution</li>
+<li>Three years of work in the trade in a central or state government body, a public company or an autonomous body</li>
+</ol>
+<p style="font-size:20px;line-height:1.9;">Work in a private workshop does not fit into number 3. Everything is counted up to 26 January 2027.</p>
+<h2 style="font-size:36px;margin-top:40px;">Exam: Paper I Opens the Door, Papers II and III Decide</h2>
+<p style="font-size:20px;line-height:1.9;">First a committee makes a short list. Then comes a trade test, a practical test in your trade. Only people who pass it write the exam of 150 questions in 2 hours 30 minutes.</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Paper</th><th>Subject</th><th>Questions</th><th>Marks</th><th>Wrong answer</th></tr>
+<tr><td>I</td><td>Mental ability</td><td>50</td><td>100</td><td>nothing cut</td></tr>
+<tr><td>II</td><td>General awareness</td><td>25</td><td>75</td><td>1 mark cut</td></tr>
+<tr><td>II</td><td>English</td><td>25</td><td>75</td><td>1 mark cut</td></tr>
+<tr><td>III</td><td>Your trade</td><td>50</td><td>150</td><td>1 mark cut</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">Paper I only has to be good enough. The committee fixes the limit, and Papers II and III are checked only for people above it. The merit list uses Papers II and III, together 300 marks. <strong>Half of these come from your own trade.</strong></p>
+<p style="font-size:20px;line-height:1.9;">An example for Paper III: 34 right, 10 wrong and 6 empty give 102 minus 10, which is <strong>92 of 150</strong>. In Paper I leave nothing empty, because a wrong answer costs nothing.</p>
+<h2 style="font-size:36px;margin-top:40px;">Fee and Who Pays Nothing</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>General, OBC and EWS men: Rs. 500 by SBI Collect</li>
+<li>Women, SC, ST, persons with disability, ex-servicemen and permanent CSIR staff: nil</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">Each code needs its own form and its own fee. Two codes cost Rs. 1,000. After the payment you have to type the transaction or UTR number into the form, so save the receipt at once.</p>
+<h2 style="font-size:36px;margin-top:40px;">Age Relaxation</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>SC and ST 5 years, OBC (non-creamy layer) 3 years, only on seats reserved for them</li>
+<li>Persons with disability: 10 years, more for SC, ST and OBC</li>
+<li>Ex-servicemen: 3 years after the service period is taken off</li>
+<li>Widowed, divorced or legally separated women who have not married again: up to 35 years</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">An OBC candidate of 30 years can therefore apply for the OBC seat of Fitter, but not for the general one.</p>
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open <a href="https://www.neist.res.in/notification" target="_blank" rel="nofollow noopener">the notification page of NEIST</a> and find 07/2026-REC.</li>
+<li>Pay by SBI Collect first, if you have to pay.</li>
+<li>Fill in the form and enter the payment number.</li>
+<li>Upload photo, signature and all papers as PDF. CGPA must be changed into a percentage.</li>
+<li>Check, submit and keep a printout. You do not send any paper.</li>
+</ol>
+<p style="font-size:20px;line-height:1.9;">Government staff also need a no-objection certificate with vigilance clearance.</p>
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:24px;">1. Must I be from Assam?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice asks for Indian citizenship. We found no rule about the state.</p>
+<h3 style="font-size:24px;">2. Is the exam in Hindi too?</h3>
+<p style="font-size:20px;line-height:1.9;">Yes, Hindi and English. Only the English questions are in English alone.</p>
+<h3 style="font-size:24px;">3. Does the 55% rule relax for SC and ST?</h3>
+<p style="font-size:20px;line-height:1.9;">We found no lower limit in the notice, only relaxation of age and fee.</p>
+<h3 style="font-size:24px;">4. Is this a contract?</h3>
+<p style="font-size:20px;line-height:1.9;">No. It is a post in Pay Level 2 with two years of probation.</p>
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Official Notification</td><td><a href="https://www.neist.res.in/public/storage/documents/1798454264_TE_Advertisement_Full_Final.pdf" target="_blank" rel="nofollow noopener">Open Notification (PDF)</a></td></tr>
+<tr><td>Notification page with the form</td><td><a href="https://www.neist.res.in/notification" target="_blank" rel="nofollow noopener">neist.res.in/notification</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>Details on this page are based on the official notification, read on 28 December 2026. Please match dates, fee and eligibility with the official notification before you apply.</em></p>
+`;
+JOB_CONTENT["becil-hospital-staff-573-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">BECIL is collecting applications for <strong>24 contract posts in a Central Government hospital in Delhi NCR</strong>. Ten of them are Multi-tasking Staff, open to anybody with a 10th certificate.</p>
+<p style="font-size:20px;line-height:1.9;">The last date is <strong>11 January 2027, 11:59 PM</strong>. BECIL is a government company that hires people for other offices. You sign with BECIL and work in the hospital, so read the contract part below before you pay the fee.</p>
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Company</th><td>Broadcast Engineering Consultants India Limited (BECIL)</td></tr>
+<tr><th>Advertisement</th><td>No. 573 of 28 December 2026</td></tr>
+<tr><th>Last Date</th><td><strong>11 January 2027, 11:59 PM</strong></td></tr>
+<tr><th>Total Posts</th><td>24, the number can change</td></tr>
+<tr><th>Place</th><td>Central Government hospital, Delhi NCR</td></tr>
+<tr><th>Job type</th><td>Contract</td></tr>
+<tr><th>Fee</th><td>Rs. 295 for each post; SC, ST and PwD nil</td></tr>
+<tr><th>Official Website</th><td><a href="https://www.becil.com/placements" target="_blank" rel="nofollow noopener">becil.com</a></td></tr>
+</table>
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You live in or near Delhi, you accept a contract job and you fit one of the five posts below.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You would have to move to Delhi for the Multi-tasking job. With Rs. 21,502 a month before any deduction, rent takes a big share.</p>
+</div>
+<h2 style="font-size:36px;margin-top:40px;">The Five Posts</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Posts</th><th>Pay a month</th><th>Age on 28 December 2026</th></tr>
+<tr><td>Multi-tasking Staff</td><td>10</td><td>Rs. 21,502</td><td>18 to 35</td></tr>
+<tr><td>Medical Lab Technician</td><td>5</td><td>Rs. 40,710</td><td>21 to 35</td></tr>
+<tr><td>Patient Care Manager</td><td>5</td><td>Rs. 51,635</td><td>up to 40</td></tr>
+<tr><td>Assistant Dietician</td><td>2</td><td>Rs. 40,710</td><td>up to 35</td></tr>
+<tr><td>Medical Record Technician</td><td>2</td><td>Rs. 26,208</td><td>20 to 40</td></tr>
+</table>
+<h2 style="font-size:36px;margin-top:40px;">What Each Post Asks For</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Multi-tasking Staff:</strong> 10th pass. People with experience are preferred, but freshers may be considered.</li>
+<li><strong>Medical Lab Technician:</strong> Bachelor's degree in Medical Laboratory Technology or Science, and 2 years of work <strong>after</strong> the degree.</li>
+<li><strong>Patient Care Manager:</strong> Bachelor's degree in Life Sciences, a full-time postgraduate course in hospital or healthcare management, and 1 year in a hospital after it.</li>
+<li><strong>Assistant Dietician:</strong> M.Sc. in Food and Nutrition and 2 years of work, best in a large teaching hospital.</li>
+<li><strong>Medical Record Technician:</strong> 12th pass, a Medical Record course of at least 6 months, and 1 year of work with MS Word and Excel.</li>
+</ul>
+<h2 style="font-size:36px;margin-top:40px;">Does Your Experience Count?</h2>
+<p style="font-size:20px;line-height:1.9;">Most mistakes on this form will happen here. For two posts only the time after the course counts. Look at these examples:</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Person</th><th>Post</th><th>Counts?</th></tr>
+<tr><td>Lab degree in June 2024, lab job from July 2024 until today</td><td>Medical Lab Technician</td><td>Yes, more than 2 years after the degree</td></tr>
+<tr><td>Lab degree in June 2025, worked in a lab as a student from 2023</td><td>Medical Lab Technician</td><td>No, only about 18 months are after the degree</td></tr>
+<tr><td>MBA in hospital management in 2024, one year in a hospital before the MBA</td><td>Patient Care Manager</td><td>No, the year must come after the course</td></tr>
+<tr><td>10th pass, never worked</td><td>Multi-tasking Staff</td><td>Can apply, but experienced people are preferred</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">These are our own examples. The company decides in every single case. A letter that only says "worked here" helps little, so ask for one with your post, the first day and the last day. Here is <a href="/guide/experience-certificate-kaise-banvayein.html">how to get an experience certificate</a>.</p>
+<h2 style="font-size:36px;margin-top:40px;">Fee: Count Before You Apply for Two Posts</h2>
+<p style="font-size:20px;line-height:1.9;">Every post needs its own form and its own fee.</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Applications</th><th>Fee</th><th>SC, ST, PwD</th></tr>
+<tr><td>1 post</td><td>Rs. 295</td><td>nil</td></tr>
+<tr><td>2 posts</td><td>Rs. 590</td><td>nil</td></tr>
+<tr><td>3 posts</td><td>Rs. 885</td><td>nil</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">The fee does not come back. So apply only for a post whose qualification and experience you can prove on paper.</p>
+<h2 style="font-size:36px;margin-top:40px;">Selection</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>BECIL checks the forms and makes a short list of eligible people.</li>
+<li>The hospital holds an interview, a test or another assessment. The notice does not say which one and gives no syllabus.</li>
+<li>Short-listed people are told by email or phone. Only the final result is published.</li>
+<li>Selected people hand in a police verification report.</li>
+</ol>
+<p style="font-size:20px;line-height:1.9;">Local and experienced candidates may be preferred. Look into your spam folder every day after 11 January, because the call can come there. No travel money is paid.</p>
+<h2 style="font-size:36px;margin-top:40px;">What a BECIL Contract Means</h2>
+<p style="font-size:20px;line-height:1.9;">This is not a permanent government post, and the notice does not promise that it becomes one. The number of posts can change and BECIL can cancel the whole process. For somebody who needs hospital experience, it can still be a good step. Compare both sides in our guide on <a href="/guide/contract-aur-permanent-naukri.html">contract and permanent jobs</a>.</p>
+<p style="font-size:20px;line-height:1.9;">Nobody at the hospital can "arrange" a post for you. The notice says that people who contact the hospital to influence the selection are disqualified.</p>
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open <a href="https://becilregistration.in" target="_blank" rel="nofollow noopener">becilregistration.in</a> and register with your own mobile number and email.</li>
+<li>Choose Advertisement No. 573 and the post.</li>
+<li>Fill in your details and upload the proof of every qualification and every job. Without them the form can be rejected.</li>
+<li>Pay the fee, if you have to, and save the receipt.</li>
+<li>Repeat everything for a second post.</li>
+</ol>
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:24px;">1. Which hospital is it?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice says only "Central Government Hospital, Delhi NCR". Ask BECIL by email if you must know it before you apply.</p>
+<h3 style="font-size:24px;">2. Is there an age relaxation?</h3>
+<p style="font-size:20px;line-height:1.9;">We did not find one in the notice. Please ask BECIL before you pay, if you are above the limit.</p>
+<h3 style="font-size:24px;">3. Can a fresher apply?</h3>
+<p style="font-size:20px;line-height:1.9;">Only for Multi-tasking Staff. All other posts need work experience.</p>
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Official Notification</td><td><a href="https://www.becil.com/sites/default/files/2026-12/advt573aiimsdelhi28ddec26.pdf" target="_blank" rel="nofollow noopener">Open Notification (PDF)</a></td></tr>
+<tr><td>Apply Online</td><td><a href="https://becilregistration.in" target="_blank" rel="nofollow noopener">becilregistration.in</a></td></tr>
+<tr><td>Questions</td><td>hrsection@becil.com, 0120-4177850, 0120-4177860</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>Details on this page are based on the official notification, read on 28 December 2026. Please match dates, fee and eligibility with the official notification before you apply.</em></p>
+`;
 JOB_CONTENT["up-police-sub-inspector-25-2026"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>

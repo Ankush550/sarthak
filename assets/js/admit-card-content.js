@@ -1,4 +1,102 @@
 const ADMIT_CARD_CONTENT = {};
+ADMIT_CARD_CONTENT["isro-ursc-technician-driver-admit-card-2026"] = `
+<div class="article-meta">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p>The U. R. Rao Satellite Centre (URSC) of ISRO holds its computer test for <strong>Technician-B, Light Vehicle Driver, Heavy Vehicle Driver and Staff Car Driver on Thursday, 31 December 2026</strong>.</p>
+<p>Two things in the notice matter most today. The hall ticket is sent <strong>only to your registered email</strong>, not by post. And if you do not appear, you lose the part of the fee that you would otherwise get back.</p>
+<h2>Exam Details</h2>
+<table class="detail-table">
+<tr><th>Point</th><th>Detail</th></tr>
+<tr><td>Centre</td><td>U. R. Rao Satellite Centre, ISRO, Bengaluru</td></tr>
+<tr><td>Advertisement</td><td>URSC:04:2026 of 24 October 2026</td></tr>
+<tr><td>Exam</td><td>31 December 2026, computer based test</td></tr>
+<tr><td>Hall ticket</td><td>By email to your registered address</td></tr>
+<tr><td>City, shift and time</td><td>Told by email; the notice does not print them</td></tr>
+<tr><td>Next stage</td><td>Skill test, only in Bengaluru</td></tr>
+</table>
+<h2>How to Get the Hall Ticket</h2>
+<ol>
+<li>Open the email address that you typed into the application form. Many people used the address of a cyber cafe or a friend. Ask for it today.</li>
+<li>Search for "URSC", "ISRO" and "CBT". Look into Spam and Promotions too.</li>
+<li>If you find nothing, open the <a href="https://www.isro.gov.in/URSCRecruitment13.html" target="_blank" rel="nofollow noopener">recruitment page of ISRO</a> and use the admit card link there.</li>
+<li>Print the hall ticket and check your name, photo, post, city and time.</li>
+</ol>
+<p>We could read the notice but could not log in to the portal, so we cannot say whether the link already works for everybody.</p>
+<h2>No Email? Do This Now</h2>
+<p>Write to <strong>cbt@ursc.gov.in</strong>. The notice says that phone questions are not answered. Put everything into one message, so that they do not have to ask back:</p>
+<ul>
+<li>Your name and date of birth, as in the form</li>
+<li>Application number</li>
+<li>Name of the post and the post code</li>
+<li>Your registered email and mobile number</li>
+<li>One line with the problem, and a screenshot of any error</li>
+</ul>
+<h2>Which Paper Will You Get?</h2>
+<p>Technicians and drivers write different papers. The rules for wrong answers differ too.</p>
+<table class="detail-table">
+<tr><th></th><th>Technician-B</th><th>All driver posts</th></tr>
+<tr><td>Questions</td><td>80</td><td>100</td></tr>
+<tr><td>Time</td><td>90 minutes</td><td>120 minutes</td></tr>
+<tr><td>Wrong answer</td><td>0.33 mark cut</td><td>One fourth cut</td></tr>
+<tr><td>Subject</td><td>Your trade</td><td>Motor Vehicles Act 50, English 15, arithmetic 15, general knowledge 20</td></tr>
+<tr><td>To qualify, unreserved</td><td>32 of 80</td><td>50% in the Motor Vehicles part <strong>and</strong> 50% in the other parts together</td></tr>
+<tr><td>To qualify, reserved</td><td>24 of 80</td><td>Lower than for unreserved, see the notice</td></tr>
+</table>
+<h2>Should You Guess?</h2>
+<p><strong>Technician-B:</strong> 40 right and 21 wrong give 40 minus 6.93, about 33. That is just above the limit of 32. With 39 right and 25 wrong you have 39 minus 8.25, about 30.8, and you are out. So guess only when you can remove at least one or two options.</p>
+<p><strong>Drivers:</strong> the Motor Vehicles part decides a lot. You need 25 of its 50 marks, whatever you score in the rest. Spend your last two days on traffic signs, licence rules, papers of the vehicle, and rules about speed and overtaking. A great score in general knowledge cannot repair a weak first part.</p>
+<p>More on this: <a href="/guide/negative-marking-guess-karein-ya-nahi.html">negative marking, to guess or not</a>.</p>
+<h2>The Posts</h2>
+<table class="detail-table">
+<tr><th>Post</th><th>Posts</th></tr>
+<tr><td>Technician-B, Electronics Mechanic</td><td>24</td></tr>
+<tr><td>Technician-B, Fitter</td><td>8</td></tr>
+<tr><td>Technician-B, Refrigeration and Air Conditioning</td><td>5</td></tr>
+<tr><td>Technician-B, Electrician</td><td>4</td></tr>
+<tr><td>Technician-B, Machinist</td><td>2</td></tr>
+<tr><td>Technician-B, Turner, Motor Vehicle Mechanic, Electroplater</td><td>1 each</td></tr>
+<tr><td>Heavy Vehicle Driver-A</td><td>10</td></tr>
+<tr><td>Light Vehicle Driver-A</td><td>3</td></tr>
+<tr><td>Staff Car Driver-A</td><td>2</td></tr>
+</table>
+<p>Together that makes 61 posts.</p>
+<h2>How Many Go to the Skill Test?</h2>
+<p>For technicians, 5 people are called for one post, and at least 10 for a trade. So for Electronics Mechanic about 120 people can come to the skill test, and for a trade with one post, 10. For drivers it is 10 people for each post: about 100 for Heavy Vehicle Driver.</p>
+<p>The skill test has 100 marks. Technicians need 50, reserved categories 40. Drivers need <strong>60, and there is no relaxation</strong> for any category. If two technicians have the same written score, the NAC marks count first, then the school and ITI marks.</p>
+<h2>Your Fee: Go to the Exam to Get It Back</h2>
+<p>Everybody paid Rs. 500 at first. The refund depends on whether you <strong>appear</strong> in the test:</p>
+<table class="detail-table">
+<tr><th>Candidate</th><th>Comes back after the test</th></tr>
+<tr><td>Women, SC, ST, persons with disability, ex-servicemen</td><td>Rs. 500</td></tr>
+<tr><td>All others</td><td>Rs. 400</td></tr>
+</table>
+<h2>For the Exam Day</h2>
+<p>We did not find a list of things to carry in the notice. Follow the instructions on your hall ticket. In almost every government exam you need:</p>
+<ul>
+<li>The printed hall ticket</li>
+<li>An original photo ID with the same name</li>
+<li>One or two passport size photos, if the hall ticket asks for them</li>
+</ul>
+<p>Leave your phone and smartwatch outside. The exam is on New Year's Eve, when trains and buses are full. Book the way back too.</p>
+<h2>Important Links</h2>
+<table class="detail-table">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Admit card link and all notices</td><td><a href="https://www.isro.gov.in/URSCRecruitment13.html" target="_blank" rel="nofollow noopener">ISRO recruitment page</a></td></tr>
+<tr><td>Exam notice</td><td><a href="https://www.isro.gov.in/media_isro/pdf/recruitmentNotice/2026/Dec/NoticeforCBT_17122026.pdf" target="_blank" rel="nofollow noopener">Notice for the CBT (PDF)</a></td></tr>
+<tr><td>Advertisement</td><td><a href="https://www.isro.gov.in/media_isro/pdf/recruitmentNotice/2026/Oct/URSClAdvt2410_24102026.pdf" target="_blank" rel="nofollow noopener">URSC:04:2026 (PDF)</a></td></tr>
+<tr><td>Help by email</td><td>cbt@ursc.gov.in</td></tr>
+</table>
+<h2>FAQs</h2>
+<h3>1. When is the ISRO URSC Technician-B exam?</h3>
+<p>On 31 December 2026.</p>
+<h3>2. Will the hall ticket come by post?</h3>
+<p>No, only by email.</p>
+<h3>3. Can I choose another city for the skill test?</h3>
+<p>No. It is held only in Bengaluru.</p>
+<p><small>Source: URSC notice on the computer based test and advertisement URSC:04:2026. Your own hall ticket is final for city, time and rules.</small></p>
+`;
 ADMIT_CARD_CONTENT["jkssb-constable-photographer-admit-card-2026"] = `
 <div class="article-meta">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
