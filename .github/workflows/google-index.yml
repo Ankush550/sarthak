@@ -3,6 +3,7 @@ name: Google job pages
 # Tells Google about new job pages (see scripts/google-index.js).
 # Needs the secret GOOGLE_INDEXING_KEY: Settings > Secrets and variables > Actions. Without it nothing is sent.
 on:
+  workflow_dispatch:
   push:
     branches: [master]
     paths:
