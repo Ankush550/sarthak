@@ -1,5 +1,927 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
+JOB_CONTENT["up-police-sub-inspector-25-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Read the vacancy table before you think of a police station. Of the 1,668 posts in this notice, only <strong>115</strong> are for Sub Inspector in the Civil Police. The big number, <strong>1,513</strong>, is for Platoon Commander in the PAC and Sub Inspector in the Armed Police. The pay is the same, but the daily work is not.</p>
+
+<p style="font-size:20px;line-height:1.9;">The form closes on <strong>4 January 2027</strong>, and the fee must be paid by the same day.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Board</th><td>Uttar Pradesh Police Recruitment and Promotion Board</td></tr>
+<tr><th>Form Opened</th><td>5 December 2026</td></tr>
+<tr><th>Last Date for Form and Fee</th><td><strong>4 January 2027</strong></td></tr>
+<tr><th>Total Posts</th><td>1,668, may change before the exam</td></tr>
+<tr><th>Qualification</th><td>Any degree</td></tr>
+<tr><th>Age</th><td>21 to 28 years on 1 July 2026</td></tr>
+<tr><th>Pay</th><td>Level 6, Rs. 35,400 to 1,12,400</td></tr>
+<tr><th>Fee</th><td>Rs. 500; SC and ST Rs. 400</td></tr>
+<tr><th>Official Website</th><td><a href="https://uppbpb.gov.in" target="_blank" rel="nofollow noopener">uppbpb.gov.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Posts by Category</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Civil Police SI</th><th>PAC and Armed Police</th><th>Special Security Force</th></tr>
+<tr><td>Unreserved</td><td>47</td><td>607</td><td>18</td></tr>
+<tr><td>EWS</td><td>11</td><td>151</td><td>4</td></tr>
+<tr><td>OBC</td><td>31</td><td>408</td><td>10</td></tr>
+<tr><td>SC</td><td>24</td><td>317</td><td>8</td></tr>
+<tr><td>ST</td><td>2</td><td>30</td><td>0</td></tr>
+<tr><td>Total</td><td>115</td><td>1,513</td><td>40</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Women can apply only for the 115 Civil Police posts.</strong> The two other groups are for men.</p>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You already have your degree and result, you are between 21 and 28, and you can run 4.8 km (men) or 2.4 km (women) in the given time.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> Your final-year result is still to come. The notice says clearly that people who are appearing in the exam cannot apply.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Which Post Should You Put First?</h2>
+
+<p style="font-size:20px;line-height:1.9;">In the form you must give an order of preference, and it cannot be changed later. The board uses your marks together with this order.</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Civil Police:</strong> police stations, cases and public contact. With 115 posts for the whole state, the marks needed will be the highest.</li>
+<li><strong>PAC and Armed Police:</strong> you lead a platoon, and duties are at camps, events and during law and order problems. Thirteen times more posts.</li>
+<li><strong>Special Security Force:</strong> guarding important places. 40 posts, none for ST.</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">A man who writes only Civil Police at the top is not wrong. But fill in the other choices with care too, because most selected men will come through them.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Written Exam: Four Parts, Two Hurdles</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Part</th><th>Questions</th><th>Marks</th></tr>
+<tr><td>General Hindi</td><td>40</td><td>100</td></tr>
+<tr><td>Basic law, Constitution and general knowledge</td><td>40</td><td>100</td></tr>
+<tr><td>Numerical and mental ability</td><td>40</td><td>100</td></tr>
+<tr><td>Mental aptitude, IQ and reasoning</td><td>40</td><td>100</td></tr>
+<tr><td>Total in 2 hours</td><td>160</td><td>400</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">You need <strong>35 out of 100 in every part</strong> and <strong>200 out of 400 in total</strong>. The same limits hold for all categories. One question gives 2.5 marks, so 14 right answers pass a part.</p>
+
+<p style="font-size:20px;line-height:1.9;">An example: Ravi gets 80 in Hindi, 75 in law, 32 in numerical ability and 70 in reasoning. His total is 257, far above 200. He is still out, because 32 is below 35. If maths is your weak side, work first on those 14 questions.</p>
+
+<p style="font-size:20px;line-height:1.9;">The paper is on an OMR sheet. All parts except Hindi are in Hindi and English. We found no rule on negative marking in the notice, so read the instructions on the admit card.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Body Measurements and Run</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Test</th><th>Men</th><th>Women</th></tr>
+<tr><td>Height</td><td>168 cm (ST 160 cm)</td><td>152 cm (ST 147 cm)</td></tr>
+<tr><td>Chest</td><td>79 cm, 84 cm expanded (ST 77 and 82)</td><td>Not asked</td></tr>
+<tr><td>Weight</td><td>Not asked</td><td>At least 40 kg</td></tr>
+<tr><td>Run, only to pass</td><td>4.8 km in 28 minutes</td><td>2.4 km in 16 minutes</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">In this run a man needs a speed of about 5 minutes 50 seconds for each kilometre. The run gives no marks. The final list is made only from the written exam. There is no waiting list.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age: Check Your Date of Birth</h2>
+
+<p style="font-size:20px;line-height:1.9;">You must be 21 years old on 1 July 2026 and not above 28. SC, ST and OBC candidates get more years, but only if they are original residents of Uttar Pradesh. Reservation also needs UP domicile. Read the age table on page 5 of the notice if you are close to the limit.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Do the One Time Registration first. Without it the form does not open. Our <a href="/guide/up-police-otr-kaise-kare.html">OTR guide</a> shows the steps.</li>
+<li>Log in, choose this recruitment and write the order of posts.</li>
+<li>Upload the mark sheets, category and other certificates. The board does not accept them later in any other way.</li>
+<li>Pay the fee online by 4 January.</li>
+<li>Download the final form and keep it with the receipt.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:24px;">1. Can candidates from other states apply?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice gives reservation and age relaxation only to original residents of Uttar Pradesh. For the rest, check the eligibility points in the notice before you pay.</p>
+<h3 style="font-size:24px;">2. Is a computer certificate needed?</h3>
+<p style="font-size:20px;line-height:1.9;">No. An O Level certificate, two years in the Territorial Army or an NCC B certificate only helps when two people have equal marks.</p>
+<h3 style="font-size:24px;">3. When is the exam?</h3>
+<p style="font-size:20px;line-height:1.9;">The date is not in the notice. It will be put on the website of the board.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Official Notification</td><td><a href="https://uppbpb.gov.in/FilesUploaded/Notice/1-%20Application%20Form%20Vigyapti%20Dated-04.12.20261e36f29e-6d40-44e1-afef-f0d3ddc6d69f.pdf" target="_blank" rel="nofollow noopener">Open Notification (PDF)</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://uppbpb.gov.in" target="_blank" rel="nofollow noopener">uppbpb.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>Details on this page are based on the official notification, read on 28 December 2026. Please match dates, fee and eligibility with the official notification before you apply.</em></p>
+`;
+
+JOB_CONTENT["up-police-constable-18-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">You passed 12th, you are 19 and you run every morning. This is the notice you were waiting for. Uttar Pradesh Police has <strong>2,954 Constable posts</strong>, and the form is open until <strong>10 January 2027</strong>.</p>
+
+<p style="font-size:20px;line-height:1.9;">But look at the age line first. For men without relaxation the door closes on the 22nd birthday, which is earlier than in most police jobs.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Board</th><td>Uttar Pradesh Police Recruitment and Promotion Board</td></tr>
+<tr><th>Form Open</th><td>11 December 2026 to <strong>10 January 2027</strong></td></tr>
+<tr><th>Total Posts</th><td>2,954, may change before the exam</td></tr>
+<tr><th>Qualification</th><td>12th pass or equal, with the mark sheet in hand</td></tr>
+<tr><th>Pay</th><td>Level 3, Rs. 21,700 to 69,100</td></tr>
+<tr><th>Fee</th><td>Rs. 500; SC and ST Rs. 400</td></tr>
+<tr><th>Selection</th><td>Written exam, measurements, run, medical</td></tr>
+<tr><th>Official Website</th><td><a href="https://uppbpb.gov.in" target="_blank" rel="nofollow noopener">uppbpb.gov.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Posts by Category</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Civil Police (men and women)</th><th>Special Security Force (men only)</th></tr>
+<tr><td>Unreserved</td><td>825</td><td>360</td></tr>
+<tr><td>SC</td><td>432</td><td>187</td></tr>
+<tr><td>ST</td><td>41</td><td>17</td></tr>
+<tr><td>OBC</td><td>556</td><td>241</td></tr>
+<tr><td>EWS</td><td>206</td><td>89</td></tr>
+<tr><td>Total</td><td>2,060</td><td>894</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Are You Inside the Age Limit?</h2>
+
+<p style="font-size:20px;line-height:1.9;">The age is counted on <strong>1 July 2026</strong>.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>Men: born between</th><th>Women: born between</th></tr>
+<tr><td>Unreserved and EWS</td><td>2 July 2004 and 1 July 2008</td><td>2 July 2001 and 1 July 2008</td></tr>
+<tr><td>SC, ST and OBC of UP</td><td>2 July 1999 and 1 July 2008</td><td>2 July 1996 and 1 July 2008</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">State employees of Uttar Pradesh also get five more years. The relaxation for SC, ST and OBC is only for original residents of the state. If you were born on 1 July 2004 and have no relaxation, you miss the limit by one day.</p>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> Your 12th result is out, your birth date is in the table above, and you are at least 168 cm tall as a man or 152 cm as a woman (ST: 160 and 147 cm).</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You are still waiting for your 12th result, or your height is a little short. No marks in the written exam can repair the height.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Written Exam</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>150 questions of 2 marks each, 300 marks in all, in 2 hours</li>
+<li>Four subjects: general knowledge, general Hindi, numerical and mental ability, and mental aptitude with reasoning</li>
+<li>OMR sheet with four options for every question</li>
+<li>The answer key comes online, and you can object to wrong answers in the given time</li>
+</ul>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Minimum</th><th>That means</th></tr>
+<tr><td>Unreserved</td><td>30%</td><td>90 of 300, or 45 right answers</td></tr>
+<tr><td>EWS and OBC</td><td>25%</td><td>75 of 300, or 38 right answers</td></tr>
+<tr><td>SC and ST</td><td>20%</td><td>60 of 300, or 30 right answers</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">These are only the minimum marks. With one paper for the whole state the real cut-off will be much higher. If the exam is held in several shifts, the marks are normalised: <a href="/guide/normalisation-aur-percentile-kya-hai.html">see how that works</a>. We found no rule on negative marking in the notice. Read the first page of the question paper.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Measurements and Run</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Test</th><th>Men</th><th>Women</th></tr>
+<tr><td>Height</td><td>168 cm (ST 160 cm)</td><td>152 cm (ST 147 cm)</td></tr>
+<tr><td>Chest</td><td>79 cm, and 84 cm expanded (ST 77 and 82)</td><td>Not asked</td></tr>
+<tr><td>Weight</td><td>Not asked</td><td>At least 40 kg</td></tr>
+<tr><td>Run</td><td>4.8 km in 25 minutes</td><td>2.4 km in 14 minutes</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The run only has to be passed. It adds nothing to your marks. If you think your height was measured wrongly, you must object on the same day at the same place. Later no appeal is possible.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">A Six-Week Plan for the 4.8 km Run</h2>
+
+<p style="font-size:20px;line-height:1.9;">25 minutes means about 5 minutes 12 seconds for each kilometre. Do not try the full distance at full speed on day one.</p>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li><strong>Weeks 1 and 2:</strong> run 2 to 3 km slowly, four days a week, and walk when you must.</li>
+<li><strong>Weeks 3 and 4:</strong> run 4 km, and once a week five rounds of 400 metres in about 2 minutes with a rest between them.</li>
+<li><strong>Weeks 5 and 6:</strong> run 5 km twice a week, and once a week 4.8 km with a watch.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">If you have a heart or breathing problem, or pain while running, see a doctor before you train.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Do the One Time Registration (OTR): <a href="/guide/up-police-otr-kaise-kare.html">steps here</a>.</li>
+<li>Fill in the form and give the order of the two posts. Women can choose only the Civil Police.</li>
+<li>Upload the 10th, 12th, category and domicile papers with the form. They are not accepted later.</li>
+<li>Pay by 10 January and save the final PDF.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:24px;">1. Can 10th pass candidates apply?</h3>
+<p style="font-size:20px;line-height:1.9;">No. The lowest qualification is 12th pass or an equal exam.</p>
+<h3 style="font-size:24px;">2. Does an NCC certificate give extra marks?</h3>
+<p style="font-size:20px;line-height:1.9;">No. An NCC B certificate, an O Level certificate or two years in the Territorial Army only decides between people with equal marks.</p>
+<h3 style="font-size:24px;">3. Is there a waiting list?</h3>
+<p style="font-size:20px;line-height:1.9;">No. The notice says that the board makes no waiting list.</p>
+<h3 style="font-size:24px;">4. Are persons with disabilities eligible?</h3>
+<p style="font-size:20px;line-height:1.9;">No, the service rules quoted in the notice do not allow it for this post.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Official Notification</td><td><a href="https://uppbpb.gov.in/FilesUploaded/Notice/Notice_Constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf" target="_blank" rel="nofollow noopener">Open Notification (PDF)</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://uppbpb.gov.in" target="_blank" rel="nofollow noopener">uppbpb.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>Details on this page are based on the official notification, read on 28 December 2026. Please match dates, fee and eligibility with the official notification before you apply.</em></p>
+`;
+
+JOB_CONTENT["pspcl-clerk-recruitment-319-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">A desk job with the power company of Punjab: PSPCL is taking <strong>450 Clerks</strong>. You do not need fast typing on the day of the exam. You do need Punjabi, and more of it than many people expect.</p>
+
+<p style="font-size:20px;line-height:1.9;">The form opens on <strong>29 December 2026</strong> and closes on <strong>18 January 2027</strong>. The fee can be paid until 23 January.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Company</th><td>Punjab State Power Corporation Limited, Patiala</td></tr>
+<tr><th>Advertisement</th><td>CRA 319/2026</td></tr>
+<tr><th>Form</th><td>29 December 2026 to <strong>18 January 2027</strong></td></tr>
+<tr><th>Last Date for the Fee</th><td>23 January 2027</td></tr>
+<tr><th>Total Posts</th><td>450, of which 159 are reserved for women</td></tr>
+<tr><th>Age</th><td>18 to 37 years on 1 January 2026</td></tr>
+<tr><th>Fee with GST</th><td>Rs. 1,416; SC and persons with disability Rs. 885</td></tr>
+<tr><th>Official Website</th><td><a href="https://www.pspcl.in" target="_blank" rel="nofollow noopener">pspcl.in</a></td></tr>
+</table>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You are a graduate, you passed Punjabi in Matric and you can read a Punjabi text without help.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You took another language in Matric. An equal Punjabi exam of Matric level is accepted, but it must be passed by 31 January 2027.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Punjabi Counts Twice in This Exam</h2>
+
+<p style="font-size:20px;line-height:1.9;">The computer test takes 3 hours and has two parts.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Part</th><th>Subject</th><th>Questions</th></tr>
+<tr><td>Part I, only to pass</td><td>Punjabi language</td><td>50</td></tr>
+<tr><td>Part II, decides the merit</td><td>Logical reasoning</td><td>20</td></tr>
+<tr><td></td><td>Punjabi language</td><td>20</td></tr>
+<tr><td></td><td>Basic computer knowledge</td><td>20</td></tr>
+<tr><td></td><td>General knowledge</td><td>20</td></tr>
+<tr><td></td><td>General English</td><td>10</td></tr>
+<tr><td></td><td>Quantitative aptitude</td><td>10</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">In Part I you need 25 of 50 marks. If you get 24, your Part II is not counted, however good it is. In Part I nothing is cut for a wrong answer, so leave no question empty.</p>
+
+<p style="font-size:20px;line-height:1.9;">In Part II a wrong answer costs 0.25 marks. The minimum is 45% for the general category and 35% for the reserved ones. Look at the numbers: Punjabi has 20 questions here, maths only 10. An hour of Punjabi grammar gives you more than an hour of difficult maths.</p>
+
+<p style="font-size:20px;line-height:1.9;">An example for Part II: 62 right, 24 wrong and 14 empty gives 62 minus 6, which is <strong>56 marks</strong>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Computer Certificate: Who Needs It?</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Your situation</th><th>What you need</th></tr>
+<tr><td>Degree in computers or IT</td><td>No extra certificate</td></tr>
+<tr><td>You studied a computer subject in one semester of your degree</td><td>No extra certificate, keep the mark sheet ready</td></tr>
+<tr><td>Any other degree</td><td>A course of at least 120 hours from a government recognised or ISO 9001 certified institute, or O Level</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">All qualifications must be complete by the last day of the month in which the form closes: 31 January 2027. If the result is out but the certificate is not printed yet, the date of the result counts.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Pay in the First Three Years</h2>
+
+<p style="font-size:20px;line-height:1.9;">The pay is Rs. 19,900 a month. During the probation of three years you get only this minimum pay, without dearness allowance and yearly increments. Travelling allowance and medical repayment are possible. Plan with this amount, above all if you must rent a room in another city.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Typing Comes After Joining</h2>
+
+<p style="font-size:20px;line-height:1.9;">You must pass a typing test in English and in Punjabi at 30 words per minute within the probation. It is not a part of the selection. Still, start now: Punjabi typing is new for most people.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Posts by Category</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Posts</th><th>For women</th></tr>
+<tr><td>General</td><td>171</td><td>48</td></tr>
+<tr><td>EWS</td><td>44</td><td>14</td></tr>
+<tr><td>SC, Mazhabi and Balmiki</td><td>39</td><td>17</td></tr>
+<tr><td>SC, others</td><td>42</td><td>18</td></tr>
+<tr><td>Backward Class</td><td>45</td><td>27</td></tr>
+<tr><td>Ex-servicemen or dependents (general)</td><td>31</td><td>17</td></tr>
+<tr><td>Other reserved groups together</td><td>78</td><td>18</td></tr>
+<tr><td>Total</td><td>450</td><td>159</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">If no woman qualifies for a seat reserved for women, it goes to another person of the same category.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age Relaxation</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>SC and Backward Class: 5 years more</li>
+<li>Persons with disability: 10 years more</li>
+<li>Widows, divorced and some separated women: up to 40 years</li>
+<li>Ex-servicemen of Punjab: service period plus 3 years</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open pspcl.in on or after 29 December and look for CRA 319/2026.</li>
+<li>Choose your category with care. It cannot be changed afterwards, and a wrong one leads to rejection.</li>
+<li>Pay the fee together with the form and do not wait for 23 January.</li>
+<li>Keep the EWS certificate for 2026-27 ready, if you use that category.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">If the payment fails, read <a href="/guide/form-bharne-ki-galtiyan-payment-failed.html">what to do first</a>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:24px;">1. Can people from outside Punjab apply?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice asks for Punjabi of Matric level. Many reserved seats need Punjab domicile. Read the domicile points in the notice for your category.</p>
+<h3 style="font-size:24px;">2. Is there an interview?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice describes the computer test, the merit list and document checking. We found no interview in it.</p>
+<h3 style="font-size:24px;">3. Does Part I add to my marks?</h3>
+<p style="font-size:20px;line-height:1.9;">No, it only has to be passed.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Official Notification</td><td><a href="https://www.pspcl.in/Otherlinks/CRA-319-2026/CRA%20319-26%20Clerk%20advertisement%2023.12.26%20(website).pdf" target="_blank" rel="nofollow noopener">Open Notification (PDF)</a></td></tr>
+<tr><td>Apply Online</td><td><a href="https://www.pspcl.in" target="_blank" rel="nofollow noopener">pspcl.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>Details on this page are based on the official notification, read on 28 December 2026. Please match dates, fee and eligibility with the official notification before you apply.</em></p>
+`;
+
+JOB_CONTENT["uksssc-patwari-vdo-supervisor-87-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Village office, welfare hostel, power company, Governor's secretariat: one exam in Uttarakhand opens the door to 18 different jobs. The commission has advertised <strong>293 posts</strong> for graduates, and the form closes on <strong>10 January 2027</strong>.</p>
+
+<p style="font-size:20px;line-height:1.9;">The posts look alike in the list, yet each one has its own small extra condition. This page sorts them for you.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Commission</th><td>Uttarakhand Subordinate Service Selection Commission</td></tr>
+<tr><th>Advertisement</th><td>87/2026, dated 1 December 2026</td></tr>
+<tr><th>Form</th><td>11 December 2026 to <strong>10 January 2027</strong></td></tr>
+<tr><th>Corrections</th><td>13 to 15 January 2027</td></tr>
+<tr><th>Exam</th><td>23 May 2027 (planned)</td></tr>
+<tr><th>Fee</th><td>Rs. 300 for unreserved and OBC; less for other groups, see point 16 of the notice</td></tr>
+<tr><th>Official Website</th><td><a href="https://www.sssc.uk.gov.in" target="_blank" rel="nofollow noopener">sssc.uk.gov.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">All Posts and What Each One Asks For</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Posts</th><th>Pay Level</th><th>Besides a degree</th></tr>
+<tr><td>Village Panchayat Development Officer</td><td>91</td><td>4</td><td>CCC computer certificate</td></tr>
+<tr><td>Supervisor, Women and Child Development (women only)</td><td>76</td><td>5</td><td>Degree with Sociology, Social Work, Home Science, Nutrition and Child Development, or Psychology</td></tr>
+<tr><td>Patwari</td><td>60</td><td>5</td><td>Height, run and one year of training</td></tr>
+<tr><td>Office Assistant III, UJVN Limited</td><td>20</td><td>4</td><td>Typing Hindi 25 and English 30 words per minute, MS Office</td></tr>
+<tr><td>Assistant Social Welfare Officer</td><td>18</td><td>5</td><td>Nothing more</td></tr>
+<tr><td>Office Assistant III, Power Transmission Corporation</td><td>10</td><td>4</td><td>One-year computer diploma and typing</td></tr>
+<tr><td>Weaving Teacher</td><td>5</td><td>3</td><td>Khadi weaving training</td></tr>
+<tr><td>Assistant Minority Welfare Officer</td><td>4</td><td>5</td><td>Computer application certificate</td></tr>
+<tr><td>Salesman, Khadi Board</td><td>3</td><td>2</td><td>Experience in selling khadi goods</td></tr>
+<tr><td>Lekhpal</td><td>2</td><td>5</td><td>Run</td></tr>
+<tr><td>Hostel Superintendent</td><td>2</td><td>5</td><td>Nothing more</td></tr>
+<tr><td>Assistant Review Officer, two offices</td><td>2</td><td>7 and 5</td><td>Hindi typing; one post also a computer diploma or O Level</td></tr>
+</table>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You are a graduate with a link to Uttarakhand and you have at least one of these: a CCC certificate, a fitting degree subject, or good fitness for Patwari.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You live outside the state and have no link to it. Read the next part before you pay.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Your Link to Uttarakhand</h2>
+
+<p style="font-size:20px;line-height:1.9;">The notice asks for one of these conditions:</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>You are registered at an employment office in Uttarakhand by the last date of the form.</li>
+<li>You hold a domicile or permanent residence certificate of Uttarakhand.</li>
+<li>You passed both 10th and 12th from recognised schools in Uttarakhand. There are exceptions, for example for families of soldiers and of regular state employees.</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">Reservation is only for people who live in the state.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">No CCC and No Special Subject? Your Real Choices</h2>
+
+<p style="font-size:20px;line-height:1.9;">Take a simple B.A. in History and Political Science without any computer certificate. From 293 posts these remain: Assistant Social Welfare Officer, Hostel Superintendent, and Patwari or Lekhpal if the age and the run fit. Together that is <strong>82 posts</strong>. With a CCC certificate 91 more are added.</p>
+
+<p style="font-size:20px;line-height:1.9;">But the certificate must exist on the last date of the form. A course that you start today will not be finished by 10 January. Do it now for the next notice.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Patwari: Body and Run</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Test</th><th>Men</th><th>Women</th></tr>
+<tr><td>Height</td><td>168 cm</td><td>152 cm</td></tr>
+<tr><td>Chest, expanded</td><td>84 cm, with 5 cm of expansion</td><td>Not asked</td></tr>
+<tr><td>Weight</td><td>Not asked</td><td>45 kg</td></tr>
+<tr><td>Run</td><td>7 km in 60 minutes</td><td>3.5 km in 35 minutes</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">People of hill origin get 5 cm of relaxation, and they must upload the certificate for it with the form. Selected Patwari and Lekhpal candidates do one year of training at their own cost.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age on 1 July 2026</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Patwari: 21 to 28 years</li>
+<li>Lekhpal: 21 to 35 years</li>
+<li>All other posts: 21 to 42 years</li>
+<li>SC, ST and OBC of Uttarakhand: 5 years more. Persons with disability of the state: 10 years more</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">The Exam</h2>
+
+<p style="font-size:20px;line-height:1.9;">One paper on an OMR sheet: 100 marks, 2 hours, four options for each question. A wrong answer costs one-fourth of the marks of that question. The minimum is 45% for unreserved, EWS and OBC, and 35% for SC and ST. The syllabus is already on the website of the commission. For the typing posts, four people are called to the typing test for each vacancy.</p>
+
+<p style="font-size:20px;line-height:1.9;">When should you guess? With a cut of one-fourth it is worth it once you can strike out one option: <a href="/guide/negative-marking-guess-karein-ya-nahi.html">the numbers are here</a>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Register with your Aadhaar number, mobile and email. One Aadhaar works only once.</li>
+<li>The photo is taken live by the camera. Sit in good light.</li>
+<li>Upload the signature and the left thumb print, each 150 x 100 pixels, in JPG.</li>
+<li>Upload the 10th certificate and both sides of the Aadhaar card, and your category papers.</li>
+<li>Pay, and check that the status says Completed.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">Our <a href="/tools/signature-resizer.html">signature resizer</a> has 150 x 100 as a ready size.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:24px;">1. Can men apply for Supervisor?</h3>
+<p style="font-size:20px;line-height:1.9;">No. The 76 Supervisor posts are only for women.</p>
+<h3 style="font-size:24px;">2. Is one form enough for several posts?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice warns against more than one form and says that the order of your choices is used after the exam. Give your choices in the one form.</p>
+<h3 style="font-size:24px;">3. Can final-year students apply?</h3>
+<p style="font-size:20px;line-height:1.9;">No. The degree must be complete on the last date of the form.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Official Notification</td><td><a href="https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612011736894850.pdf" target="_blank" rel="nofollow noopener">Open Notification (PDF)</a></td></tr>
+<tr><td>Apply Online</td><td><a href="https://www.sssc.uk.gov.in" target="_blank" rel="nofollow noopener">sssc.uk.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>Details on this page are based on the official notification, read on 28 December 2026. Please match dates, fee and eligibility with the official notification before you apply.</em></p>
+`;
+
+JOB_CONTENT["uksssc-draftsman-surveyor-cartographer-86-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">People who can read and draw a plan rarely get a notice of their own. This one is only for them. Uttarakhand wants <strong>186 draftsmen, surveyors and cartographers</strong> for its irrigation, forest, road, farm and power offices.</p>
+
+<p style="font-size:20px;line-height:1.9;">A civil diploma fits many of these posts. For several of them an ITI draftsman certificate is enough. The form closes on <strong>7 January 2027</strong>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Commission</th><td>Uttarakhand Subordinate Service Selection Commission</td></tr>
+<tr><th>Advertisement</th><td>86/2026, dated 30 November 2026</td></tr>
+<tr><th>Form</th><td>8 December 2026 to <strong>7 January 2027</strong></td></tr>
+<tr><th>Corrections</th><td>11 to 13 January 2027</td></tr>
+<tr><th>Exam</th><td>2 May 2027 (planned)</td></tr>
+<tr><th>Fee</th><td>Rs. 300 for unreserved and OBC; Rs. 150 for SC, ST, EWS and persons with disability of Uttarakhand; orphans nil</td></tr>
+<tr><th>Official Website</th><td><a href="https://www.sssc.uk.gov.in" target="_blank" rel="nofollow noopener">sssc.uk.gov.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Posts and Pay</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Department</th><th>Posts</th><th>Pay in Rs.</th></tr>
+<tr><td>Draftsman</td><td>Irrigation</td><td>48</td><td>35,400 to 1,12,400</td></tr>
+<tr><td>Surveyor</td><td>Forest</td><td>31</td><td>35,400 to 1,12,400</td></tr>
+<tr><td>Cartographer</td><td>Public Works</td><td>29</td><td>35,400 to 1,12,400</td></tr>
+<tr><td>Cartographer</td><td>Rural Works</td><td>20</td><td>35,400 to 1,12,400</td></tr>
+<tr><td>Draftsman</td><td>Power Corporation</td><td>19</td><td>27,200 to 86,100</td></tr>
+<tr><td>Cartographer</td><td>Forest</td><td>17</td><td>35,400 to 1,12,400</td></tr>
+<tr><td>Cartographer, Subordinate Agriculture Service</td><td>Agriculture</td><td>10</td><td>35,400 to 1,12,400</td></tr>
+<tr><td>Draftsman</td><td>Minor Irrigation</td><td>5</td><td>35,400 to 1,12,400</td></tr>
+<tr><td>Technical Manager</td><td>Forest Development Corporation</td><td>4</td><td>29,200 to 92,300</td></tr>
+<tr><td>Draftsman</td><td>Bridkul</td><td>3</td><td>25,500 to 81,100</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">In 160 of the 186 posts the basic pay starts at Rs. 35,400, which is Level 6. That is high for a certificate or diploma level job. <a href="/guide/sarkari-naukri-in-hand-salary.html">See what a pay level means in hand</a>.</p>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You hold a three-year civil diploma or a recognised draftsman or cartographer certificate, and you have a link to Uttarakhand.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> Your diploma is in another branch such as mechanical or electrical. The notice names civil engineering and draftsman courses, not "any diploma".</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Which Certificate Fits Where?</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>You have</th><th>Posts to look at first</th></tr>
+<tr><td>3-year civil engineering diploma</td><td>Draftsman (Irrigation), Cartographer (Forest), Cartographer (Agriculture), Technical Manager, Draftsman (Power Corporation)</td></tr>
+<tr><td>ITI or NCVT certificate in draftsmanship</td><td>Draftsman (Irrigation), Draftsman (Power Corporation), Cartographer (Agriculture)</td></tr>
+<tr><td>National trade certificate as Cartographer (Civil)</td><td>Cartographer (Rural Works)</td></tr>
+<tr><td>Cartographer diploma from a polytechnic, ITI or university, with 10th</td><td>Cartographer (Public Works)</td></tr>
+<tr><td>Draftsman diploma or certificate with 2 years of work after it</td><td>Draftsman (Bridkul)</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The words on your certificate matter. Put it beside the list for your post in the notice and compare line by line. For Surveyor and for the Minor Irrigation post, read the exact course names in the PDF, because they differ from the others.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Your Link to Uttarakhand</h2>
+
+<p style="font-size:20px;line-height:1.9;">Even with the best certificate you must meet one of these conditions:</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>You are registered at an employment office in Uttarakhand by the last date of the form.</li>
+<li>You hold a domicile or permanent residence certificate of Uttarakhand.</li>
+<li>You passed both 10th and 12th from recognised schools in Uttarakhand. There are exceptions, for example for families of soldiers and of regular state employees.</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Age</h2>
+
+<p style="font-size:20px;line-height:1.9;">The upper limit is 42 years for all posts. The lower limit is 21 years for Draftsman (Irrigation), Technical Manager and Draftsman (Bridkul), and 18 years for the others. SC, ST and OBC of Uttarakhand get 5 years more, and persons with disability of the state 10 years.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">One Paper Decides</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>100 marks in 2 hours, on an OMR sheet</li>
+<li>The questions are about the qualification of the post, so your own course books are the syllabus until the commission publishes the details</li>
+<li>A wrong answer costs one-fourth of the marks of the question; an empty one costs nothing</li>
+<li>You must get 45% (unreserved, EWS, OBC) or 35% (SC, ST)</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">With four months until May, revise in this order: scales and conventional signs, plan, section and elevation, levelling and contours, building materials and simple estimates, and then CAD basics. This order is our suggestion from the subject itself, not from the notice.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Register on sssc.uk.gov.in with Aadhaar, your own mobile number and email.</li>
+<li>Let the camera take your live photo in good light.</li>
+<li>Upload signature and left thumb print, 150 x 100 pixels each, in JPG.</li>
+<li>Upload the 10th certificate, both sides of the Aadhaar card, category papers and, for Bridkul, the experience certificate.</li>
+<li>Pay by card, net banking or UPI and wait until the status is Completed.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:24px;">1. Can a B.Tech in Civil apply?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice names diplomas and certificates for these posts. If you have only a degree, ask the commission by email before you pay.</p>
+<h3 style="font-size:24px;">2. Are these permanent posts?</h3>
+<p style="font-size:20px;line-height:1.9;">For most of them the notice says permanent. Technical Manager is described as temporary.</p>
+<h3 style="font-size:24px;">3. What if I mark two answers?</h3>
+<p style="font-size:20px;line-height:1.9;">Then it counts as a wrong answer, even if one of them is right.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Official Notification</td><td><a href="https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611301784057487.pdf" target="_blank" rel="nofollow noopener">Open Notification (PDF)</a></td></tr>
+<tr><td>Apply Online</td><td><a href="https://www.sssc.uk.gov.in" target="_blank" rel="nofollow noopener">sssc.uk.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>Details on this page are based on the official notification, read on 28 December 2026. Please match dates, fee and eligibility with the official notification before you apply.</em></p>
+`;
+
+JOB_CONTENT["nmdc-junior-engineer-07-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">NMDC digs iron ore in the hills of Dantewada, and it needs <strong>208 Junior Engineers and Junior Associates</strong> there. The company puts the yearly cost of each post at about Rs. 9.86 lakh. That is a lot for a diploma holder at the start of a career.</p>
+
+<p style="font-size:20px;line-height:1.9;">Two lines in the notice are easy to miss: the job is for a <strong>fixed term of five years</strong>, and people who studied in Bastar Division are taken first.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Company</th><td>NMDC Limited, under the Ministry of Steel</td></tr>
+<tr><th>Notification</th><td>07/2026, dated 17 December 2026</td></tr>
+<tr><th>Place of Work</th><td>Kirandul and Bacheli Complex, Dantewada, Chhattisgarh</td></tr>
+<tr><th>Form</th><td>5 January 2027, 10 AM, to <strong>25 January 2027, 11:30 PM</strong></td></tr>
+<tr><th>Age</th><td>18 to 30 years on 25 January 2027</td></tr>
+<tr><th>Fee</th><td>Rs. 700; SC, ST, PwBD and ex-servicemen nil</td></tr>
+<tr><th>Official Website</th><td><a href="https://www.nmdc.co.in" target="_blank" rel="nofollow noopener">nmdc.co.in</a>, Careers page</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Posts by Branch</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Branch</th><th>Posts</th><th>Qualification</th></tr>
+<tr><td>Mining</td><td>71</td><td>Mining diploma and Foreman's Certificate of Competency (Restricted)</td></tr>
+<tr><td>Electrical</td><td>62</td><td>Electrical diploma and Electrical Supervisory Certificate (Mining)</td></tr>
+<tr><td>Mechanical</td><td>29</td><td>Mechanical diploma</td></tr>
+<tr><td>Materials (Junior Associate)</td><td>17</td><td>Diploma in any branch of engineering</td></tr>
+<tr><td>Geology</td><td>10</td><td>B.Sc Geology</td></tr>
+<tr><td>Civil</td><td>9</td><td>Civil diploma</td></tr>
+<tr><td>Survey</td><td>8</td><td>Mining or mine surveying diploma and Mine Surveyor's Certificate</td></tr>
+<tr><td>Chemical</td><td>2</td><td>Chemical diploma</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">All diplomas must be of three years. A correspondence course is not accepted.</p>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You have a diploma without needing a special mine certificate (Mechanical, Civil, Chemical, any branch for Materials), or you already hold the certificate for Mining, Electrical or Survey.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You have a mining or electrical diploma but no competency certificate. Then these 133 posts are not open to you yet.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">How the Bastar Preference Works</h2>
+
+<p style="font-size:20px;line-height:1.9;">The minimum marks are the same for people from inside and outside Bastar. The order of selection is not.</p>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Everybody writes the same computer test of 100 marks.</li>
+<li>From those who reach the minimum, people whose diploma is from an institute in Bastar Division are placed first, in the order of their marks.</li>
+<li>Only the seats that are left go to people from other places, again by marks.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">So a candidate from Raipur with 78 marks can stand behind one from Jagdalpur with 52. If you studied outside Bastar, look at the branch. For the big groups Mining and Electrical a special certificate is needed, and fewer people have it. There the chance of open seats is better than in Mechanical. This is our reading, not a promise of the company.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Selection</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Step</th><th>What it does</th></tr>
+<tr><td>Computer or tablet test, 100 marks, Hindi and English</td><td>Decides the merit</td></tr>
+<tr><td>Supervisory Skill Test</td><td>Only to pass; five people are called for each seat</td></tr>
+<tr><td>Medical test and documents</td><td>Must be cleared before joining</td></tr>
+</table>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Minimum in the computer test</th></tr>
+<tr><td>Unreserved and EWS</td><td>50 marks</td></tr>
+<tr><td>OBC (non-creamy layer)</td><td>45 marks</td></tr>
+<tr><td>SC, ST and PwBD</td><td>40 marks</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Pay and Life at the Mines</h2>
+
+<p style="font-size:20px;line-height:1.9;">The scale is Rs. 31,000 to 1,00,000 with a start at Rs. 31,000. Dearness allowance and other allowances come on top. The contract is for five years, and the company can extend it up to the age of 60. It gives no right to a regular post. Before you decide, read <a href="/guide/contract-aur-permanent-naukri.html">how fixed-term and permanent jobs differ</a>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Before the Form Opens on 5 January</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Scan the diploma with the mark sheets of all semesters as one PDF.</li>
+<li>Check that the competency certificate is valid and shows your name as in Matric.</li>
+<li>If your diploma shows CGPA, get the rule for the percentage from your board.</li>
+<li>For OBC and EWS, look at the date on the certificate; an old one is not accepted.</li>
+<li>Take the Matric certificate for the date of birth. No other proof is accepted.</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:24px;">1. Can B.Tech holders apply?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice asks for a diploma. If you have only a degree, ask NMDC in writing before you pay. If you have both, use the diploma.</p>
+<h3 style="font-size:24px;">2. Is experience needed?</h3>
+<p style="font-size:20px;line-height:1.9;">Only as much as was needed to get the competency certificate.</p>
+<h3 style="font-size:24px;">3. Can I apply for NMDC Maintenance Assistant too?</h3>
+<p style="font-size:20px;line-height:1.9;">That is a separate notice for ITI holders from Bastar: <a href="/jobs/nmdc-maintenance-assistant-iti-06-2026.html">see that page</a>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Official Notification</td><td><a href="https://www.nmdc.co.in/cms-admin/Upload/Media_Gallery/a2938fd1dd674da085e347c0b949a69f_20261224143238117.pdf" target="_blank" rel="nofollow noopener">Open Notification (PDF)</a></td></tr>
+<tr><td>Apply Online</td><td><a href="https://www.nmdc.co.in" target="_blank" rel="nofollow noopener">nmdc.co.in, from 5 January 2027</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>Details on this page are based on the official notification, read on 28 December 2026. Please match dates, fee and eligibility with the official notification before you apply.</em></p>
+`;
+
+JOB_CONTENT["nmdc-maintenance-assistant-iti-06-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">This job is closed to most of India, and that is good news for the young people of Bastar. NMDC will take <strong>200 Maintenance Assistants</strong> for its iron ore mines, and only people who did their ITI in Bastar Division can apply.</p>
+
+<p style="font-size:20px;line-height:1.9;">It does not matter where you live. It matters <strong>where your ITI is</strong>. The form is open from <strong>5 to 25 January 2027</strong>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Is Your ITI on the List?</h2>
+
+<p style="font-size:20px;line-height:1.9;">The institute must be in one of these seven districts of Chhattisgarh: <strong>Kanker, Narayanpur, Kondagaon, Bastar, Dantewada, Bijapur or Sukma</strong>. The course must be recognised by NCVT, SCVT or the government. If your ITI is in Raipur, Durg or another state, please do not pay the fee.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Company</th><td>NMDC Limited, under the Ministry of Steel</td></tr>
+<tr><th>Notification</th><td>06/2026, dated 17 December 2026</td></tr>
+<tr><th>Place of Work</th><td>Kirandul and Bacheli Complex, Dantewada</td></tr>
+<tr><th>Form</th><td>5 January 2027, 10 AM, to <strong>25 January 2027, 11:30 PM</strong></td></tr>
+<tr><th>Age</th><td>18 to 30 years on 25 January 2027</td></tr>
+<tr><th>Fee</th><td>Rs. 500; SC, ST, PwBD and ex-servicemen nil</td></tr>
+<tr><th>Kind of Job</th><td>Fixed term of 5 years, can be extended</td></tr>
+<tr><th>Official Website</th><td><a href="https://www.nmdc.co.in" target="_blank" rel="nofollow noopener">nmdc.co.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Seats by Trade</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Trade</th><th>Total</th><th>SC</th><th>ST</th><th>EWS</th><th>OBC</th><th>Unreserved</th></tr>
+<tr><td>Electrical</td><td>56</td><td>7</td><td>18</td><td>3</td><td>6</td><td>22</td></tr>
+<tr><td>Motor Mechanic or Diesel Mechanic</td><td>95</td><td>11</td><td>30</td><td>6</td><td>10</td><td>38</td></tr>
+<tr><td>Fitter</td><td>26</td><td>3</td><td>8</td><td>2</td><td>3</td><td>10</td></tr>
+<tr><td>Welder</td><td>17</td><td>2</td><td>5</td><td>1</td><td>2</td><td>7</td></tr>
+<tr><td>Auto Electrician</td><td>4</td><td>0</td><td>1</td><td>0</td><td>1</td><td>2</td></tr>
+<tr><td>Machinist</td><td>2</td><td>0</td><td>1</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>Total</td><td>200</td><td>23</td><td>63</td><td>12</td><td>22</td><td>80</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Look at the ST column: 63 of 200 seats. Motor and Diesel Mechanics have the best numbers of all trades, almost half of the notice.</p>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> Your ITI is in one of the seven districts, your trade is in the table and you are not older than 30 (SC and ST 35, OBC 33).</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You want a permanent post from the first day. The notice says that this work gives no claim to a regular job at NMDC.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">You Applied in 2025? Read This</h2>
+
+<p style="font-size:20px;line-height:1.9;">NMDC could not finish its notification 03/2025. People who applied then for Maintenance Assistant may be too old now. For them the age is counted on the old date of that notification. Those who applied in 2025 for Field Attendant and have an ITI from Bastar get the same help. Keep your old application form as proof.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What You Will Earn</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Basic pay of Rs. 27,850 a month at the start, with 3% more every year</li>
+<li>Dearness allowance by the rules of the company</li>
+<li>30% of basic pay for other allowances, and 5% for work in a remote area</li>
+<li>House rent allowance, if you get no company house</li>
+<li>Provident fund, gratuity, and medical insurance of up to Rs. 5 lakh for you, wife or husband and children</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">Only from basic pay and the two fixed allowances you reach Rs. 27,850 + 8,355 + 1,392.50, which is about <strong>Rs. 37,600 a month</strong>, before dearness allowance and before cuts. The company puts the cost of each post at about Rs. 7 lakh a year.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Selection in Two Steps</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li><strong>Computer or tablet test, 100 marks:</strong> general knowledge, numbers and reasoning, and your own trade. The questions are in Hindi and English. You need 50 marks (unreserved and EWS), 45 (OBC) or 40 (SC, ST, PwBD).</li>
+<li><strong>Trade test:</strong> five people are called for each seat. You work in your trade and only have to pass.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">The final list is made from the marks of the computer test, separately for each trade and category. Motor Mechanics and Diesel Mechanics get the same trade paper.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Only One Form</h2>
+
+<p style="font-size:20px;line-height:1.9;">You can apply for one post only, Electrical or Mechanical. If somebody sends forms for both, the candidature can be rejected at any time. Decide by your certificate, not by the number of seats.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Papers to Scan Before 5 January</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Matric certificate with the date of birth, PDF up to 300 KB</li>
+<li>ITI certificate and all mark sheets in one PDF, up to 1 MB</li>
+<li>Caste or EWS certificate in the form of the central government, up to 300 KB</li>
+<li>OBC certificate issued on or after 1 April 2026</li>
+<li>The two signed declarations from Annexure V and VI in one PDF</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">A phone photo is usually too heavy for these limits. Our free <a href="/tools/image-resizer.html">photo resizer</a> and <a href="/tools/jpg-to-pdf.html">JPG to PDF tool</a> can help.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:24px;">1. I am from Bastar, but my ITI is in Bhilai. Can I apply?</h3>
+<p style="font-size:20px;line-height:1.9;">No. The notice goes by the place of the institute and not by your home.</p>
+<h3 style="font-size:24px;">2. Is experience needed?</h3>
+<p style="font-size:20px;line-height:1.9;">The table of posts asks only for the ITI in the trade.</p>
+<h3 style="font-size:24px;">3. I have a diploma. Is there something for me?</h3>
+<p style="font-size:20px;line-height:1.9;">Yes, a separate notice with 208 posts: <a href="/jobs/nmdc-junior-engineer-07-2026.html">NMDC Junior Engineer</a>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Official Notification</td><td><a href="https://www.nmdc.co.in/cms-admin/Upload/Media_Gallery/be91f1b725934ac5aa6f11507b37e8f0_20261224143419179.pdf" target="_blank" rel="nofollow noopener">Open Notification (PDF)</a></td></tr>
+<tr><td>Apply Online</td><td><a href="https://www.nmdc.co.in" target="_blank" rel="nofollow noopener">nmdc.co.in, from 5 January 2027</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>Details on this page are based on the official notification, read on 28 December 2026. Please match dates, fee and eligibility with the official notification before you apply.</em></p>
+`;
+
+JOB_CONTENT["nmdc-cmdc-mining-mate-foreman-08-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Most exams ask what you have learnt from books. This notice asks what you have done underground and on the bench. NMDC-CMDC, a daughter company of NMDC, is hiring <strong>55 people on contract</strong> for its iron ore deposits 4 and 13 in Dantewada.</p>
+
+<p style="font-size:20px;line-height:1.9;">Selection is by interview. The form is open until <strong>13 January 2027, 11:30 PM</strong>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Company</th><td>NMDC-CMDC Limited, Raipur</td></tr>
+<tr><th>Notification</th><td>08/2026, dated 24 December 2026</td></tr>
+<tr><th>Place of Work</th><td>Deposit 4 and Deposit 13, Dantewada, Chhattisgarh</td></tr>
+<tr><th>Last Date</th><td><strong>13 January 2027, 11:30 PM</strong></td></tr>
+<tr><th>Kind of Job</th><td>Contract for up to 3 years, can be extended by 2 years</td></tr>
+<tr><th>Fee</th><td>Rs. 500; SC, ST, PwBD and ex-servicemen nil</td></tr>
+<tr><th>Selection</th><td>Interview; a computer test before it if there are many forms</td></tr>
+<tr><th>Official Website</th><td><a href="https://www.nmdc.co.in" target="_blank" rel="nofollow noopener">nmdc.co.in</a>, Careers page</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">All 14 Posts With Pay and Experience</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Posts</th><th>Pay a month in Rs.</th><th>Years of work</th></tr>
+<tr><td>Safety Officer</td><td>2</td><td>1,00,000</td><td>5</td></tr>
+<tr><td>Training Officer</td><td>2</td><td>1,00,000</td><td>5</td></tr>
+<tr><td>Mine Surveyor</td><td>1</td><td>80,000</td><td>10</td></tr>
+<tr><td>Assistant Mine Manager</td><td>3</td><td>70,000</td><td>1</td></tr>
+<tr><td>Blasting Manager</td><td>2</td><td>70,000</td><td>1</td></tr>
+<tr><td>Electrical Engineer</td><td>6</td><td>70,000</td><td>5</td></tr>
+<tr><td>Geologist</td><td>5</td><td>70,000</td><td>5</td></tr>
+<tr><td>Mechanical Engineer</td><td>4</td><td>60,000</td><td>3</td></tr>
+<tr><td>Mine Foreman</td><td>6</td><td>60,000</td><td>5</td></tr>
+<tr><td>Welfare Officer</td><td>2</td><td>60,000</td><td>3</td></tr>
+<tr><td>Blaster</td><td>4</td><td>50,000</td><td>4</td></tr>
+<tr><td>Mining Mate</td><td>12</td><td>50,000</td><td>4</td></tr>
+<tr><td>Attendance Clerk</td><td>4</td><td>25,000</td><td>None</td></tr>
+<tr><td>Magazine Keeper</td><td>2</td><td>25,000</td><td>None</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The age limit is 45 years, but only 30 years for Attendance Clerk and Magazine Keeper. SC and ST get 5 years more and OBC 3 years more.</p>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You already work in a mine and hold a certificate of competency under the Metalliferous Mines Regulations 1961, or you are a young graduate near Dantewada for one of the clerk posts.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You have the right certificate, but your work before the certificate was longer than after it. For Blaster and Mining Mate only the four years after the certificate count.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">What Each Group Must Show</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Safety Officer and Training Officer:</strong> degree in mining engineering and First Class Certificate of Competency.</li>
+<li><strong>Assistant Mine Manager and Blasting Manager:</strong> degree in mining engineering and Second Class Certificate.</li>
+<li><strong>Mine Surveyor:</strong> degree or diploma with the Mine Surveyor certificate.</li>
+<li><strong>Mine Foreman:</strong> mining diploma with the Foreman certificate.</li>
+<li><strong>Blaster and Mining Mate:</strong> the certificate for that work. The notice does not name a school class for these two posts.</li>
+<li><strong>Electrical Engineer:</strong> degree and Electrical Supervisor certificate for mines.</li>
+<li><strong>Mechanical Engineer:</strong> degree in mechanical engineering.</li>
+<li><strong>Geologist:</strong> postgraduate degree in geology or a related subject.</li>
+<li><strong>Welfare Officer:</strong> any degree with MSW, M.A. Sociology, PGDPM or MBA in HR.</li>
+<li><strong>Attendance Clerk and Magazine Keeper:</strong> any degree with computer knowledge.</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Two Posts for Freshers: Do the Sum First</h2>
+
+<p style="font-size:20px;line-height:1.9;">Attendance Clerk and Magazine Keeper need no experience. That makes them attractive, but there are only six seats: 2 unreserved, 2 OBC, 1 EWS and 1 ST. No seat is reserved for SC.</p>
+
+<p style="font-size:20px;line-height:1.9;">The pay is Rs. 25,000, fixed, before cuts. If you must move from another state, pay rent and travel home twice a year, little may be left. For somebody from the district it is a fair first job in a large mining group.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Seats for the Two Largest Groups</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>SC</th><th>ST</th><th>OBC</th><th>EWS</th><th>Unreserved</th></tr>
+<tr><td>Mining Mate (12)</td><td>2</td><td>1</td><td>3</td><td>1</td><td>5</td></tr>
+<tr><td>Mine Foreman (6)</td><td>1</td><td>1</td><td>1</td><td>1</td><td>2</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Contract Terms in Short</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>The pay can rise by up to 5% a year, depending on your work.</li>
+<li>Medical insurance of up to Rs. 5 lakh for the family, and Rs. 35,000 a year for treatment without hospital stay.</li>
+<li>12 days of casual leave and 20 days of medical leave in a year.</li>
+<li>Both sides can end the contract with one month of notice.</li>
+<li>You may not take any other work during the contract.</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Your Experience Certificate</h2>
+
+<p style="font-size:20px;line-height:1.9;">For these posts the paper about your work is as important as the certificate of competency. Where it applies, the notice wants it in the format approved by DGMS. Ask the mine manager for it now, because 13 January is close. <a href="/guide/experience-certificate-kaise-banvayein.html">Our guide</a> has a message that you can send to your employer.</p>
+
+<p style="font-size:20px;line-height:1.9;">All conditions are checked on 13 January 2027. If the company extends the date of the form later, this day stays the same for age and experience.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open the Careers page of nmdc.co.in. The form of NMDC-CMDC is there too.</li>
+<li>Upload photo, signature, Matric certificate, degree, competency certificate and experience papers.</li>
+<li>Pay Rs. 500, if you are not exempt, and keep the receipt.</li>
+<li>For technical trouble, use the helpline number printed in point 5 of the notice.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:24px;">1. Is a written exam certain?</h3>
+<p style="font-size:20px;line-height:1.9;">No. The company may hold a computer test if it gets many forms for a post. Otherwise the interview decides.</p>
+<h3 style="font-size:24px;">2. Can the job become permanent?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice speaks only of a contract, at most five years with the extension. Do not count on more.</p>
+<h3 style="font-size:24px;">3. Is this the same as the NMDC Junior Engineer notice?</h3>
+<p style="font-size:20px;line-height:1.9;">No, that is a fixed-term job of NMDC itself with 208 posts: <a href="/jobs/nmdc-junior-engineer-07-2026.html">see that page</a>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Official Notification</td><td><a href="https://www.nmdc.co.in/cms-admin/Upload/Career_Documents/802145958e2f45599b787ce918b1a71f_20261224121049710.pdf" target="_blank" rel="nofollow noopener">Open Notification (PDF)</a></td></tr>
+<tr><td>Apply Online</td><td><a href="https://www.nmdc.co.in" target="_blank" rel="nofollow noopener">nmdc.co.in, Careers page</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>Details on this page are based on the official notification, read on 28 December 2026. Please match dates, fee and eligibility with the official notification before you apply.</em></p>
+`;
 JOB_CONTENT["madras-high-court-junior-transcriptor-driver-2027"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
