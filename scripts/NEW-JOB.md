@@ -26,6 +26,10 @@ Everything on the website is in simple English, for readers in all of India.
 - This list may go live without a separate yes from Ankush (he asked for it on 23 December 2026). Full job pages too, since 24 December 2026 (see step 8).
 - The home page shows the newest 10 entries of this list (`homeDaily`, made by `scripts/build-site.js`). A click opens the job's own page if `"page"` is set.
 
+## Telling Google about new job pages
+
+- `scripts/google-index.js` (workflow `google-index.yml`) sends every new open job page to the Google Indexing API after a push. It works only when the GitHub secret `GOOGLE_INDEXING_KEY` exists; without it, it does nothing. Google allows this only for job pages, so never add admit cards, results, lists or guides. `data/google-indexed.json` remembers what was sent.
+
 ## Lists by state
 
 - `scripts/state-pages.js` makes `/pages/<state>-govt-jobs.html` from the same data. `state` in `data/daily-jobs.json` and `addressRegion` in `jobs-data.js` must be the full official name ("Uttar Pradesh", not "UP"). A state with fewer than 3 open jobs gets noindex and no link until it has 3.

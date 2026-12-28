@@ -1,0 +1,45 @@
+name: Google job pages
+
+# Tells Google about new job pages (see scripts/google-index.js).
+# Needs the secret GOOGLE_INDEXING_KEY: Settings > Secrets and variables > Actions. Without it nothing is sent.
+on:
+  push:
+    branches: [master]
+    paths:
+      - 'assets/js/jobs-data.js'
+      - 'scripts/google-index.js'
+      - '.github/workflows/google-index.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: google-index
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Wait until the new pages are live
+        run: sleep 240
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Send
+        run: node scripts/google-index.js
+        env:
+          GOOGLE_INDEXING_KEY: ${{ secrets.GOOGLE_INDEXING_KEY }}
+      - name: Remember what was sent
+        if: always()
+        run: |
+          [ -f data/google-indexed.json ] || exit 0
+          git add data/google-indexed.json
+          if git diff --cached --quiet; then echo "Nothing to remember"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Remember job pages sent to Google"
+          git pull --rebase origin master
+          git push
