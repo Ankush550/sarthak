@@ -109,7 +109,11 @@ function detailPage(t, x) {
   const date = isoDate(x), C = chrome(K.nav);
   const schema = [{ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [['Home', '/'], [K.listName, K.list.split('#')[0]], [x.title, url]].map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, item: DOMAIN + u })) }];
   schema.push(Object.assign({ '@context': 'https://schema.org', '@type': 'Article', headline: x.title.slice(0, 110), description: desc, mainEntityOfPage: DOMAIN + url, author: { '@type': 'Person', name: 'Ankush Jain' }, publisher: { '@type': 'Organization', name: 'SarthakYojana.in', logo: { '@type': 'ImageObject', url: DOMAIN + '/assets/images/logo.png' } } }, img ? { image: DOMAIN + img } : {}, date ? { datePublished: date } : {}));
-  if ((status === 'open' || status === 'closing_soon') && date && /^\d{4}-/.test(x.lastDate)) schema.push(G.jobSchema(Object.assign({}, x, { datePosted: date })));
+  if ((status === 'open' || status === 'closing_soon') && date && /^\d{4}-/.test(x.lastDate)) {
+    // Google wants the full description of the job here, not one sentence: use the facts that the page itself shows
+    const facts = [['Posts', show(x.totalPosts)], ['Qualification', show(x.qualification)], ['Age', show(x.ageLimit)], ['Fee', show(x.fee)], ['Location', show(x.location)], ['Last date', show(x.lastDateDisplay)], ['Advertisement', show(x.advertisementNo)]].filter(f => f[1]);
+    schema.push(Object.assign(G.jobSchema(Object.assign({}, x, { datePosted: date })), { description: `<p>${esc(plain(x.description || x.title))}</p><ul>${facts.map(f => `<li>${f[0]}: ${esc(f[1])}</li>`).join('')}</ul>` }));
+  }
   const main = x.applyLink || x.resultLink || x.admitCardLink || x.answerKeyLink || x.officialLink || x.officialWebsite;
   const mainText = t === 'job' ? (status === 'expired' ? 'Official website' : 'Apply on the official site') : { result: 'See the result on the official site', admit: 'Get the admit card on the official site', answer: 'Get the answer key on the official site' }[t];
   const pdf = [x.officialNotification, x.notificationPdf, x.resultPdf].find(u => /^https?:/.test(u || '') && u !== main);
@@ -189,7 +193,7 @@ const shell = (o) => `<!DOCTYPE html>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(o.title)} | SarthakYojana.in</title>
 <meta name="description" content="${esc(o.desc)}">
-<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="robots" content="${o.noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large'}">
 <link rel="canonical" href="${DOMAIN}${o.url}">
 <meta property="og:title" content="${esc(o.title)}">
 <meta property="og:description" content="${esc(o.desc)}">
@@ -280,6 +284,32 @@ ${daily.list.length ? `<div class="filter-row djf">${opt('level', 'All qualifica
 <script>(function(){var f=document.querySelectorAll('.djf select');function go(){var any=0;document.querySelectorAll('#djl section').forEach(function(s){var n=0;s.querySelectorAll('.dj').forEach(function(r){var ok=[].every.call(f,function(q){return !q.value||r.getAttribute('data-'+q.getAttribute('data-k'))===q.value;});r.hidden=!ok;if(ok)n++;});s.hidden=!n;any+=n;});document.getElementById('dj0').hidden=!!any;}f.forEach(function(q){q.onchange=go;});function show(r,on){var m=r.querySelector('.dm'),t=r.querySelector('.t');if(!m)return;m.hidden=on===undefined?!m.hidden:!on;t.setAttribute('aria-expanded',!m.hidden);}document.getElementById('djl')&&document.getElementById('djl').addEventListener('click',function(e){var r=e.target.closest('.dj'),a=e.target.closest('a');if(!r||e.target.closest('.dm')||String(getSelection()))return;if(a&&!a.classList.contains('t'))return;if(r.querySelector('.dm')){e.preventDefault();show(r);}else if(!a)location.href=r.querySelector('.t').href;});function hash(){var r=location.hash&&document.getElementById(location.hash.slice(1));if(r&&r.classList.contains('dj'))show(r,true);}hash();addEventListener('hashchange',hash);})();</script>` }));
 }
 
+// ---- job lists by qualification and type (scripts/topic-pages.js)
+const topicChips = topics => topics.map(t => `<a href="/pages/${t.file}">${t.chip} (${t.rows.length})</a>`).join('');
+const liveTopics = [];
+{
+  const { TOPICS, MIN } = require('./topic-pages.js'), T = require('./daily-jobs.js').today();
+  const fits = vm.runInNewContext(read('assets/js/my-jobs.js') + ';jobFits', {});
+  const full = G.job.filter(j => /^\d{4}-\d\d-\d\d/.test(j.lastDate) && j.lastDate.slice(0, 10) >= T).map(j => ({ url: G.itemUrl('job', j.id), name: G.shortName(j), title: j.title, org: j.organization || '', need: j.needShort || j.qualification || '', where: j.addressRegion || j.location || '', posts: Number(String(j.totalPosts || '').replace(/,/g, '')) || 0, last: j.lastDate.slice(0, 10), opens: j.applicationStartDate || '', fits: fits(j) }));
+  const urls = new Set(full.map(r => r.url));
+  const rows = [...full, ...daily.list.filter(d => !urls.has(d.page)).map(d => ({ url: '/pages/new-jobs.html#' + d.id, name: d.title, title: d.title, org: d.org, need: d.need, where: d.state, posts: d.posts || 0, last: d.last, opens: d.opens || '', fits: fits(d) }))].sort((a, b) => (a.last < b.last ? -1 : a.last > b.last ? 1 : 0));
+  const all = TOPICS.map(t => ({ ...t, rows: rows.filter(t.test) }));
+  liveTopics.push(...all.filter(t => t.rows.length >= MIN));
+  const day = d => { const x = new Date(d + 'T00:00:00+05:30'); return `${x.getDate()} ${G.months[x.getMonth()]}`; };
+  const now = new Date(T + 'T00:00:00+05:30'), month = `${MONTH_FULL[now.getMonth()]} ${now.getFullYear()}`;
+  for (const t of all) {
+    const url = '/pages/' + t.file, n = t.rows.length, live = n >= MIN, posts = t.rows.reduce((s, r) => s + r.posts, 0);
+    write(url.slice(1), shell({ url, noindex: !live, title: live ? `${t.h1} ${now.getFullYear()}: ${n} Open Now` : t.h1, desc: live ? `${t.lead} ${n} notices open in ${month}, with last date, qualification and official link. Sarkari naukri in simple English.` : t.lead, noads: !live, C: chrome('Latest Job'), crumb: '<a href="/pages/jobs.html">Jobs</a>',
+      schema: [{ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [['Home', '/'], ['Govt Jobs', '/pages/jobs.html'], [t.h1, url]].map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, item: DOMAIN + u })) }],
+      body: `<div class="page-title-box"><h1>${t.h1}</h1><p>${t.lead}</p></div>
+<div class="content-section"><p><strong>${n} notice${n === 1 ? '' : 's'} open on ${hiDate(T)}.</strong> The earliest last date comes first. The number of posts is for the whole notice, and some posts in it can ask for another qualification.</p></div>
+<div class="rest">${t.rows.map(r => `<a href="${esc(r.url)}"><span><strong>${esc(r.name)}</strong><small>${esc([r.posts ? r.posts.toLocaleString('en-IN') + (r.posts === 1 ? ' post' : ' posts') : '', r.need].filter(Boolean).join(', '))}</small><small>${esc(r.where)}</small></span><em>${r.opens > T ? 'Opens ' + day(r.opens) : 'Till ' + day(r.last)}</em></a>`).join('')}</div>
+<div class="content-section">${t.body}<h2>Questions</h2>${t.faq.map(f => `<h3>${f[0]}</h3><p>${f[1]}</p>`).join('')}</div>
+<h2 class="sub">Other lists</h2><div class="chips">${topicChips(liveTopics.filter(x => x.file !== t.file))}<a href="/pages/new-jobs.html">All new jobs</a></div>
+<div class="share"><div><strong>Get new jobs free on your phone</strong><p class="follow">${G.followLinks()}</p></div></div>` }));
+  }
+}
+
 // ---- 404 page: no redirect to *-detail.html?id=, so a removed entry stays a plain 404 for Google
 const C404 = chrome('');
 write('404.html', `<!DOCTYPE html>
@@ -303,7 +333,7 @@ write('404.html', `<!DOCTYPE html>
 
 // ---- fill the lists, header and footer of the normal pages
 const S = '<!--auto-->', E = '<!--/auto-->';
-const normal = ['index.html', ...fs.readdirSync(path.join(ROOT, 'pages')).filter(f => f.endsWith('.html') && !/-detail\.html$|^(terms|alerts|scholarships|private-jobs|private-jobs-list|form-help|job-guides|ai-taiyari|sarkari-app|new-jobs)\.html$/.test(f)).map(f => 'pages/' + f)];
+const normal = ['index.html', ...fs.readdirSync(path.join(ROOT, 'pages')).filter(f => f.endsWith('.html') && !/-detail\.html$|^(terms|alerts|scholarships|private-jobs|private-jobs-list|form-help|job-guides|ai-taiyari|sarkari-app|new-jobs|10th-pass-govt-jobs|12th-pass-govt-jobs|iti-govt-jobs|diploma-govt-jobs|graduate-govt-jobs|apprentice-jobs|medical-nursing-govt-jobs|police-defence-jobs)\.html$/.test(f)).map(f => 'pages/' + f)];
 const tools = fs.readdirSync(path.join(ROOT, 'tools')).filter(f => f.endsWith('.html')).map(f => 'tools/' + f);
 for (const f of tools) {
   const C = chrome('');
@@ -346,7 +376,8 @@ for (const f of ['index.html', '404.html', ...['pages', 'tools', 'guide', ...Obj
 
 // ---- sitemaps and feed
 const newest = pages.map(p => p.date).sort().pop() || '';
-const fixed = ['/', ...normal.filter(f => f !== 'index.html' && !/content="noindex/.test(read(f))).map(f => '/' + f), ...(daily.list.length ? ['/pages/new-jobs.html'] : []), ...Object.values(G.sections).map(x => '/pages/' + x.page), ...fs.readdirSync(path.join(ROOT, 'tools')).filter(f => f.endsWith('.html')).map(f => '/tools/' + f)]
+for (const f of ['index.html', 'pages/jobs.html']) write(f, read(f).replace(/<!--topics-->[\s\S]*?<!--\/topics-->/, () => `<!--topics-->${topicChips(liveTopics)}<!--/topics-->`));
+const fixed = ['/', ...normal.filter(f => f !== 'index.html' && !/content="noindex/.test(read(f))).map(f => '/' + f), ...(daily.list.length ? ['/pages/new-jobs.html'] : []), ...liveTopics.map(t => '/pages/' + t.file), ...Object.values(G.sections).map(x => '/pages/' + x.page), ...fs.readdirSync(path.join(ROOT, 'tools')).filter(f => f.endsWith('.html')).map(f => '/tools/' + f)]
   .map(url => ({ url, date: /^\/$|jobs\.html$|results\.html$/.test(url) ? (/new-jobs/.test(url) ? daily.list[0].added : newest) : '' }));
 const xml = list => `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${list.map(p => `<url><loc>${esc(DOMAIN + p.url)}</loc>${p.date ? `<lastmod>${p.date}</lastmod>` : ''}</url>`).join('\n')}\n</urlset>\n`;
 write('sitemap.xml', xml([...fixed, ...pages]));
