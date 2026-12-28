@@ -173,6 +173,7 @@ ${article}
 </div>
 <div id="site-footer">${C.footer}</div>
 <script src="/assets/js/main.js"></script>
+<script src="/assets/js/alerts.js"></script>
 <script src="/assets/js/lang.js"></script>
 <script>renderCookieConsent();</script>
 </body>
@@ -208,11 +209,12 @@ ${o.noads ? ADHEAD.replace(/^.*\n/, '') : ADHEAD}
 <body>
 <div id="site-header">${o.C.header}</div>
 <div class="breadcrumb"><div class="breadcrumb-inner"><a href="/">Home</a> / ${o.crumb}</div></div>
-<div class="center">
+${o.bar ? `<nav class="topic-bar" aria-label="Jobs by qualification">${o.bar}</nav>` : ''}<div class="center">
 ${o.body}
 </div>
 <div id="site-footer">${o.C.footer}</div>
 <script src="/assets/js/main.js"></script>
+<script src="/assets/js/alerts.js"></script>
 <script src="/assets/js/lang.js"></script>
 <script>renderCookieConsent();</script>
 ${o.copy ? COPYJS : ''}
@@ -285,7 +287,7 @@ ${daily.list.length ? `<div class="filter-row djf">${opt('level', 'All qualifica
 }
 
 // ---- job lists by qualification and type (scripts/topic-pages.js)
-const topicChips = topics => topics.map(t => `<a href="/pages/${t.file}">${t.chip} (${t.rows.length})</a>`).join('');
+const topicChips = (topics, on) => topics.map(t => `<a href="/pages/${t.file}"${t.file === on ? ' class="on" aria-current="page"' : ''}>${t.chip} <b>${t.rows.length}</b></a>`).join('');
 const liveTopics = [];
 {
   const { TOPICS, MIN } = require('./topic-pages.js'), T = require('./daily-jobs.js').today();
@@ -299,14 +301,15 @@ const liveTopics = [];
   const now = new Date(T + 'T00:00:00+05:30'), month = `${MONTH_FULL[now.getMonth()]} ${now.getFullYear()}`;
   for (const t of all) {
     const url = '/pages/' + t.file, n = t.rows.length, live = n >= MIN, posts = t.rows.reduce((s, r) => s + r.posts, 0);
-    write(url.slice(1), shell({ url, noindex: !live, title: live ? `${t.h1} ${now.getFullYear()}: ${n} Open Now` : t.h1, desc: live ? `${t.lead} ${n} notices open in ${month}, with last date, qualification and official link. Sarkari naukri in simple English.` : t.lead, noads: !live, C: chrome('Latest Job'), crumb: '<a href="/pages/jobs.html">Jobs</a>',
+    write(url.slice(1), shell({ url, noindex: !live, title: live ? `${t.h1} ${now.getFullYear()}: ${n} Open Now` : t.h1, desc: live ? `${t.lead} ${n} notices open in ${month}, with last date, qualification and official link. Sarkari naukri in simple English.` : t.lead, noads: !live, C: chrome('Latest Job'), crumb: '<a href="/pages/jobs.html">Jobs</a>', bar: topicChips(liveTopics, t.file),
       schema: [{ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [['Home', '/'], ['Govt Jobs', '/pages/jobs.html'], [t.h1, url]].map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, item: DOMAIN + u })) }],
       body: `<div class="page-title-box"><h1>${t.h1}</h1><p>${t.lead}</p></div>
+<div class="with-side"><nav class="topic-side" aria-label="Jobs by qualification"><strong>Jobs by qualification</strong>${topicChips(liveTopics, t.file)}<a href="/pages/new-jobs.html">All new jobs</a></nav><div>
 <div class="content-section"><p><strong>${n} notice${n === 1 ? '' : 's'} open on ${hiDate(T)}.</strong> The earliest last date comes first. The number of posts is for the whole notice, and some posts in it can ask for another qualification.</p></div>
 <div class="rest">${t.rows.map(r => `<a href="${esc(r.url)}"><span><strong>${esc(r.name)}</strong><small>${esc([r.posts ? r.posts.toLocaleString('en-IN') + (r.posts === 1 ? ' post' : ' posts') : '', r.need].filter(Boolean).join(', '))}</small><small>${esc(r.where)}</small></span><em>${r.opens > T ? 'Opens ' + day(r.opens) : 'Till ' + day(r.last)}</em></a>`).join('')}</div>
 <div class="content-section">${t.body}<h2>Questions</h2>${t.faq.map(f => `<h3>${f[0]}</h3><p>${f[1]}</p>`).join('')}</div>
-<h2 class="sub">Other lists</h2><div class="chips">${topicChips(liveTopics.filter(x => x.file !== t.file))}<a href="/pages/new-jobs.html">All new jobs</a></div>
-<div class="share"><div><strong>Get new jobs free on your phone</strong><p class="follow">${G.followLinks()}</p></div></div>` }));
+<div class="share"><div><strong>Get new jobs free on your phone</strong><p class="follow">${G.followLinks()}</p></div></div>
+</div></div>` }));
   }
 }
 
@@ -376,7 +379,7 @@ for (const f of ['index.html', '404.html', ...['pages', 'tools', 'guide', ...Obj
 
 // ---- sitemaps and feed
 const newest = pages.map(p => p.date).sort().pop() || '';
-for (const f of ['index.html', 'pages/jobs.html']) write(f, read(f).replace(/<!--topics-->[\s\S]*?<!--\/topics-->/, () => `<!--topics-->${topicChips(liveTopics)}<!--/topics-->`));
+for (const f of ['index.html', 'pages/jobs.html']) write(f, read(f).replace(/<!--topics-->[\s\S]*?<!--\/topics-->/g, () => `<!--topics-->${topicChips(liveTopics)}<!--/topics-->`));
 const fixed = ['/', ...normal.filter(f => f !== 'index.html' && !/content="noindex/.test(read(f))).map(f => '/' + f), ...(daily.list.length ? ['/pages/new-jobs.html'] : []), ...liveTopics.map(t => '/pages/' + t.file), ...Object.values(G.sections).map(x => '/pages/' + x.page), ...fs.readdirSync(path.join(ROOT, 'tools')).filter(f => f.endsWith('.html')).map(f => '/tools/' + f)]
   .map(url => ({ url, date: /^\/$|jobs\.html$|results\.html$/.test(url) ? (/new-jobs/.test(url) ? daily.list[0].added : newest) : '' }));
 const xml = list => `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${list.map(p => `<url><loc>${esc(DOMAIN + p.url)}</loc>${p.date ? `<lastmod>${p.date}</lastmod>` : ''}</url>`).join('\n')}\n</urlset>\n`;
