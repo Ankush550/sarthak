@@ -1,5 +1,128 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
+JOB_CONTENT["ludhiana-court-peon-process-server-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">The District Court in Ludhiana wants <strong>20 Peons and 3 Process Servers</strong>. The one thing that you cannot do without is <strong>Punjabi</strong>, and you must prove it with a paper. The notices name no written exam. The interview marks decide.</p>
+<p style="font-size:20px;line-height:1.9;">You apply on paper. The form has to be in the court office by <strong>11 January 2027, 5:00 PM</strong>. The court website shows 12 January as the end date of the notice, but both notices say the 11th. Go by the 11th.</p>
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Office</th><td>District and Sessions Judge, Ludhiana, Punjab</td></tr>
+<tr><th>Notices</th><td>Employment Notice 4 of 2026 (Peon) and 5 of 2026 (Process Server), dated 27 December 2026</td></tr>
+<tr><th>Last Date</th><td><strong>11 January 2027, 5 PM</strong>, form must have arrived</td></tr>
+<tr><th>Posts</th><td>23: Peon 20, Process Server 3</td></tr>
+<tr><th>Age</th><td>18 to 35 years on <strong>1 January 2026</strong></td></tr>
+<tr><th>Pay</th><td>From Rs. 18,000 (Level 1)</td></tr>
+<tr><th>Interviews</th><td>17 to 23 January 2027</td></tr>
+<tr><th>Fee</th><td>The notices do not mention a fee</td></tr>
+<tr><th>Official Website</th><td><a href="https://ludhiana.dcourts.gov.in" target="_blank" rel="nofollow noopener">ludhiana.dcourts.gov.in</a></td></tr>
+</table>
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You learned Punjabi at school up to the 8th class, you have the mark sheet that shows it, and you can be in Ludhiana on your interview day.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You need a job quickly and only the 12 expected Peon posts fit your category. Nobody can say when those will open.</p>
+</div>
+<h2 style="font-size:36px;margin-top:40px;">Two Posts Side by Side</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th></th><th>Peon</th><th>Process Server</th></tr>
+<tr><td>Posts</td><td>8 vacant now, 12 expected</td><td>3</td></tr>
+<tr><td>Education</td><td>Punjabi up to middle (8th) standard</td><td>10th pass, with Punjabi</td></tr>
+<tr><td>Starting pay</td><td>Rs. 18,000</td><td>Rs. 18,000</td></tr>
+<tr><td>Work</td><td>Peon, sweeper, mali, chowkidar, orderly or record peon</td><td>Takes court papers to people</td></tr>
+<tr><td>Form</td><td>Pages 6 and 7 of notice 4</td><td>Page 5 of notice 5</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">Look at the work line for Peon. The notice puts six kinds of work under one name, so you may be asked to clean, garden or guard. You cannot choose it in the form.</p>
+<h2 style="font-size:36px;margin-top:40px;">Vacant Now or Only Expected?</h2>
+<p style="font-size:20px;line-height:1.9;">This is the part most people will miss. Only <strong>8 of the 20 Peon posts are empty today</strong>. The other 12 become free when present peons are promoted to Process Server, Usher, Record Lifter or Daftri. If you are selected for one of these 12, your joining letter comes only after that promotion.</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category (Peon)</th><th>Vacant now</th><th>Expected</th></tr>
+<tr><td>General</td><td>0</td><td>3</td></tr>
+<tr><td>General, women</td><td>1</td><td>1</td></tr>
+<tr><td>EWS</td><td>0</td><td>2</td></tr>
+<tr><td>EWS, women</td><td>1</td><td>0</td></tr>
+<tr><td>SC (Mazbhi, Balmiki)</td><td>1</td><td>1</td></tr>
+<tr><td>SC (others), women</td><td>1</td><td>1</td></tr>
+<tr><td>BC / OBC</td><td>1</td><td>1</td></tr>
+<tr><td>Disability of arm or leg, women</td><td>1</td><td>0</td></tr>
+<tr><td>Ex-servicemen, General</td><td>2</td><td>0</td></tr>
+<tr><td>Ex-servicemen, General, women</td><td>0</td><td>1</td></tr>
+<tr><td>Ex-servicemen, SC (Mazbhi, Balmiki)</td><td>0</td><td>1</td></tr>
+<tr><td>Sports, General, women</td><td>0</td><td>1</td></tr>
+<tr><td>Total</td><td>8</td><td>12</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">What this means for you: a man in the General category who did not serve in the forces has <strong>no open seat among the 8</strong>. His three seats are all expected ones. Women can use every seat of their own category, and eight of the 20 are kept for them alone.</p>
+<p style="font-size:20px;line-height:1.9;">The three Process Server posts are vacant now: one General, one BC / OBC, one for women ex-servicemen of the General category. If you passed the 10th, send a form for this post too. It is the only seat here that is open to every General candidate today.</p>
+<p style="font-size:20px;line-height:1.9;">All numbers can still go up or down. If nobody suitable comes for a reserved seat, the court can give it to a General candidate.</p>
+<h2 style="font-size:36px;margin-top:40px;">Check Your Age With the Right Date</h2>
+<p style="font-size:20px;line-height:1.9;">The age is counted on <strong>1 January 2026</strong>, not 2027. So this notice looks back almost a full year.</p>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Born on 15 June 2008: you are 18 today, but you were 17 on that date. You cannot apply.</li>
+<li>Born on 20 December 2007: you were 18. You can apply.</li>
+<li>Born on 10 May 1990: you are 36 today, but you were 35 on that date. If you are in such a case, call or visit the court office before you post the form.</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">Reserved categories get extra years by the rules of Punjab and the High Court. The notice does not print how many.</p>
+<h2 style="font-size:36px;margin-top:40px;">Your Interview Day</h2>
+<p style="font-size:20px;line-height:1.9;">The office sends no personal letter. Your day follows from the first English letter of your name. Be there at 11:30 AM; interviews begin at 2 PM. If you miss your day, you do not get another one.</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>First letter</th><th>Day in January 2027</th></tr>
+<tr><td>A, B</td><td>Sunday, 17</td></tr>
+<tr><td>C to J</td><td>Monday, 18</td></tr>
+<tr><td>K to M</td><td>Tuesday, 19</td></tr>
+<tr><td>N to Q</td><td>Wednesday, 20</td></tr>
+<tr><td>R</td><td>Thursday, 21</td></tr>
+<tr><td>S</td><td>Friday, 22</td></tr>
+<tr><td>T to Z, and people sent by an employment exchange or the Zila Sainik Board</td><td>Saturday, 23</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;"><strong>Did you also apply in Gurugram?</strong> The <a href="/jobs/gurugram-court-peon-process-server-2026.html">Gurugram court</a> uses the same letters on the same days and at the same time. You can be at only one of them, so decide early which one you want more.</p>
+<p style="font-size:20px;line-height:1.9;">The place is the New Judicial Courts Complex, behind the DC Office in Ludhiana. Look at the court website the evening before, because the date can move without a message to you. Travel money is not paid.</p>
+<h2 style="font-size:36px;margin-top:40px;">How to Send the Form</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open the notice of your post and print the form at its end.</li>
+<li>Fill it in with <strong>capital letters</strong>.</li>
+<li>Tick only one category. If you tick two, only the first one counts, and you cannot change it later.</li>
+<li>Paste one photo on the form and sign across it. Staple the second photo in the box beside it.</li>
+<li>Put the attested copies behind the form in the order of the list below.</li>
+<li>Write on the envelope: APPLICATION FOR THE POST OF PEON, or APPLICATION FOR THE POST OF PROCESS SERVER.</li>
+<li>Send it to: Office of the District and Sessions Judge, Ludhiana, New Judicial Courts Complex, Ludhiana.</li>
+</ol>
+<p style="font-size:20px;line-height:1.9;">One envelope may hold only one form. For both posts you need two forms, two sets of copies and two envelopes. If you send two forms for the same post, only the newer one is used.</p>
+<p style="font-size:20px;line-height:1.9;">The court is not responsible for a slow post. Use Speed Post in the first days of January, or go there yourself if you live close by.</p>
+<h2 style="font-size:36px;margin-top:40px;">Papers to Attach</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Middle standard or 10th certificate</li>
+<li>Proof that you know Punjabi, for example the mark sheet with Punjabi as a subject</li>
+<li>Proof of your date of birth</li>
+<li>Category certificate and Punjab residence certificate, if you use a reserved seat</li>
+<li>Aadhaar copy and two passport size photos</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">For EWS the certificate must be based on the family income of 2025-26 and be valid for 2026-27. An older one is not accepted. Without a valid category certificate you are treated as General.</p>
+<h2 style="font-size:36px;margin-top:40px;">What the Notices Do Not Say</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Pay in the first years:</strong> during probation the pay follows the rules of Punjab. No amount is printed.</li>
+<li><strong>Interview marks:</strong> neither the total nor the topics are given.</li>
+<li><strong>Equal qualifications:</strong> if you have a school certificate without Punjabi, ask the office which other proof it accepts.</li>
+</ul>
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:24px;">1. Can someone from Rajasthan, Haryana or Himachal apply?</h3>
+<p style="font-size:20px;line-height:1.9;">The notices do not limit the posts to Punjab, but Punjabi is a must. Reserved seats are only for residents of Punjab, so you would compete as General.</p>
+<h3 style="font-size:24px;">2. Is there an online form?</h3>
+<p style="font-size:20px;line-height:1.9;">No. The notices give only the paper form.</p>
+<h3 style="font-size:24px;">3. Is a graduate allowed?</h3>
+<p style="font-size:20px;line-height:1.9;">The notices give a minimum, not a maximum. Write your real education in the form.</p>
+<h3 style="font-size:24px;">4. What do I bring on the day?</h3>
+<p style="font-size:20px;line-height:1.9;">All original certificates, a photo ID and, for ex-servicemen, the discharge book.</p>
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Peon: notice 4 of 2026 with form</td><td><a href="https://cdnbbsr.s3waas.gov.in/s3ec03cfcce0621b49c983991ead4c3d4d/uploads/2026/12/2026122717.pdf" target="_blank" rel="nofollow noopener">Open Notice (PDF, 7 pages)</a></td></tr>
+<tr><td>Process Server: notice 5 of 2026 with form</td><td><a href="https://cdnbbsr.s3waas.gov.in/s3ec03cfcce0621b49c983991ead4c3d4d/uploads/2026/12/2026122798.pdf" target="_blank" rel="nofollow noopener">Open Notice (PDF, 5 pages)</a></td></tr>
+<tr><td>Roll numbers and changes</td><td><a href="https://ludhiana.dcourts.gov.in" target="_blank" rel="nofollow noopener">ludhiana.dcourts.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>Details on this page are based on the official notifications, read on 28 December 2026. Please match dates, category and eligibility with the official notifications before you apply.</em></p>
+`;
 JOB_CONTENT["iocl-gujarat-refinery-apprentice-2026-27"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>

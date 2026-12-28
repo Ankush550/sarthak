@@ -1,6 +1,37 @@
 // Auto structure: one object per job. Newest first.
 const JOBS_DATA = [
   {
+    "id": "ludhiana-court-peon-process-server-2026",
+    "shortName": "Ludhiana Court Peon, Process Server",
+    "needShort": "Punjabi up to 8th, or 10th pass",
+    "title": "Ludhiana Court Peon and Process Server 2027 – 23 Posts",
+    "organization": "District and Sessions Judge, Ludhiana",
+    "image": "Ludhiana-Court-Peon-2027.jpg",
+    "totalPosts": 23,
+    "lastDate": "2027-01-11",
+    "lastDateDisplay": "11 January 2027 (5:00 PM)",
+    "validThrough": "2027-01-11T17:00:00+05:30",
+    "employmentType": "FULL_TIME",
+    "location": "Ludhiana, Punjab",
+    "addressLocality": "Ludhiana",
+    "addressRegion": "Punjab",
+    "qualification": "Peon: Punjabi up to middle standard; Process Server: 10th pass with Punjabi",
+    "ageLimit": "18 to 35 Years on 1 January 2026",
+    "description": "Ludhiana District Court needs 20 Peons and 3 Process Servers. Interview only, pay from Rs 18,000. The paper form must arrive by 11 January 2027, 5 PM.",
+    "category": "State Government Jobs",
+    "advertisementNo": "Employment Notice 4 and 5 of 2026",
+    "applyLink": "https://ludhiana.dcourts.gov.in",
+    "officialNotification": "https://cdnbbsr.s3waas.gov.in/s3ec03cfcce0621b49c983991ead4c3d4d/uploads/2026/12/2026122717.pdf",
+    "officialWebsite": "https://ludhiana.dcourts.gov.in",
+    "fits": [
+      "10"
+    ],
+    "addressCountry": "IN",
+    "status": "open",
+    "isNew": true,
+    "datePosted": "2026-12-28"
+  },
+  {
     "id": "iocl-gujarat-refinery-apprentice-2026-27",
     "shortName": "Indian Oil Gujarat Refinery Apprentice",
     "needShort": "12th, ITI, diploma, B.Sc, B.A., B.Com",
