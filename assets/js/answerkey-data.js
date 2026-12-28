@@ -7,15 +7,15 @@ const ANSWER_KEYS_DATA = [
     "examName": "Maharashtra Group B Non-Gazetted Services Combined Preliminary Examination 2026",
     "category": "Answer Key",
     "answerKeyReleaseDate": "28 June 2026",
-    "objectionWindow": "Open",
-    "resultDate": "July 2026 (Expected)",
+    "objectionWindow": "See the official website",
+    "resultDate": "See the official website",
     "downloadMode": "Online",
     "officialWebsite": "https://mpsc.gov.in",
     "answerKeyLink": "https://mpsc.gov.in",
     "notificationPdf": "https://mpsc.gov.in",
     "image": "MPSC.jpeg",
     "featured": true,
-    "isNew": true,
+    "isNew": false,
     "status": "Released",
     "loginDetails": [
       "Registration Number",
@@ -33,7 +33,7 @@ const ANSWER_KEYS_DATA = [
       "MPSC Group B Exam 2026",
       "MPSC Answer Key Download"
     ],
-    "description": "MPSC has released the Group B Prelims Final Answer Key 2026 on 28 June 2026. Candidates can download the official answer key PDF, response sheet, calculate their expected score and raise objections through the official website."
+    "description": "MPSC has released the Group B Prelims Final Answer Key 2026 on 28 June 2026. Candidates can download the official answer key PDF and the response sheet on the official website and calculate their score."
   },
   {
     "id": "rrb-ntpc-ug-answer-key-2026",
@@ -47,6 +47,6 @@ const ANSWER_KEYS_DATA = [
     "category": "Answer Key",
     "officialLink": "https://rrb.digialm.com",
     "status": "released",
-    "isNew": true
+    "isNew": false
   }
 ];

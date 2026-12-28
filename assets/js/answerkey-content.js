@@ -1,9 +1,9 @@
 const ANSWER_KEY_CONTENT = {};
 ANSWER_KEY_CONTENT["mpsc-group-b-prelims-final-answer-key-2026"] = `
 
-<h2>MPSC Group B Prelims Final Answer Key 2026 Out – Download PDF, Response Sheet & Objection Link</h2>
+<h2>MPSC Group B Prelims Final Answer Key 2026 Out – PDF and Response Sheet</h2>
 
-<p><strong>By SarthakYojana Editorial Team</strong> | Updated: 29 June 2026</p>
+<p><strong>By SarthakYojana Editorial Team</strong> | Updated: 28 December 2026</p>
 
 <h2>MPSC Group B Prelims Final Answer Key 2026 Out – Download PDF @ mpsc.gov.in</h2>
 
@@ -15,8 +15,8 @@ answer key PDF along with the response sheet from the official website.
 </p>
 
 <p>
-Using the official answer key, candidates can compare their responses, estimate their expected marks and,
-if required, submit objections through the official objection portal within the prescribed time limit.
+Using the official answer key, candidates can compare their responses and estimate their marks.
+This answer key is from June 2026. For the result and any later notice, see mpsc.gov.in.
 </p>
 
 <div class="download-box">
@@ -95,15 +95,15 @@ Download Answer Key
 
 <td>Objection Window</td>
 
-<td>Open</td>
+<td>Check mpsc.gov.in</td>
 
 </tr>
 
 <tr>
 
-<td>Expected Result</td>
+<td>Result</td>
 
-<td>July 2026</td>
+<td>Was expected in July 2026. Check mpsc.gov.in for the current status</td>
 
 </tr>
 
@@ -139,14 +139,6 @@ Download Answer Key
 
 <tr>
 
-<td>Objection Window Opens</td>
-
-<td>28 June 2026</td>
-
-</tr>
-
-<tr>
-
 <td>Last Date to Raise Objection</td>
 
 <td>Check Official Website</td>
@@ -155,9 +147,9 @@ Download Answer Key
 
 <tr>
 
-<td>Expected Result</td>
+<td>Result</td>
 
-<td>July 2026</td>
+<td>Was expected in July 2026. Check mpsc.gov.in for the current status</td>
 
 </tr>
 
@@ -181,7 +173,7 @@ Download Answer Key
 
 </ol>
 
-<h2>Response Sheet Mein Kya Hota Hai?</h2>
+<h2>What Is in the Response Sheet?</h2>
 
 <p>
 Candidates should verify the following details available in the response sheet before calculating their score.
