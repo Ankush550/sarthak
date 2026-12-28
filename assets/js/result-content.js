@@ -1,4 +1,111 @@
 const RESULT_CONTENT = {};
+RESULT_CONTENT["ongc-apprentice-result-2026"] = `
+<div class="article-meta">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p>ONGC has started to publish the lists for its <strong>apprentice intake of 2026-27</strong>. By 26 December 2026 there were six lists on the official page, for Silchar, Dehradun, Jorhat, Bokaro and Uran.</p>
+<p>Not all of them mean the same thing. Only the Silchar list is called final. In the others, your name means that you go one step further, not that you have the seat. So first check which kind of list you are looking at.</p>
+<h2>All Lists Published So Far</h2>
+<table class="detail-table">
+<tr><th>Work centre</th><th>Date</th><th>What the list means</th><th>Link</th></tr>
+<tr><td>Silchar</td><td>24 December</td><td><strong>Final list</strong> of selected candidates</td><td><a href="https://ongcindia.com/documents/77751/2660534/SILCHAR241226.pdf/3e0bf521-9c76-eb7c-7031-a3adcf37af75" target="_blank" rel="nofollow noopener">PDF</a></td></tr>
+<tr><td>Uran Plant (NAPS)</td><td>26 December</td><td>Shortlisted for apprenticeship training</td><td><a href="https://ongcindia.com/documents/77751/2660534/uran261226.pdf/0ae4d555-e6d2-5565-c113-794034ea5374" target="_blank" rel="nofollow noopener">PDF</a></td></tr>
+<tr><td>Jorhat (NAPS and NATS)</td><td>26 December</td><td>Shortlisted for document verification</td><td><a href="https://ongcindia.com/documents/77751/2660534/jorhat261226.pdf/29c0c59f-f070-2cf9-06de-4f7e6b9f98bd" target="_blank" rel="nofollow noopener">PDF</a></td></tr>
+<tr><td>Bokaro (NAPS and NATS)</td><td>26 December</td><td>Shortlisted for document verification</td><td><a href="https://ongcindia.com/documents/77751/2660534/bokaro261226.pdf/ef180c36-ddbc-bb74-d9a2-f06a95403035" target="_blank" rel="nofollow noopener">PDF</a></td></tr>
+<tr><td>Dehradun (NATS)</td><td>24 December</td><td>Shortlisted for document verification</td><td><a href="https://ongcindia.com/documents/77751/2660534/NATS-Dehradun241226.pdf/127549f3-5330-29ad-e577-b7c9f6b65aaa" target="_blank" rel="nofollow noopener">PDF</a></td></tr>
+<tr><td>Dehradun (NAPS)</td><td>24 December</td><td>Shortlisted for document verification</td><td><a href="https://ongcindia.com/documents/77751/2660534/NAPS-Dehradun241226.pdf/0a5a39d9-c8b5-af49-7e78-16b0573160e4" target="_blank" rel="nofollow noopener">PDF</a></td></tr>
+</table>
+<p>We took the names, dates and links from the official ONGC page. We could not open the lists themselves, so this page does not say how many people are on them.</p>
+<h2>Your Centre Is Not in the Table?</h2>
+<p>Then its list was not on the page when we read it on 28 December. ONGC publishes centre by centre, so a missing list is not a rejection. Look at the <a href="https://ongcindia.com/web/eng/career/apprenticeship-opportunities" target="_blank" rel="nofollow noopener">apprenticeship page of ONGC</a> every two or three days. New lists stand next to the older ones.</p>
+<h2>NAPS or NATS: Which PDF Is Yours?</h2>
+<p>Dehradun has two separate PDFs. Which one you need depends on your trade:</p>
+<table class="detail-table">
+<tr><th>Portal</th><th>Trades at Dehradun</th></tr>
+<tr><td>NAPS</td><td>COPA, Electrician, Electronics Mechanic, Fitter, Laboratory Assistant (Chemist), Secretarial Office Assistant</td></tr>
+<tr><td>NATS</td><td>Accounts Executive, Civil Executive (degree and diploma), Petroleum Executive</td></tr>
+</table>
+<p>If you are not sure, open the old registration email. It comes from the portal on which you applied.</p>
+<h2>Dehradun: One Trade Waits Until 31 December</h2>
+<p>A corrigendum of 24 December 2026 moves the result for <strong>Secretarial (Office) Assistant in Dehradun to 31 December 2026</strong>. It is the biggest trade there. All other trades of Dehradun keep the date of 24 December.</p>
+<p>The same corrigendum gives the seats of Dehradun again:</p>
+<table class="detail-table">
+<tr><th>Trade</th><th>Seats</th></tr>
+<tr><td>Secretarial Office Assistant</td><td>50</td></tr>
+<tr><td>COPA</td><td>17</td></tr>
+<tr><td>Laboratory Assistant (Chemist)</td><td>15</td></tr>
+<tr><td>Accounts Executive</td><td>15</td></tr>
+<tr><td>Electrician</td><td>9</td></tr>
+<tr><td>Petroleum Executive</td><td>9</td></tr>
+<tr><td>Fitter</td><td>8</td></tr>
+<tr><td>Electronics Mechanic</td><td>5</td></tr>
+<tr><td>Civil Executive, degree</td><td>5</td></tr>
+<tr><td>Civil Executive, diploma</td><td>5</td></tr>
+<tr><td>Total</td><td>138</td></tr>
+</table>
+<h2>How to Check Your Name</h2>
+<ol>
+<li>Open the PDF of the work centre for which you applied.</li>
+<li>Search for your registration number first. Names can be spelled in different ways.</li>
+<li>Check that the trade is right too.</li>
+<li>Read the last page. If there is a date and place for the documents, it usually stands there.</li>
+<li>Save the PDF on your phone, because files on the page can be replaced.</li>
+</ol>
+<h2>How ONGC Selects</h2>
+<p>The advertisement mentions no written test. This is the way to a seat:</p>
+<ol>
+<li>Merit by the marks of the qualifying course. If two people have the same marks, the older one comes first.</li>
+<li>Shortlist</li>
+<li>Document verification</li>
+<li>Final merit list with reservation</li>
+<li>Medical fitness</li>
+</ol>
+<p>People on a shortlist can still lose the seat at step 3. The usual reasons are simple: a mark sheet is missing, the category certificate is too old, or the percentage in the form does not match the papers.</p>
+<h2>Prepare This Today</h2>
+<p>There can be only a few days between the list and the verification. Put these papers into one folder now. The exact list for your centre is in the notice of that centre:</p>
+<ul>
+<li>10th certificate for the date of birth</li>
+<li>All mark sheets and the certificate of the ITI, diploma or degree</li>
+<li>Category, EWS or disability certificate, if you used it in the form</li>
+<li>Aadhaar card and passport size photos</li>
+<li>Print of the NAPS or NATS registration</li>
+<li>Two sets of copies, signed by yourself</li>
+</ul>
+<p>Our <a href="/guide/document-verification-checklist.html">checklist for document verification</a> shows what goes wrong most often. ONGC pays no travel money and gives no room or food, so plan the trip early.</p>
+<h2>The Money: What You Get Each Month</h2>
+<table class="detail-table">
+<tr><th>Course</th><th>Stipend a month</th><th>In 12 months</th></tr>
+<tr><td>Degree</td><td>Rs. 12,300</td><td>Rs. 1,47,600</td></tr>
+<tr><td>Three-year diploma</td><td>Rs. 10,900</td><td>Rs. 1,30,800</td></tr>
+<tr><td>Two-year ITI</td><td>Rs. 10,560</td><td>Rs. 1,26,720</td></tr>
+<tr><td>One-year ITI</td><td>Rs. 9,600</td><td>Rs. 1,15,200</td></tr>
+<tr><td>10th or 12th</td><td>Rs. 8,200</td><td>Rs. 98,400</td></tr>
+</table>
+<p>The training takes 12 months. The totals for the year are our own sum. If your centre is in another city, compare the stipend with the rent before you go.</p>
+<h2>Not on the List: What Now?</h2>
+<ul>
+<li>Look again after the document verification. If people do not come, seats can become free. The advertisement does not promise a second list, so do not count on it.</li>
+<li>Other refineries are taking apprentices right now, also without an exam. <a href="/jobs/iocl-gujarat-refinery-apprentice-2026-27.html">Indian Oil Gujarat Refinery</a> has 252 seats and accepts forms until 11 January 2027.</li>
+<li>Nobody can sell you a seat. Do not pay people who call and promise to "add" your name.</li>
+</ul>
+<h2>Important Links</h2>
+<table class="detail-table">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>All lists</td><td><a href="https://ongcindia.com/web/eng/career/apprenticeship-opportunities" target="_blank" rel="nofollow noopener">ONGC apprenticeship page</a></td></tr>
+<tr><td>Corrigendum of 24 December 2026</td><td><a href="https://ongcindia.com/documents/77751/2660534/Apprentics261226.pdf/3188bfbd-920b-c0d8-f25e-e1b8e365843d" target="_blank" rel="nofollow noopener">PDF</a></td></tr>
+<tr><td>Advertisement of 29 October 2026</td><td><a href="https://ongcindia.com/documents/77751/2660534/Advertisement021126.pdf/3680ed1d-fcd1-cdde-c5af-1c25fcc3b8c8" target="_blank" rel="nofollow noopener">PDF</a></td></tr>
+<tr><td>Questions</td><td>ongc_skilldev@ongc.co.in</td></tr>
+</table>
+<h2>FAQs</h2>
+<h3>1. Is the ONGC apprentice result out for all centres?</h3>
+<p>No. On 28 December 2026 there were lists for Silchar, Dehradun, Jorhat, Bokaro and Uran.</p>
+<h3>2. Is there a cut-off?</h3>
+<p>We found no cut-off on the official page, and we do not guess one.</p>
+<h3>3. Does the apprenticeship lead to a job at ONGC?</h3>
+<p>Do not expect it. It is a training of 12 months. Read <a href="/guide/apprentice-aur-naukri-mein-antar.html">how an apprenticeship differs from a job</a>.</p>
+<p><small>Source: ONGC apprenticeship page, corrigendum of 24 December 2026 and advertisement ONGC/APPR/1/2026, read on 28 December 2026. The official website is final.</small></p>
+`;
 RESULT_CONTENT["chandigarh-court-eligible-list-2026"] = `
 <div class="article-meta">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>

@@ -1,5 +1,24 @@
 const RESULTS_DATA = [
   {
+    "id": "ongc-apprentice-result-2026",
+    "title": "ONGC Apprentice Result 2026: Silchar, Dehradun, Jorhat, Bokaro, Uran Lists",
+    "organization": "Oil and Natural Gas Corporation (ONGC)",
+    "image": "ONGC-Apprentice-Result-2026.jpg",
+    "postName": "Trade, Technician and Graduate Apprentice",
+    "advertisementNo": "ONGC/APPR/1/2026",
+    "totalPosts": "3,047",
+    "category": "Result",
+    "resultDate": "24 and 26 December 2026",
+    "publishedDate": "2026-12-28",
+    "datePosted": "2026-12-28",
+    "nextStage": "Document verification for most centres",
+    "officialWebsite": "https://ongcindia.com",
+    "resultLink": "https://ongcindia.com/web/eng/career/apprenticeship-opportunities",
+    "isNew": true,
+    "status": "Lists released centre by centre",
+    "description": "ONGC has published apprentice lists for Silchar, Dehradun, Jorhat, Bokaro and Uran. See which list is final, all PDF links, the stipend and the papers to keep ready."
+  },
+  {
     "id": "chandigarh-court-eligible-list-2026",
     "title": "Chandigarh Court Eligible List 2026: Gate Keeper, Chowkidar, Parking Attendant",
     "organization": "District and Sessions Judge, Chandigarh",
