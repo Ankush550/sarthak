@@ -1,5 +1,844 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
+JOB_CONTENT["jkssb-sub-inspector-14-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+
+<p style="font-size:20px;line-height:1.9;">Three hundred push-ups will not get you this post, and neither will the running track. In the new JKSSB notice for <strong>274 Sub Inspector posts</strong> in the Home Department of Jammu and Kashmir, the merit list comes from the written exam. The physical tests are only pass or fail.</p>
+
+<p style="font-size:20px;line-height:1.9;">But you cannot skip them either. The form opens on <strong>22 January 2027</strong> and closes on <strong>20 February 2027</strong>, so you have a few weeks to prepare for both.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Recruiting Body</th><td>Jammu and Kashmir Services Selection Board (JKSSB)</td></tr>
+<tr><th>Department</th><td>Home Department, UT cadre</td></tr>
+<tr><th>Posts</th><td>Sub Inspector 244, Sub Inspector (Telecommunication) 30</td></tr>
+<tr><th>Advertisement No.</th><td>14 of 2026, dated 26 December 2026</td></tr>
+<tr><th>Form Opens</th><td>22 January 2027</td></tr>
+<tr><th>Last Date</th><td><strong>20 February 2027</strong></td></tr>
+<tr><th>Pay</th><td>Level 6C, Rs. 35,700 to 1,13,100</td></tr>
+<tr><th>Fee</th><td>Rs. 700. SC, ST-1, ST-2 and EWS: Rs. 600</td></tr>
+<tr><th>Official Website</th><td><a href="https://www.jkssb.nic.in" target="_blank" rel="nofollow noopener">jkssb.nic.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Posts by Category</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Sub Inspector (Item 343)</th><th>Telecommunication (Item 344)</th></tr>
+<tr><td>Open Merit</td><td>98</td><td>12</td></tr>
+<tr><td>ST-1</td><td>25</td><td>3</td></tr>
+<tr><td>ST-2</td><td>25</td><td>3</td></tr>
+<tr><td>RBA</td><td>24</td><td>3</td></tr>
+<tr><td>EWS</td><td>23</td><td>3</td></tr>
+<tr><td>SC</td><td>21</td><td>2</td></tr>
+<tr><td>OBC</td><td>19</td><td>2</td></tr>
+<tr><td>ALC/IB</td><td>9</td><td>2</td></tr>
+<tr><td>Total</td><td>244</td><td>30</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Women get 15 percent of the seats inside these numbers. If those seats are not filled, they are not carried forward to a later year. The Board can also raise or lower the number of posts.</p>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You have a J&amp;K domicile, you are between 18 and 28, and you have a degree in any subject. No work experience is asked for.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> The upper age is 28 for Open Merit and for all reserved categories, so SC, ST and OBC candidates get no extra years here. Persons with benchmark disabilities cannot apply for these posts.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Which Degree for Which Post?</h2>
+
+<p style="font-size:20px;line-height:1.9;">For <strong>Sub Inspector</strong>, a bachelor's degree from a recognised university is enough. The subject does not matter.</p>
+
+<p style="font-size:20px;line-height:1.9;">For <strong>Sub Inspector (Telecommunication)</strong>, you need a four-year B.E. or B.Tech in one of these nine branches:</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Computer Science Engineering</li>
+<li>Electronics and Communication Engineering</li>
+<li>Telecommunication Engineering</li>
+<li>Information Technology</li>
+<li>Mechatronics</li>
+<li>Data Science</li>
+<li>Electrical and Electronics Engineering</li>
+<li>Artificial Intelligence and Machine Learning</li>
+<li>Cyber Security</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">An engineer from this list also holds a bachelor's degree, so both items are open to such a candidate. JKSSB allows more than one item, with one form for each item. You must have the degree on or before 20 February 2027.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age on 1 January 2026</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Candidate</th><th>Age</th><th>Date of Birth</th></tr>
+<tr><td>All categories</td><td>18 to 28 years</td><td>1 January 1998 to 1 January 2008</td></tr>
+<tr><td>Police staff in service</td><td>18 to 30 years</td><td>1 January 1996 to 1 January 2008</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Ex-servicemen subtract their years of service from their age. If the result is not more than 3 years above the limit, they are eligible.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Four Hurdles, in Order</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li><strong>Written exam:</strong> objective questions, in English only. A wrong answer costs one-fourth of the marks of that question. This exam decides the merit.</li>
+<li><strong>Physical Standard Test:</strong> height, and chest for men. Only pass or fail.</li>
+<li><strong>Physical Endurance Test:</strong> running, and push-ups or shot put. Only pass or fail.</li>
+<li><strong>Medical examination</strong>, and the check of your documents.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">The notice does not name an interview. It also does not give the number of questions, the total marks or the syllabus. JKSSB will put the syllabus and the exam date on its website later.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How High Must You Score to Reach the Ground?</h2>
+
+<p style="font-size:20px;line-height:1.9;">JKSSB calls six candidates for each vacancy to the physical test, category by category. We worked out what this means for the 244 Sub Inspector posts:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Posts</th><th>Called to the Physical Test</th></tr>
+<tr><td>Open Merit</td><td>98</td><td>588</td></tr>
+<tr><td>ST-1</td><td>25</td><td>150</td></tr>
+<tr><td>ST-2</td><td>25</td><td>150</td></tr>
+<tr><td>RBA</td><td>24</td><td>144</td></tr>
+<tr><td>EWS</td><td>23</td><td>138</td></tr>
+<tr><td>SC</td><td>21</td><td>126</td></tr>
+<tr><td>OBC</td><td>19</td><td>114</td></tr>
+<tr><td>ALC/IB</td><td>9</td><td>54</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">For the Telecommunication item the group is much smaller: 12 Open Merit posts mean 72 calls. So the written exam comes first in your plan, and the ground comes second.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Height, Running and Strength</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Test</th><th>Men</th><th>Women</th></tr>
+<tr><td>Height</td><td>5 feet 6 inches (about 167.6 cm)</td><td>5 feet 2 inches (about 157.5 cm)</td></tr>
+<tr><td>Chest</td><td>32 inches, and 33.5 inches expanded</td><td>Not named</td></tr>
+<tr><td>Long race</td><td>1,600 metres in 6 minutes 30 seconds</td><td>1,000 metres in 6 minutes 30 seconds</td></tr>
+<tr><td>Strength</td><td>20 push-ups</td><td>Shot put of 4 kg to 14.5 feet, three attempts</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Gorkha and Bot Tribe candidates get two inches of relaxation in height. Ex-servicemen above 30 have easier limits, which are in Annexure B of the notice.</p>
+
+<p style="font-size:20px;line-height:1.9;">On a 400 metre track, the men's race is four rounds. That is about 97 seconds for each round. The women's race is two and a half rounds, or about 2 minutes 36 seconds for each round. Time yourself once this week. If you are far from it, start with slow running on alternate days, not with a full race every day.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">NCC Certificate: Small Marks, Big Difference</h2>
+
+<p style="font-size:20px;line-height:1.9;">NCC holders get bonus marks, counted on the maximum marks of the exam:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Certificate</th><th>Bonus</th></tr>
+<tr><td>NCC "C"</td><td>5 percent</td></tr>
+<tr><td>NCC "B"</td><td>3 percent</td></tr>
+<tr><td>NCC "A"</td><td>2 percent</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">If the paper had 100 marks, a "C" certificate would add 5 marks. That is only our example, because the notice does not give the total marks.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply from 22 January</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open jkssb.nic.in after the form starts. The Board will give the online steps in a separate notice.</li>
+<li>Fill in one form for each item. If you send two for the same item, only the latest one counts.</li>
+<li>Write your name, your parents' names and your date of birth exactly as in the 10th certificate.</li>
+<li>Take the live photo. Upload the signature (10 to 20 KB) and the certificates as PDF, up to 200 KB each.</li>
+<li>Pay by net banking, credit card or debit card.</li>
+<li>Print the form and keep it for the document check. Do not post it to the Board.</li>
+</ol>
+
+<div style="background:#fff4f0;border-left:4px solid #c0392b;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#a93226;margin-top:0;">Points That Can End Your Application</h3>
+<ul style="font-size:18px;line-height:1.8;">
+<li>A domicile or category certificate that is not valid on 20 February 2027, or is not in the JKSSB format.</li>
+<li>A category certificate that was not uploaded with the form. There is no second chance for it.</li>
+<li>A blurred photo or signature.</li>
+<li>A form without the fee. The fee is also not returned.</li>
+<li>Sitting in the exam twice for the same item. This can get you debarred.</li>
+</ul>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents to Keep Ready</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>J&amp;K domicile certificate</li>
+<li>10th certificate for name and date of birth</li>
+<li>Degree certificate</li>
+<li>Category certificate, if you claim one</li>
+<li>Bonafide certificate from the university, if your degree is from outside J&amp;K and not from a central university</li>
+<li>Photo ID and passport-size photos</li>
+<li>For staff already in service: the form signed by the head of department</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online (from 22 January 2027)</td><td><a href="https://www.jkssb.nic.in" target="_blank" rel="nofollow noopener">jkssb.nic.in</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://jkssb.nic.in/Pdf/Advertisement_Notification_14OF2026_26122026.pdf" target="_blank" rel="nofollow noopener">Open PDF</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://www.jkssb.nic.in" target="_blank" rel="nofollow noopener">jkssb.nic.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">An office job suits you better than a uniform? JKSSB also has <a href="/jobs/jkssb-junior-assistant-recruitment-2027.html">409 Junior Assistant posts</a>, where the age limit goes up to 40 years.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+
+<h3 style="font-size:22px;">1. Can I apply today?</h3>
+
+<p style="font-size:20px;line-height:1.9;">No. The form opens on 22 January 2027.</p>
+
+<h3 style="font-size:22px;">2. Do marks in the race count for selection?</h3>
+
+<p style="font-size:20px;line-height:1.9;">No. The race, push-ups, shot put and height only have to be passed.</p>
+
+<h3 style="font-size:22px;">3. I am 30 years old and in the OBC category. Can I apply?</h3>
+
+<p style="font-size:20px;line-height:1.9;">No, unless you are already serving in the police or are an ex-serviceman within the rule above. The limit for OBC is 28 years.</p>
+
+<h3 style="font-size:22px;">4. Is the paper in Urdu or Hindi too?</h3>
+
+<p style="font-size:20px;line-height:1.9;">No. The notice says that the questions are in English only.</p>
+
+<h3 style="font-size:22px;">5. Can people from other states apply?</h3>
+
+<p style="font-size:20px;line-height:1.9;">No. A valid J&amp;K domicile certificate is needed by 20 February 2027.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notification, read on 28 December 2026. Please match dates, fee and eligibility with the <a href="https://jkssb.nic.in/Pdf/Advertisement_Notification_14OF2026_26122026.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
+JOB_CONTENT["madras-fertilizers-recruitment-003-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+
+<p style="font-size:20px;line-height:1.9;">Madras Fertilizers does not want beginners this time. Every one of the <strong>32 posts</strong> in its new notice asks for work experience, from 2 years for a Senior Engineer up to 21 years for the top HR post. If you already work in a plant, an accounts office or a legal department, this list is for you.</p>
+
+<p style="font-size:20px;line-height:1.9;">The company is a Government of India undertaking at Manali, Chennai. The online form is open since 23 December 2026 and closes on <strong>12 January 2027</strong>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Company</th><td>Madras Fertilizers Limited (MFL), Chennai</td></tr>
+<tr><th>Notification No.</th><td>MFL-P&amp;A/003-2026, dated 23 December 2026</td></tr>
+<tr><th>Posts</th><td>32 posts of 26 kinds</td></tr>
+<tr><th>Last Date</th><td><strong>12 January 2027</strong></td></tr>
+<tr><th>Age and Degree Counted On</th><td>12 January 2027</td></tr>
+<tr><th>Fee</th><td>Rs. 500 plus GST. SC, ST, PwBD and ex-servicemen: no fee</td></tr>
+<tr><th>Apply</th><td>Online only, no paper copy</td></tr>
+<tr><th>Official Website</th><td><a href="https://madrasfert.co.in" target="_blank" rel="nofollow noopener">madrasfert.co.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Grades, Experience and Age</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Grade</th><th>Posts</th><th>Experience</th><th>Oldest Age</th></tr>
+<tr><td>E7, Deputy General Manager</td><td>1</td><td>21 years</td><td>52</td></tr>
+<tr><td>E6, Chief Manager</td><td>6</td><td>18 years</td><td>50</td></tr>
+<tr><td>E5, Manager</td><td>4</td><td>15 years</td><td>45</td></tr>
+<tr><td>E4, Additional Manager</td><td>2</td><td>12 years</td><td>40</td></tr>
+<tr><td>E3, Deputy Manager</td><td>8</td><td>9 years</td><td>37</td></tr>
+<tr><td>E2, Assistant Manager</td><td>6</td><td>5 years</td><td>33</td></tr>
+<tr><td>E1, Senior Engineer and Senior Officer</td><td>5</td><td>2 years</td><td>26 or 28</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">These are the basic pay scales. The other parts of the pay come on top.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Grade</th><th>Pay Scale</th></tr>
+<tr><td>E7</td><td>Rs. 1,00,000 to 2,60,000</td></tr>
+<tr><td>E6</td><td>Rs. 90,000 to 2,40,000</td></tr>
+<tr><td>E5</td><td>Rs. 80,000 to 2,20,000</td></tr>
+<tr><td>E4</td><td>Rs. 70,000 to 2,00,000</td></tr>
+<tr><td>E3</td><td>Rs. 60,000 to 1,80,000</td></tr>
+<tr><td>E2</td><td>Rs. 50,000 to 1,60,000</td></tr>
+<tr><td>E1</td><td>Rs. 40,000 to 1,40,000</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">In grade E1 the limit is 28 years for the finance and company secretary posts, and 26 years for the other three. By category, 25 posts are unreserved, 3 are for OBC (NCL), 2 for SC and 2 for EWS.</p>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You have a full-time degree in the right subject and the full number of years after that degree. Work in a fertilizer plant is preferred, but it is not a must.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> One person can apply for one post only. If you send two forms, both can be rejected and the fee does not come back. Choose the post before you open the form.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Find Your Post by Your Degree</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Your Qualification</th><th>Posts You Can Look At</th></tr>
+<tr><td>Chemical Engineering</td><td>Chief Manager Production (2), Chief Manager Technical Services (1), Manager Production (1), Additional Manager Technical Services (1), Deputy Manager Production (1), Senior Production Engineer (1, EWS)</td></tr>
+<tr><td>Mechanical Engineering</td><td>Chief Manager Maintenance (1), Manager Maintenance (1), Additional Manager Inspection (1), Deputy Manager Maintenance (5), Assistant Manager Technical Services (1), Senior Inspection Engineer (1, SC)</td></tr>
+<tr><td>Electrical Engineering</td><td>Deputy Manager Maintenance, Electrical (1)</td></tr>
+<tr><td>Instrumentation Engineering</td><td>Manager Maintenance (1), Assistant Manager Maintenance (1)</td></tr>
+<tr><td>Mechanical, Electrical or Instrumentation</td><td>Manager Materials (1), Assistant Manager Materials (1)</td></tr>
+<tr><td>Computer Science, IT or ECE with SAP Global Certification</td><td>Deputy Manager MIS (1)</td></tr>
+<tr><td>CA or CMA</td><td>Assistant Manager Finance (2), Senior Officer Finance (1, EWS)</td></tr>
+<tr><td>MBA or PG in HR, or MSW</td><td>Deputy General Manager (1), Chief Manager Personnel (1), Assistant Manager Welfare (1)</td></tr>
+<tr><td>Law degree</td><td>Chief Manager Legal (1)</td></tr>
+<tr><td>Company Secretary (ICSI) with a degree</td><td>Senior Officer, Company Secretariat (1)</td></tr>
+<tr><td>M.A. Hindi with English in the degree</td><td>Senior Hindi Officer (1)</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The largest single chance is for mechanical engineers: five Deputy Manager (Maintenance) seats, of which three are unreserved, one is for SC and one for OBC (NCL).</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Backlog Posts: Read the Small Letters</h2>
+
+<p style="font-size:20px;line-height:1.9;">Six of the 32 seats are left from earlier years. Some of them are kept for persons with disabilities:</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Assistant Manager Technical Services: locomotor disability (OH)</li>
+<li>Assistant Manager Welfare: locomotor disability (OH), and good knowledge of Tamil</li>
+<li>Assistant Manager Finance: one of the two seats for hearing disability (HH)</li>
+<li>Senior Officer, Company Secretariat: visual disability (VH)</li>
+<li>Senior Hindi Officer: hearing disability (HH)</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">The notice says that other candidates can get such a seat if no suitable PwBD candidate is found.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Marks You Need in the Degree</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Type of Post</th><th>Normal</th><th>SC, ST, PwBD on Reserved Seats</th></tr>
+<tr><td>Technical posts</td><td>65 percent</td><td>55 percent</td></tr>
+<tr><td>HR, legal and Hindi posts</td><td>50 percent</td><td>40 percent</td></tr>
+<tr><td>CA, CMA and CS posts</td><td>Pass in the professional exam</td><td>The same</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The degree must be full-time and regular. Part-time and distance courses do not count, except for the finance and company secretary posts. Lateral entry to B.Tech after a diploma is accepted. For the two Senior Engineer posts in grade E1, you must have passed the degree within its normal length, without extra years.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What Would You Earn at the Start?</h2>
+
+<p style="font-size:20px;line-height:1.9;">You start at the lowest step of the scale. The notice says that the dearness allowance is now 59.1 percent of basic pay and the cafeteria allowance is 33 percent. From this we made a simple estimate, in rupees a month:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Grade</th><th>Basic</th><th>DA (59.1%)</th><th>Allowance (33%)</th><th>Total</th></tr>
+<tr><td>E1</td><td>40,000</td><td>23,640</td><td>13,200</td><td>76,840</td></tr>
+<tr><td>E2</td><td>50,000</td><td>29,550</td><td>16,500</td><td>96,050</td></tr>
+<tr><td>E3</td><td>60,000</td><td>35,460</td><td>19,800</td><td>1,15,260</td></tr>
+<tr><td>E4</td><td>70,000</td><td>41,370</td><td>23,100</td><td>1,34,470</td></tr>
+<tr><td>E5</td><td>80,000</td><td>47,280</td><td>26,400</td><td>1,53,680</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">House rent allowance comes on top, but the notice does not give its rate. Tax, provident fund and other cuts are not in this table.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Your Present Salary Matters Too</h2>
+
+<p style="font-size:20px;line-height:1.9;">For most posts it is not enough to show years. Candidates from private companies must also show a minimum pay in their job, as named in the notice:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Grade</th><th>Minimum Pay</th></tr>
+<tr><td>E7</td><td>Rs. 16 lakh</td></tr>
+<tr><td>E6</td><td>Rs. 14 lakh</td></tr>
+<tr><td>E5</td><td>Rs. 12 lakh</td></tr>
+<tr><td>E4</td><td>Rs. 10 lakh</td></tr>
+<tr><td>E3</td><td>Rs. 8 lakh</td></tr>
+<tr><td>E2</td><td>Rs. 6 lakh</td></tr>
+<tr><td>E1</td><td>Not named</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">You can prove it with an employer's certificate that shows the parts of the pay, Form 16, or the pay slips of the last three months. People from central public companies are measured by their pay scale instead. Only work after the qualification counts.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age Relaxation</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Extra Years</th></tr>
+<tr><td>SC and ST</td><td>5</td></tr>
+<tr><td>OBC (NCL)</td><td>3</td></tr>
+<tr><td>PwBD</td><td>10 (OBC 13, SC and ST 15)</td></tr>
+<tr><td>MFL staff</td><td>5</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">SC, ST and OBC candidates get these years only on seats reserved for them, not on unreserved seats. With all relaxations together, nobody can be older than 55.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Selection</h2>
+
+<p style="font-size:20px;line-height:1.9;">First the company checks your experience. Then it can call all candidates or only a short list for the selection at Chennai, in person or online. The notice does not name a written exam or give marks for the interview. Travel by ticket is paid back for candidates from outside: up to Second A/C for E1 to E3 and up to First A/C from E4.</p>
+
+<p style="font-size:20px;line-height:1.9;">After selection there is a medical examination and a probation of six months. You can be posted anywhere in India, also in shifts.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open the recruitment page on madrasfert.co.in and read the row of your post.</li>
+<li>Fill in the form. Your name must be the same as in your 10th certificate or passport.</li>
+<li>Upload your photo, signature, and proof of age, degree, experience, pay and category. The form cannot be sent without them.</li>
+<li>Pay the fee online and keep the receipt.</li>
+<li>Keep the same email address active for two years. It cannot be changed later.</li>
+</ol>
+
+<div style="background:#fff4f0;border-left:4px solid #c0392b;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#a93226;margin-top:0;">Common Reasons for Trouble</h3>
+<ul style="font-size:18px;line-height:1.8;">
+<li>An experience certificate without the date of joining, the period or the pay scale.</li>
+<li>An OBC (NCL) or EWS certificate made before 1 April 2026.</li>
+<li>Claiming the fee exemption without proof. The form is then treated as unpaid.</li>
+<li>Waiting for the last evening. The company does not take responsibility for technical problems on the last day, and the notice gives no closing hour.</li>
+</ul>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online</td><td><a href="https://madrasfert.co.in/resources/recruitment/1000/" target="_blank" rel="nofollow noopener">madrasfert.co.in recruitment page</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://madrasfert.co.in/wp-content/uploads/2026/12/RecruitNotification-Sup-23-12-26.pdf" target="_blank" rel="nofollow noopener">Open PDF</a></td></tr>
+<tr><td>Phone</td><td>044-25945214, 25945225, 25945221, 25945210</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+
+<h3 style="font-size:22px;">1. Can a fresh engineer apply?</h3>
+
+<p style="font-size:20px;line-height:1.9;">No. The lowest requirement in this notice is 2 years of work after the degree.</p>
+
+<h3 style="font-size:22px;">2. Do OBC and EWS candidates pay the fee?</h3>
+
+<p style="font-size:20px;line-height:1.9;">Yes. The notice frees SC, ST, PwBD, ex-servicemen, released short service officers and confirmed MFL staff. OBC and EWS are not in that list.</p>
+
+<h3 style="font-size:22px;">3. Must I send a printout by post?</h3>
+
+<p style="font-size:20px;line-height:1.9;">No. A paper copy is not needed.</p>
+
+<h3 style="font-size:22px;">4. Is there a bond?</h3>
+
+<p style="font-size:20px;line-height:1.9;">The notice does not mention one.</p>
+
+<h3 style="font-size:22px;">5. I already work in a government company. What do I need?</h3>
+
+<p style="font-size:20px;line-height:1.9;">A no-objection certificate at the check of your documents, and a relieving order when you join.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notification, read on 28 December 2026. Please match dates, fee and eligibility with the <a href="https://madrasfert.co.in/wp-content/uploads/2026/12/RecruitNotification-Sup-23-12-26.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
+JOB_CONTENT["jalandhar-court-lift-operator-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+
+<p style="font-size:20px;line-height:1.9;">Only three days are left for this one, and the form is on paper. The District Court in Jalandhar, Punjab needs <strong>2 Lift Operators</strong> on contract. If you have an Electrical or Mechanical ITI certificate and have already worked with lifts for two years, you can still make it.</p>
+
+<p style="font-size:20px;line-height:1.9;">Your form must be in the office by <strong>31 December 2026, 5 PM</strong>. A letter that is posted in time but arrives late will not be accepted. So the safest way is to go there yourself.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Office</th><td>District and Sessions Judge, Jalandhar</td></tr>
+<tr><th>Post</th><td>Lift Operator, on contract</td></tr>
+<tr><th>Number of Posts</th><td>2 (General 1, SC 1)</td></tr>
+<tr><th>Last Date</th><td><strong>31 December 2026, 5 PM</strong></td></tr>
+<tr><th>Pay</th><td>Rates fixed by the Deputy Commissioner (DC rates)</td></tr>
+<tr><th>Fee</th><td>The notice does not name any fee</td></tr>
+<tr><th>How to Apply</th><td>Paper form, by hand or by post</td></tr>
+<tr><th>Official Website</th><td><a href="https://jalandhar.dcourts.gov.in" target="_blank" rel="nofollow noopener">jalandhar.dcourts.gov.in</a></td></tr>
+</table>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You passed 10th with Punjabi as a subject, have the two-year ITI, and can prove two years of work with lifts.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> This is a contract job, not a permanent government post. The notice does not say how long the contract will run. If you live far from Jalandhar and cannot reach the office by 31 December, a posted form is a risk.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">The Four Conditions</h2>
+
+<p style="font-size:20px;line-height:1.9;">You need all four of these, not only one or two:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Condition</th><th>What the Notice Asks For</th></tr>
+<tr><td>School</td><td>Matriculation from a recognised board</td></tr>
+<tr><td>Language</td><td>Punjabi as one of the subjects in Matric</td></tr>
+<tr><td>Trade</td><td>Two-year ITI certificate in Electrical or Mechanical, from a government institute or an equal one</td></tr>
+<tr><td>Experience</td><td>2 years in running and maintaining lifts</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Look at the last line with care. General electrical work, such as house wiring or motor repair, is not the same as work with lifts. Your experience letter should say clearly that you operated and maintained lifts, and from which date to which date.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age</h2>
+
+<p style="font-size:20px;line-height:1.9;">You must be 18 to 37 years old on <strong>1 January 2026</strong>. So a person who turned 37 in the middle of 2026 is still inside the limit, because the age is counted on the first day of the year.</p>
+
+<p style="font-size:20px;line-height:1.9;">Reserved categories get more years under the rules of the High Court and the Punjab Government. The notice does not print the exact number, so SC candidates above 37 should ask the office before they go.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What Are DC Rates?</h2>
+
+<p style="font-size:20px;line-height:1.9;">The notice gives no figure for the salary. It says that the pay follows the rates fixed by the Deputy Commissioner from time to time. These are the wage rates that a district sets for such work, and they can change, so do not trust a fixed amount that you see on another website.</p>
+
+<p style="font-size:20px;line-height:1.9;">Ask the office these three things when you hand in the form:</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>What is the present DC rate for a Lift Operator in Jalandhar?</li>
+<li>For how many months is the first contract?</li>
+<li>Is there a cut from the pay for provident fund or insurance?</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Your Plan for the Three Days</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Day</th><th>What to Do</th></tr>
+<tr><td>28 December (today)</td><td>Read the notice, get the form, fill it in with capital letters, find your certificates</td></tr>
+<tr><td>29 December</td><td>Get the copies attested, get two passport photos, get or check the lift experience letter</td></tr>
+<tr><td>30 December</td><td>Hand in the form at the office. This leaves one spare day</td></tr>
+<tr><td>31 December, until 5 PM</td><td>Last chance, only in person</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">This plan is our suggestion. The only fixed date is the last one.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Fill In and Send the Form</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open the official PDF. The court wants its own prescribed form, not a plain letter. If you do not find the form there, take it from the office.</li>
+<li>Write in capital letters.</li>
+<li>Paste one photo on the form and add the second one.</li>
+<li>Attach attested copies of your certificates.</li>
+<li>If your board gives grades, change them into percent yourself, and attach a copy of the board's rule for it.</li>
+<li>If you still use an envelope, write on it: APPLICATION FOR THE POST OF LIFT OPERATOR.</li>
+<li>Give it to the office of the District and Sessions Judge, Jalandhar. Ask for a stamp or a receipt number on your own copy.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>10th certificate and mark sheet, showing Punjabi</li>
+<li>ITI certificate and mark sheet</li>
+<li>Experience certificate for lift work</li>
+<li>Proof of date of birth</li>
+<li>SC certificate, if you apply for the reserved seat</li>
+<li>Two passport-size photos</li>
+<li>For the interview: all originals and one photo ID</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Selection</h2>
+
+<p style="font-size:20px;line-height:1.9;">There will be an interview, or a test, or both. The date and place will be put on the court's website. <strong>No letter will be sent to you</strong>, so nobody will call you if you forget to look. Travel costs are not paid.</p>
+
+<p style="font-size:20px;line-height:1.9;">The notice does not describe the test. Our advice is to be ready for simple practical questions: what you do when a lift stops between two floors, how you help people inside, and which checks you do every morning.</p>
+
+<div style="background:#fff4f0;border-left:4px solid #c0392b;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#a93226;margin-top:0;">Keep in Mind</h3>
+<ul style="font-size:18px;line-height:1.8;">
+<li>A form that comes after 5 PM on 31 December is rejected, also when the post office was slow.</li>
+<li>Incomplete or wrong forms are rejected.</li>
+<li>The number of posts can change, and the interview can be moved or cancelled.</li>
+<li>If no suitable SC candidate is found, the reserved seat can go to a general candidate.</li>
+</ul>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Official Notice</td><td><a href="https://cdnbbsr.s3waas.gov.in/s3ec03d54ce9de9df77c579775a7b6b1a4/uploads/2026/12/2026121645.pdf" target="_blank" rel="nofollow noopener">Open PDF</a></td></tr>
+<tr><td>Interview Date and Results</td><td><a href="https://jalandhar.dcourts.gov.in/notice-category/recruitments/" target="_blank" rel="nofollow noopener">Court recruitment page</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">You are too late, or you have the ITI but no lift experience? See the <a href="/pages/new-jobs.html">open jobs for ITI holders</a> on our daily list.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+
+<h3 style="font-size:22px;">1. Can I send the form by email?</h3>
+
+<p style="font-size:20px;line-height:1.9;">The notice names only two ways: by post or by hand in the office.</p>
+
+<h3 style="font-size:22px;">2. I have a diploma in Electrical Engineering, not an ITI. Can I apply?</h3>
+
+<p style="font-size:20px;line-height:1.9;">The notice asks for the two-year ITI trade certificate. It does not mention a diploma, so ask the office first.</p>
+
+<h3 style="font-size:22px;">3. I did not study Punjabi in 10th. Is there any way?</h3>
+
+<p style="font-size:20px;line-height:1.9;">Not in this notice. Punjabi as a Matric subject is one of the conditions.</p>
+
+<h3 style="font-size:22px;">4. Will the job become permanent?</h3>
+
+<p style="font-size:20px;line-height:1.9;">The notice does not promise that. It speaks only of a contract.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notification, read on 28 December 2026. Please match dates, fee and eligibility with the <a href="https://cdnbbsr.s3waas.gov.in/s3ec03d54ce9de9df77c579775a7b6b1a4/uploads/2026/12/2026121645.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
+JOB_CONTENT["csir-neist-part-time-doctor-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+
+<p style="font-size:20px;line-height:1.9;">Three hours of OPD a day, no Sundays, and Rs. 46,020 a month. The CSIR laboratory in Jorhat, Assam is looking for <strong>one Part-time Doctor</strong> for its Clinical Centre. There is no online form. You go to the interview with your papers on <strong>18 January 2027</strong>.</p>
+
+<p style="font-size:20px;line-height:1.9;">The upper age limit is 65 years, and the notice even lists the Pension Payment Order among the papers. So this can suit a retired doctor as well as a young doctor who wants to keep the rest of the day free.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Institute</th><td>CSIR-North East Institute of Science and Technology (NEIST), Jorhat</td></tr>
+<tr><th>Post</th><td>Part-time Doctor, Clinical Centre</td></tr>
+<tr><th>Number of Posts</th><td>1</td></tr>
+<tr><th>Advertisement No.</th><td>12/2026-REC</td></tr>
+<tr><th>Walk-in Interview</th><td><strong>18 January 2027, report at 11 AM</strong> (the notice calls the date tentative)</td></tr>
+<tr><th>Place</th><td>Conference Room, Recruitment Section, CSIR-NEIST, Jorhat, Assam</td></tr>
+<tr><th>Pay</th><td>Rs. 46,020 a month, fixed</td></tr>
+<tr><th>Upper Age</th><td>65 years on 23 December 2026</td></tr>
+<tr><th>Fee</th><td>The notice does not name any fee</td></tr>
+<tr><th>Official Website</th><td><a href="https://www.neist.res.in" target="_blank" rel="nofollow noopener">neist.res.in</a></td></tr>
+</table>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Go if:</strong> You have an MBBS, you live in or near Jorhat, and three fixed hours a day fit into your life.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> The work is for six months at first, or until a regular doctor joins, whichever comes earlier. It gives no right to a permanent post. There is no house, no transport and no travel money.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Qualification: One Point You Should Ask About</h2>
+
+<p style="font-size:20px;line-height:1.9;">MBBS is essential. That is clear. The notice also lists a postgraduate degree or diploma in Medicine, Paediatrics or Gynaecology, with at least two years of experience in a hospital, a nursing home or your own practice.</p>
+
+<p style="font-size:20px;line-height:1.9;">The way the notice is laid out, we could not tell for certain whether this second line is a must or only an advantage. If you have an MBBS but no PG, write to <strong>aorecruit.neist@csir.res.in</strong> before you buy a ticket. Ask one short question: "Is the PG qualification in Advertisement 12/2026-REC essential or desirable?"</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Working Hours and Pay</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Point</th><th>Rule</th></tr>
+<tr><td>Hours</td><td>3 hours a day, morning or evening OPD</td></tr>
+<tr><td>Days</td><td>All working days, not on Sundays and gazetted holidays</td></tr>
+<tr><td>Pay</td><td>Rs. 46,020 a month, all included</td></tr>
+<tr><td>If you are absent</td><td>Pay is cut for those days</td></tr>
+<tr><td>When it is paid</td><td>In the first half of the next month</td></tr>
+<tr><td>Extra allowances</td><td>None: no DA, HRA, transport or telephone</td></tr>
+<tr><td>Tax</td><td>TDS is cut as per the rules</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><strong>What is that per hour?</strong> If a month has about 25 working days, you work about 75 hours. That makes a little more than Rs. 600 for one hour. This is our own estimate, so that you can compare it with your clinic. The real number changes with the holidays of the month.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Is It Worth the Journey?</h2>
+
+<p style="font-size:20px;line-height:1.9;">There is only one post, and nobody pays for your ticket. Before you travel to Jorhat from another city, think about these points:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Your Situation</th><th>Our View</th></tr>
+<tr><td>You live in Jorhat or nearby</td><td>Little to lose. Prepare the papers and go</td></tr>
+<tr><td>You are retired and want light, regular work</td><td>A good match, if you are not above 65 on 23 December 2026</td></tr>
+<tr><td>You are preparing for NEET PG</td><td>Three hours a day leave time to study, but you must live in Jorhat</td></tr>
+<tr><td>You would have to move with your family</td><td>Risky. The first period is only six months</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Take Part</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Download the notice. The application form is at its end, as Annexure-I.</li>
+<li>Fill in the form and paste a passport photo on it.</li>
+<li>Fill in the part about earlier jobs, and about relatives who work in CSIR or NEIST.</li>
+<li>Put originals and self-attested copies into two separate folders.</li>
+<li>A day or two before 18 January, look at neist.res.in once more. The date can change.</li>
+<li>Reach the Conference Room of the Recruitment Section by 11 AM.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Papers for the Interview</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Filled application form with photo</li>
+<li>MBBS degree, and PG degree or diploma if you have one</li>
+<li>Certificates of experience and of professional training</li>
+<li>Aadhaar or another ID card</li>
+<li>One more colour passport photo</li>
+<li>For retired doctors: Pension Payment Order and Last Pay Certificate</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">Bring the original of each certificate and a self-attested copy. Its list of papers does not name the medical council registration, but it is wise for a doctor to carry it too.</p>
+
+<div style="background:#fff4f0;border-left:4px solid #c0392b;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#a93226;margin-top:0;">Before You Say Yes</h3>
+<ul style="font-size:18px;line-height:1.8;">
+<li>The contract can be ended with one month's notice.</li>
+<li>You must be medically fit, and you sign a statement about it.</li>
+<li>Data of the institute is confidential, and there is a rule against conflicts of interest.</li>
+<li>Asking influential people to recommend you leads to rejection.</li>
+<li>The Director can change or cancel the advertisement without giving a reason.</li>
+</ul>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Official Notice and Form</td><td><a href="https://www.neist.res.in/public/storage/documents/1798003598_PTD_Advertisement_English.pdf" target="_blank" rel="nofollow noopener">Open PDF</a></td></tr>
+<tr><td>Check for a New Date</td><td><a href="https://www.neist.res.in/notification" target="_blank" rel="nofollow noopener">NEIST notification page</a></td></tr>
+<tr><td>Questions</td><td>aorecruit.neist@csir.res.in</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Looking for a full-time medical post? See <a href="/jobs/aiims-nagpur-contract-jobs-december-2026.html">AIIMS Nagpur contract jobs</a> and the other jobs on our <a href="/pages/new-jobs.html">daily list</a>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+
+<h3 style="font-size:22px;">1. Do I have to apply online first?</h3>
+
+<p style="font-size:20px;line-height:1.9;">No. You bring the filled form to the walk-in interview.</p>
+
+<h3 style="font-size:22px;">2. I am 64 years old. Can I go?</h3>
+
+<p style="font-size:20px;line-height:1.9;">Yes. The limit is 65 years on 23 December 2026.</p>
+
+<h3 style="font-size:22px;">3. Can I run my own clinic at the same time?</h3>
+
+<p style="font-size:20px;line-height:1.9;">The notice does not answer this directly. It has a rule on conflicts of interest, so ask about it in the interview.</p>
+
+<h3 style="font-size:22px;">4. Can the six months become longer?</h3>
+
+<p style="font-size:20px;line-height:1.9;">Yes, the period can be extended. But the notice says that this does not lead to a regular post.</p>
+
+<h3 style="font-size:22px;">5. Is there a written test?</h3>
+
+<p style="font-size:20px;line-height:1.9;">The notice names only the walk-in interview before a selection committee.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notification, read on 28 December 2026. Please match dates, fee and eligibility with the <a href="https://www.neist.res.in/public/storage/documents/1798003598_PTD_Advertisement_English.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
+JOB_CONTENT["sbs-nagar-court-stenographer-2026-27"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+
+<p style="font-size:20px;line-height:1.9;">English shorthand is a skill that few graduates still learn, and that is why it can bring you a job quickly. The District Court of Shaheed Bhagat Singh Nagar in Punjab needs <strong>6 Stenographers, Grade III</strong> for ad hoc work at <strong>Rs. 29,200 a month</strong>. There is no application fee.</p>
+
+<p style="font-size:20px;line-height:1.9;">The form must reach the office by <strong>4 January 2027, 5 PM</strong>. You need a B.A. or B.Sc, Punjabi in Matric, and a shorthand speed of 80 words per minute.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Office</th><td>District and Sessions Judge, Shaheed Bhagat Singh Nagar, Punjab</td></tr>
+<tr><th>Post</th><td>Stenographer Grade III, ad hoc</td></tr>
+<tr><th>Number of Posts</th><td>6</td></tr>
+<tr><th>Last Date</th><td><strong>4 January 2027, 5 PM</strong></td></tr>
+<tr><th>Pay</th><td>Rs. 29,200 a month, fixed</td></tr>
+<tr><th>Age</th><td>18 to 37 years on 1 December 2026</td></tr>
+<tr><th>Fee</th><td>No fee</td></tr>
+<tr><th>Length of the Job</th><td>Six months, or until regular staff join, whichever is earlier</td></tr>
+<tr><th>Official Website</th><td><a href="https://sbsnagar.dcourts.gov.in" target="_blank" rel="nofollow noopener">sbsnagar.dcourts.gov.in</a></td></tr>
+</table>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You can already take English dictation in shorthand. One week is not enough to learn it from zero.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> The work can end after six months, or earlier. The notice does not promise a regular post. If you are in a safe job now, compare the two with care.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Who Can Apply?</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Condition</th><th>Rule</th></tr>
+<tr><td>Degree</td><td>Bachelor's degree in Arts or Science, or an equal degree, from a recognised university</td></tr>
+<tr><td>Language</td><td>Punjabi as one subject in Matriculation or an equal exam</td></tr>
+<tr><td>Shorthand</td><td>English, 80 words per minute</td></tr>
+<tr><td>Typing out the notes</td><td>On a computer, 20 words per minute</td></tr>
+<tr><td>Computer</td><td>Word processing and spreadsheets</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">A B.Com or BCA is not named in the notice. The words "or equivalent" may help you, but only the office can decide that. Ask before you send the form.</p>
+
+<p style="font-size:20px;line-height:1.9;">Reserved categories get extra years of age under the rules of the High Court and the Punjab Government. Some of the six seats are reserved. In the copy of the notice that we read, the table with the categories is not clear, so we do not print it here. Please look at it in the official PDF.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How Many Mistakes Are Allowed?</h2>
+
+<p style="font-size:20px;line-height:1.9;">If more than <strong>8 percent</strong> of your words are wrong, you are out of the race. The notice does not say how long the dictation will be. Here is what the rule means for different lengths. The numbers are our own calculation:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Dictation at 80 Words a Minute</th><th>Words</th><th>Mistakes Allowed (8%)</th><th>Time to Type at 20 Words a Minute</th></tr>
+<tr><td>3 minutes</td><td>240</td><td>19</td><td>12 minutes</td></tr>
+<tr><td>5 minutes</td><td>400</td><td>32</td><td>20 minutes</td></tr>
+<tr><td>7 minutes</td><td>560</td><td>44</td><td>28 minutes</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">You see that typing is the slow and easy part. The danger is in the dictation: one missed line can cost ten words at once. So in this last week, practise with short court texts, read your own outlines aloud, and count your mistakes honestly.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Computer Test</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Point</th><th>Rule</th></tr>
+<tr><td>Subjects</td><td>Word processing and spreadsheet</td></tr>
+<tr><td>Marks</td><td>10</td></tr>
+<tr><td>Time</td><td>10 minutes</td></tr>
+<tr><td>Needed to pass</td><td>4 marks (40 percent)</td></tr>
+<tr><td>Counts for merit?</td><td>No, it only has to be passed</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Ten minutes go by quickly. Practise the simple things: open a file, type and format a paragraph, make a small table, add up a column, save the file under a given name.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Ad Hoc or Regular: What Is the Difference?</h2>
+
+<p style="font-size:20px;line-height:1.9;">An ad hoc post fills a gap. The court needs people now, and regular recruitment takes longer. For you this means:</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>You get a fixed monthly amount of Rs. 29,200. It can be changed when the High Court changes its rule.</li>
+<li>The work ends after six months, or on the day when regular staff join.</li>
+<li>You get court experience, which is useful if you want to try for regular stenographer posts later.</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">If a regular post is your goal, watch the website of the Punjab and Haryana High Court as well.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open sbsnagar.dcourts.gov.in and get the prescribed form.</li>
+<li>Fill in all details. A mobile number and an email address are compulsory.</li>
+<li>Write your marks in Matric, 12th and graduation as percent. If your board gives grades, add a copy of its rule for changing them.</li>
+<li>Sign two recent passport photos and attach them.</li>
+<li>Add self-attested copies of all certificates.</li>
+<li>Fill in the statement about police or court cases, also if there is nothing to report.</li>
+<li>Send or bring the form in time, so that it is in the office by 4 January, 5 PM.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">If you live far away, do not trust normal post in the first days of January. The date of arrival counts, not the date on the stamp.</p>
+
+<div style="background:#fff4f0;border-left:4px solid #c0392b;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#a93226;margin-top:0;">Mistakes to Avoid</h3>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Giving your form to an agent. The office does not take forms in bulk, and agents are not allowed to collect them.</li>
+<li>Paying anybody. There is no application fee.</li>
+<li>Leaving out the email address or the mobile number.</li>
+<li>Waiting for a letter. The list of candidates, the place and the time of the tests are put only on the court's website.</li>
+</ul>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>The filled form with two signed photos</li>
+<li>10th certificate and mark sheet, showing Punjabi</li>
+<li>12th and degree certificates with mark sheets</li>
+<li>Category certificate, if you claim one</li>
+<li>Your bio-data with all contact details</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Official Notice</td><td><a href="https://cdnbbsr.s3waas.gov.in/s3ec024ad13f04ef4373992c9d3046200a/uploads/2026/12/2026120584.pdf" target="_blank" rel="nofollow noopener">Open PDF</a></td></tr>
+<tr><td>Form and Test Dates</td><td><a href="https://sbsnagar.dcourts.gov.in" target="_blank" rel="nofollow noopener">sbsnagar.dcourts.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Shorthand is your strong side? Look at the regular <a href="/jobs/gujarat-high-court-english-stenographer-2026.html">English Stenographer posts of the Gujarat High Court</a> as well.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+
+<h3 style="font-size:22px;">1. Is there an interview?</h3>
+
+<p style="font-size:20px;line-height:1.9;">The notice describes a shorthand test with typing, and a computer test. It gives the details of the tests on the website only.</p>
+
+<h3 style="font-size:22px;">2. Can I get travel money for the test?</h3>
+
+<p style="font-size:20px;line-height:1.9;">No. The notice says that no travel or daily allowance is paid.</p>
+
+<h3 style="font-size:22px;">3. Is Punjabi shorthand accepted?</h3>
+
+<p style="font-size:20px;line-height:1.9;">The test in this notice is English shorthand.</p>
+
+<h3 style="font-size:22px;">4. What if nobody suitable is found for a reserved seat?</h3>
+
+<p style="font-size:20px;line-height:1.9;">Then the seat can go to a general candidate. The number of posts can also go up or down.</p>
+
+<h3 style="font-size:22px;">5. I turn 38 next month. Can I apply?</h3>
+
+<p style="font-size:20px;line-height:1.9;">Yes, if you were not above 37 on 1 December 2026.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notification, read on 28 December 2026. Please match dates, fee and eligibility with the <a href="https://cdnbbsr.s3waas.gov.in/s3ec024ad13f04ef4373992c9d3046200a/uploads/2026/12/2026120584.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
 JOB_CONTENT["jkssb-junior-engineer-mechanical-10-2026"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-27">Published: 27 December 2026</time>
