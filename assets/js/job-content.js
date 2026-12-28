@@ -1,5 +1,212 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
+JOB_CONTENT["madras-high-court-recruitment-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+
+<p style="font-size:20px;line-height:1.9;">A driver with a 10th pass certificate and a typist with a degree will start on the same pay scale here. The High Court of Madras has <strong>143 posts</strong> in Notification No. 212/2026, and both jobs are in Level 5, Rs. 29,200 to 92,300.</p>
+
+<p style="font-size:20px;line-height:1.9;">You can apply online until <strong>27 January 2027</strong>. Most of the posts, 113 of them, are for people who can type in both Tamil and English. The names of the posts are new, so we also explain what each one means.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Court</th><td>High Court of Madras</td></tr>
+<tr><th>Notification</th><td>No. 212/2026, dated 27 December 2026</td></tr>
+<tr><th>Number of Posts</th><td>143 (the notice says it can go up or down)</td></tr>
+<tr><th>Last Date for the Form</th><td><strong>27 January 2027</strong></td></tr>
+<tr><th>Last Date for the Fee</th><td>28 January 2027</td></tr>
+<tr><th>How to Apply</th><td>Online only</td></tr>
+<tr><th>Exam Date</th><td>Not given yet</td></tr>
+<tr><th>Place of Work</th><td>Chennai, the Madurai Bench, or the State Judicial Academy in Chennai, Coimbatore or Madurai</td></tr>
+<tr><th>Official Website</th><td><a href="https://www.mhc.tn.gov.in" target="_blank" rel="nofollow noopener">mhc.tn.gov.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">The Four Posts and Their Old Names</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Known Earlier As</th><th>Posts</th><th>Pay Scale</th></tr>
+<tr><td>Junior Transcriptor</td><td>Typist</td><td>113</td><td>Rs. 29,200 to 92,300</td></tr>
+<tr><td>Transport Assistant / Chauffeur</td><td>Driver</td><td>25</td><td>Rs. 29,200 to 92,300</td></tr>
+<tr><td>Photocopier Operator</td><td>Xerox Operator</td><td>4</td><td>Rs. 25,500 to 81,100</td></tr>
+<tr><td>Bearer</td><td>Bearer</td><td>1</td><td>Rs. 21,700 to 69,100</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The 113 typist posts are 95 new ones and 18 left over from earlier. We added up the rows of the table in the notice. This is how they are shared:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>Junior Transcriptor Posts</th></tr>
+<tr><td>General Turn</td><td>31</td></tr>
+<tr><td>BC (other than Muslims)</td><td>29</td></tr>
+<tr><td>BC (Muslims)</td><td>5</td></tr>
+<tr><td>MBC and DC</td><td>21</td></tr>
+<tr><td>SC</td><td>17</td></tr>
+<tr><td>SC (Arunthathiyar)</td><td>4</td></tr>
+<tr><td>ST</td><td>3</td></tr>
+<tr><td>Sports quota</td><td>3</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Inside these groups there are seats for women, ex-servicemen, people with disabilities and people who studied in Tamil medium. The small posts are narrow: the one Bearer seat is for BC (other than Muslims). The four Photocopier seats are one each for a General Turn person who is blind or has low vision, BC (other than Muslims), an MBC and DC woman, and an SC woman.</p>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You read and write Tamil well, and you have either the Higher Grade typing certificates or a car driving licence.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> If you do not know Tamil, the first part of the written exam will stop you. It is a Tamil test, and your other answers are checked only when you pass it.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Who Can Apply?</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>What You Need</th></tr>
+<tr><td>Junior Transcriptor</td><td>Any bachelor's degree, <strong>and</strong> the Government Technical Examination in Typewriting, Higher Grade, in Tamil and in English, <strong>and</strong> the Certificate Course in Computer on Office Automation</td></tr>
+<tr><td>Photocopier Operator</td><td>Any bachelor's degree</td></tr>
+<tr><td>Transport Assistant / Chauffeur</td><td>10th pass and a valid licence for light motor vehicles (LMV)</td></tr>
+<tr><td>Bearer</td><td>8th pass with two years of work as assistant cook, bearer or helper, <strong>or</strong> a hotel management or catering certificate with two years of work. You must read, write and speak Tamil and one more language</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">No computer certificate yet? You can still apply for Junior Transcriptor and pass that course during probation. A degree or diploma in Computer Science or Computer Engineering also takes its place. For the typing certificates there is no such help: you must already have both.</p>
+
+<p style="font-size:20px;line-height:1.9;">The notice does not ask drivers for any years of driving experience.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age Limit</h2>
+
+<p style="font-size:20px;line-height:1.9;">Your age is counted on <strong>1 July 2026</strong>. Everybody must be at least 18 on that day.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Who</th><th>Highest Age</th><th>You Must Be Born After</th></tr>
+<tr><td>SC, SC(A), ST, MBC and DC, BC, BCM of Tamil Nadu, and destitute widows</td><td>40</td><td>1 July 1986</td></tr>
+<tr><td>All others</td><td>35</td><td>1 July 1991</td></tr>
+<tr><td>People already in Madras High Court or Tamil Nadu Judicial Ministerial Service</td><td>50</td><td>1 July 1976</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">A note in the notice says that Tamil Nadu has raised the age limit for direct recruitment by five years. Do not add five more years to the table. Persons with a disability of 40 percent or more get up to 10 extra years. Ex-servicemen can apply up to 53 years in the reserved groups and 48 in the others.</p>
+
+<p style="font-size:20px;line-height:1.9;">One rule is easy to miss: people outside the reserved groups who already have five years of State or Central Government service cannot apply. Read that paragraph in the notice if it may touch you.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Application Fee</h2>
+
+<p style="font-size:20px;line-height:1.9;">The fee is <strong>Rs. 500 for each post</strong>, not for each form. If you choose Junior Transcriptor and Photocopier Operator, you pay Rs. 1,000. The money is not returned.</p>
+
+<p style="font-size:20px;line-height:1.9;">No fee is charged for SC, SC(A) and ST people of Tamil Nadu and Puducherry, for persons with a disability of 40 percent or more, and for destitute widows with the right certificate.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Selection: Which Marks Really Count?</h2>
+
+<p style="font-size:20px;line-height:1.9;">This is the part to understand before you plan your study. In every written exam the language part has only to be passed. It adds nothing to your rank.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Written Exam</th><th>Pass Marks</th><th>Next Test</th></tr>
+<tr><td>Junior Transcriptor</td><td>125 questions, 150 minutes</td><td>Tamil 20 of 50; Part B 30 of 75</td><td>Typing in English and Tamil, computer test</td></tr>
+<tr><td>Photocopier Operator</td><td>The same exam</td><td>The same</td><td>Practical work on a copier: 50 marks, pass with 20</td></tr>
+<tr><td>Transport Assistant / Chauffeur</td><td>125 questions, 150 minutes</td><td>Language 20 of 50; Part B 30 of 75</td><td>Driving test: 100 marks, pass with 40</td></tr>
+<tr><td>Bearer</td><td>75 questions, 90 minutes</td><td>Language 10 of 25; Part B 20 of 50</td><td>Skill test: 50 marks, pass with 20. Then an interview of 15 marks, pass with 5</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Part B for the first two posts has general knowledge, number and mental ability, reasoning and basic computer knowledge. Drivers get general knowledge, driving theory, traffic rules, vehicle repair and first aid. The notice does not say anything about negative marks.</p>
+
+<p style="font-size:20px;line-height:1.9;">About five people for each seat will be called to the typing or copier test, and up to ten for each driver seat.</p>
+
+<h3 style="font-size:22px;">An example with two typists</h3>
+
+<p style="font-size:20px;line-height:1.9;">Anitha and Bala are invented names. Both passed the Tamil part. The final list for Junior Transcriptor uses Part B and the skill test, together 350 marks by our own count.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Test</th><th>Most Marks</th><th>Anitha</th><th>Bala</th></tr>
+<tr><td>Tamil part (only to pass)</td><td>50</td><td>46</td><td>24</td></tr>
+<tr><td>Part B</td><td>75</td><td>44</td><td>50</td></tr>
+<tr><td>English typing</td><td>100</td><td>70</td><td>78</td></tr>
+<tr><td>Tamil typing</td><td>100</td><td>72</td><td>76</td></tr>
+<tr><td>Computer test</td><td>75</td><td>48</td><td>50</td></tr>
+<tr><td><strong>Total that counts</strong></td><td><strong>350</strong></td><td><strong>234</strong></td><td><strong>254</strong></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Bala is 22 marks behind in Tamil and still ends 20 marks ahead. Typing brings 200 of the 350 marks. So once your Tamil is safely above 20, every free hour belongs to the keyboard.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Prepare for the Typing Test</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Speed: 45 words a minute, in English and again in Tamil. Each test lasts 10 minutes, so that is about 450 words each time.</li>
+<li>You need 45 of 100 marks in each language. One weak language ends your chance.</li>
+<li>The Tamil test is typed on a computer with the font <strong>MCL Bharathi</strong> only. If you learned on another layout, change now and not in the last week.</li>
+<li>The computer test lasts 90 minutes: Open Office, Word, Excel, PowerPoint and DTP. You need 30 of 75 marks.</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">If You Live Outside Tamil Nadu</h2>
+
+<p style="font-size:20px;line-height:1.9;">You may apply, but only as an Unreserved candidate. That means the age limit of 35, the full fee, and no reservation, even if you have a category certificate from your own state. Forms that claim a category without the fee are rejected. The Tamil part stays the same for you. Only persons with disabilities can ask for General English in its place.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Use a desktop computer or a laptop. The court says that the form does not work properly on phones and tablets.</li>
+<li>Open mhc.tn.gov.in, go to the recruitment page and read the Common Instructions.</li>
+<li>Register. Registration alone is not an application.</li>
+<li>Choose your posts. One form is enough for more than one post, so do not send a second form.</li>
+<li>Upload your certificates, with proof for every claim: category, age, fee, Tamil medium.</li>
+<li>Check each line. After the final step nothing can be changed.</li>
+<li>Pay the fee by 28 January 2027 and save the form.</li>
+</ol>
+
+<div style="background:#fff4f0;border-left:4px solid #c0392b;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#a93226;margin-top:0;">Mistakes to Avoid</h3>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Letting a browsing centre fill in the form while you look away. The court does not accept its mistakes as an excuse.</li>
+<li>Forgetting an upload. A missing certificate can lead to rejection.</li>
+<li>Waiting for a letter. Dates and results come only on the website.</li>
+<li>Trusting anybody who promises a court job for money.</li>
+</ul>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>10th and degree certificates (8th for Bearer)</li>
+<li>Typing certificates, Higher Grade, Tamil and English</li>
+<li>Office Automation certificate, if you have it</li>
+<li>LMV driving licence for the driver post</li>
+<li>Community certificate from Tamil Nadu or Puducherry, if you claim it</li>
+<li>Tamil medium, disability, ex-serviceman or widow certificate, if it applies to you</li>
+<li>Experience certificate for Bearer</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">The certificates must be valid on 27 December 2026, the date of the notice. The notice does not give the file sizes, so look at the form for them.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Official Notification</td><td><a href="https://www.mhc.tn.gov.in/recruitment/docs/NOTIFICATION%20for%20Junior%20Transcriptor,%20Bearer,%20Transport%20Assistant%20-2026.pdf" target="_blank" rel="nofollow noopener">Open PDF</a></td></tr>
+<tr><td>Form, Common Instructions and Exam Dates</td><td><a href="https://www.mhc.tn.gov.in" target="_blank" rel="nofollow noopener">mhc.tn.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Do you know English shorthand as well? Then see the <a href="/jobs/gujarat-high-court-english-stenographer-2026.html">English Stenographer posts of the Gujarat High Court</a>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+
+<h3 style="font-size:22px;">1. I am 38 and belong to a BC community in Tamil Nadu. Am I too old?</h3>
+
+<p style="font-size:20px;line-height:1.9;">No. The limit for you is 40, counted on 1 July 2026.</p>
+
+<h3 style="font-size:22px;">2. I get selected for two posts. Can I choose?</h3>
+
+<p style="font-size:20px;line-height:1.9;">No. The court goes by the order in its notice: Junior Transcriptor, Photocopier Operator, driver, Bearer.</p>
+
+<h3 style="font-size:22px;">3. Is there an interview for typists?</h3>
+
+<p style="font-size:20px;line-height:1.9;">The notice names an interview only for the Bearer post.</p>
+
+<h3 style="font-size:22px;">4. Where will the exam be held?</h3>
+
+<p style="font-size:20px;line-height:1.9;">In Chennai or another place that the court decides. You cannot ask for a change, and no travel money is paid.</p>
+
+<h3 style="font-size:22px;">5. What does the sports quota ask for?</h3>
+
+<p style="font-size:20px;line-height:1.9;">It has three Junior Transcriptor seats for people who played in the named international events or won a medal in the National Games or National Championships. Their age limit is 45.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notification, read on 28 December 2026. The separate Common Instructions were not read for this page. Please match dates, fee and eligibility with the <a href="https://www.mhc.tn.gov.in/recruitment/docs/NOTIFICATION%20for%20Junior%20Transcriptor,%20Bearer,%20Transport%20Assistant%20-2026.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
 JOB_CONTENT["jkssb-sub-inspector-14-2026"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
