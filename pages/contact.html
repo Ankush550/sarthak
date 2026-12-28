@@ -127,10 +127,9 @@ applySEO({
       <label for="cMsg">Your Message *</label>
       <textarea id="cMsg" placeholder="Describe your query in detail..."></textarea>
     </div>
+    <input type="text" id="cWeb" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
     <button class="submit-btn" onclick="submitForm()">Send Message &rarr;</button>
-    <div class="success-msg" id="successMsg">
-      Your email app should open with this message. Press Send there to reach us.
-    </div>
+    <div class="success-msg" id="successMsg" role="status"></div>
   </div>
 
   <!-- Extra content for AdSense quality -->
@@ -168,29 +167,46 @@ renderTicker();
 renderFooter();
 renderCookieConsent();
 
+const CONTACT_MAIL = 'ankush.jain70146@gmail.com';
+
+// Sends the message straight to our inbox through formsubmit.co. If that fails, the visitor gets a link that opens the email app.
 async function submitForm() {
-  const name    = document.getElementById('cName').value.trim();
-  const email   = document.getElementById('cEmail').value.trim();
-  const phone   = document.getElementById('cPhone').value.trim();
-  const subject = document.getElementById('cSubject').value;
-  const msg     = document.getElementById('cMsg').value.trim();
-  
-  if (!name || !email || !subject || !msg) {
-    alert('Kripya sabhi required fields (* wale) bharen.');
-    return;
+  const val = id => document.getElementById(id).value.trim();
+  const name = val('cName'), email = val('cEmail'), phone = val('cPhone'), subject = val('cSubject'), msg = val('cMsg');
+  const btn = document.querySelector('.submit-btn'), box = document.getElementById('successMsg');
+  const show = text => { box.textContent = text; box.style.display = 'block'; };
+
+  if (!name || !email || !subject || !msg) return show('Please fill in all the fields marked with *.');
+  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return show('Please enter a valid email address.');
+
+  const label = btn.textContent;
+  btn.disabled = true;
+  btn.textContent = 'Sending...';
+  box.style.display = 'none';
+  const stop = new AbortController(), timer = setTimeout(() => stop.abort(), 20000);
+  try {
+    const res = await fetch('https://formsubmit.co/ajax/' + CONTACT_MAIL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify({ _subject: 'SarthakYojana: ' + subject, _replyto: email, _honey: val('cWeb'), name, email, phone: phone || 'Not given', subject, message: msg }),
+      signal: stop.signal
+    });
+    const data = await res.json();
+    if (!res.ok || String(data.success) !== 'true') throw new Error(data.message || 'not sent');
+    ['cName', 'cEmail', 'cPhone', 'cSubject', 'cMsg'].forEach(id => { document.getElementById(id).value = ''; });
+    show('Thank you! Your message has been sent. We will reply to your email address.');
+  } catch (e) {
+    show('Your message could not be sent from here. ');
+    const link = document.createElement('a');
+    link.href = 'mailto:' + CONTACT_MAIL + '?subject=' + encodeURIComponent('SarthakYojana - ' + subject) +
+      '&body=' + encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\nPhone: ' + (phone || 'Not given') + '\n\n' + msg);
+    link.textContent = 'Send it with your email app';
+    box.appendChild(link);
+  } finally {
+    clearTimeout(timer);
+    btn.disabled = false;
+    btn.textContent = label;
   }
-  
-  // Email validation
-  if (!/^[^@]+@[^@]+\.[^@]+$/.test(email)) {
-    alert('Please enter a valid email address.');
-    return;
-  }
-  
-  // Opens the visitor's own email app with the message filled in
-  window.location.href = 'mailto:ankush.jain70146@gmail.com' +
-    '?subject=' + encodeURIComponent('SarthakYojana - ' + subject) +
-    '&body=' + encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\nPhone: ' + (phone || 'N/A') + '\n\n' + msg);
-  document.getElementById('successMsg').style.display = 'block';
 }
 </script>
 </body>
