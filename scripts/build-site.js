@@ -266,7 +266,7 @@ ${daily.list.length ? `<div class="filter-row djf">${opt('level', 'All qualifica
 <script>(function(){var f=document.querySelectorAll('.djf select');function go(){var any=0;document.querySelectorAll('#djl section').forEach(function(s){var n=0;s.querySelectorAll('.dj').forEach(function(r){var ok=[].every.call(f,function(q){return !q.value||r.getAttribute('data-'+q.getAttribute('data-k'))===q.value;});r.hidden=!ok;if(ok)n++;});s.hidden=!n;any+=n;});document.getElementById('dj0').hidden=!!any;}f.forEach(function(q){q.onchange=go;});function show(r,on){var m=r.querySelector('.dm'),t=r.querySelector('.t');if(!m)return;m.hidden=on===undefined?!m.hidden:!on;t.setAttribute('aria-expanded',!m.hidden);}document.getElementById('djl')&&document.getElementById('djl').addEventListener('click',function(e){var r=e.target.closest('.dj'),a=e.target.closest('a');if(!r||e.target.closest('.dm')||String(getSelection()))return;if(a&&!a.classList.contains('t'))return;if(r.querySelector('.dm')){e.preventDefault();show(r);}else if(!a)location.href=r.querySelector('.t').href;});function hash(){var r=location.hash&&document.getElementById(location.hash.slice(1));if(r&&r.classList.contains('dj'))show(r,true);}hash();addEventListener('hashchange',hash);})();</script>` }));
 }
 
-// ---- 404 page: a brand-new entry whose page is not built yet still opens
+// ---- 404 page: no redirect to *-detail.html?id=, so a removed entry stays a plain 404 for Google
 const C404 = chrome('');
 write('404.html', `<!DOCTYPE html>
 <html lang="en">
@@ -276,14 +276,6 @@ write('404.html', `<!DOCTYPE html>
 <title>Page not found | SarthakYojana.in</title>
 <meta name="robots" content="noindex, follow">
 <link rel="stylesheet" href="/assets/style.css">
-<script>
-(function(){
-  var m = location.pathname.match(/^\\/(jobs|admit-card|result|answer-key)\\/([\\w-]+)\\.html$/);
-  if (!m) return;
-  var to = { jobs:'job-detail.html?id=', 'admit-card':'admit-card-detail.html?id=', result:'item-detail.html?type=result&id=', 'answer-key':'item-detail.html?type=answer&id=' };
-  location.replace('/pages/' + to[m[1]] + m[2]);
-})();
-</script>
 </head>
 <body>
 <div id="site-header">${C404.header}</div>
