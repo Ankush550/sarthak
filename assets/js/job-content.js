@@ -1,5 +1,358 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
+JOB_CONTENT["madras-high-court-junior-transcriptor-driver-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+
+<p style="font-size:20px;line-height:1.9;">The names on this notice are new, but the work is old. A <strong>Junior Transcriptor</strong> is a typist, a <strong>Transport Assistant / Chauffeur</strong> is a driver, and a <strong>Photocopier Operator</strong> is the old Xerox Operator. The Madras High Court has changed the names and is now filling <strong>143 posts</strong>.</p>
+
+<p style="font-size:20px;line-height:1.9;">The online form closes on <strong>27 January 2027</strong>. A degree holder who types in Tamil and English has the biggest chance here, with 113 posts. A driver who has passed the 10th has 25.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Employer</th><td>High Court of Madras</td></tr>
+<tr><th>Notification</th><td>No. 212 / 2026, dated 27 December 2026</td></tr>
+<tr><th>Total Posts</th><td>143, may go up or down</td></tr>
+<tr><th>Last Date for the Form</th><td><strong>27 January 2027</strong></td></tr>
+<tr><th>Last Date for the Fee</th><td>28 January 2027, online</td></tr>
+<tr><th>Fee</th><td>Rs. 500 for each post. SC, SC(A) and ST of Tamil Nadu or Puducherry, PwD and destitute widows: no fee</td></tr>
+<tr><th>Place of Work</th><td>Chennai, Madurai Bench, or the Judicial Academy centres in Chennai, Coimbatore and Madurai</td></tr>
+<tr><th>Official Website</th><td><a href="https://www.mhc.tn.gov.in" target="_blank" rel="nofollow noopener">mhc.tn.gov.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Four Posts and Their Pay</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Posts</th><th>Pay</th><th>Minimum Need</th></tr>
+<tr><td>Junior Transcriptor</td><td>113</td><td>Rs. 29,200 to 92,300 (Level 5)</td><td>Degree and typewriting</td></tr>
+<tr><td>Transport Assistant / Chauffeur</td><td>25</td><td>Rs. 29,200 to 92,300 (Level 5)</td><td>10th and LMV licence</td></tr>
+<tr><td>Photocopier Operator</td><td>4</td><td>Rs. 25,500 to 81,100 (Level 4)</td><td>Any degree</td></tr>
+<tr><td>Bearer</td><td>1</td><td>Rs. 21,700 to 69,100 (Level 3)</td><td>8th or catering course, with 2 years of work</td></tr>
+</table>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You can take a test in Tamil of 10th class level, and you have the typing certificates or the driving licence that your post asks for.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You do not know Tamil. The first part of every written paper is a Tamil test, and if you fail it, the second part is not even checked. Only persons with disabilities who studied in English medium may take English in its place.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Which Community Can Get Which Seat?</h2>
+
+<p style="font-size:20px;line-height:1.9;">The notice splits the posts into more than 40 small lines. We added them up. "Women" and "Tamil medium" are parts of the total, not extra seats.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>Junior Transcriptor</th><th>Driver</th></tr>
+<tr><td>General Turn (open to all)</td><td>31</td><td>7</td></tr>
+<tr><td>BC (other than Muslim)</td><td>29</td><td>8</td></tr>
+<tr><td>BC Muslim</td><td>5</td><td>0</td></tr>
+<tr><td>MBC and DC</td><td>21</td><td>5</td></tr>
+<tr><td>SC</td><td>17</td><td>3</td></tr>
+<tr><td>SC (Arunthathiyar)</td><td>4</td><td>1</td></tr>
+<tr><td>ST</td><td>3</td><td>1</td></tr>
+<tr><td>Sports quota</td><td>3</td><td>0</td></tr>
+<tr><td>Total</td><td>113</td><td>25</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Of the 113 Junior Transcriptor seats, 32 are for women and 22 are for people who studied in Tamil medium. Some seats are in both groups.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Look before you pay for the two small posts.</strong> The four Photocopier Operator seats are fixed like this: one General Turn seat for a person with blindness or low vision, one BC seat, one MBC/DC seat for a woman, and one SC seat for a woman. The only Bearer seat is for BC (other than Muslim). If you are in none of these groups, the Rs. 500 for that post buys you no seat.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Qualification for Each Post</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Junior Transcriptor:</strong> a bachelor's degree in any subject, and the Government Technical Examination in Typewriting, Higher Grade, in both Tamil and English. A certificate in Computer on Office Automation is also asked for. If you do not have it, you can still apply and earn it during probation. A degree or diploma in Computer Science or Computer Engineering takes its place.</li>
+<li><strong>Transport Assistant / Chauffeur:</strong> 10th pass or equal, with a valid LMV driving licence. The notice does not ask for years of driving work.</li>
+<li><strong>Photocopier Operator:</strong> a bachelor's degree in any subject.</li>
+<li><strong>Bearer:</strong> 8th pass with 2 years as assistant cook, bearer or helper, or a catering course with 2 years of work. You must read, write and speak Tamil and one more language.</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">You must have the qualification on the date of the notification, 27 December 2026.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age on 1 July 2026</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Candidate</th><th>Age</th><th>Born</th></tr>
+<tr><td>Unreserved, and all other states</td><td>18 to 34 years (35 not completed)</td><td>2 July 1991 to 1 July 2008</td></tr>
+<tr><td>SC, SC(A), ST, MBC/DC, BC, BCM and destitute widows</td><td>18 to 39 years (40 not completed)</td><td>2 July 1986 to 1 July 2008</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The upper limit is five years higher than before, by a Tamil Nadu government order of 30 October 2026. Persons with 40 percent or more disability can get up to 10 more years. Ex-servicemen have a limit of 48, or 53 in the reserved groups.</p>
+
+<p style="font-size:20px;line-height:1.9;">One rule is easy to miss. An unreserved candidate who already has 5 years of service in the State or Central Government cannot apply, even when the age is right.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Written Paper</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Part</th><th>Junior Transcriptor, Photocopier Operator</th><th>Driver</th><th>Bearer</th></tr>
+<tr><td>A: Tamil</td><td>50 questions, pass mark 20</td><td>50 questions, pass mark 20</td><td>25 questions, pass mark 10</td></tr>
+<tr><td>B: Main part</td><td>75 questions on general knowledge, aptitude, reasoning and basic computer, pass mark 30</td><td>75 questions on general knowledge, driving theory and traffic rules, pass mark 30</td><td>50 questions on hotel and catering work, pass mark 20</td></tr>
+<tr><td>Time</td><td>150 minutes</td><td>150 minutes</td><td>90 minutes</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Each question has one mark and you fill in an OMR sheet. Tamil marks only open the door. The call to the next stage comes from Part B alone. So a person with 21 in Tamil and 60 in Part B stands above a person with 48 in Tamil and 55 in Part B.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Typing Test: What 45 Words a Minute Means</h2>
+
+<p style="font-size:20px;line-height:1.9;">About five Junior Transcriptor candidates for each seat go to the skill test. It has three parts, and you must pass all of them:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Test</th><th>Time</th><th>Full Marks</th><th>Pass Mark</th></tr>
+<tr><td>English typing, 45 words a minute</td><td>10 minutes</td><td>100</td><td>45</td></tr>
+<tr><td>Tamil typing, 45 words a minute</td><td>10 minutes</td><td>100</td><td>45</td></tr>
+<tr><td>Computer: documents, sheets, slides</td><td>90 minutes</td><td>75</td><td>30</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Forty-five words a minute for ten minutes is about <strong>450 words</strong> in each language. Many people reach this speed for one minute and then slow down. Practise the full ten minutes, and count only what you typed without errors.</p>
+
+<p style="font-size:20px;line-height:1.9;">There is one more trap. Tamil has to be typed on the court's own computers in the <strong>MCL Bharathi</strong> font. If you learned on a typewriter or with a phone-style keyboard, start with this font now and not after the result of the written exam.</p>
+
+<p style="font-size:20px;line-height:1.9;">Drivers take a practical driving test of 100 marks, with 40 to pass. Photocopier Operators take a skill test of 50 marks, with 20 to pass. For these three posts, the final list adds Part B and the skill or practical test. For the Bearer, it is the skill test and a short viva.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Sit at a <strong>desktop or laptop</strong>. The court says the form does not work with a phone or a tablet.</li>
+<li>Register afresh on mhc.tn.gov.in. An old user ID from an earlier court recruitment will not work.</li>
+<li>Choose all the posts you want in the same form. You cannot add or remove a post after you press Submit.</li>
+<li>Upload the photo (JPG, 20 to 50 KB), the signature (JPG, under 20 KB) and each certificate as a grey PDF under 200 KB.</li>
+<li>Pay Rs. 500 for each post by card, net banking or UPI. Do not press Back while the payment is running.</li>
+<li>Save the form and the payment receipt. Hall tickets come only on the website, at least a week before the exam.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">Two posts cost Rs. 1,000 and three cost Rs. 1,500. The fee does not come back.</p>
+
+<div style="background:#fff4f0;border-left:4px solid #c0392b;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#a93226;margin-top:0;">For Candidates from Other States</h3>
+<ul style="font-size:18px;line-height:1.8;">
+<li>You can apply, but only as "Unreserved Category", even if you are SC, ST or OBC at home.</li>
+<li>The upper age is then 35, with no relaxation for your community.</li>
+<li>You pay the full fee. A form that claims a community without the fee is rejected.</li>
+<li>The Tamil test is the same for you.</li>
+</ul>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents to Scan</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Photo ID, for example Aadhaar, PAN or voter ID</li>
+<li>10th and 12th mark sheets, and the transfer certificate</li>
+<li>Degree certificate</li>
+<li>Typewriting certificates in Tamil and English, for Junior Transcriptor</li>
+<li>Driving licence, for the driver post</li>
+<li>Community certificate, if you claim a reserved seat</li>
+<li>Tamil medium certificate in the court's format (Annexure D), if you claim that quota</li>
+<li>Two character certificates in the format of Annexure A</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online</td><td><a href="https://www.mhc.tn.gov.in" target="_blank" rel="nofollow noopener">mhc.tn.gov.in</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://www.mhc.tn.gov.in/recruitment/docs/NOTIFICATION%20for%20Junior%20Transcriptor,%20Bearer,%20Transport%20Assistant%20-2026.pdf" target="_blank" rel="nofollow noopener">Open PDF</a></td></tr>
+<tr><td>Common Instructions</td><td><a href="https://www.mhc.tn.gov.in/recruitment/docs/COMMON%20INSTRUCTION%20TO%20THE%20CANDIDATES-Junior%20Transcriptor,%20Bearer,%20Transport%20Assistant%20-2026.pdf" target="_blank" rel="nofollow noopener">Open PDF</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">More court work is open for people with a skill: see the <a href="/jobs/gujarat-high-court-english-stenographer-2026.html">Gujarat High Court English Stenographer posts</a>, open until 20 January 2027.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. I have a degree but no typing certificate. What can I apply for?</h3>
+
+<p style="font-size:20px;line-height:1.9;">Not for Junior Transcriptor. A plain degree fits only the Photocopier Operator post, and its four seats are fixed for certain groups, as shown above.</p>
+
+<h3 style="font-size:22px;">2. Is Lower Grade typewriting enough?</h3>
+
+<p style="font-size:20px;line-height:1.9;">No. The notice asks for Higher Grade in Tamil and in English.</p>
+
+<h3 style="font-size:22px;">3. Is there a negative mark?</h3>
+
+<p style="font-size:20px;line-height:1.9;">We found no such rule in the parts of the notice and the instructions that we could read. Check the instructions on your hall ticket.</p>
+
+<h3 style="font-size:22px;">4. When is the exam?</h3>
+
+<p style="font-size:20px;line-height:1.9;">The date is not given yet. The written exam will be in Chennai, or also in other places if the court decides so.</p>
+
+<h3 style="font-size:22px;">5. I am a driver without experience. Can I apply?</h3>
+
+<p style="font-size:20px;line-height:1.9;">Yes. The notice asks for the 10th and a valid LMV licence. But the practical test has 100 marks, so your driving must be good.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notification, read on 28 December 2026. Please match dates, fee and eligibility with the <a href="https://www.mhc.tn.gov.in/recruitment/docs/NOTIFICATION%20for%20Junior%20Transcriptor,%20Bearer,%20Transport%20Assistant%20-2026.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
+JOB_CONTENT["apcrda-infrastructure-planner-14-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+
+<p style="font-size:20px;line-height:1.9;">For most government jobs you send certificates. For this one you also send <strong>ten pages of your own work</strong>. APCRDA, the authority that is building Amaravati, wants 10 planners on contract, and it will test them on its own project data.</p>
+
+<p style="font-size:20px;line-height:1.9;">Pay goes from <strong>Rs. 1,00,000 to Rs. 2,50,000 a month</strong>. The online form is open from 27 December 2026 to <strong>9 January 2027</strong>. This is a job for a small group: civil engineers and planners who also hold a master's in infrastructure planning.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Employer</th><td>Andhra Pradesh Capital Region Development Authority (APCRDA)</td></tr>
+<tr><th>Notification</th><td>No. 14/2026, dated 18 December 2026</td></tr>
+<tr><th>Section</th><td>Infrastructure Planning, Urban Services Division</td></tr>
+<tr><th>Posts</th><td>10, on contract</td></tr>
+<tr><th>Form Open</th><td>27 December 2026 to <strong>9 January 2027</strong></td></tr>
+<tr><th>Age</th><td>Not more than 44 years on 18 December 2026</td></tr>
+<tr><th>Place of Work</th><td>Amaravati, with site duty in the capital region</td></tr>
+<tr><th>Official Website</th><td><a href="https://crda.ap.gov.in" target="_blank" rel="nofollow noopener">crda.ap.gov.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Posts, Pay and Experience</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Posts</th><th>Pay a Month</th><th>Work Needed</th><th>Contract</th></tr>
+<tr><td>Principal Planner</td><td>1</td><td>Rs. 2,50,000</td><td>12 years</td><td>2 years</td></tr>
+<tr><td>Senior Planner</td><td>1</td><td>Rs. 2,00,000</td><td>10 years</td><td>2 years</td></tr>
+<tr><td>Associate Planner</td><td>4</td><td>Rs. 1,50,000</td><td>5 years</td><td>1 year</td></tr>
+<tr><td>Assistant Planner</td><td>4</td><td>Rs. 1,00,000</td><td>2 years</td><td>1 year</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The pay is one fixed amount. There are no other allowances, except travel on official duty. Experience is counted up to the closing date, 9 January 2027. All contracts can be renewed if the work is good.</p>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You have a four-year degree in civil engineering or planning, <strong>and</strong> a master's in infrastructure planning, <strong>and</strong> you use design or GIS software at work.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You have only a B.Tech, or a master's in another subject. The notice asks for the infrastructure planning master's for all posts and names no other subject in its place. It is also contract work, with no right to a regular post.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Pick Your Seat by the Software You Know</h2>
+
+<p style="font-size:20px;line-height:1.9;">The eight Associate and Assistant posts are eight different seats, each with its own tools. Part of the test is done in these programs, so this table matters more than the name of the post:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Seat</th><th>Field</th><th>Main Tools Named</th></tr>
+<tr><td>Associate 3A</td><td>Bridges and structures</td><td>Revit, Navisworks, Robot Structural Analysis; reading MIDAS or STAAD.Pro models</td></tr>
+<tr><td>Associate 3B</td><td>Roads and utility corridors</td><td>Civil 3D, Navisworks, Forma, Solibri</td></tr>
+<tr><td>Associate 3C</td><td>Flood, drainage and water</td><td>HEC-RAS 2D, SWMM, EPANET, ArcGIS Pro</td></tr>
+<tr><td>Associate 3D</td><td>Buildings and campus</td><td>Revit, Navisworks, Solibri</td></tr>
+<tr><td>Assistant 4A</td><td>Bridges, survey and as-built checks</td><td>DGPS, total station, ReCap Pro, Civil 3D, Pix4D</td></tr>
+<tr><td>Assistant 4B</td><td>Roads and GIS</td><td>ArcGIS Pro, GeoBIM, FME, Python, Civil 3D</td></tr>
+<tr><td>Assistant 4C</td><td>Flood files and versions</td><td>Forma Data Management, AutoCAD, Excel, HEC-RAS</td></tr>
+<tr><td>Assistant 4D</td><td>Building data and dashboards</td><td>Forma admin, Autodesk APIs, Power BI, Python, Revit</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">You can apply for <strong>up to two seats</strong>, with a separate form for each. Choose two that share tools. For example, 3A and 3D both use Revit and Navisworks. A person who works with ArcGIS and Python all day fits 4B better than 4D.</p>
+
+<p style="font-size:20px;line-height:1.9;">Seats with Revit, Civil 3D or Navisworks expect an Autodesk Certified Professional certificate, or an equal one. If you are selected without it, you have six months after joining to get it. Without it, the contract is not renewed.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How the Marks Are Given</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Stage</th><th>Principal and Senior</th><th>Associate and Assistant</th></tr>
+<tr><td>Check of the form and work sample</td><td>30</td><td>20</td></tr>
+<tr><td>Written technical test</td><td>None</td><td>30</td></tr>
+<tr><td>Practical on APCRDA data (or a case for the senior posts)</td><td>40</td><td>30</td></tr>
+<tr><td>Interview</td><td>30</td><td>20</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The first stage is scored out of 100 and then scaled down:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>What They Look At</th><th>Marks</th></tr>
+<tr><td>Planning relevance of your work</td><td>25</td></tr>
+<tr><td>Skill for the seat</td><td>20</td></tr>
+<tr><td>Software certificates</td><td>20</td></tr>
+<tr><td>Qualification</td><td>15</td></tr>
+<tr><td>Academic record</td><td>10</td></tr>
+<tr><td>Evidence</td><td>10</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">What a Certificate Is Worth: Our Example</h2>
+
+<p style="font-size:20px;line-height:1.9;">Take a candidate for Associate Planner. Software certificates carry 20 of the 100 screening marks. The stage counts for 20 in the final total, so full marks for certificates bring <strong>4 final marks</strong>. The practical test alone has 30. An Autodesk or Esri certificate helps, but practice with real project files counts for more.</p>
+
+<p style="font-size:20px;line-height:1.9;">For the Principal and Senior posts the stage counts for 30, so the same certificates are worth up to 6 final marks. For these two posts the notice also names ISO 19650, the standard for building information.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Make the Ten Pages Count</h2>
+
+<p style="font-size:20px;line-height:1.9;">This part is our advice, not a rule of the notice. The rule is only that the sample has up to 10 pages and that you made it yourself.</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Take one project that belongs to the field of your seat, not a mix of five.</li>
+<li>Page 1: the problem, your role and the result, in simple words.</li>
+<li>Then show your own drawings, model views or maps, each with one line on what you decided.</li>
+<li>Leave out work that your employer keeps secret, or ask for permission first.</li>
+<li>Be ready to explain every page, because the sample is scored.</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open crda.ap.gov.in and go to the careers tab.</li>
+<li>Choose your seat by its code, for example IP-3B, and fill in the form.</li>
+<li>Add your resume. For each project write its value, the employer, the dates and your own role.</li>
+<li>Upload the certificates, the experience letters and the work sample.</li>
+<li>Give two referees who have agreed to be contacted. They are checked before the appointment.</li>
+<li>For a second seat, send a second form.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">The parts of the notice that we could read name no application fee. If the form asks for one, check it with the recruitment office: 0863-2000253, on working days from 10 AM to 5 PM, or recruitment@apcrda.org.</p>
+
+<div style="background:#fff4f0;border-left:4px solid #c0392b;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#a93226;margin-top:0;">Before You Say Yes</h3>
+<ul style="font-size:18px;line-height:1.8;">
+<li>The Principal Planner contract is renewed only if the serving Senior Planner is not promoted to that post.</li>
+<li>During the contract you may not work for any consultant or contractor of APCRDA.</li>
+<li>All work and data belong to APCRDA, and you sign a promise of secrecy.</li>
+<li>Either side can end the contract with one month's notice or pay.</li>
+<li>APCRDA can cancel the notice or change the number of posts. No travel money is paid for the test.</li>
+</ul>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Documents</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Degree and master's certificates</li>
+<li>Experience certificates</li>
+<li>Resume with the project details</li>
+<li>Work sample, up to 10 pages</li>
+<li>Names of two referees</li>
+<li>Software certificates, if you have them</li>
+<li>No-objection certificate, if you are in service and did not apply through your office</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online (careers tab)</td><td><a href="https://crda.ap.gov.in" target="_blank" rel="nofollow noopener">crda.ap.gov.in</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://crda.ap.gov.in/apcrdacommuni/Media/APCRDADOCS/Careers/Notifications/ce7dbad1a05f41e49fc724086b71af5e.pdf" target="_blank" rel="nofollow noopener">Open PDF</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">A civil engineer without this master's can look at the <a href="/jobs/alhw-junior-engineer-recruitment-2026.html">ALHW Junior Engineer posts</a>, open until 7 January 2027.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:22px;">1. I have an M.Tech in Structural Engineering. Can I apply?</h3>
+
+<p style="font-size:20px;line-height:1.9;">The notice asks for a master's in infrastructure planning and does not name other subjects. Ask the recruitment office before you spend time on the form.</p>
+
+<h3 style="font-size:22px;">2. Can people from other states apply?</h3>
+
+<p style="font-size:20px;line-height:1.9;">The parts of the notice that we could read name no home state rule. They also do not explain community reservation. Ask the office if this matters for you.</p>
+
+<h3 style="font-size:22px;">3. I am 45. Is there any relaxation?</h3>
+
+<p style="font-size:20px;line-height:1.9;">The notice points to G.O. Ms. No. 187 of 14 September 2026 for relaxation, but does not print the details.</p>
+
+<h3 style="font-size:22px;">4. Can this become a permanent job?</h3>
+
+<p style="font-size:20px;line-height:1.9;">No such right is given. The notice says that the work is purely contractual.</p>
+
+<h3 style="font-size:22px;">5. Who holds the test?</h3>
+
+<p style="font-size:20px;line-height:1.9;">APCRDA itself. An institute such as an IIT, an SPA or CEPT may hold the written test for it.</p>
+
+<p style="font-size:15px;color:#555;">Details on this page are based on the official notification, read on 28 December 2026. Please match dates, fee and eligibility with the <a href="https://crda.ap.gov.in/apcrdacommuni/Media/APCRDADOCS/Careers/Notifications/ce7dbad1a05f41e49fc724086b71af5e.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+`;
+
 JOB_CONTENT["jkssb-sub-inspector-14-2026"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
