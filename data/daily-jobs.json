@@ -1158,7 +1158,7 @@
   "level": "Other",
   "state": "Dadra and Nagar Haveli and Daman and Diu",
   "last": "2026-12-31",
-  "note": "Applications are taken from 21 to 31 December. We could not open the detailed notice, so qualification, age, pay and fee are not shown here. Read it before you apply.",
+  "note": "The last date was 21 December and is now extended to 31 December 2026. The file we could read is only this extension notice. Qualification, age, pay, fee and the way to apply are in the first advertisement of December 2026, which we have not read; look for it on ddd.gov.in before you apply.",
   "link": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2026/12/202612211382091362.pdf"
  },
  {
@@ -1176,13 +1176,17 @@
  {
   "id": "daman-college-assistant-professor-arts-2026-12",
   "added": "2026-12-25",
-  "title": "Government College Daman Assistant Professor (Arts), six months",
+  "title": "Government College Daman Assistant Professor (English), six months",
   "org": "Directorate of Higher and Technical Education, DNH and DD",
-  "need": "See the official notice",
-  "level": "Other",
+  "posts": 1,
+  "need": "Master's degree with at least 55% marks, and NET, SET or SLET. A Ph.D. under the UGC 2009 rules is accepted in place of NET",
+  "level": "PG",
   "state": "Dadra and Nagar Haveli and Daman and Diu",
   "last": "2027-01-06",
-  "note": "We could not open the detailed notice, so qualification, age, pay and fee are not shown here. Read it before you apply.",
+  "age": "Not more than 35 years on the date of the advertisement (22 December 2026)",
+  "pay": "Rs 50,000 a month, fixed",
+  "apply": "On paper. Fill in the form at the end of the notice and send it with self-attested copies to Government College, Bhenslore-Kunta Road, Daman 396210. It must arrive by 5 pm on 6 January 2027",
+  "note": "Short-term contract with no right to a permanent post. The interview list, date and place will only be on ddd.gov.in and govtcollegedaman.ac.in; no letter comes by post. No fee is mentioned in the notice.",
   "link": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2026/12/202612221108730425.pdf"
  },
  {

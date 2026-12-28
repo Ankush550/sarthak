@@ -46,7 +46,7 @@ const RESULTS_DATA = [
     "resultPdf": "../assets/notifications/hssc-revised-result-2026.pdf",
     "image": "HSSC.jpeg",
     "featured": true,
-    "isNew": true,
+    "isNew": false,
     "status": "Released",
     "advertisementNo": "13/2024, 02/2026 & 04/2026",
     "nextStage": [
@@ -112,7 +112,7 @@ const RESULTS_DATA = [
     "notificationPdf": "https://uppbpb.gov.in",
     "image": "UPHOME.jpeg",
     "featured": true,
-    "isNew": true,
+    "isNew": false,
     "status": "Released",
     "nextStage": [
       "Document Verification (DV)",
@@ -158,7 +158,7 @@ const RESULTS_DATA = [
     "officialLink": "https://aphc.gov.in",
     "notificationPdf": "../assets/notifications/ap-high-court-result-2026.pdf",
     "posts": "Junior Assistant, Office Subordinate, Process Server, Examiner, Field Assistant, Record Assistant",
-    "isNew": true,
+    "isNew": false,
     "status": "released"
   }
 ];
