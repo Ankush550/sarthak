@@ -31,8 +31,13 @@ Everything on the website is in simple English, for readers in all of India.
 - First try the official notice. If it cannot be opened, the job still goes into this list, with the facts that a listing site (for example freejobalert.com) gives. Write them in your own words, never copy its sentences, and never link to it.
 - `link` is the official PDF or official website that the listing names. `note` must end with: "We could not open the official notice ourselves. These details are as reported by a job portal, so match them with the notice before you apply."
 - Leave the job out if the listing gives no last date, gives two different ones, or calls it tentative; if it is only for serving staff; or if it is a private job.
-- No full page (`/jobs/<id>.html`) from a listing site. When the notice can be read later, correct the entry, take the note out and write the page.
-- Admit cards, results and answer keys that are known only from a listing site go into the three list pages `admit-cards-out-january-2027`, `results-december-2026` and `answer-keys-december-2026` (a new one for a new month), never into a page of their own. These list pages carry `"noindex": true` and the "Please note" paragraph. Take out rows whose date is over.
+- **Full page too** (Ankush, 28 December 2026: "always full update, full details"): every such job also gets its own page, if the article of the listing site gives enough facts (posts, qualification, last date and at least two of age, fee, pay, selection, way to apply). The same for admit cards, results and answer keys. Rules for these pages:
+  - `"noindex": true` in the data file. Then the page is on the website but not in Google, so it cannot harm the AdSense review.
+  - The "Please note: we could not open the official notice ourselves..." paragraph before the first heading, and the small line at the end. Copy both from `uiic-assistant-2026-27` (job) or `jk-bank-po-prelims-admit-card-2026` (exam).
+  - Own words, own order, 300 to 500 useful words, one part that helps only for this job or exam (an example, a table of days, what to do first). Never the sentences or pictures of the listing site, never a link to it. Leave out what it does not give, and do not write "the notice says" for something we did not read in the notice.
+  - Banner, `"page"` in the short list, social text and social picture as for every page.
+  - When the official notice can be read later: check every fact, correct it, take out the note and `noindex`, and bring the page to at least 700 words.
+- If the article gives too little, the job stays in the short list only, and an exam becomes one row in the list pages `admit-cards-out-january-2027`, `results-december-2026` or `answer-keys-december-2026` (a new one for a new month; also `noindex` and with the note). Rows of exams that have a page here link to it. Take out rows whose date is over.
 - In tables, put the official link on the name of the exam, so that the table fits on a phone of 390 px.
 
 ## Telling Google about new job pages

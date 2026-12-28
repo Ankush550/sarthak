@@ -1,4 +1,162 @@
 const ANSWER_KEY_CONTENT = {};
+ANSWER_KEY_CONTENT["up-tgt-2026-answer-key"] = `
+<div class="article-meta">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p>UPESSC has opened the <strong>first answer key of the TGT exam</strong> of 23 and 24 December 2026. You see it after the login, together with a way to object. There is no open PDF for everybody.</p>
+
+<p>The time ends on <strong>1 January 2027 at 11:59 PM</strong>. Each question costs Rs. 100.</p>
+
+<p><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2>Key Facts</h2>
+
+<table class="detail-table">
+<tr><th>Point</th><th>Detail</th></tr>
+<tr><td>Exam</td><td>TGT 2026, Advertisement 07/2026</td></tr>
+<tr><td>Dates</td><td>23 and 24 December 2026</td></tr>
+<tr><td>Key</td><td>Since 25 December 2026, 2 PM</td></tr>
+<tr><td>Objections</td><td>Until 1 January 2027, 11:59 PM</td></tr>
+<tr><td>Fee</td><td>Rs. 100 for each question</td></tr>
+<tr><td>Kind of key</td><td>First version. It can change</td></tr>
+</table>
+
+<h2>How to Log In</h2>
+
+<ol>
+<li>Go to upessc.up.gov.in and open the link for the TGT key.</li>
+<li>Enter your 10-digit roll number.</li>
+<li>Enter the date of birth <strong>without spaces or lines</strong>: day, month, year. For 5 August 1998 you type 05081998.</li>
+<li>Save the key and your answers as a PDF or as pictures.</li>
+</ol>
+
+<p>If the login fails, first check the date of birth. Many people type 5898 or put lines between the numbers.</p>
+
+<h2>Which Questions Are Worth Rs. 100?</h2>
+
+<table class="detail-table">
+<tr><th>Your doubt</th><th>Good idea?</th></tr>
+<tr><td>The UP Board or NCERT book gives another answer</td><td>Yes</td></tr>
+<tr><td>Two options are right</td><td>Yes, with proof for both</td></tr>
+<tr><td>The question itself has a mistake in the print</td><td>Yes</td></tr>
+<tr><td>Hindi and English version say different things</td><td>Yes, attach both lines</td></tr>
+<tr><td>"My coaching said something else"</td><td>No</td></tr>
+</table>
+
+<p>In TGT subjects such as Hindi, Sanskrit and Art, books often disagree. Then the book of the board counts more than a guide book from the market. Give the class, the chapter and the page.</p>
+
+<h2>How to Object</h2>
+
+<ol>
+<li>Choose the question number.</li>
+<li>Enter the answer that you think is right.</li>
+<li>Attach the page of the book.</li>
+<li>Pay Rs. 100 for this question.</li>
+<li>Look at the summary at the end. <strong>An objection without payment is not read.</strong></li>
+</ol>
+
+<p>On the last evening the payment page is often slow. Finish by 31 December and enjoy the new year.</p>
+
+<h2>Work Out Your Marks</h2>
+
+<p>Write three numbers on paper: right, wrong and empty. Do it two times. Then compare them with friends of the same subject and category, not with a "cut-off" from a video. UPESSC has published no cut-off yet, and numbers for other subjects tell you nothing.</p>
+
+<h2>For People From the 2021 Court Case</h2>
+
+<p>The exam on <strong>2 January 2027</strong> and the document check for petitioners of the 2021 advertisement are separate things. If you are one of them, read the notices with "01/2021" on the same website.</p>
+
+<h2>What Comes Next</h2>
+
+<p>Experts look at the objections. After that a final key and the result follow. We found no date for either.</p>
+
+<h2>Official Links</h2>
+<table class="detail-table">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Answer key</td><td><a href="https://upessc.up.gov.in/" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Official website</td><td><a href="https://upessc.up.gov.in" target="_blank" rel="nofollow noopener">upessc.up.gov.in</a></td></tr>
+</table>
+
+<p><small>Written on 28 December 2026 with details from a job portal, because the official notice did not open for us. The official website is final.</small></p>
+`;
+ANSWER_KEY_CONTENT["cgssb-assistant-teacher-lsat26-answer-key"] = `
+<div class="article-meta">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p>The Chhattisgarh Staff Selection Board has put up the <strong>model answers of the Assistant Teacher exam (LSAT26)</strong> held on 6 December 2026. They are an open PDF for the sets A, B, C and D, so you need no login to look.</p>
+
+<p>You can object online until <strong>4 January 2027, 3:00 PM</strong>. It costs Rs. 50 for each question.</p>
+
+<p><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2>Key Facts</h2>
+
+<table class="detail-table">
+<tr><th>Point</th><th>Detail</th></tr>
+<tr><td>Exam</td><td>Assistant Teacher, code LSAT26</td></tr>
+<tr><td>Date</td><td>6 December 2026</td></tr>
+<tr><td>Model answers</td><td>28 December 2026</td></tr>
+<tr><td>Objections</td><td>Until 4 January 2027, 3:00 PM</td></tr>
+<tr><td>Fee</td><td>Rs. 50 for each question</td></tr>
+<tr><td>How</td><td>Only online, in your candidate profile</td></tr>
+</table>
+
+<h2>Check Your Answers in 20 Minutes</h2>
+
+<ol>
+<li>Open the PDF with the button above.</li>
+<li>Find the set that stands on your question booklet.</li>
+<li>Go through the numbers with your copy of the answer sheet.</li>
+<li>Put a star next to each question where you doubt the board and not yourself.</li>
+<li>Look up only the starred ones in the textbook.</li>
+</ol>
+
+<p>Most people find two or three stars. More than ten often means that you read the wrong set.</p>
+
+<h2>How to Object</h2>
+
+<ol>
+<li>Log in to your profile with mobile number and password.</li>
+<li>Open the tab for claims and objections (Dava-Aapatti).</li>
+<li>Read the short manual there.</li>
+<li>Choose the question and write your reason.</li>
+<li>Upload the proof. <strong>Without proof an objection is "completely invalid"</strong>, says the board.</li>
+<li>Pay Rs. 50 and download the receipt.</li>
+</ol>
+
+<p>A letter, an email or a visit to the office does not count.</p>
+
+<h2>Good Proof for a Primary School Exam</h2>
+
+<table class="detail-table">
+<tr><th>Subject</th><th>Where to look</th></tr>
+<tr><td>Hindi, maths, environment</td><td>SCERT Chhattisgarh books, class 1 to 8</td></tr>
+<tr><td>How children learn</td><td>D.El.Ed books of SCERT</td></tr>
+<tr><td>Chhattisgarh knowledge</td><td>State government publications</td></tr>
+<tr><td>Law and policy</td><td>The text of the act or policy itself</td></tr>
+</table>
+
+<p>Photograph the cover, the page with the year, and the page with the answer. Put all three into one file and mark the line.</p>
+
+<h2>Is Rs. 50 Well Spent?</h2>
+
+<p>If you are right, the key changes for everybody with this question. You gain, but so do the others. The effect is biggest when many people chose the answer of the board and you did not. If nearly everybody marked the same as you, your rank changes little, although your marks go up.</p>
+
+<h2>After 4 January</h2>
+
+<p>Subject experts decide, and their word is final. The board does not write to each person. A final version and the result come later on the same website. No date is given.</p>
+
+<h2>Official Links</h2>
+<table class="detail-table">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Answer key</td><td><a href="https://cgssb.cgstate.gov.in/uploads/pdfs/1798445331902-476346894.pdf" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Official notice</td><td><a href="https://cgssb.cgstate.gov.in/uploads/pdfs/1798445344404-275606437.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Official website</td><td><a href="https://cgssb.cgstate.gov.in" target="_blank" rel="nofollow noopener">cgssb.cgstate.gov.in</a></td></tr>
+</table>
+
+<p><small>Written on 28 December 2026 with details from a job portal, because the official notice did not open for us. The official website is final.</small></p>
+`;
 ANSWER_KEY_CONTENT["answer-keys-december-2026"] = `
 <div class="article-meta">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
@@ -14,8 +172,8 @@ ANSWER_KEY_CONTENT["answer-keys-december-2026"] = `
 <tr><td><a href="/answer-key/supreme-court-junior-court-attendant-answer-key-2026.html">Supreme Court Junior Court Attendant</a></td><td>29 December, 11:55 PM</td><td>Rs. 100</td></tr>
 <tr><td><a href="/answer-key/htet-2026-answer-key.html">HTET 2026</a></td><td>30 December, 5 PM</td><td>Rs. 1,000</td></tr>
 <tr><td><a href="https://msuniversity.ac.in/" target="_blank" rel="nofollow noopener">MSU Saharanpur Assistant Professor</a></td><td>31 December, 12 noon</td><td>None mentioned</td></tr>
-<tr><td><a href="https://upessc.up.gov.in/" target="_blank" rel="nofollow noopener">UP TGT 2026, Advt 07/2026</a></td><td>1 January, 11:59 PM</td><td>Rs. 100</td></tr>
-<tr><td><a href="https://cgssb.cgstate.gov.in/" target="_blank" rel="nofollow noopener">CGSSB Assistant Teacher (LSAT26)</a></td><td>4 January, 3 PM</td><td>Rs. 50</td></tr>
+<tr><td><a href="/answer-key/up-tgt-2026-answer-key.html">UP TGT 2026, Advt 07/2026</a></td><td>1 January, 11:59 PM</td><td>Rs. 100</td></tr>
+<tr><td><a href="/answer-key/cgssb-assistant-teacher-lsat26-answer-key.html">CGSSB Assistant Teacher (LSAT26)</a></td><td>4 January, 3 PM</td><td>Rs. 50</td></tr>
 <tr><td><a href="https://jac.jharkhand.gov.in/jac/" target="_blank" rel="nofollow noopener">JTET 2026, Jharkhand</a></td><td>Expected 30 December to 11 January, not confirmed</td><td>Not announced</td></tr>
 </table>
 <h2>Keys You Can Only Look At</h2>

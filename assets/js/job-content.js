@@ -1,5 +1,1343 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
+JOB_CONTENT["uiic-assistant-2026-27"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">United India Insurance is a government company. It is taking <strong>400 Assistants</strong> in 27 states and union territories. Any degree is enough, but you must know the language of the state in which you apply.</p>
+
+<p style="font-size:20px;line-height:1.9;">The form is open from 26 December 2026 to <strong>14 January 2027</strong>. The fee has to be paid by the same day.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Choose Your State With Care</h2>
+
+<p style="font-size:20px;line-height:1.9;">You can apply for one state, and you must be able to read, write and speak its language. There is a language test later. These three states have almost half of all posts:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>State</th><th>Posts</th></tr>
+<tr><td>Tamil Nadu</td><td>83</td></tr>
+<tr><td>Kerala</td><td>58</td></tr>
+<tr><td>Rajasthan</td><td>51</td></tr>
+<tr><td>All others together</td><td>208</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Somebody from Rajasthan who knows Hindi has a clear choice. If your mother tongue is spoken in two states, compare the number of posts of your own category in both before you decide.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Who Can Apply</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Degree in any subject, passed by <strong>30 November 2026</strong></li>
+<li>21 to 30 years on 30 November 2026; more for SC, ST, OBC and persons with disability under the government rules</li>
+<li>Knowledge of the regional language</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">If your final result came in December 2026, you cannot apply this time.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Fee</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Fee</th></tr>
+<tr><td>SC, ST, PwBD, permanent UIIC staff</td><td>Rs. 250 + GST</td></tr>
+<tr><td>All others</td><td>Rs. 1,000 + GST</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">With 18% GST this makes about Rs. 295 or Rs. 1,180. The fee does not come back.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Selection</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>First exam (prelims), planned for <strong>20 February 2027</strong></li>
+<li>Main exam, date not announced</li>
+<li>Test of the regional language</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">The admit card comes about 7 days before each exam. From the last day of the form you have about five weeks until the first exam, so start with speed in arithmetic and reasoning now and leave insurance knowledge for the main exam.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Pay</h2>
+
+<p style="font-size:20px;line-height:1.9;">The basic pay starts at <strong>Rs. 36,290</strong> and goes up to Rs. 1,00,865. In a big city the first salary is about Rs. 50,000 a month in all.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open the form on the IBPS website with the link below.</li>
+<li>Register with your own email and mobile number. Both must work until the end of 2027.</li>
+<li>Choose the state and the category. Check them twice.</li>
+<li>Upload your photo, signature and everything else the form asks for.</li>
+<li>Pay and save the receipt. You can print the form until 29 January 2027.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Form, Careers page</td><td><a href="https://ibpsreg.ibps.in/uiiclajul26/" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Official notice</td><td><a href="https://uiic.co.in/web/sites/default/files/Recruitment_UiiC/Uiic-assistant-notification-2026.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Official website</td><td><a href="https://uiic.co.in" target="_blank" rel="nofollow noopener">uiic.co.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 28 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+JOB_CONTENT["tnpsc-combined-technical-services-1166-posts"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">TNPSC fills <strong>1,166 technical posts without an interview</strong>. 948 of them are at TNPDCL, the power company of Tamil Nadu. For engineers this is one of the biggest chances of the winter.</p>
+
+<p style="font-size:20px;line-height:1.9;">The form closes on <strong>6 January 2027 at 11:59 PM</strong>. Mistakes can be corrected from 10 to 12 January.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Where the Posts Are</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Office</th><th>Posts</th></tr>
+<tr><td>Assistant Engineer, Electrical</td><td>TNPDCL</td><td>539</td></tr>
+<tr><td>Assistant Engineer, Mechanical</td><td>TNPDCL</td><td>206</td></tr>
+<tr><td>Assistant Engineer, Civil</td><td>TNPDCL</td><td>108</td></tr>
+<tr><td>Tester (Chemical)</td><td>TNPDCL</td><td>92</td></tr>
+<tr><td>Assistant Engineer, three branches</td><td>Greater Chennai Corporation</td><td>122</td></tr>
+<tr><td>Engineer and Hydro Geologist</td><td>TWAD Board</td><td>54</td></tr>
+<tr><td>Assistant Engineer, Civil</td><td>TAHDCO</td><td>26</td></tr>
+<tr><td>Deputy Manager, Fisheries</td><td>TNFDC</td><td>11</td></tr>
+<tr><td>Others</td><td>TANCEM, TNSIDC, TNPDCL</td><td>8</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Which Degree Fits</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Assistant Engineer:</strong> B.E. or B.Tech in the branch of the post</li>
+<li><strong>Tester (Chemical):</strong> B.Sc Chemistry. The only big group here without an engineering degree</li>
+<li><strong>Deputy Manager, Fisheries:</strong> B.F.Sc; M.Sc in Zoology or a related subject only if not enough people apply</li>
+<li><strong>Hydro Geologist:</strong> B.Sc with Geology</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">The degree had to be complete on 4 December 2026. You also need enough knowledge of Tamil.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age for the TNPDCL Engineer Posts</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>Up to</th></tr>
+<tr><td>Others</td><td>35</td></tr>
+<tr><td>BC, BCM, MBC, DNC</td><td>37</td></tr>
+<tr><td>SC, SC(A), ST</td><td>40</td></tr>
+<tr><td>Destitute widows</td><td>40</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The minimum is 21 years. The date is 1 July 2026. For the other posts look into the notice.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Tamil Paper Comes First</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Part</th><th>What it is</th><th>Marks</th></tr>
+<tr><td>Paper I, Part A</td><td>Tamil test, only to pass</td><td>150</td></tr>
+<tr><td>Paper I, Parts B and C</td><td>General studies and aptitude</td><td>part of the merit</td></tr>
+<tr><td>Paper II</td><td>Your subject, 200 questions on computer</td><td>300</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">You need 60 of 150 in the Tamil part. If you miss it, nothing else is checked. Then 180 of 450 marks are needed in the merit papers, or 135 for reserved groups. Two thirds of these marks come from your own subject. An engineer who studied outside Tamil Nadu should therefore begin with Tamil and not with the subject.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Fee</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>One time registration: Rs. 150, valid for five years</li>
+<li>Exam: Rs. 100 for each subject paper</li>
+<li>SC, SC(A), ST, persons with disability and destitute widows pay nothing</li>
+<li>BC, BCM, MBC and DNC have three free chances</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Do the one time registration on the TNPSC exam portal and link your Aadhaar.</li>
+<li>Choose Notification 14/2026 and your subject paper.</li>
+<li>Upload photo (20 to 50 KB), signature (10 to 20 KB) and certificates.</li>
+<li>Pay online, submit and note the application number.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Form, Careers page</td><td><a href="https://apply.tnpscexams.in/notification?app_id=UElZMDAwMDAwMQ%3D%3D" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Official notice</td><td><a href="https://tnpsc.gov.in/document/english/CTS%20-Non%20Interview-II%20English.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Official website</td><td><a href="https://www.tnpsc.gov.in" target="_blank" rel="nofollow noopener">tnpsc.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 28 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+JOB_CONTENT["ossc-junior-engineer-architectural-assistant-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">The Odisha Staff Selection Commission holds one exam for <strong>285 Junior Engineers (Civil) and 9 Architectural Assistants</strong>. Its name is Combined Technical Services Recruitment Examination 2026.</p>
+
+<p style="font-size:20px;line-height:1.9;">The form opens on 2 January 2027. Register and pay by <strong>1 February 2027</strong>. For the last step, the final submission, two dates are reported, 1 and 4 February. Do everything by 1 February and the question does not matter for you.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Posts</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Office</th><th>Posts</th></tr>
+<tr><td>Junior Engineer (Civil)</td><td>Engineer-in-Chief, Water Resources</td><td>214</td></tr>
+<tr><td>Junior Engineer (Civil)</td><td>Engineer-in-Chief, Civil</td><td>71</td></tr>
+<tr><td>Architectural Assistant</td><td>Chief Architect</td><td>9</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">You choose the department in the form, and the choice is final. Water Resources has three times as many posts, but the work is mostly at canals, dams and in the field.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Who Can Apply</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Junior Engineer:</strong> Diploma in Civil Engineering</li>
+<li><strong>Architectural Assistant:</strong> Diploma in Architectural Assistantship</li>
+<li>21 to 42 years on 1 January 2026</li>
+<li>You read, write and speak Odia. Odia as a school subject or as the exam language in the 10th is accepted as proof</li>
+</ul>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>More years</th></tr>
+<tr><td>SC, ST, SEBC, women</td><td>5</td></tr>
+<tr><td>Persons with disability</td><td>10</td></tr>
+<tr><td>Ex-servicemen</td><td>the time of service</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Only one relaxation counts, the best one for you.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Exam</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Stage</th><th>What</th><th>Marks</th></tr>
+<tr><td>Preliminary</td><td>Arithmetic, data, reasoning, current events, computer</td><td>150</td></tr>
+<tr><td>Main</td><td>Technical paper of your post, 2 hours</td><td>200</td></tr>
+<tr><td>Last</td><td>Certificates</td><td>none</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">In the preliminary exam a wrong answer costs 0.25. About five people for each post go to the main exam. <strong>The merit list uses only the main exam.</strong> So treat the first exam as a gate, and give most of your time to your diploma subjects.</p>
+
+<p style="font-size:20px;line-height:1.9;">Exam dates are not announced. The papers are in Odia and English, and the language cannot be changed after the form.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Fee Comes Back</h2>
+
+<p style="font-size:20px;line-height:1.9;">You pay Rs. 500, and it is returned if you appear in the first exam. For this the form asks for your account number and IFSC code. Copy them from the passbook, not from memory. SC, ST and persons with disability pay nothing.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open ossc.gov.in from 2 January 2027 and register.</li>
+<li>Choose the exam language and the order of departments.</li>
+<li>Pay through the Odisha treasury portal.</li>
+<li>Submit and save the form. You do not send any paper.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Form, Careers page</td><td><a href="https://www.ossc.gov.in" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Official website</td><td><a href="https://www.ossc.gov.in" target="_blank" rel="nofollow noopener">ossc.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 28 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+JOB_CONTENT["indian-navy-ssc-officer-january-2028"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">The Indian Navy will take <strong>270 officers</strong> for the course that starts in January 2028 at the Naval Academy in Ezhimala, Kerala. It is a Short Service Commission: ten years, which can be made longer two times by two years.</p>
+
+<p style="font-size:20px;line-height:1.9;">The form is open from <strong>1 January to 4 February 2027</strong>. Unmarried men and women can apply. 39 of the 270 seats are for women.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Seats in Each Branch</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Branch</th><th>Seats</th></tr>
+<tr><td>General Service (X), with Hydro</td><td>80</td></tr>
+<tr><td>Electrical, General Service</td><td>55</td></tr>
+<tr><td>Engineering, General Service</td><td>28</td></tr>
+<tr><td>Pilot</td><td>24</td></tr>
+<tr><td>Naval Air Operations Officer</td><td>18</td></tr>
+<tr><td>Naval Constructor</td><td>18</td></tr>
+<tr><td>Education</td><td>12</td></tr>
+<tr><td>Logistics</td><td>10</td></tr>
+<tr><td>Submarine Engineering</td><td>8</td></tr>
+<tr><td>Submarine Electrical</td><td>8</td></tr>
+<tr><td>Air Traffic Controller</td><td>7</td></tr>
+<tr><td>Law</td><td>2</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Your Degree</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Technical and most other branches:</strong> B.E. or B.Tech with at least 60% in a listed subject</li>
+<li><strong>Pilot, Air Operations, Air Traffic Control:</strong> also 60% in the 10th, in the 12th and in English</li>
+<li><strong>Logistics:</strong> B.E./B.Tech, MBA, MCA or M.Sc (IT) with first class, or B.Sc, B.Com or B.Sc (IT) with first class and a fitting PG diploma</li>
+<li><strong>Law:</strong> law degree with 55%</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">Students in the last year can apply, if the degree is complete before the course begins.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Check Your Date of Birth</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Branch</th><th>Born between</th></tr>
+<tr><td>General Service, Logistics, Engineering, Electrical, Constructor</td><td>2 January 2003 and 1 July 2008</td></tr>
+<tr><td>Pilot, Air Operations</td><td>2 January 2004 and 1 January 2009</td></tr>
+<tr><td>Air Traffic Control, Education</td><td>2 January 2003 and 1 January 2007</td></tr>
+<tr><td>Law</td><td>2 January 2001 and 1 January 2006</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Example: a B.Tech graduate born in June 2003 is right for Engineering, but too old for Pilot.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Selection</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Shortlist by degree marks. The Navy makes the marks of different universities comparable.</li>
+<li>SSB interview, which takes several days</li>
+<li>Medical test</li>
+<li>Merit list</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">Because marks decide the first step, somebody with 60% and somebody with 85% do not have the same chance, although both can apply. If your marks are near 60%, choose your order of branches with care.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Pay</h2>
+
+<p style="font-size:20px;line-height:1.9;">About Rs. 1,20,000 a month in the beginning. Pilots, air operations and submarine officers get Rs. 31,250 more after their training.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Prepare for the Form</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>10th and 12th mark sheets, and those of all semesters</li>
+<li>CGPA conversion formula of your university</li>
+<li>A photo, Aadhaar and PAN</li>
+<li>An email address that you will still use in a year</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">No application fee is mentioned.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Form, Careers page</td><td><a href="https://www.joinindiannavy.gov.in" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Official notice</td><td><a href="https://www.joinindiannavy.gov.in/files/SSC_Jan_28_Notification.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Official website</td><td><a href="https://www.joinindiannavy.gov.in" target="_blank" rel="nofollow noopener">joinindiannavy.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 28 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+JOB_CONTENT["nlc-junior-engineer-trainee-electrical-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">NLC India, the government company for coal and power in Neyveli, is taking <strong>74 Junior Engineer Trainees (Electrical)</strong>. After one year of training you become Junior Engineer, Grade II.</p>
+
+<p style="font-size:20px;line-height:1.9;">The form is open from 30 December 2026, 10 AM, to <strong>29 January 2027, 5 PM</strong>.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Three Dates, Not One</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Step</th><th>Until</th></tr>
+<tr><td>Register</td><td>29 January 2027, 5:00 PM</td></tr>
+<tr><td>Pay the fee</td><td>29 January 2027, 11:45 PM</td></tr>
+<tr><td>Submit the form, if you registered and paid</td><td>1 February 2027, 5:00 PM</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The most common mistake with such forms: people register, but do not come back to submit. Without the last step there is no application.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Seats</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>UR</th><th>OBC</th><th>SC</th><th>EWS</th><th>ST</th></tr>
+<tr><td>29</td><td>19</td><td>18</td><td>7</td><td>1</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">SC candidates have an unusually large share here, nearly one seat in four.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Who Can Apply</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Three-year diploma in Electrical, or Electrical and Electronics Engineering. Part-time is accepted too</li>
+<li>60% marks; 50% for SC and ST on reserved seats</li>
+<li>Tamil: the 10th in Tamil medium or with Tamil as a subject</li>
+<li>Age on 1 December 2026: up to 30 years, OBC 33, SC and ST 35</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">An Electronics diploma without "Electrical" in the name does not fit. The notice asks for a diploma, so ask NLC before you pay if you have only a B.E.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Pay</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Time</th><th>Scale</th></tr>
+<tr><td>Training, 1 year</td><td>Rs. 31,000 to 1,00,000, plus allowances</td></tr>
+<tr><td>After training</td><td>Rs. 32,000 to 1,10,000</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Fee</h2>
+
+<p style="font-size:20px;line-height:1.9;">General, OBC and EWS pay Rs. 595: Rs. 300 for the application and Rs. 295 for processing. SC, ST and ex-servicemen pay only the Rs. 295. The payment goes through SBI Collect. Keep the reference number, because you type it into the form.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Work out your diploma percentage from all semesters. 59.9% is not 60%.</li>
+<li>Open the careers page of nlcindia.in from 30 December.</li>
+<li>Register, pay, then log in again and submit.</li>
+<li>Save the PDF and the receipt.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Form, Careers page</td><td><a href="https://www.nlcindia.in" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Official notice</td><td><a href="https://www.nlcindia.in/nlcilapi/cmp/static/downloadfile/101370" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Official website</td><td><a href="https://www.nlcindia.in" target="_blank" rel="nofollow noopener">nlcindia.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 28 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+JOB_CONTENT["npcil-kalpakkam-trainee-assistant-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">The Madras Atomic Power Station at Kalpakkam has <strong>68 posts</strong>, and 52 of them are for Technician trainees. You need the 12th with science, or the 10th with an ITI. The company trains you and pays a stipend from the first month.</p>
+
+<p style="font-size:20px;line-height:1.9;">The form opens on 29 December 2026 at 10 AM and closes on <strong>18 January 2027 at 4:00 PM</strong>. Look at the hour: it is not midnight.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Posts</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Posts</th><th>Age</th></tr>
+<tr><td>Technician trainee: Plant Operator and Maintainer</td><td>52</td><td>18 to 24</td></tr>
+<tr><td>Scientific Assistant trainee</td><td>14</td><td>18 to 25</td></tr>
+<tr><td>Assistant Grade-1, Finance and Accounts</td><td>1</td><td>21 to 28</td></tr>
+<tr><td>Attendant (men)</td><td>1</td><td>18 to 30</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The age is counted on 18 January 2027. SC, ST and OBC get more years on seats reserved for them.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Which Post Fits You?</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>You have</th><th>Look at</th></tr>
+<tr><td>12th with Physics, Chemistry and Maths, 50%</td><td>Plant Operator</td></tr>
+<tr><td>10th with 50% in science and maths, and a two-year ITI</td><td>Maintainer</td></tr>
+<tr><td>Engineering diploma with 60%</td><td>Scientific Assistant trainee</td></tr>
+<tr><td>B.Sc with 60% and maths in the 12th</td><td>Scientific Assistant trainee</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">If you have the 12th with science and also an ITI, two doors are open. The Maintainer post goes by your ITI trade, so check first how many seats your trade has.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What You Get in Training</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>First year</th><th>After that</th></tr>
+<tr><td>Technician</td><td>Rs. 20,000</td><td>Rs. 22,000 in the second year</td></tr>
+<tr><td>Scientific Assistant</td><td>Rs. 24,000</td><td>Rs. 26,000 for six months</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">All trainees get Rs. 3,000 once for books.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Fee</h2>
+
+<p style="font-size:20px;line-height:1.9;">Rs. 100 or Rs. 150, depending on the post. Only general, OBC and EWS men pay it. Women, SC, ST, persons with disability and ex-servicemen pay nothing. It must be paid by 18 January, 4 PM.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Before You Apply</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Work out your percentage. Without 50% or 60% the form is rejected later, and the time is lost.</li>
+<li>English must have been a subject in school for the Scientific Assistant post.</li>
+<li>Work in a power station means shifts, also at night.</li>
+<li>Trainees usually have to stay with the company for some time after the training. Read the point about the bond in the notice before you sign.</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open the form page with the link below from 29 December.</li>
+<li>Register with email and mobile and choose the post.</li>
+<li>Upload photo, signature and certificates.</li>
+<li>Pay, if you have to, and save the final PDF.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Form, Careers page</td><td><a href="https://www.npcilcareers.co.in/MAPSSTSA20261222/candidate/Default.aspx" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Official notice</td><td><a href="https://www.npcilcareers.co.in/MAPSSTSA20261222/documents/advt.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Official website</td><td><a href="https://www.npcil.nic.in" target="_blank" rel="nofollow noopener">npcil.nic.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 28 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+JOB_CONTENT["nalco-manager-deputy-manager-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">NALCO, the government aluminium company of Odisha, wants <strong>51 people with work experience</strong>: chemical, civil, mining, mechanical and electrical engineers, and also accountants and HR people. It is not for freshers.</p>
+
+<p style="font-size:20px;line-height:1.9;">The form opens on 30 December 2026 at 10 AM and closes on <strong>19 January 2027 at 5 PM</strong>. The fee must be paid by 4 PM on that day.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Posts</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Field</th><th>Deputy Manager</th><th>Manager</th></tr>
+<tr><td>Chemical</td><td>10</td><td>7</td></tr>
+<tr><td>Mining, Bauxite</td><td>6</td><td>none</td></tr>
+<tr><td>Mining, Coal</td><td>2</td><td>none</td></tr>
+<tr><td>Civil</td><td>3</td><td>3</td></tr>
+<tr><td>Materials</td><td>4</td><td>none</td></tr>
+<tr><td>Mechanical</td><td>none</td><td>4</td></tr>
+<tr><td>Electrical</td><td>none</td><td>2</td></tr>
+<tr><td>Electronics and Instrumentation</td><td>none</td><td>1</td></tr>
+<tr><td>Safety</td><td>2</td><td>none</td></tr>
+<tr><td>Finance</td><td>2</td><td>none</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">There are also 4 posts of Senior Manager (HR) and 1 of Deputy General Manager (Company Secretary).</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Experience, Age and Pay</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Grade</th><th>Work</th><th>Age up to</th><th>Basic pay from</th></tr>
+<tr><td>Deputy Manager</td><td>5 years</td><td>35</td><td>Rs. 70,000</td></tr>
+<tr><td>Manager</td><td>8 years</td><td>38</td><td>Rs. 80,000</td></tr>
+<tr><td>Senior Manager</td><td>11 years</td><td>41</td><td>Rs. 90,000</td></tr>
+<tr><td>DGM</td><td>17 years</td><td>48</td><td>Rs. 1,20,000</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">SC and ST get 5 years more, OBC 3 years, persons with disability 10 or more. Everything is counted on 19 January 2027.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Special Certificates</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Mining:</strong> the Second Class Mine Manager certificate, for metal mines or coal mines</li>
+<li><strong>Safety:</strong> diploma in industrial safety, and Odia</li>
+<li><strong>Finance:</strong> CA or CMA</li>
+<li><strong>HR:</strong> two-year PG degree or diploma in HR or a related subject</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Your Papers Decide</h2>
+
+<p style="font-size:20px;line-height:1.9;">You should be in a job when you apply. The company compares your grade and your pay with its own grades. Keep ready:</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>The last three pay slips, signed by yourself</li>
+<li>A pay statement from your employer</li>
+<li>Experience letters with dates and grade for each job</li>
+<li>Income tax returns, if your company is private</li>
+<li>For government and PSU staff: the application through the office, or a no-objection certificate</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">Ask your office today. Such papers often take longer than the form itself.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Selection</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Grade</th><th>Test</th><th>Interview</th></tr>
+<tr><td>Deputy Manager to Senior Manager</td><td>85%</td><td>15%</td></tr>
+<tr><td>DGM</td><td>group discussion 25%</td><td>75%</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">About ten people for each post are called to the interview. You may apply for <strong>one post only</strong>, so choose the one where your experience fits the text of the notice best.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Fee</h2>
+
+<p style="font-size:20px;line-height:1.9;">Rs. 1,000 for general, OBC and EWS, Rs. 500 for SC, ST and PwBD, through SBI Collect. Note the reference number for the form.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Form, Careers page</td><td><a href="https://nalcoindia.com/career/careers/" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Official notice</td><td><a href="https://nalcoindia.com/wp-content/uploads/2026/12/Advertisement-No_10260613_Bilingual.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Official website</td><td><a href="https://nalcoindia.com" target="_blank" rel="nofollow noopener">nalcoindia.com</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 28 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+JOB_CONTENT["bisag-n-young-professional-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">BISAG-N in Gandhinagar works for the government on maps, satellites and software. It wants <strong>200 Young Professionals</strong>, and about 145 of them are computer or IT engineers. For people who have just finished B.Tech this can be a first job with real projects.</p>
+
+<p style="font-size:20px;line-height:1.9;">The form is on paper and must <strong>reach the office by 22 January 2027</strong>.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Who Is Wanted</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Degree, always with 60%</th><th>Work</th></tr>
+<tr><td>B.E. or B.Tech Computer or IT</td><td>Software, about 145 posts</td></tr>
+<tr><td>B.E. or B.Tech Civil or Structural</td><td>Shift work</td></tr>
+<tr><td>B.Arch</td><td>11 posts</td></tr>
+<tr><td>M.Tech or M.Plan in planning, and B.Plan, B.Arch or Civil before it</td><td>24 posts</td></tr>
+<tr><td>M.Tech Computer</td><td>a few posts</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The exact numbers for the smaller groups are reported in different ways. Look at the table in the notice for your group.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age</h2>
+
+<p style="font-size:20px;line-height:1.9;">Not more than <strong>26 years</strong> on 22 January 2027. We found no relaxation. If you are already 26, ask the office before you send the form.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Pay and Contract</h2>
+
+<p style="font-size:20px;line-height:1.9;">Everybody gets a fixed <strong>Rs. 30,000 a month</strong>. The first contract is for one year and can be extended year by year, up to four more years, if the work is good. You also sign a declaration of secrecy, because some projects are for ministries and the forces.</p>
+
+<p style="font-size:20px;line-height:1.9;">Is that enough for Gandhinagar? A room near the office, food and travel can take half of it. For somebody from the area the job is clearly more attractive than for somebody who has to move.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Selection</h2>
+
+<p style="font-size:20px;line-height:1.9;">The office makes a short list. Then there is a written test or an interview, "as required". No syllabus is given. Prepare your final year project well, since it is the first thing you will be asked about, and one programming language that you know for sure.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Send the Form</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Take the form (Annexure A) from bisag-n.gov.in.</li>
+<li>Fill it in and add signed copies: photo ID, CV, date of birth, all mark sheets, experience letters if you have any, and a photo.</li>
+<li>Send it by Registered Post, Speed Post or courier to:</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;"><strong>The Director Administration, BISAG-N, Near Chiloda Circle, Indulal Yagnik Marg, Gandhinagar, Gujarat 382007</strong></p>
+
+<p style="font-size:20px;line-height:1.9;">Send it by about 14 January, because the date of arrival counts. A form with missing papers is not looked at. No travel money is paid for the interview.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Form, Careers page</td><td><a href="https://bisag-n.gov.in" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Official website</td><td><a href="https://bisag-n.gov.in" target="_blank" rel="nofollow noopener">bisag-n.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 28 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+JOB_CONTENT["goa-samagra-shiksha-contract-teacher-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Samagra Shiksha Goa is looking for <strong>94 contract teachers for the youngest classes</strong> and 6 other people. There is no online form and no written exam. You go to the walk-in interview with your papers.</p>
+
+<p style="font-size:20px;line-height:1.9;">The interviews are <strong>from 4 to 8 January 2027</strong> at the Directorate of Education, Alto Porvorim. Come at 9:30 AM. After 11:00 AM nobody is accepted.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Which Day Is Yours?</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Date</th><th>Who</th></tr>
+<tr><td>4, 5 and 6 January</td><td>Contract Teachers. The day depends on the block</td></tr>
+<tr><td>7 January</td><td>Block Resource Person, Cluster Resource Person, Technical Assistant</td></tr>
+<tr><td>8 January</td><td>Accountant, Physical Education Teacher</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The list of blocks and days is in the notice. Look there first, so that you do not make the trip on the wrong day.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Posts, Pay and Seats</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Posts</th><th>Pay a month</th></tr>
+<tr><td>Contract Teacher</td><td>94</td><td>Rs. 20,000</td></tr>
+<tr><td>Block Resource Person, special needs</td><td>2</td><td>Rs. 25,000</td></tr>
+<tr><td>Cluster Resource Person</td><td>1</td><td>Rs. 20,000</td></tr>
+<tr><td>Technical Assistant (MIS)</td><td>1</td><td>Rs. 20,000</td></tr>
+<tr><td>Accountant</td><td>1</td><td>Rs. 20,000</td></tr>
+<tr><td>Physical Education Teacher</td><td>1</td><td>Rs. 15,000</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Of the 94 teacher posts 56 are general, 25 OBC, 11 ST and 2 SC.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What You Need</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Contract Teacher:</strong> 12th pass with D.El.Ed, or a diploma in special education with RCI registration. For the foundational classes also ECCE, PPTT or B.Ed (Early Childhood). One year of teaching or apprenticeship</li>
+<li><strong>Block Resource Person:</strong> B.Ed or D.Ed in special education with RCI registration</li>
+<li><strong>Technical Assistant:</strong> BCA, B.Sc or M.Sc Computer Science, MCA, or B.E. in IT or Computer</li>
+<li><strong>Accountant:</strong> B.Com, 2 years of accounts work and a computer course of 6 months</li>
+<li><strong>Physical Education:</strong> B.P.Ed and one year of teaching</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Konkani is required for every post.</strong></p>
+
+<h2 style="font-size:36px;margin-top:40px;">It Is a Short Contract</h2>
+
+<p style="font-size:20px;line-height:1.9;">The contract runs only <strong>until 31 March 2027</strong>, so less than three months. We know of nothing after that. It makes sense for teachers who live in Goa and need experience. Moving to Goa for it does not.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Put These in One Folder</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Application and full bio-data</li>
+<li>Birth certificate</li>
+<li><strong>Valid Employment Exchange card.</strong> Many people forget it. Check the date on it today</li>
+<li>Mark sheets, teacher training and RCI certificates</li>
+<li>Experience letter and category certificate</li>
+<li>One set of copies. Write on each copy "This certificate is true copy of the original" and sign it</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">No travel money is paid.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Form, Careers page</td><td><a href="https://goa.gov.in" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Official notice</td><td><a href="https://www.goa.gov.in/wp-content/uploads/2026/12/GSS-Advertisement-2026-27.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Official website</td><td><a href="https://goa.gov.in" target="_blank" rel="nofollow noopener">goa.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 28 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+JOB_CONTENT["esic-hyderabad-senior-resident-faculty-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">ESIC Medical College in Sanathnagar, Hyderabad, is hiring <strong>68 doctors on contract</strong>: 41 Senior Residents and 27 teachers from Assistant Professor to Professor. There is no online form. You come to the walk-in on the day of your department.</p>
+
+<p style="font-size:20px;line-height:1.9;">Be there <strong>between 9:00 and 10:30 AM</strong> at the Academic Block. People who come later risk that they are not registered.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Day of Your Department</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Date</th><th>Departments</th><th>Posts</th></tr>
+<tr><td>4 January</td><td>General Medicine, Hematology, Cardiology</td><td>20</td></tr>
+<tr><td>5 January</td><td>General Surgery, PMR, Pharmacology, Pathology, Blood Bank</td><td>8</td></tr>
+<tr><td>6 January</td><td>Anatomy, Gastroenterology, Radiology, Anaesthesia</td><td>15</td></tr>
+<tr><td>7 January</td><td>Forensic Medicine, ICU, ENT</td><td>12</td></tr>
+<tr><td>8 January</td><td>Gynaecology, Ophthalmology, Orthopaedics, Surgical Oncology</td><td>13</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Most Senior Resident posts are in General Medicine (10), Anaesthesia (7), Gynaecology (4 and 3 for one year) and ICU (4). On 28 December ESIC changed the category split of the 10 posts in General Medicine: UR 4, SC 2, OBC 2, ST 1, EWS 1.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Pay</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Posts</th><th>A month</th></tr>
+<tr><td>Professor</td><td>7</td><td>Rs. 2,63,781</td></tr>
+<tr><td>Associate Professor</td><td>12</td><td>Rs. 1,75,409</td></tr>
+<tr><td>Assistant Professor</td><td>8</td><td>Rs. 1,50,700</td></tr>
+<tr><td>Senior Resident, one year</td><td>5</td><td>Rs. 1,50,700</td></tr>
+<tr><td>Senior Resident, regular scheme</td><td>36</td><td>Rs. 67,700 basic and allowances</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Money You Need at the Start</h2>
+
+<p style="font-size:20px;line-height:1.9;">Before you join, ESIC takes a <strong>security deposit of Rs. 1,00,000</strong>. Many people hear about this only on the day of selection. Plan it now. The fee for the interview is Rs. 500, paid at the college. Women, SC, ST, persons with disability and ex-servicemen pay nothing.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Who Can Come</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Qualification and teaching experience under the NMC rules of 2025</li>
+<li>For super-speciality departments: DM, M.Ch or DrNB</li>
+<li>Senior Resident up to 45 years, faculty up to 69 years on the day of the walk-in</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">Private practice is not allowed during the contract. Faculty contracts are for one year and can go on for up to three years.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Papers</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>The form from esic.gov.in, filled in. Use a separate form for each kind of post</li>
+<li>10th certificate, MBBS and PG degree with mark sheets</li>
+<li>Registration of the NMC or a State Medical Council, with the PG entry</li>
+<li>Experience, category certificate, Aadhaar and PAN</li>
+<li>Relieving letter or no-objection certificate, if you work somewhere</li>
+<li>One set of copies of everything</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Form, Careers page</td><td><a href="https://www.esic.gov.in/recruitments" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Official notice</td><td><a href="https://esic.gov.in/attachments/recruitmentfile/RECRUITMENT_OF_FACULTY_AND_SENIOR_RESIDENTS_ON_CONTRACTUAL_BASIS_1798091002.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Official website</td><td><a href="https://www.esic.gov.in" target="_blank" rel="nofollow noopener">esic.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 28 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+JOB_CONTENT["udupi-gram-panchayat-recruitment-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">The Gram Panchayats of Udupi district fill <strong>191 posts</strong>: Cleaner, Water Operator and Bill Collector. There is no exam. The marks of your SSLC or PUC decide.</p>
+
+<p style="font-size:20px;line-height:1.9;">One rule comes before all others: <strong>you must live in the Gram Panchayat where the post is vacant.</strong> The paper form goes to that office by <strong>8 January 2027</strong>.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Posts</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Posts</th><th>You need</th></tr>
+<tr><td>Cleaner</td><td>96</td><td>SSLC with Kannada</td></tr>
+<tr><td>Water Operator</td><td>66</td><td>SSLC with Kannada</td></tr>
+<tr><td>Bill Collector</td><td>29</td><td>PUC with Kannada and a 3-month computer course</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">First 194 posts were announced. A correction of 24 December stopped the 2 posts of Clerk and took away 1 Bill Collector.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Get This Certificate First</h2>
+
+<p style="font-size:20px;line-height:1.9;">The <strong>residence certificate from the Tahsildar</strong> is compulsory, and it must be ready by 8 January. It can take several days. So do not begin with the form. Begin at the Nadakacheri or on the state portal, today if possible.</p>
+
+<p style="font-size:20px;line-height:1.9;">After that, ask in your Gram Panchayat whether a post is vacant there and for which category. A post for another category does not help you, even if your marks are the best.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>Up to</th></tr>
+<tr><td>General</td><td>40</td></tr>
+<tr><td>Category 2A, 2B, 3A, 3B</td><td>43</td></tr>
+<tr><td>SC, ST, Category 1</td><td>45</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The minimum is 18. These limits already contain five extra years that the state gives this one time.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How the Marks Count</h2>
+
+<p style="font-size:20px;line-height:1.9;">Only the marks of the required class count: SSLC for Cleaner and Water Operator, PUC for Bill Collector. A degree brings no extra points. People who already worked for the Gram Panchayat get priority.</p>
+
+<p style="font-size:20px;line-height:1.9;">An example: for Water Operator, an SSLC with 74% stands before a graduate whose SSLC had 61%.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Pay</h2>
+
+<p style="font-size:20px;line-height:1.9;">The minimum wage of the Karnataka Labour Department is paid. No amount is reported. Ask in the office how much it is at the moment for your post.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Papers</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Filled in form</li>
+<li>Residence certificate of the Tahsildar</li>
+<li>SSLC or PUC mark sheet, with Kannada on it</li>
+<li>Computer certificate for Bill Collector</li>
+<li>Category certificate, if you use one</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">Give the form in by hand, if you can, and let them stamp your copy.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Form, Careers page</td><td><a href="https://zpudupi.karnataka.gov.in" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Official website</td><td><a href="https://zpudupi.karnataka.gov.in" target="_blank" rel="nofollow noopener">zpudupi.karnataka.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 28 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+JOB_CONTENT["kurnool-anganwadi-worker-helper-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Kurnool district fills <strong>45 places in Anganwadi centres</strong>: 11 Main Workers and 34 Helpers. The Helper needs only the 7th class.</p>
+
+<p style="font-size:20px;line-height:1.9;">The form is given by hand at the CDPO office of your project. The last day is <strong>5 January 2027</strong>, and only working days of the office count. Between now and then there is New Year and a weekend, so few days are left.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Can You Apply?</h2>
+
+<p style="font-size:20px;line-height:1.9;">All of this must be true:</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>You are a <strong>married woman</strong></li>
+<li>You <strong>live in the place</strong> of the centre</li>
+<li>You are at least 21 and not yet 35 years old on 1 July 2026</li>
+<li>10th pass for Worker, 7th pass for Helper</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">Widows can apply too and bring extra papers. Unmarried women cannot apply.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Where the Places Are</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Project</th><th>Worker</th><th>Helper</th></tr>
+<tr><td>Mantralayam</td><td>1</td><td>9</td></tr>
+<tr><td>Adoni</td><td>2</td><td>5</td></tr>
+<tr><td>Kurnool Urban</td><td>2</td><td>5</td></tr>
+<tr><td>Yemmiganur</td><td>1</td><td>5</td></tr>
+<tr><td>Kodumur</td><td>1</td><td>4</td></tr>
+<tr><td>Pathikonda</td><td>1</td><td>3</td></tr>
+<tr><td>Veldurthy</td><td>2</td><td>2</td></tr>
+<tr><td>Aspari</td><td>1</td><td>1</td></tr>
+<tr><td>Total</td><td>11</td><td>34</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">In Alur there is no vacancy at the moment. The names of all centres are in the PDF. Look for your own village or ward there <strong>before</strong> you collect papers. If your centre is not on the list, a form does not help.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Papers for the Form</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Proof of the date of birth</li>
+<li>10th mark list and TC; for Helper the 7th class mark list and TC</li>
+<li>Residence certificate</li>
+<li>Caste certificate, or EWS certificate</li>
+<li>Aadhaar card and ration card</li>
+<li>Disability certificate, if you have one</li>
+<li>Widows: the death certificate of the husband, and proof of age of children under 18</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">Sign every copy yourself. The residence certificate takes longest, so ask for it first.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What Is Not Clear</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Honorarium:</strong> no amount is reported. Ask at the CDPO office.</li>
+<li><strong>Selection:</strong> we found no marks table. The rules of reservation are followed.</li>
+<li><strong>Court cases:</strong> some of these vacancies are before the High Court. An appointment can depend on the order of the court.</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">Nobody can sell you an Anganwadi post. If somebody asks for money, go to the CDPO directly.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Form, Careers page</td><td><a href="https://kurnool.ap.gov.in" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Official notice</td><td><a href="https://cdn.s3waas.gov.in/s37f24d240521d99071c93af3917215ef7/uploads/2026/12/17982935049525.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Official website</td><td><a href="https://kurnool.ap.gov.in" target="_blank" rel="nofollow noopener">kurnool.ap.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 28 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+JOB_CONTENT["heavy-water-board-nurse-medical-officer-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">The Heavy Water Board belongs to the Department of Atomic Energy. It has <strong>9 posts for Nurses and 6 for Medical Officers</strong> in the hospitals of its plants. The plants are in Rajasthan, Gujarat, Telangana, Tamil Nadu and Odisha.</p>
+
+<p style="font-size:20px;line-height:1.9;">These are regular posts, not contracts. The form closes on <strong>6 January 2027</strong>.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Posts and Pay</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Posts</th><th>Seats</th><th>Basic pay</th></tr>
+<tr><td>Nurse (A)</td><td>9</td><td>UR 6, EWS 3</td><td>Rs. 44,900</td></tr>
+<tr><td>Medical Officer</td><td>6</td><td>UR 4, SC 1, ST 1</td><td>Rs. 56,100</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Allowances come on top, and doctors get the non-practising allowance. There is <strong>no OBC seat</strong>. OBC candidates can apply for the general seats, but without age relaxation.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Who Can Apply</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Nurse:</strong> B.Sc Nursing with registration. Or 12th with a diploma in nursing and midwifery, registration, and <strong>one year as staff nurse after the registration</strong></li>
+<li><strong>Medical Officer:</strong> MBBS, registration and one year of work after the internship</li>
+<li>Age on 6 January 2027: Nurse 18 to 30, Medical Officer 18 to 35. SC and ST get up to 5 years more on the seats reserved for them</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">If you have the diploma, look at the date on your registration. Work before that date does not count.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Exam for Nurses</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Part</th><th>What</th><th>Time</th></tr>
+<tr><td>Section A</td><td>Maths, science, general awareness</td><td>1 hour</td></tr>
+<tr><td>Section B</td><td>Nursing</td><td>2 hours</td></tr>
+<tr><td>Later</td><td>Skill test, only pass or fail</td><td></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Both sections are written together, in Hindi and English. A right answer gives 3 marks, a wrong one costs 1. Section A only has to be passed. <strong>Only Section B decides the merit.</strong></p>
+
+<p style="font-size:20px;line-height:1.9;">An example for Section B: 40 right and 12 wrong make 120 minus 12, so 108 marks. With four options and one wrong answer costing a third of a right one, a blind guess brings nothing on average. Guess only if you can remove one option.</p>
+
+<p style="font-size:20px;line-height:1.9;">Doctors have an interview. If too many apply, there is a short test before it.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open recruit.barc.gov.in and register.</li>
+<li>Write name and date of birth exactly as on the 10th certificate.</li>
+<li>Upload photo and signature.</li>
+<li>Submit, then pay under "My Account", "Make Payment". Women, SC and ST pay nothing. We could not read the amount for the others clearly.</li>
+<li>Government staff also send the printout through their office.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">The exam is planned in Mumbai. The hall ticket comes by email.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Form, Careers page</td><td><a href="https://recruit.barc.gov.in" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Official notice</td><td><a href="https://www.hwb.gov.in/sites/default/files/2026-12/hwb_advt._hwb-1-2026_04.12.2026_final_uploaded.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Official website</td><td><a href="https://www.hwb.gov.in" target="_blank" rel="nofollow noopener">hwb.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 28 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+JOB_CONTENT["iim-mumbai-it-manager-executive-assistant-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">IIM Mumbai in Powai has <strong>9 posts, and 7 of them are for IT people</strong>. They are filled on contract or on deputation. The form closes on <strong>7 January 2027 at 5:00 PM</strong>.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Posts</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Posts</th><th>Level</th><th>Age, preferably below</th></tr>
+<tr><td>Assistant Manager (IT, System Analyst)</td><td>4</td><td>6</td><td>35</td></tr>
+<tr><td>Junior Assistant (IT)</td><td>2</td><td>4</td><td>30</td></tr>
+<tr><td>Assistant Manager (Software Developer)</td><td>1</td><td>6</td><td>35</td></tr>
+<tr><td>Executive Assistant</td><td>1</td><td>6</td><td>35</td></tr>
+<tr><td>Manager (CDS)</td><td>1</td><td>10</td><td>45</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Two of the posts are for OBC, the others are open to all.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What Each Post Needs</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Junior Assistant (IT):</strong> B.E., B.Tech, M.Sc, MCA, BCA or B.Sc in computers with 55%. Freshers with a degree are welcome. With a diploma you need 3 years of work</li>
+<li><strong>Assistant Manager (IT):</strong> B.E., B.Tech, M.Sc or MCA in computers or IT with 55%, and 1 year of IT administration</li>
+<li><strong>Software Developer:</strong> the same degrees and 1 year of Java or full-stack work; with BCA or B.Sc 2 years</li>
+<li><strong>Executive Assistant:</strong> PG degree with 55% and 4 years of office work. Typing and stenography help</li>
+<li><strong>Manager:</strong> MBA or PGDM with 60% and 10 years of work</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Contract or Deputation: Read This First</h2>
+
+<p style="font-size:20px;line-height:1.9;">People from outside the government normally come on a contract. Government staff can come on deputation. The institute can also offer a fixed amount instead of the pay scale. So ask two things before you accept: how long the first contract runs, and whether the pay is the full level with allowances. Powai is an expensive part of Mumbai, and the difference matters.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Fee</h2>
+
+<p style="font-size:20px;line-height:1.9;">Rs. 590 for each post. SC, ST and persons with disability pay nothing. You can apply for two posts at most. If you send three, only the first two count.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Selection</h2>
+
+<p style="font-size:20px;line-height:1.9;">A committee makes a short list. These people get a written test, a skill test or an interview. For IT posts prepare to show your work: a project on your laptop or on GitHub says more than a list of courses.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open iimmumbai.ac.in/careers and find advertisement 42.</li>
+<li>Upload your certificates. The OBC certificate must be valid on 7 January.</li>
+<li>Pay and save the receipt.</li>
+<li>Government staff need a no-objection certificate.</li>
+<li>Agniveers also send a paper copy, which must arrive within 7 days after the last date.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Form, Careers page</td><td><a href="https://iimmumbai.ac.in/careers" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Official notice</td><td><a href="https://iimmumbai.ac.in/storage/uploads/careers/2432/179750399669.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Official website</td><td><a href="https://www.iimmumbai.ac.in" target="_blank" rel="nofollow noopener">iimmumbai.ac.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 28 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+JOB_CONTENT["delhi-university-technical-laboratory-assistant-328"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Delhi University fills <strong>112 regular posts in its departments and laboratories</strong>. All of them need experience, so this is a chance for people who already work in a lab.</p>
+
+<p style="font-size:20px;line-height:1.9;">The first last date was 23 December. The university has extended it to <strong>2 January 2027</strong>. Some websites still call this job closed.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Posts</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Posts</th><th>Pay level</th><th>Age</th></tr>
+<tr><td>Technical Assistant</td><td>33</td><td>5</td><td>32</td></tr>
+<tr><td>Technical Assistant (Computers)</td><td>30</td><td>5</td><td>32</td></tr>
+<tr><td>Laboratory Assistant</td><td>27</td><td>4</td><td>32</td></tr>
+<tr><td>Senior Technical Assistant</td><td>19</td><td>6</td><td>35</td></tr>
+<tr><td>Senior Technical Assistant (Computers)</td><td>3</td><td>6</td><td>35</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">By category: UR 53, OBC 28, SC 16, EWS 9, ST 6.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Experience You Need</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Degree</th><th>Work</th></tr>
+<tr><td>Laboratory Assistant</td><td>Bachelor</td><td>2 years</td></tr>
+<tr><td>Technical Assistant</td><td>Bachelor</td><td>3 years</td></tr>
+<tr><td>Senior Technical Assistant</td><td>Master, or first class Bachelor</td><td>2 years, or 5 years</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The work must be with scientific instruments or, for the computer posts, with computers and networks.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Does your employer count?</strong> Universities, research institutes, government offices and public companies do. A private company counts only if its turnover is at least <strong>Rs. 200 crore</strong>. This rule stops many people. Ask for a letter that states the turnover, your work with instruments, and the exact dates.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Exam</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Stage</th><th>What</th><th>Marks</th></tr>
+<tr><td>Prelims</td><td>150 questions, 3 hours</td><td>300</td></tr>
+<tr><td>Main</td><td>Written answers, 3 hours</td><td>300</td></tr>
+<tr><td>Skill test</td><td>At least 50 to pass</td><td>100</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">In the prelims a right answer gives 2 marks and a wrong one costs 0.5.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Prelims part</th><th>Questions</th></tr>
+<tr><td>Your subject</td><td>45</td></tr>
+<tr><td>Reasoning</td><td>35</td></tr>
+<tr><td>Mathematics</td><td>35</td></tr>
+<tr><td>Administration of universities</td><td>35</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The last part surprises most people. Nobody learns it in school. Read about the UGC, the bodies of a university and simple office rules, and you gain marks that others leave.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Only the main exam decides the merit.</strong> It is written by hand, so practise full answers about laboratory work, safety, stock registers and your subject.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open the form on dunt.uod.ac.in.</li>
+<li>Read the separate PDF with the qualifications of your department. The subjects differ.</li>
+<li>Upload degree, mark sheets and experience letters.</li>
+<li>Submit well before the evening of 2 January and save the PDF.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">We found no fee amount. The form shows it before you pay.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Form, Careers page</td><td><a href="https://dunt.uod.ac.in" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Official notice</td><td><a href="https://www.du.ac.in/uploads/new-web/02122026-2Advt.%20328%20Vacancy.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Official website</td><td><a href="https://www.du.ac.in" target="_blank" rel="nofollow noopener">du.ac.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 28 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+JOB_CONTENT["gsvm-medical-college-kanpur-faculty-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">GSVM Medical College in Kanpur has <strong>132 teaching posts for doctors on contract</strong>. The first walk-in interview is on <strong>Friday, 1 January 2027, 10 AM to 4 PM</strong>, in Examination Hall 3.</p>
+
+<p style="font-size:20px;line-height:1.9;">New Year's Day does not suit you? The notice also names every Friday of the month after it. So 8, 15 and 22 January should be possible. Call the college before you travel, because posts that are filled on 1 January are gone.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Posts and Pay</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Posts</th><th>Fixed pay a month</th><th>Age up to</th></tr>
+<tr><td>Professor</td><td>14</td><td>Rs. 2,20,000</td><td>68</td></tr>
+<tr><td>Associate Professor</td><td>40</td><td>Rs. 1,80,000</td><td>64</td></tr>
+<tr><td>Assistant Professor</td><td>78</td><td>Rs. 1,20,000</td><td>60</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The pay is fixed. There are no other allowances and no pension. The age is counted on 1 July of the year of appointment.</p>
+
+<p style="font-size:20px;line-height:1.9;">The Assistant Professor posts are spread over about 25 departments, from Medicine, Surgery and Gynaecology to Physiology and Microbiology. The list by department is in the notice.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Who Can Come</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>PG degree and experience under the rules for medical teachers of 2022</li>
+<li><strong>Assistant Professor:</strong> a completed Senior Residency</li>
+<li><strong>Professor and Associate Professor:</strong> also the course certificate that the NMC asks for</li>
+<li>Super-speciality posts: the degree under the new NMC rules</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">Doctors who studied at this college and people with a fresh PG degree are preferred. For a young doctor who has just finished the Senior Residency this is therefore a good door.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Contract</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>One year, and it can be extended</li>
+<li>Join within 30 days</li>
+<li>No right to a permanent post</li>
+<li><strong>No private practice on OPD days.</strong> If you have your own clinic, ask how many OPD days you would have</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">What to Bring</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Bio-data</li>
+<li>All originals: MBBS, PG, registration, date of birth</li>
+<li>Senior Residency certificate or experience letters</li>
+<li>One set of copies, signed by yourself</li>
+<li>EWS or category certificate, if you use it</li>
+<li>A declaration that no criminal case is open against you</li>
+<li>A no-objection letter, if you work in a government hospital</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Form, Careers page</td><td><a href="https://gsvmmedicalcollege.com" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Official notice</td><td><a href="https://gsvmmedicalcollege.com/wp-content/uploads/2026/12/notice-no-317.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Official website</td><td><a href="https://gsvmmedicalcollege.com" target="_blank" rel="nofollow noopener">gsvmmedicalcollege.com</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 28 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+JOB_CONTENT["jagtial-disability-backlog-posts-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Jagtial district in Telangana has <strong>20 government posts only for persons with disabilities</strong>. Seats like these were not filled in earlier years, so they are offered again. For most of them the 7th class is enough, and people up to 54 years can apply.</p>
+
+<p style="font-size:20px;line-height:1.9;">If you read this for somebody in your family, please help with the papers. The form must arrive <strong>by 11 January 2027, 5 PM</strong>. The article we used also mentions 12 January. Do not count on the extra day.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Posts and for Whom They Are</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Posts</th><th>For</th></tr>
+<tr><td>Office Subordinate</td><td>7</td><td>Blind 6, orthopaedic 1</td></tr>
+<tr><td>Watchman</td><td>2</td><td>Blind</td></tr>
+<tr><td>Cook</td><td>2</td><td>Blind</td></tr>
+<tr><td>Kamati</td><td>2</td><td>Blind</td></tr>
+<tr><td>Public Health Worker</td><td>2</td><td>Blind 1, deaf 1</td></tr>
+<tr><td>Sweeper</td><td>1</td><td>Orthopaedic</td></tr>
+<tr><td>Water Work Labour</td><td>1</td><td>Blind</td></tr>
+<tr><td>Fisher Woman</td><td>1</td><td>Blind</td></tr>
+<tr><td>Sanitary Jawan</td><td>1</td><td>Blind</td></tr>
+<tr><td>Librarian, Grade 3</td><td>1</td><td>Blind</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">You can apply only for a post that is kept for your kind of disability.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Education</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Class</th><th>Posts</th></tr>
+<tr><td>Can read and write</td><td>Public Health Worker</td></tr>
+<tr><td>5th</td><td>Sweeper</td></tr>
+<tr><td>7th</td><td>Office Subordinate, Watchman, Cook, Kamati</td></tr>
+<tr><td>10th</td><td>Sanitary Jawan</td></tr>
+<tr><td>ITI</td><td>Water Work Labour</td></tr>
+<tr><td>7th and a 3-month training</td><td>Fisher Woman</td></tr>
+<tr><td>12th and library course (CLISC)</td><td>Librarian</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">The Disability Certificate</h2>
+
+<p style="font-size:20px;line-height:1.9;">It must come from a SADAREM or UDID camp and show <strong>at least 40%</strong>. For deaf candidates it is 75%. A letter from a private doctor is not enough.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How People Are Chosen</h2>
+
+<p style="font-size:20px;line-height:1.9;">There is no exam. The marks of the required class, the percentage of disability and the age count. If two people are equal, the one with the higher disability comes first.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Papers</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Form from the district website, with a phone number</li>
+<li>Disability certificate</li>
+<li>7th class or other certificate <strong>with marks</strong>. Without the marks the form is rejected</li>
+<li>Study certificates from the 4th to the 10th class, or a residence certificate from the Tahsildar</li>
+<li>Copy of the employment card</li>
+<li>Two photos, signed</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">A Gazetted Officer must attest the copies. Use one envelope and one form for each post, and write the name of the post on it.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Address:</strong> District Welfare Officer, Women, Children, Disabled and Senior Citizens Department, Room No. 7, New Collectorate, Jagtial.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Form, Careers page</td><td><a href="https://jagtial.telangana.gov.in" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Official notice</td><td><a href="https://cdn.s3waas.gov.in/s33988c7f88ebcb58c6ce932b957b6f332/uploads/2026/12/17980277897305.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Official website</td><td><a href="https://jagtial.telangana.gov.in" target="_blank" rel="nofollow noopener">jagtial.telangana.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 28 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+JOB_CONTENT["kalimpong-asha-worker-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Kalimpong-I Block is looking for <strong>20 ASHA workers</strong>. An ASHA visits families in her own village, goes with pregnant women to the hospital and helps with vaccination days. So the first rule is that she lives there.</p>
+
+<p style="font-size:20px;line-height:1.9;">The form is given by hand at the BDO office. The last date is <strong>27 January 2027, 4:00 PM</strong>.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Can You Apply?</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>You are a woman and <strong>married, divorced or widowed</strong></li>
+<li>You live permanently in the village that needs the ASHA</li>
+<li>You are 30 to 40 years old on 28 December 2026. SC and ST can start at 22</li>
+<li>You sat for Madhyamik or an equal exam</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">Women from self-help groups, trained dais and link workers are preferred.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Why Madhyamik Marks Matter So Much</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Part</th><th>Weight</th></tr>
+<tr><td>Madhyamik marks</td><td>95%</td></tr>
+<tr><td>Interview</td><td>5%</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">A higher degree brings nothing extra. Even for a graduate only the Madhyamik marks are looked at. An example with two women of the same village: one has 58% in Madhyamik, the other 47% and a B.A. The first one is ahead by about 10 points, and the interview with 5 points cannot change that.</p>
+
+<p style="font-size:20px;line-height:1.9;">So look at your Madhyamik mark sheet first. If it is lost, ask the board for a duplicate now, since this takes weeks.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Papers</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>The form (Annexure A), on one side of A4 paper</li>
+<li>Proof of the date of birth</li>
+<li>Proof of residence: voter card or ration card, <strong>and</strong> the residence certificate of the BDO</li>
+<li>Proof that you are married, divorced or widowed</li>
+<li>Madhyamik mark sheet</li>
+<li>SC or ST certificate, if you use it</li>
+<li>Two photos, signed across</li>
+<li>An envelope with your own address and a stamp of Rs. 5</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">Sign all copies yourself.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Money</h2>
+
+<p style="font-size:20px;line-height:1.9;">An ASHA gets an honorarium and payments for certain tasks, not a salary. No amount is reported. Ask the ASHAs of the next village how much comes in a normal month. That tells you more than any table.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Send Only One Form</h2>
+
+<p style="font-size:20px;line-height:1.9;">If you hand in two forms, both are cancelled. Give the form to the <strong>Member Secretary, ASHA Selection Committee, at the office of your BDO</strong> during office hours, and ask for a receipt.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Form, Careers page</td><td><a href="https://kalimpong.gov.in" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Official notice</td><td><a href="https://cdn.s3waas.gov.in/s368053af2923e00204c3ca7c6a3150cf7/uploads/2026/12/17984369481306.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Official website</td><td><a href="https://kalimpong.gov.in" target="_blank" rel="nofollow noopener">kalimpong.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 28 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
 JOB_CONTENT["ludhiana-court-peon-process-server-2026"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>

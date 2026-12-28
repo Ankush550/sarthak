@@ -1,4 +1,390 @@
 const ADMIT_CARD_CONTENT = {};
+ADMIT_CARD_CONTENT["jk-bank-po-prelims-admit-card-2026"] = `
+<div class="article-meta">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p>Jammu and Kashmir Bank holds the prelims for <strong>343 Probationary Officers</strong> on three days: <strong>31 December 2026, 4 January and 5 January 2027</strong>. The call letter has been open since 23 December. Your own day, shift and centre are printed on it.</p>
+
+<p><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2>Exam in Short</h2>
+
+<table class="detail-table">
+<tr><th>Section</th><th>Questions</th><th>Marks</th><th>Time</th></tr>
+<tr><td>English</td><td>30</td><td>30</td><td>20 minutes</td></tr>
+<tr><td>Quantitative aptitude</td><td>35</td><td>30</td><td>20 minutes</td></tr>
+<tr><td>Reasoning</td><td>35</td><td>40</td><td>20 minutes</td></tr>
+<tr><td>Total</td><td>100</td><td>100</td><td>60 minutes</td></tr>
+</table>
+
+<p>A wrong answer costs one fourth of the marks of the question.</p>
+
+<h2>The Sections Are Not Equal</h2>
+
+<p>Look at the marks. In reasoning 35 questions give 40 marks. In maths 35 questions give only 30. So one right answer in reasoning is worth about 1.14 marks, in maths about 0.86.</p>
+
+<table class="detail-table">
+<tr><th>Section</th><th>Marks for one right answer</th><th>Lost for a wrong one</th></tr>
+<tr><td>English</td><td>1.00</td><td>0.25</td></tr>
+<tr><td>Maths</td><td>0.86</td><td>0.21</td></tr>
+<tr><td>Reasoning</td><td>1.14</td><td>0.29</td></tr>
+</table>
+
+<p>If you have only two days left, practise reasoning sets: seating, blood relations, coding. And train with a clock of 20 minutes, since the time of one section cannot be used for another.</p>
+
+<h2>How to Download</h2>
+
+<ol>
+<li>Open the IBPS page with the button above.</li>
+<li>Enter your registration number or roll number.</li>
+<li>Enter the password or your date of birth in the form DD-MM-YY. For 7 March 2001 you type 07-03-01.</li>
+<li>Type the code from the picture and log in.</li>
+<li>Print the call letter. The page closes on 5 January 2027.</li>
+</ol>
+
+<p>Registration number lost? Search your email for "IBPS" and "J&K Bank". The first mail after your registration has both the number and the password.</p>
+
+<h2>Take With You</h2>
+
+<ul>
+<li>Printed call letter with your photo on it</li>
+<li>An original photo ID with the same name as in the form, and one copy</li>
+<li>A pen and one or two photos</li>
+</ul>
+
+<p>These are the usual papers of IBPS exams. The list on your own call letter counts.</p>
+
+<h2>If You Travel in Winter</h2>
+
+<p>31 December and the first days of January are cold and often foggy or snowy in Jammu and Kashmir and Ladakh. Roads and flights can stop for hours. If your centre is in another district, go there one day earlier. The bank does not change the date because of a closed road.</p>
+
+<h2>After the Prelims</h2>
+
+<p>The prelims only open the door to the main exam. We found no date for the result. Of the 343 posts, 323 are in Jammu and Kashmir and 20 in Ladakh.</p>
+
+<h2>Official Links</h2>
+<table class="detail-table">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Admit card</td><td><a href="https://ibpsreg.ibps.in/jkbvpocto26/opecla_dec26/login.php?appid=43d5a36aa0ffc1f3e938d0654d854f1a" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Official notice</td><td><a href="https://jkb.bank.in/sites/default/files/2026-12/Call%20Letter%20Notification.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Official website</td><td><a href="https://jkb.bank.in" target="_blank" rel="nofollow noopener">jkb.bank.in</a></td></tr>
+</table>
+
+<p><small>Written on 28 December 2026 with details from a job portal, because the official notice did not open for us. The official website is final.</small></p>
+`;
+ADMIT_CARD_CONTENT["upsc-principal-vice-principal-admit-card-2026"] = `
+<div class="article-meta">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p>UPSC tests candidates for <strong>828 posts in the schools of the Delhi government</strong>: 124 Principals and 704 Vice Principals. The exam is on <strong>Saturday, 9 January 2027</strong>. The e-admit card has been out since 24 December.</p>
+
+<p><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2>Timetable for the Day</h2>
+
+<table class="detail-table">
+<tr><th>Time</th><th>What</th></tr>
+<tr><td>8:00 AM</td><td>Come to the centre</td></tr>
+<tr><td>9:00 AM</td><td>The gate closes. Nobody gets in after that</td></tr>
+<tr><td>9:30 AM</td><td>Start</td></tr>
+<tr><td>11:30 AM</td><td>End</td></tr>
+</table>
+
+<p>For a centre one hour away, leave home at 6:30 AM. It is January, and fog slows down buses and trains in the whole north. The exam is held in 15 centres.</p>
+
+<h2>How to Download</h2>
+
+<ol>
+<li>Open upsconline.nic.in and log in to the candidate portal with the account you used for the form.</li>
+<li>Open the e-admit card for the combined recruitment test, Advertisement 51/2026.</li>
+<li>Check name, photo, post and centre.</li>
+<li>Print it. The card is also sent to your registered email.</li>
+</ol>
+
+<h2>The Paper</h2>
+
+<table class="detail-table">
+<tr><th>Point</th><th>Rule</th></tr>
+<tr><td>Name of the test</td><td>GAT-Education, subject code 01</td></tr>
+<tr><td>Type</td><td>Multiple choice on OMR sheet</td></tr>
+<tr><td>Marks</td><td>300</td></tr>
+<tr><td>Time</td><td>2 hours</td></tr>
+<tr><td>Language</td><td>Hindi and English</td></tr>
+<tr><td>Wrong answer</td><td>One third of the marks cut</td></tr>
+</table>
+
+<p>An empty answer costs nothing.</p>
+
+<h2>One Test, Two Posts</h2>
+
+<p>Both posts have the same test. The seats are very different:</p>
+
+<table class="detail-table">
+<tr><th>Post</th><th>UR</th><th>OBC</th><th>SC</th><th>EWS</th><th>ST</th></tr>
+<tr><td>Principal</td><td>69</td><td>18</td><td>16</td><td>11</td><td>10</td></tr>
+<tr><td>Vice Principal</td><td>287</td><td>189</td><td>103</td><td>71</td><td>54</td></tr>
+</table>
+
+<p>There are almost six times as many Vice Principal seats. If you applied for both, the same good paper helps you twice.</p>
+
+<h2>How Much the Test Counts</h2>
+
+<p>The final list uses <strong>75% from the test and 25% from the interview</strong>. Example: a candidate with 180 of 300 in the test has 60%, so 45 points of 75. With 70 of 100 in the interview, 17.5 more points come, together 62.5.</p>
+
+<p>That means 12 marks more in the test bring 3 points, as much as 12 marks more in the interview. Both can be trained, but the test comes first.</p>
+
+<h2>Last Two Weeks</h2>
+
+<ul>
+<li>School law and rules: Right to Education Act, the education policy of 2020, Delhi school rules</li>
+<li>Running a school: budget, staff, records, safety</li>
+<li>How children learn, and support for children with special needs</li>
+<li>Current events of the last six months</li>
+</ul>
+
+<p>The official syllabus in the advertisement counts. We could not check this list against it.</p>
+
+<h2>Take With You</h2>
+
+<p>Printed e-admit card, the original photo ID named in it, and a black ball pen for the OMR sheet. Leave phone, smartwatch and bag at home.</p>
+
+<h2>Official Links</h2>
+<table class="detail-table">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Admit card</td><td><a href="https://upsconline.nic.in/" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Official website</td><td><a href="https://upsc.gov.in" target="_blank" rel="nofollow noopener">upsc.gov.in</a></td></tr>
+</table>
+
+<p><small>Written on 28 December 2026 with details from a job portal, because the official notice did not open for us. The official website is final.</small></p>
+`;
+ADMIT_CARD_CONTENT["cg-state-power-company-admit-card-2026"] = `
+<div class="article-meta">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p>The three power companies of Chhattisgarh hold computer exams for <strong>1,501 posts</strong>. They began on 28 December 2026 and go on until <strong>15 January 2027</strong>. The admit card has been out since 23 December.</p>
+
+<p><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2>Find Your Day</h2>
+
+<p>This is the plan by post. It can still change, so check it against your own card.</p>
+
+<table class="detail-table">
+<tr><th>Date</th><th>Posts</th></tr>
+<tr><td>29 December</td><td>JE Civil, AE Computer Science</td></tr>
+<tr><td>30 December</td><td>AE Civil, Assistant Industrial Relation Officer</td></tr>
+<tr><td>31 December</td><td>AE Electrical, JE Mechanical</td></tr>
+<tr><td>1 January</td><td>AE Mechanical, AE IT, JE Computer Science, Medical Officer, Law Officer</td></tr>
+<tr><td>2 January</td><td>AE and JE Electronics, JE IT, Accounts Officer, English Stenographer, Chemist, Attendant (Electronics)</td></tr>
+<tr><td>3 January</td><td>Attendant (Fitter, Instrument Mechanic, Turner), Hindi Stenographer, Fire Officer, Radiographer</td></tr>
+<tr><td>4 January</td><td>Pharmacist, Security Officer, Security Inspector</td></tr>
+<tr><td>13 January</td><td>Staff Nurse, Security Sub Inspector, Sub Fire Officer</td></tr>
+<tr><td>14 January</td><td>Attendant (Plant), Electrician</td></tr>
+<tr><td>15 January</td><td>JE Electrical</td></tr>
+</table>
+
+<p><strong>Data Entry Operator</strong>, the biggest group with 609 posts, has no date yet. Do not worry if you find no card for it.</p>
+
+<h2>The Three Shifts</h2>
+
+<table class="detail-table">
+<tr><th>Shift</th><th>Come at</th><th>Gate closes</th><th>Exam</th></tr>
+<tr><td>1</td><td>7:30 AM</td><td>8:30 AM</td><td>9 to 11 AM</td></tr>
+<tr><td>2</td><td>11:30 AM</td><td>12:30 PM</td><td>1 to 3 PM</td></tr>
+<tr><td>3</td><td>3:30 PM</td><td>4:30 PM</td><td>5 to 7 PM</td></tr>
+</table>
+
+<p>If you have the third shift and live far away, check the last bus before you go. The exam ends at 7 PM.</p>
+
+<h2>How to Download</h2>
+
+<ol>
+<li>Open the page with the button above.</li>
+<li>Log in with your user ID and password.</li>
+<li>Did you apply for two posts? Then look for a second card.</li>
+<li>Print it in black and white or colour, but so that your face can be recognised.</li>
+</ol>
+
+<h2>Two Exams on One Day?</h2>
+
+<p>JE Computer Science and AE IT are both on 1 January, and there are other such pairs. If both of your exams are in the same shift, write to the helpdesk of the company at once and attach both cards. If the shifts are different, ask whether both centres are in the same city.</p>
+
+<h2>The Paper</h2>
+
+<p>The exam takes 120 minutes. We found no official table of sections. Take the syllabus of your post from the advertisement of 5 November 2026 (Number 739106).</p>
+
+<h2>Night Before</h2>
+
+<ul>
+<li>Printed card and original photo ID in the bag</li>
+<li>Address of the centre saved on the phone, and written on paper</li>
+<li>Phone and smartwatch stay outside the hall</li>
+<li>Two alarms for shift 1</li>
+</ul>
+
+<h2>Official Links</h2>
+<table class="detail-table">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Admit card</td><td><a href="https://cdn.digialm.com/EForms/configuredHtml/1258/102606/CA5JBy9lnHhL3sLrGu/Index.html" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Official website</td><td><a href="https://www.cspc.co.in" target="_blank" rel="nofollow noopener">cspc.co.in</a></td></tr>
+</table>
+
+<p><small>Written on 28 December 2026 with details from a job portal, because the official notice did not open for us. The official website is final.</small></p>
+`;
+ADMIT_CARD_CONTENT["ap-dsc-hall-ticket-2026"] = `
+<div class="article-meta">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p>Andhra Pradesh is testing teachers for <strong>2,721 posts</strong>. The exams began on 26 December 2026 and end on <strong>9 January 2027</strong>. The hall ticket has been out since 18 December.</p>
+
+<p>The first plan had other dates. If you saved a timetable in the middle of December, delete it and look here and on your hall ticket.</p>
+
+<p><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2>Dates by Subject</h2>
+
+<table class="detail-table">
+<tr><th>Date</th><th>Shift 1</th><th>Shift 2</th></tr>
+<tr><td>29 December</td><td>SGT Special Education, TGT Hindi</td><td>SA Physical Education</td></tr>
+<tr><td>30 December</td><td>SA Special Education</td><td>Principal, SA Kannada</td></tr>
+<tr><td>31 December</td><td>Physical Education Teacher</td><td>TGT Science</td></tr>
+<tr><td>2 January</td><td>TGT Maths</td><td>SA Biology</td></tr>
+<tr><td>3 January</td><td>SA Physical Science</td><td>SA Social Studies</td></tr>
+<tr><td>4 January</td><td>PGT Physical Science, Social Studies</td><td>PGT English</td></tr>
+<tr><td>5 January</td><td>PGT Maths, Biology</td><td>PGT Telugu</td></tr>
+<tr><td>6 January</td><td>SA Maths, Sanskrit</td><td>SA Hindi</td></tr>
+<tr><td>7 January</td><td>SA Telugu, Physical Director</td><td>TGT Social Studies</td></tr>
+<tr><td>8 January</td><td>No exam</td><td>TGT Sanskrit, English Proficiency Test</td></tr>
+<tr><td>9 January</td><td>TGT Telugu, SA Urdu</td><td>No exam</td></tr>
+</table>
+
+<p>SA means School Assistant. The table is short. Some papers for special schools and other languages are only in the official PDF. The SGT, English and Urdu papers of 26 to 28 December are over.</p>
+
+<h2>Times</h2>
+
+<table class="detail-table">
+<tr><th>Paper</th><th>Shift 1</th><th>Shift 2</th></tr>
+<tr><td>2 hours 30 minutes</td><td>9:00 to 11:30 AM</td><td>2:00 to 4:30 PM</td></tr>
+<tr><td>3 hours</td><td>9:00 AM to 12 noon</td><td>2:00 to 5:00 PM</td></tr>
+<tr><td>English Proficiency Test</td><td></td><td>2:00 to 3:30 PM</td></tr>
+</table>
+
+<p>The entry time is on your hall ticket. We could not read it.</p>
+
+<h2>How to Download</h2>
+
+<ol>
+<li>Open the DSC website with the button above.</li>
+<li>Log in with user ID and password, and type the code from the picture.</li>
+<li>Download the hall ticket for <strong>each</strong> post you applied for.</li>
+<li>Compare subject, medium and date.</li>
+</ol>
+
+<h2>Principal, TGT English or PGT English?</h2>
+
+<p>Then think of the <strong>English Proficiency Test on 8 January</strong> too. Whether you have to write it depends on your post, so check if it is on your hall ticket. It is a separate test on another day.</p>
+
+<h2>Two Papers, Two Cities?</h2>
+
+<p>Somebody who applied for SA Maths (6 January) and TGT Maths (2 January) has four days between the exams. SA Physical Science and PGT Physical Science are on 3 and 4 January. If the centres are far from each other, book the night bus now, because the Sankranti travel season begins soon after.</p>
+
+<h2>After the Exam</h2>
+
+<p>Keep the hall ticket until the result. You need the number for the key, for objections and for the certificates.</p>
+
+<h2>Official Links</h2>
+<table class="detail-table">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Admit card</td><td><a href="https://tet2dsc.apcfss.in/" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Official notice</td><td><a href="https://tet2dsc.apcfss.in/DSC2026/AP%20DSC%202026-EXAM%20SCHEDULE.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Official website</td><td><a href="https://tet2dsc.apcfss.in/" target="_blank" rel="nofollow noopener">tet2dsc.apcfss.in</a></td></tr>
+</table>
+
+<p><small>Written on 28 December 2026 with details from a job portal, because the official notice did not open for us. The official website is final.</small></p>
+`;
+ADMIT_CARD_CONTENT["cgssb-forest-guard-admit-card-2026"] = `
+<div class="article-meta">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p>The written exam for <strong>Forest Guard in Chhattisgarh</strong> is on <strong>Sunday, 3 January 2027, at 10:00 AM</strong>. The admit card can be downloaded since 28 December.</p>
+
+<p>It was planned for 13 December first and then moved. If you still have an older card or message with that date, do not use it.</p>
+
+<p><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2>Your Morning</h2>
+
+<table class="detail-table">
+<tr><th>Time</th><th>What</th></tr>
+<tr><td>8:00 AM</td><td>Be at the centre, two hours before the start</td></tr>
+<tr><td>9:30 AM</td><td>The main gate closes</td></tr>
+<tr><td>10:00 AM</td><td>The exam begins</td></tr>
+</table>
+
+<p>If the way takes one hour, leave at 6:45 AM. On a Sunday fewer buses run, so ask today when the first one goes.</p>
+
+<h2>How to Download</h2>
+
+<ol>
+<li>Open the profile page with the button above.</li>
+<li>Log in with the mobile number and password of your candidate profile.</li>
+<li>Choose the exam <strong>FDFG26</strong>.</li>
+<li>Print the card and check photo, name and centre.</li>
+</ol>
+
+<p>No card is sent by post. The board says so clearly.</p>
+
+<h2>Password Forgotten or Number Changed?</h2>
+
+<p>The login goes through the mobile number. If the SIM is gone, you cannot get the OTP for a new password. Do not wait for Saturday. Call the helpline:</p>
+
+<table class="detail-table">
+<tr><th>Day</th><th>Number</th></tr>
+<tr><td>Working days, 10 AM to 5:30 PM</td><td>0771-2972780</td></tr>
+<tr><td>Holidays</td><td>8827920164</td></tr>
+</table>
+
+<p>Have your application number, name, father's name and date of birth ready.</p>
+
+<h2>Why It Is Called the Second Level</h2>
+
+<p>This exam is the second step of the selection. Only people who passed the step before it can write it. If you see no card in your profile, look first whether your name was on the list for the written exam.</p>
+
+<h2>What to Take</h2>
+
+<ul>
+<li>Printed admit card</li>
+<li>Original photo ID: Aadhaar, voter card, driving licence or passport</li>
+<li>A blue or black ball pen</li>
+</ul>
+
+<p>These are the usual rules of the board. The instructions on your card count. Leave phone, watch and electronic things at home, because many schools have no safe place for them.</p>
+
+<h2>Last Five Days</h2>
+
+<ul>
+<li>Chhattisgarh: districts, rivers, national parks, tribes, festivals</li>
+<li>Forest and animals: sal and teak, tiger reserves, rules for protected areas</li>
+<li>Short daily practice in maths and Hindi grammar</li>
+</ul>
+
+<p>We could not read the official syllabus, so match this list with it.</p>
+
+<h2>Official Links</h2>
+<table class="detail-table">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Admit card</td><td><a href="https://vyapamprofile.cgstate.gov.in/online/" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Official notice</td><td><a href="https://cgssb.cgstate.gov.in/uploads/pdfs/1798433566416-78330991.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Official website</td><td><a href="https://cgssb.cgstate.gov.in" target="_blank" rel="nofollow noopener">cgssb.cgstate.gov.in</a></td></tr>
+</table>
+
+<p><small>Written on 28 December 2026 with details from a job portal, because the official notice did not open for us. The official website is final.</small></p>
+`;
 ADMIT_CARD_CONTENT["admit-cards-out-january-2027"] = `
 <div class="article-meta">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
@@ -10,16 +396,16 @@ ADMIT_CARD_CONTENT["admit-cards-out-january-2027"] = `
 <h2>Exams Until 15 January 2027</h2>
 <table class="detail-table">
 <tr><th>Exam</th><th>Date</th></tr>
-<tr><td><a href="https://www.cspc.co.in/" target="_blank" rel="nofollow noopener">CG State Power Company, 1,501 posts</a></td><td>28 December to 15 January</td></tr>
-<tr><td><a href="https://tet2dsc.apcfss.in/" target="_blank" rel="nofollow noopener">AP DSC, 2,721 teacher posts</a></td><td>Until 9 January</td></tr>
+<tr><td><a href="/admit-card/cg-state-power-company-admit-card-2026.html">CG State Power Company, 1,501 posts</a></td><td>28 December to 15 January</td></tr>
+<tr><td><a href="/admit-card/ap-dsc-hall-ticket-2026.html">AP DSC, 2,721 teacher posts</a></td><td>Until 9 January</td></tr>
 <tr><td><a href="https://hprca.hp.gov.in/latest-notifications" target="_blank" rel="nofollow noopener">HPRCA Teacher: Mathematics, Commerce</a></td><td>29 December</td></tr>
 <tr><td><a href="https://hprca.hp.gov.in/latest-notifications" target="_blank" rel="nofollow noopener">HPRCA Teacher: History</a></td><td>31 December</td></tr>
 <tr><td><a href="/admit-card/isro-ursc-technician-driver-admit-card-2026.html">ISRO URSC Technician-B and Driver</a></td><td>31 December</td></tr>
-<tr><td><a href="https://jkb.bank.in/career" target="_blank" rel="nofollow noopener">J&amp;K Bank PO, 343 posts</a></td><td>31 December, 4 and 5 January</td></tr>
+<tr><td><a href="/admit-card/jk-bank-po-prelims-admit-card-2026.html">J&amp;K Bank PO, 343 posts</a></td><td>31 December, 4 and 5 January</td></tr>
 <tr><td><a href="https://rrb.indianrailways.gov.in/" target="_blank" rel="nofollow noopener">RRB NTPC Undergraduate, CEN 07/2026</a></td><td>2 to 11 January; card about 4 days before</td></tr>
-<tr><td><a href="https://cgssb.cgstate.gov.in/" target="_blank" rel="nofollow noopener">CGSSB Forest Guard</a></td><td>3 January</td></tr>
+<tr><td><a href="/admit-card/cgssb-forest-guard-admit-card-2026.html">CGSSB Forest Guard</a></td><td>3 January</td></tr>
 <tr><td><a href="https://rectt.bsf.gov.in/" target="_blank" rel="nofollow noopener">BSF Air Wing, documents and medical</a></td><td>From 8 January, Gurugram</td></tr>
-<tr><td><a href="https://upsconline.nic.in/" target="_blank" rel="nofollow noopener">UPSC Principal and Vice Principal, 828 posts</a></td><td>9 January, 9:30 AM</td></tr>
+<tr><td><a href="/admit-card/upsc-principal-vice-principal-admit-card-2026.html">UPSC Principal and Vice Principal, 828 posts</a></td><td>9 January, 9:30 AM</td></tr>
 </table>
 <h2>Out, but We Know No Date</h2>
 <p>For these the card can be downloaded, but we found no exam date. It is printed on the card:</p>

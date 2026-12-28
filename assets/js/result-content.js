@@ -1,4 +1,163 @@
 const RESULT_CONTENT = {};
+RESULT_CONTENT["rvunl-junior-engineer-result-2026"] = `
+<div class="article-meta">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p>The result of the <strong>Junior Engineer exam of the Rajasthan power companies</strong> is out for Civil and Mechanical. It came on 27 December 2026. <strong>284 candidates</strong> are called to Jaipur with their documents, and the days are already near: <strong>3 and 4 January 2027</strong>.</p>
+
+<p><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2>Key Facts</h2>
+
+<table class="detail-table">
+<tr><th>Point</th><th>Detail</th></tr>
+<tr><td>Post</td><td>Junior Engineer-I (JEN)</td></tr>
+<tr><td>Advertisement</td><td>RVUN/Rectt.-2026-27/02</td></tr>
+<tr><td>Exam</td><td>29 and 30 November 2026, on computer</td></tr>
+<tr><td>Result</td><td>27 December 2026</td></tr>
+<tr><td>Called for documents</td><td>Civil 69, Mechanical 215</td></tr>
+<tr><td>Dates</td><td>3 and 4 January 2027</td></tr>
+<tr><td>Place</td><td>RVPN Chambal Rest House, Civil Lines, Hawa Sadak, near Sodala Police Station, Jaipur</td></tr>
+</table>
+
+<p>This list is for Civil and Mechanical. For Electrical look for a separate notice.</p>
+
+<h2>Check Your Result</h2>
+
+<ol>
+<li>Open the login page with the button above.</li>
+<li>Enter your details from the application form.</li>
+<li>Save the score card as a PDF.</li>
+<li>Look on the RVUNL page for the list with roll numbers. It also tells you your day.</li>
+</ol>
+
+<p>A good score alone is not enough. Only people on the list are called.</p>
+
+<h2>You Are on the List: Five Days, Five Tasks</h2>
+
+<table class="detail-table">
+<tr><th>Day</th><th>Do this</th></tr>
+<tr><td>29 December</td><td>Lay out all originals and see what is missing</td></tr>
+<tr><td>30 December</td><td>Get missing mark sheets from DigiLocker or the college</td></tr>
+<tr><td>31 December</td><td>Check the dates on caste, EWS and domicile certificates</td></tr>
+<tr><td>1 January</td><td>Two sets of copies, signed. Offices are often closed</td></tr>
+<tr><td>2 January</td><td>Travel to Jaipur, if you live outside</td></tr>
+</table>
+
+<h2>Papers That People Forget</h2>
+
+<ul>
+<li><strong>Every</strong> semester mark sheet of the degree or diploma, not only the last one</li>
+<li>The CGPA formula of the university</li>
+<li>OBC and MBC: the non-creamy layer certificate must still be valid. An old one needs an affidavit</li>
+<li>EWS: the certificate for the right financial year</li>
+<li>Married women: caste certificate from the father's side, not the husband's</li>
+<li>Proof for the change, if your name is spelled in two ways</li>
+<li>A no-objection letter, if you work in a government office</li>
+</ul>
+
+<p>These are common points in Rajasthan. The notice of RVUNL has the exact list, and it counts. See also our <a href="/guide/document-verification-checklist.html">checklist</a>.</p>
+
+<h2>Does the Call Mean You Have the Job?</h2>
+
+<p>Not yet. Often more people are called than there are posts. After the documents come the final list and the medical check. Do not give notice at your present job before you hold the letter.</p>
+
+<h2>Not on the List?</h2>
+
+<ul>
+<li>Keep the score card. We found no cut-off by category, so nobody can tell you today how close you were.</li>
+<li>Watch the page until the final list. If people do not come to Jaipur, more names can follow, but no rule promises it.</li>
+<li>For the next exam: Civil had 69 calls, Mechanical 215. The numbers show where the seats are.</li>
+</ul>
+
+<h2>Official Links</h2>
+<table class="detail-table">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Result</td><td><a href="https://rrvunlexams.in/JEnRectt202627examrrvunl/UserLoginJen.aspx" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Official website</td><td><a href="https://energy.rajasthan.gov.in/rrvun/" target="_blank" rel="nofollow noopener">energy.rajasthan.gov.in</a></td></tr>
+</table>
+
+<p><small>Written on 28 December 2026 with details from a job portal, because the official notice did not open for us. The official website is final.</small></p>
+`;
+RESULT_CONTENT["rrb-ntpc-graduate-result-cen-06-2025"] = `
+<div class="article-meta">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p>The railway boards have put up the lists for <strong>NTPC Graduate, CEN 06/2025</strong>. Many websites call it the final result. It is not quite that: the people on the lists go to <strong>document verification and the medical test</strong>. After that comes the panel.</p>
+
+<p>The lists come region by region. The first was Chennai on 18 December 2026.</p>
+
+<p><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2>Your Region</h2>
+
+<table class="detail-table">
+<tr><th>Region</th><th>List</th></tr>
+<tr><td>Ahmedabad</td><td><a href="https://rrb.indianrailways.gov.in/-/image/1797936100154Result_CEN_06-2025_for_DV.pdf/examsDocuments" target="_blank" rel="nofollow noopener">PDF</a></td></tr>
+<tr><td>Ajmer</td><td><a href="https://rrb.indianrailways.gov.in/-/image/1797930730599CEN_06_2025_Result_and_Cutoff_For_DV_21-12-2026.pdf/examsDocuments" target="_blank" rel="nofollow noopener">PDF</a></td></tr>
+<tr><td>Bengaluru</td><td><a href="https://rrb.indianrailways.gov.in/-/image/179792678725106-25_NTPC(G)_DV_Candidates_list_22.12.2026.pdf/examsDocuments" target="_blank" rel="nofollow noopener">PDF</a></td></tr>
+<tr><td>Bilaspur</td><td><a href="https://rrb.indianrailways.gov.in/-/image/179786462551913-BILASPUR-RRB_NTPC_Graduate_Cat_1_2_3_4_5_6_CEN_06_2025_Publishing_report-v1.0.pdf/examsDocuments" target="_blank" rel="nofollow noopener">PDF</a></td></tr>
+<tr><td>Chandigarh</td><td><a href="https://rrb.indianrailways.gov.in/-/image/1797601045207publish_DV.pdf/examsDocuments" target="_blank" rel="nofollow noopener">PDF</a></td></tr>
+<tr><td>Kolkata</td><td><a href="https://rrb.indianrailways.gov.in/-/image/1797941310879NTPC_Graduate_Cat_1_2_3_4_5_6_CEN_06_2025_Publishing_report-v10_Roll.pdf/examsDocuments" target="_blank" rel="nofollow noopener">PDF</a></td></tr>
+<tr><td>Mumbai</td><td><a href="https://rrb.indianrailways.gov.in/-/image/1797920786490NTPC_G_06_2025_DV_SHORTLISTED_RESULT__CUT_OFF.pdf/examsDocuments" target="_blank" rel="nofollow noopener">PDF</a></td></tr>
+<tr><td>Muzaffarpur</td><td><a href="https://rrb.indianrailways.gov.in/-/image/1798347486824CEN_06_2025_RESULT.pdf/examsDocuments" target="_blank" rel="nofollow noopener">PDF</a></td></tr>
+<tr><td>Ranchi</td><td><a href="https://rrb.indianrailways.gov.in/-/image/1797921521425Result_06_2025.pdf/examsDocuments" target="_blank" rel="nofollow noopener">PDF</a></td></tr>
+<tr><td>Thiruvananthapuram</td><td><a href="https://rrb.indianrailways.gov.in/-/image/1797935877532CEN_06_2025_NTPC_G_DV_shortlisting_pub_report.pdf/examsDocuments" target="_blank" rel="nofollow noopener">PDF</a></td></tr>
+</table>
+
+<p>We knew no list yet for Bhopal, Bhubaneswar, Gorakhpur, Guwahati, Malda, Patna, Prayagraj and Secunderabad. Look on the website of your board every two days.</p>
+
+<h2>Score Card Until About 6 January</h2>
+
+<p>The scores of the aptitude and typing tests are open since 22 December, 7 PM, for 15 days. Log in with registration number and date of birth. Download the card even if you are not on a list, because it is closed later.</p>
+
+<h2>Cut-off of RRB Chennai</h2>
+
+<p>As an example, for two groups of Southern Railway:</p>
+
+<table class="detail-table">
+<tr><th>Category</th><th>Cat. 4</th><th>Cat. 5</th></tr>
+<tr><td>UR</td><td>81.48</td><td>80.63</td></tr>
+<tr><td>OBC</td><td>81</td><td>81</td></tr>
+<tr><td>EWS</td><td>77</td><td>78</td></tr>
+<tr><td>SC</td><td>74</td><td>74</td></tr>
+<tr><td>ST</td><td>65.81</td><td>66.38</td></tr>
+</table>
+
+<p>Chennai called 186 people. <strong>These numbers hold only for Chennai.</strong> Ajmer and Mumbai have their own, printed in their PDFs.</p>
+
+<h2>What to Do Now</h2>
+
+<ol>
+<li>Search for your roll number in the PDF of the region for which you applied.</li>
+<li>Watch SMS and email. The call letter with date and place comes later.</li>
+<li>When the document portal opens, upload certificates, photo and signature.</li>
+<li>Get the OBC or EWS certificate in the format for <strong>central government</strong> jobs. A state certificate is the most common problem with the railways.</li>
+<li>Have your eyes tested now. Some posts, such as Station Master, need very good sight, and new glasses do not help for every post.</li>
+</ol>
+
+<h2>Exam Dates of This Round</h2>
+
+<table class="detail-table">
+<tr><th>Test</th><th>Date</th></tr>
+<tr><td>CBT 2</td><td>10 July 2026</td></tr>
+<tr><td>Typing test</td><td>24 September 2026</td></tr>
+<tr><td>Aptitude test</td><td>30 September 2026</td></tr>
+</table>
+
+<p>NTPC for the new round, CEN 06/2026, is another exam. For that one see our <a href="/admit-card/rrb-ntpc-graduate-cbt-1-admit-card-2026.html">admit card page</a>.</p>
+
+<h2>Official Links</h2>
+<table class="detail-table">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Result</td><td><a href="https://rrb.indianrailways.gov.in/" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Official website</td><td><a href="https://rrb.indianrailways.gov.in" target="_blank" rel="nofollow noopener">rrb.indianrailways.gov.in</a></td></tr>
+</table>
+
+<p><small>Written on 28 December 2026 with details from a job portal, because the official notice did not open for us. The official website is final.</small></p>
+`;
 RESULT_CONTENT["results-december-2026"] = `
 <div class="article-meta">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
@@ -10,7 +169,7 @@ RESULT_CONTENT["results-december-2026"] = `
 <h2>Rajasthan</h2>
 <table class="detail-table">
 <tr><th>Exam</th><th>What is out</th><th>Next step</th></tr>
-<tr><td><a href="https://energy.rajasthan.gov.in/rrvun/" target="_blank" rel="nofollow noopener">RVUNL Junior Engineer (Civil, Mechanical)</a></td><td>Result of 27 December. 284 people are called for documents: Civil 69, Mechanical 215</td><td>Document check on 3 and 4 January 2027 in Jaipur</td></tr>
+<tr><td><a href="/result/rvunl-junior-engineer-result-2026.html">RVUNL Junior Engineer (Civil, Mechanical)</a></td><td>Result of 27 December. 284 people are called for documents: Civil 69, Mechanical 215</td><td>Document check on 3 and 4 January 2027 in Jaipur</td></tr>
 <tr><td><a href="https://rpsc.rajasthan.gov.in/" target="_blank" rel="nofollow noopener">RPSC RAS prelims</a></td><td>Result of 21 December. 12,744 people can write the mains</td><td>Mains, no date yet</td></tr>
 <tr><td><a href="https://rssb.rajasthan.gov.in/" target="_blank" rel="nofollow noopener">RSSB Lab Assistant (Geography)</a></td><td>Final result of 18 December</td><td>Appointment by the department</td></tr>
 <tr><td><a href="https://hcraj.nic.in/" target="_blank" rel="nofollow noopener">High Court Stenographer</a></td><td>Final result of 18 December. 149 selected</td><td>Appointment</td></tr>
@@ -18,7 +177,7 @@ RESULT_CONTENT["results-december-2026"] = `
 <h2>Railways</h2>
 <table class="detail-table">
 <tr><th>Exam</th><th>What is out</th></tr>
-<tr><td><a href="https://rrb.indianrailways.gov.in/" target="_blank" rel="nofollow noopener">NTPC Graduate, CEN 06/2025</a></td><td>Lists for document verification, region by region, since 18 December</td></tr>
+<tr><td><a href="/result/rrb-ntpc-graduate-result-cen-06-2025.html">NTPC Graduate, CEN 06/2025</a></td><td>Lists for document verification, region by region, since 18 December</td></tr>
 <tr><td><a href="https://rrb.indianrailways.gov.in/" target="_blank" rel="nofollow noopener">Technician Grade I, CEN 02/2026</a></td><td>Lists of some regions since 28 December. Score card until 11 January</td></tr>
 <tr><td><a href="https://www.rrcpryj.org/" target="_blank" rel="nofollow noopener">Group D, CEN 08/2024, Prayagraj</a></td><td>First part panel with 1,603 roll numbers</td></tr>
 </table>
