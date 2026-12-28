@@ -2,7 +2,7 @@
 
 Everything on the website is in simple English, for readers in all of India.
 
-1. **Facts.** A listing site may only be used to learn that a job exists. Take every date, number, fee and rule from the official notification or official website. If one cannot be confirmed there, say so on the page or leave it out. Never copy sentences, tables' wording or pictures from another site.
+1. **Facts.** For a full page, a listing site may only be used to learn that a job exists (for the short list see "When the official notice cannot be opened"). Take every date, number, fee and rule from the official notification or official website. If one cannot be confirmed there, say so on the page or leave it out. Never copy sentences, tables' wording or pictures from another site.
 2. **`assets/js/jobs-data.js`**: add an object at the top of `JOBS_DATA`, same fields as the first one there: `id` (lower case, hyphens), `shortName` (short, for the home page), `needShort` (qualification in a few words), `title`, `organization`, `image`, `totalPosts`, `lastDate` (YYYY-MM-DD), `lastDateDisplay`, `datePosted`, `qualification`, `ageLimit`, `fee`, `description`, `category`, links, and so on. Leave out what is not known.
 3. **`assets/js/job-content.js`**: add `JOB_CONTENT["<id>"]` in the same shape as the newest entries: own introduction, overview, vacancies, "Is this job right for you?", eligibility, selection, how to apply, a part that is useful only for this job (a worked example or comparison), documents, FAQs, source note. At least 700 words, no repeated boilerplate.
 4. **Admit cards**: `admit-card-data.js` and `admit-card-content.js`, same way.
@@ -19,12 +19,21 @@ Everything on the website is in simple English, for readers in all of India.
 ## The short list of all new jobs (every morning)
 
 - `data/daily-jobs.json`: one entry for every new government job (fields are explained at the top of `scripts/daily-jobs.js`). `added` is the day it was put on the list. `link` must be the official site or official PDF. If a job later gets its own page, add `"page": "/jobs/<id>.html"`.
-- Open the official PDF of every job and fill in `posts`, `need`, `age`, `pay`, `fee`, `apply` and `note`. A row that only says "See the official notice" does not help anybody: use it only if the notice cannot be read, and say so in `note`. Leave out jobs only for people who already work there.
+- Open the official PDF of every job and fill in `posts`, `need`, `age`, `pay`, `fee`, `apply` and `note`. A row that only says "See the official notice" does not help anybody: use it only if neither the notice nor a listing site gives more, and say so in `note`. Leave out jobs only for people who already work there.
 - Check with `node scripts/daily-jobs.js`, then `node scripts/build-site.js`. It makes `pages/new-jobs.html` (no ads on it) and drops jobs whose last date is over.
 - `scripts/social-post.js` sends every job of the list to Telegram once (`list/<id>` in `data/social-posted.json`). Jobs added later on the same day go out in a second message.
 - Many official sites show their notices only in a browser, after a few seconds (bseidc.bihar.gov.in, gmc.assam.gov.in, biada1.bihar.gov.in/Recruitment.aspx, apsrtc.ap.gov.in/Recruitments.php, iocl.com/apprenticeships). Leave out departmental exams (LDCE), they are only for serving staff.
 - This list may go live without a separate yes from Ankush (he asked for it on 23 December 2026). Full job pages too, since 24 December 2026 (see step 8).
 - The home page shows the newest 10 entries of this list (`homeDaily`, made by `scripts/build-site.js`). A click opens the job's own page if `"page"` is set.
+
+### When the official notice cannot be opened (Ankush's standing yes of 28 December 2026)
+
+- First try the official notice. If it cannot be opened, the job still goes into this list, with the facts that a listing site (for example freejobalert.com) gives. Write them in your own words, never copy its sentences, and never link to it.
+- `link` is the official PDF or official website that the listing names. `note` must end with: "We could not open the official notice ourselves. These details are as reported by a job portal, so match them with the notice before you apply."
+- Leave the job out if the listing gives no last date, gives two different ones, or calls it tentative; if it is only for serving staff; or if it is a private job.
+- No full page (`/jobs/<id>.html`) from a listing site. When the notice can be read later, correct the entry, take the note out and write the page.
+- Admit cards, results and answer keys that are known only from a listing site go into the three list pages `admit-cards-out-january-2027`, `results-december-2026` and `answer-keys-december-2026` (a new one for a new month), never into a page of their own. These list pages carry `"noindex": true` and the "Please note" paragraph. Take out rows whose date is over.
+- In tables, put the official link on the name of the exam, so that the table fits on a phone of 390 px.
 
 ## Telling Google about new job pages
 
