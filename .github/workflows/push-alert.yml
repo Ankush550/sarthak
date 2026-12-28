@@ -1,0 +1,45 @@
+name: Phone alert
+
+# One OneSignal alert when new jobs or admit cards were added (see scripts/push-alert.js).
+# Needs the secret ONESIGNAL_API_KEY: Settings > Secrets and variables > Actions.
+on:
+  push:
+    branches: [master]
+    paths:
+      - 'data/daily-jobs.json'
+      - 'assets/js/admit-card-data.js'
+      - 'scripts/push-alert.js'
+      - '.github/workflows/push-alert.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: push-alert
+
+jobs:
+  alert:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Wait until the new pages are live
+        run: sleep 240
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Send
+        run: node scripts/push-alert.js
+        env:
+          ONESIGNAL_API_KEY: ${{ secrets.ONESIGNAL_API_KEY }}
+      - name: Remember what was sent
+        if: always()
+        run: |
+          git add data/push-sent.json
+          if git diff --cached --quiet; then echo "Nothing to remember"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Remember phone alerts"
+          git pull --rebase origin master
+          git push
