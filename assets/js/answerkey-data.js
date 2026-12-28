@@ -15,7 +15,6 @@ const ANSWER_KEYS_DATA = [
     "officialWebsite": "https://upessc.up.gov.in",
     "datePosted": "2026-12-28",
     "isNew": true,
-    "noindex": true,
     "description": "The first answer key of UP TGT 2026 is open for login. You can object until 1 January 2027, 11:59 PM, for Rs. 100 per question."
   },
   {
@@ -35,7 +34,6 @@ const ANSWER_KEYS_DATA = [
     "notificationPdf": "https://cgssb.cgstate.gov.in/uploads/pdfs/1798445344404-275606437.pdf",
     "datePosted": "2026-12-28",
     "isNew": true,
-    "noindex": true,
     "description": "The model answers of the Chhattisgarh Assistant Teacher exam (LSAT26) are out for sets A to D. Objections online until 4 January 2027, 3 PM, Rs. 50 per question."
   },
   {
@@ -51,7 +49,6 @@ const ANSWER_KEYS_DATA = [
     "description": "All objection dates in one table: UP TGT, CGSSB Assistant Teacher, HTET, UGC NET, MSU and JTET, and the keys of BEL, UPSSSC, SSC JHT and RAS.",
     "datePosted": "2026-12-28",
     "isNew": true,
-    "noindex": true
   },
   {
     "id": "htet-2026-answer-key",

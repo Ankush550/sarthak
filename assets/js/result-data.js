@@ -16,7 +16,6 @@ const RESULTS_DATA = [
     "officialWebsite": "https://energy.rajasthan.gov.in/rrvun/",
     "datePosted": "2026-12-28",
     "isNew": true,
-    "noindex": true,
     "description": "The RVUNL Junior Engineer result for Civil and Mechanical is out. 284 candidates are called for document verification in Jaipur on 3 and 4 January 2027."
   },
   {
@@ -36,7 +35,6 @@ const RESULTS_DATA = [
     "officialWebsite": "https://rrb.indianrailways.gov.in",
     "datePosted": "2026-12-28",
     "isNew": true,
-    "noindex": true,
     "description": "The RRBs have published the lists for document verification of NTPC Graduate, CEN 06/2025. All region PDFs, the Chennai cut-off and what to prepare now."
   },
   {
@@ -52,7 +50,6 @@ const RESULTS_DATA = [
     "description": "RVUNL JE, RPSC RAS prelims, RRB NTPC and Technician, UP TGT, MP ESB and other results of December 2026 in one place, with the next step and the official website.",
     "datePosted": "2026-12-28",
     "isNew": true,
-    "noindex": true
   },
   {
     "id": "ongc-apprentice-result-2026",

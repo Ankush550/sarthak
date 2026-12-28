@@ -17,7 +17,6 @@ const ADMIT_CARDS_DATA = [
     "notificationPdf": "https://jkb.bank.in/sites/default/files/2026-12/Call%20Letter%20Notification.pdf",
     "datePosted": "2026-12-28",
     "isNew": true,
-    "noindex": true,
     "description": "The call letter for the J&K Bank PO prelims is out. The exam is on 31 December 2026 and on 4 and 5 January 2027: 100 questions in 60 minutes."
   },
   {
@@ -37,7 +36,6 @@ const ADMIT_CARDS_DATA = [
     "officialWebsite": "https://upsc.gov.in",
     "datePosted": "2026-12-28",
     "isNew": true,
-    "noindex": true,
     "description": "The e-admit card for the UPSC test for 124 Principals and 704 Vice Principals of Delhi schools is out. Exam on 9 January 2027, gate closes at 9:00 AM."
   },
   {
@@ -57,7 +55,6 @@ const ADMIT_CARDS_DATA = [
     "officialWebsite": "https://www.cspc.co.in",
     "datePosted": "2026-12-28",
     "isNew": true,
-    "noindex": true,
     "description": "The admit card for 1,501 posts at the power companies of Chhattisgarh is out. Computer exams by post from 28 December 2026 to 15 January 2027."
   },
   {
@@ -78,7 +75,6 @@ const ADMIT_CARDS_DATA = [
     "notificationPdf": "https://tet2dsc.apcfss.in/DSC2026/AP%20DSC%202026-EXAM%20SCHEDULE.pdf",
     "datePosted": "2026-12-28",
     "isNew": true,
-    "noindex": true,
     "description": "AP DSC exams for 2,721 teacher posts run until 9 January 2027. Hall ticket, changed dates by subject and the two shifts in one place."
   },
   {
@@ -98,7 +94,6 @@ const ADMIT_CARDS_DATA = [
     "notificationPdf": "https://cgssb.cgstate.gov.in/uploads/pdfs/1798433566416-78330991.pdf",
     "datePosted": "2026-12-28",
     "isNew": true,
-    "noindex": true,
     "description": "The admit card for the Chhattisgarh Forest Guard written exam is out since 28 December. The exam is on 3 January 2027 at 10 AM, the gate closes at 9:30 AM."
   },
   {
@@ -115,7 +110,6 @@ const ADMIT_CARDS_DATA = [
     "description": "Admit cards for the exams until 15 January 2027 in one table, with dates and official websites: UPSC, J&K Bank PO, CG State Power, AP DSC, HPRCA, Forest Guard and more.",
     "datePosted": "2026-12-28",
     "isNew": true,
-    "noindex": true
   },
   {
     "id": "isro-ursc-technician-driver-admit-card-2026",
