@@ -285,7 +285,6 @@ const JOBS_DATA = [
     "addressCountry": "IN",
     "status": "open",
     "isNew": true,
-    "noindex": true,
     "datePosted": "2026-12-28"
   },
   {
@@ -349,7 +348,6 @@ const JOBS_DATA = [
     "addressCountry": "IN",
     "status": "open",
     "isNew": true,
-    "noindex": true,
     "datePosted": "2026-12-28"
   },
   {
@@ -381,7 +379,6 @@ const JOBS_DATA = [
     "addressCountry": "IN",
     "status": "open",
     "isNew": true,
-    "noindex": true,
     "datePosted": "2026-12-28"
   },
   {
@@ -413,7 +410,6 @@ const JOBS_DATA = [
     "addressCountry": "IN",
     "status": "open",
     "isNew": true,
-    "noindex": true,
     "datePosted": "2026-12-28"
   },
   {
