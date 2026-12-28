@@ -97,9 +97,10 @@ function detailPage(t, x) {
   const K = KIND[t], url = G.itemUrl(t, x.id), status = t === 'job' ? G.resolveJobStatus(x) : '';
   const raw = G.content[t][x.id] || `<h2>About ${esc(x.title)}</h2><p>${esc(x.description || x.shortDescription || '')}</p>`;
   let article = G.cleanArticle(raw, { expired: status === 'expired', exists });
-  // the author line: "Content by Ankush Jain" on every job page (he asked for it on 28 December 2026)
-  article = article.replace('<strong>By Ankush Jain</strong>', '<strong>Content by Ankush Jain</strong>');
-  if (t === 'job' && !article.includes('Content by Ankush Jain')) article = `<p class="guide-meta"><strong>Content by Ankush Jain</strong></p>\n${article}`;
+  // the author line: Ankush Jain on jobs, Nitesh Jain on admit cards, results and answer keys (Ankush asked for it on 28 December 2026)
+  const author = t === 'job' ? 'Ankush Jain' : 'Nitesh Jain', line = `<strong>Content by ${author}</strong>`;
+  article = article.replace(/<strong>By (Ankush Jain|Nitesh Jain|SarthakYojana Editorial Team)<\/strong>/, line);
+  if (!article.includes(line)) article = `<p class="guide-meta">${line}</p>\n${article}`;
   const index = words(article) >= MIN_WORDS;
   let desc = plain(x.seoDescription || x.description || x.shortDescription || x.title);
   if (desc.length > 158) desc = desc.slice(0, 155).replace(/\s+\S*$/, '') + '...';
@@ -108,7 +109,7 @@ function detailPage(t, x) {
   const img = x.image && fs.existsSync(path.join(ROOT, 'assets/images', x.image)) ? '/assets/images/' + encodeURIComponent(x.image) : '';
   const date = isoDate(x), C = chrome(K.nav);
   const schema = [{ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [['Home', '/'], [K.listName, K.list.split('#')[0]], [x.title, url]].map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, item: DOMAIN + u })) }];
-  schema.push(Object.assign({ '@context': 'https://schema.org', '@type': 'Article', headline: x.title.slice(0, 110), description: desc, mainEntityOfPage: DOMAIN + url, author: { '@type': 'Person', name: 'Ankush Jain' }, publisher: { '@type': 'Organization', name: 'SarthakYojana.in', logo: { '@type': 'ImageObject', url: DOMAIN + '/assets/images/logo.png' } } }, img ? { image: DOMAIN + img } : {}, date ? { datePublished: date } : {}));
+  schema.push(Object.assign({ '@context': 'https://schema.org', '@type': 'Article', headline: x.title.slice(0, 110), description: desc, mainEntityOfPage: DOMAIN + url, author: { '@type': 'Person', name: author }, publisher: { '@type': 'Organization', name: 'SarthakYojana.in', logo: { '@type': 'ImageObject', url: DOMAIN + '/assets/images/logo.png' } } }, img ? { image: DOMAIN + img } : {}, date ? { datePublished: date } : {}));
   if ((status === 'open' || status === 'closing_soon') && date && /^\d{4}-/.test(x.lastDate)) {
     // Google wants the full description of the job here, not one sentence: use the facts that the page itself shows
     const facts = [['Posts', show(x.totalPosts)], ['Qualification', show(x.qualification)], ['Age', show(x.ageLimit)], ['Fee', show(x.fee)], ['Location', show(x.location)], ['Last date', show(x.lastDateDisplay)], ['Advertisement', show(x.advertisementNo)]].filter(f => f[1]);
