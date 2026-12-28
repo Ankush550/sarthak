@@ -49,7 +49,8 @@
   "fee": "Rs 1,000; women, SC, ST and PwD nil",
   "apply": "Online on the staff recruitment portal at www.iiitkota.ac.in, one form for each post",
   "note": "We read the official notice. It says that the form closes 21 days after the notice in Employment News and prints no date; 1 January is the date given by a job portal. Check it on the website today.",
-  "link": "https://cdn.iiitkota.ac.in/recruitment/2026-12-11_Non-Faculty%20Advertisement%202026.pdf"
+  "link": "https://cdn.iiitkota.ac.in/recruitment/2026-12-11_Non-Faculty%20Advertisement%202026.pdf",
+  "page": "/jobs/iiit-kota-junior-assistant-technician-2027.html"
  },
  {
   "id": "iiit-kota-faculty-01-2026",
@@ -72,12 +73,16 @@
   "title": "Kota Para Legal Volunteer",
   "org": "District Legal Services Authority, Kota",
   "posts": 4,
-  "need": "10th pass",
+  "need": "10th pass, and resident of Kanwas or Sangod area",
   "level": "10th",
   "state": "Rajasthan",
   "last": "2027-01-15",
-  "note": "We could not open the official notice ourselves. These details are as reported by a job portal, so match them with the notice before you apply.",
-  "link": "https://kota.dcourts.gov.in/"
+  "note": "Temporary volunteer work, not a regular job. Retired people, teachers and Anganwadi workers are welcome. People from political parties or the legal profession cannot apply.",
+  "link": "https://cdnbbsr.s3waas.gov.in/s3ec0252edc4a5890adc59cec82cb60f8a/uploads/2026/12/2026122390.pdf",
+  "page": "/jobs/kota-para-legal-volunteer-2027.html",
+  "age": "18 to 65 years",
+  "pay": "Honorarium for each day of work; no monthly salary",
+  "apply": "On the form in the notice, by post or by hand, until 5 pm on 15 January"
  },
  {
   "id": "sainik-school-chittorgarh-matron-2026",
@@ -85,12 +90,17 @@
   "title": "Sainik School Chittorgarh PEM/PTI cum Matron (women)",
   "org": "Sainik School Chittorgarh",
   "posts": 1,
-  "need": "10th pass; see the official notice for the other conditions",
+  "need": "Woman, 10th pass, speaks English and Hindi; sports or hostel experience preferred",
   "level": "10th",
   "state": "Rajasthan",
   "last": "2027-01-07",
   "note": "We could not open the official notice ourselves. These details are as reported by a job portal, so match them with the notice before you apply.",
-  "link": "https://sschittorgarh.edu.in/recruitments/"
+  "link": "https://sschittorgarh.edu.in/recruitments/",
+  "page": "/jobs/sainik-school-chittorgarh-matron-pti-2027.html",
+  "age": "18 to 50 years on 31 December 2026",
+  "pay": "Rs 36,000 a month",
+  "fee": "Rs 500; SC and ST Rs 250, by demand draft",
+  "apply": "Walk-in on 7 January 2027 at 7:30 am at the school"
  },
  {
   "id": "aiims-jodhpur-project-nurse-1757-2026",
@@ -98,12 +108,16 @@
   "title": "AIIMS Jodhpur Project Nurse-II and Project Technical Support-II",
   "org": "All India Institute of Medical Sciences, Jodhpur",
   "posts": 2,
-  "need": "Diploma or degree; see the official notice",
+  "need": "Nurse: 3-year GNM. Technical Support: B.Sc in lab technology, biochemistry, biotechnology or life sciences",
   "level": "Diploma",
   "state": "Rajasthan",
   "last": "2027-01-12",
   "note": "We could not open the official notice ourselves. These details are as reported by a job portal, so match them with the notice before you apply.",
-  "link": "https://www.aiimsjodhpur.edu.in/"
+  "link": "https://www.aiimsjodhpur.edu.in/",
+  "page": "/jobs/aiims-jodhpur-project-nurse-technical-support-2027.html",
+  "age": "Up to 30 years",
+  "pay": "Rs 24,000 a month",
+  "apply": "Walk-in on 12 January 2027, 9 to 10 am"
  },
  {
   "id": "nlc-junior-engineer-trainee-08-2026",
@@ -708,7 +722,8 @@
   "fee": "No application fee",
   "apply": "Online on keralapsc.gov.in: do One Time Registration, log in and apply for the category number.",
   "note": "Category 242/2026. Reserved: only women from the Scheduled Caste Converted to Christianity (SCCC) community can apply. There is a physical test: pass any 5 of 8 events.",
-  "link": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-242-26.pdf"
+  "link": "https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-242-26.pdf",
+  "page": "/jobs/kerala-psc-woman-police-constable-242-2026.html"
  },
  {
   "id": "kerala-psc-electrician-film-development-nca-2026",
@@ -773,7 +788,8 @@
   "fee": "Rs 400; Rs 100 for SC, ST and women",
   "apply": "Send the filled form with fee proof by Speed Post to GM (HR), Metro Bhawan, Shivajinagar, Pune 411005. It must reach by 6 pm on 15 January.",
   "note": "Advt 09/2026. Selection by interview, document check and medical test. Years of experience differ by post; see the notice.",
-  "link": "https://www.mahametro.org/pdf/Advt%2009_2026_OnM%20Proj.pdf"
+  "link": "https://www.mahametro.org/pdf/Advt%2009_2026_OnM%20Proj.pdf",
+  "page": "/jobs/pune-metro-section-engineer-assistant-manager-2027.html"
  },
  {
   "id": "wapcos-field-supervisor-field-engineer-2026",
@@ -788,7 +804,9 @@
   "age": "Up to 58 years on 1 December 2026",
   "apply": "Online at www.wapcos.co.in, Careers page",
   "note": "Work places include Uttar Pradesh, Chhattisgarh, Haryana, Gujarat, Madhya Pradesh, Andhra Pradesh, Nagaland, Arunachal Pradesh and Ladakh. Post numbers are indicative. Pay is fixed but the amount is not given.",
-  "link": "https://www.wapcos.co.in/english/career/"
+  "link": "https://www.wapcos.co.in/english/career/",
+  "page": "/jobs/wapcos-field-supervisor-engineer-2027.html",
+  "pay": "Fixed pay by project, Field Supervisor mostly Rs 28,000 to 31,000 a month"
  },
  {
   "id": "wapcos-hindi-translator-2026",
@@ -805,7 +823,8 @@
   "fee": "Rs 1,000 for General and OBC; nil for SC, ST, PwBD and women",
   "apply": "Online at https://rep.wapcos.co.in/careers/",
   "note": "Regular posts. A correction notice of 18 December 2026 is also on the WAPCOS careers page; we have not read it, so check it before applying.",
-  "link": "https://www.wapcos.co.in/english/career/"
+  "link": "https://www.wapcos.co.in/english/career/",
+  "page": "/jobs/wapcos-hindi-translator-2027.html"
  },
  {
   "id": "cochin-shipyard-andaman-storekeeper-2026",
@@ -821,7 +840,8 @@
   "pay": "Scale Rs 23,500-77,000; about Rs 46,838 a month in all",
   "fee": "Rs 400; nil for SC, ST and PwBD",
   "apply": "Online at www.cochinshipyard.in, Career page, CANSRU Andaman",
-  "link": "https://cochinshipyard.in/careerdetail/career_locations/836"
+  "link": "https://cochinshipyard.in/careerdetail/career_locations/836",
+  "page": "/jobs/cochin-shipyard-storekeeper-andaman-2027.html"
  },
  {
   "id": "bel-project-engineer-gujarat-rajasthan-2026",
@@ -855,7 +875,8 @@
   "fee": "Rs 500; Rs 250 for SC, ST, PwD and women",
   "apply": "Online on the IIT Kharagpur website, under Jobs, Staff Opening. Do not post a hard copy.",
   "note": "Advt R/17/2026. Seats: Security Inspector UR 1, OBC 1, EWS 1; Assistant Security Officer UR 2, OBC 1, EWS 1. Ex-servicemen with an armed licence are preferred.",
-  "link": "https://www.iitkgp.ac.in/non-teaching-positions"
+  "link": "https://www.iitkgp.ac.in/non-teaching-positions",
+  "page": "/jobs/iit-kharagpur-security-inspector-officer-2027.html"
  },
  {
   "id": "jkssb-sub-inspector-14-2026",
@@ -1062,15 +1083,20 @@
  {
   "id": "raichur-court-typist-peon-2026-12",
   "added": "2026-12-27",
-  "title": "Raichur District Court Stenographer, Typist, Typist-Copyist and Peon",
+  "title": "Raichur District Court Peon (15), Typist (5), Typist-Copyist (2) and Stenographer (1)",
   "org": "Principal District and Sessions Court, Raichur",
-  "need": "See the official notice for each post",
-  "level": "Other",
+  "need": "Peon: SSLC and Kannada. Typist, Typist-Copyist: PUC or commercial diploma with typing certificate. Stenographer: also shorthand",
+  "level": "10th",
   "state": "Karnataka",
-  "last": "2027-01-10",
-  "apply": "Online from the court’s recruitment page, one form for each post",
-  "note": "Two notices of 10 December 2026: one for the Kalyana Karnataka local cadre, one for the other cadre. We could not open the two notice files, so posts, age, fee and qualification are not given here. The court’s website shows 10 January 2027 as the end date; check the date in the notice too.",
-  "link": "https://raichur.dcourts.gov.in/notice-category/recruitments/"
+  "last": "2027-01-08",
+  "apply": "Online on the recruitment page of the court until 11:59 pm on 8 January",
+  "note": "Two notices of 10 December 2026: 16 posts for the Kalyana Karnataka cadre, 7 for the other cadre. The website of the court shows 10 January, but the notice says 8 January.",
+  "link": "https://raichur.dcourts.gov.in/notice-category/recruitments/",
+  "page": "/jobs/raichur-district-court-typist-peon-stenographer-2027.html",
+  "posts": 23,
+  "age": "18 to 40 years; 43 for Category 2 and 3; 45 for SC, ST and Category 1",
+  "pay": "From Rs 27,000 (Peon), Rs 34,100 (Typist), Rs 44,425 (Stenographer)",
+  "fee": "Rs 200; SC, ST, Category 1 and PwD nil"
  },
  {
   "id": "indian-navy-ssc-officer-jan-2028",
@@ -1232,7 +1258,9 @@
   "fee": "UR Rs. 2,000, OBC Rs. 1,000; nil for SC, ST, EWS and PwBD",
   "apply": "Online on the IIM Sambalpur recruitment portal until 11 January 2027, 5 PM",
   "note": "There are 32 kinds of posts, some regular and some on a 2-year contract. You can apply for at most two.",
-  "link": "https://ntrecruit.iimsambalpur.ac.in/recruitment/1"
+  "link": "https://ntrecruit.iimsambalpur.ac.in/recruitment/1",
+  "page": "/jobs/iim-sambalpur-non-teaching-2027.html",
+  "posts": 42
  },
  {
   "id": "kerala-psc-junior-overseer-civil-222-2026",
@@ -1385,7 +1413,8 @@
   "age": "Up to 62 years",
   "pay": "Rs. 50,000 a month and Rs. 10,000 for travel",
   "apply": "On the form in the notice, with attested copies, by 15 January 2027, 5 PM",
-  "link": "https://cdnbbsr.s3waas.gov.in/s3a1e926947e6e1f41bee96af62f1cf811/uploads/2026/12/2026122287286738.pdf"
+  "link": "https://cdnbbsr.s3waas.gov.in/s3a1e926947e6e1f41bee96af62f1cf811/uploads/2026/12/2026122287286738.pdf",
+  "page": "/jobs/chandigarh-general-counsellor-2027.html"
  },
  {
   "id": "sbs-nagar-court-stenographer-adhoc-2026",
@@ -1659,7 +1688,8 @@
   "pay": "Rs 50,000 a month, fixed",
   "apply": "On paper. Fill in the form at the end of the notice and send it with self-attested copies to Government College, Bhenslore-Kunta Road, Daman 396210. It must arrive by 5 pm on 6 January 2027",
   "note": "Short-term contract with no right to a permanent post. The interview list, date and place will only be on ddd.gov.in and govtcollegedaman.ac.in; no letter comes by post. No fee is mentioned in the notice.",
-  "link": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2026/12/202612221108730425.pdf"
+  "link": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2026/12/202612221108730425.pdf",
+  "page": "/jobs/daman-college-assistant-professor-english-2027.html"
  },
  {
   "id": "tmc-cce-counselor-405-2026",

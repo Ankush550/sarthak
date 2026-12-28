@@ -1,5 +1,1182 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
+JOB_CONTENT["raichur-district-court-typist-peon-stenographer-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">The District Court in Raichur, Karnataka, has <strong>23 posts</strong>: Peon, Typist, Typist-Copyist and Stenographer. For Peon the SSLC is enough, and there is no written exam.</p>
+
+<p style="font-size:20px;line-height:1.9;">The online form is open until <strong>8 January 2027, 11:59 PM</strong>. The fee can be paid until 9 January. The website of the court shows 10 January as the end of the notice. That is not the last date of the form.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Two Notices: Which One Is for You?</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Kalyana Karnataka cadre</th><th>Other cadre</th></tr>
+<tr><td>Peon</td><td>11</td><td>4</td></tr>
+<tr><td>Typist</td><td>3</td><td>2</td></tr>
+<tr><td>Typist-Copyist</td><td>2</td><td>none</td></tr>
+<tr><td>Stenographer, Grade 3</td><td>none</td><td>1</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The first notice (16 posts) is only for people of the Kalyana Karnataka region with the <strong>eligibility certificate (Annexure A)</strong>. You must have it before the last date. The second notice has 7 posts. The certificate comes from the revenue office and takes time, so ask for it first.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What You Need</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Class</th><th>Typing</th></tr>
+<tr><td>Peon</td><td>SSLC, reads and writes Kannada</td><td>none</td></tr>
+<tr><td>Typist</td><td>Second PUC or 3-year commercial diploma</td><td>Senior grade, Kannada and English</td></tr>
+<tr><td>Typist-Copyist</td><td>the same</td><td>Junior grade, Kannada and English</td></tr>
+<tr><td>Stenographer</td><td>the same</td><td>Senior grade and shorthand</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">For all posts except Peon you also need to know how to use a computer in an office. If you hold only the junior grade, Typist-Copyist is your post. It has the same pay as Typist.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Pay</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Scale</th></tr>
+<tr><td>Peon</td><td>Rs. 27,000 to 46,675</td></tr>
+<tr><td>Typist, Typist-Copyist</td><td>Rs. 34,100 to 67,600</td></tr>
+<tr><td>Stenographer</td><td>Rs. 44,425 to 83,700</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Allowances come on top. There are two years of probation, and in this time you have to pass a computer test with 50%.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age on the Last Date</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>Up to</th></tr>
+<tr><td>General</td><td>40</td></tr>
+<tr><td>Category 2A, 2B, 3A, 3B</td><td>43</td></tr>
+<tr><td>SC, ST, Category 1</td><td>45</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">These numbers already contain the five extra years that the state gives once. The minimum is 18. One Typist and one Peon post in the first notice are for people who are blind or have low vision.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How Peons Are Chosen</h2>
+
+<p style="font-size:20px;line-height:1.9;">For each post ten people are called, by their SSLC percentage. Then there is an interview with 10 marks, and at least 5 are needed. <strong>Only the interview decides at the end.</strong> For 11 posts that makes about 110 people in the interview.</p>
+
+<p style="font-size:20px;line-height:1.9;">An example: two people have 88% and 71% in SSLC, and both are called. In the interview the first gets 6 and the second 8. The second one is ahead. So if your marks bring you to the interview, prepare for it: your work so far, your village and taluk, what a peon does in a court, and a short text to read in Kannada.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How Typists Are Chosen</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Dictation of 15 minutes, typed on a computer</li>
+<li>Kannada 50 marks and English 50 marks; at least 25 in each</li>
+<li>Interview: 10 marks</li>
+<li>The percentage of the qualifying exam also counts</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">The Kannada keyboard is <strong>Kuvempu-Surabhi</strong>. If you learned on another layout, change now. The notice shows a picture of the keyboard at the end.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open the recruitment page of the court with the link below.</li>
+<li>Give a mobile number that you will keep.</li>
+<li>Photo: 5 cm by 3.6 cm, JPG, up to 50 KB. <strong>Do not sign on it.</strong></li>
+<li>Signature: black ball pen on white paper, JPG, up to 25 KB.</li>
+<li>Peon: upload the 10th marks card. Without it the form is not complete.</li>
+<li>Pay Rs. 200 through SBI Collect. SC, ST, Category 1 and PwD pay nothing. A demand draft or money order is not accepted.</li>
+<li>Keep the printout of the form and the receipt for the interview.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+
+<h3 style="font-size:24px;">1. Can I change the form later?</h3>
+
+<p style="font-size:20px;line-height:1.9;">No. Date of birth, category and marks count as you typed them.</p>
+
+<h3 style="font-size:24px;">2. Is travel money paid?</h3>
+
+<p style="font-size:20px;line-height:1.9;">No, you come to the interview at your own cost.</p>
+
+<h3 style="font-size:24px;">3. Can people from other states apply?</h3>
+
+<p style="font-size:20px;line-height:1.9;">You must read and write Kannada, and the typing certificates have to be of the Karnataka board or equal.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Form, Careers page</td><td><a href="https://raichur.dcourts.gov.in/Judges/online-recruitment/" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Official notice</td><td><a href="https://cdnbbsr.s3waas.gov.in/s3ec0103bfc1d4783966c69cc6aef8247e/uploads/2026/12/2026121042.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Official website</td><td><a href="https://raichur.dcourts.gov.in" target="_blank" rel="nofollow noopener">raichur.dcourts.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>Details on this page are based on the official notification, read on 28 December 2026. Please match dates, fee and eligibility with the official notification before you apply.</em></p>
+`;
+JOB_CONTENT["kota-para-legal-volunteer-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">The District Legal Services Authority in Kota is looking for <strong>4 Para Legal Volunteers</strong> for the Kanwas and Sangod area. The 10th class is enough, and people up to <strong>65 years</strong> can apply.</p>
+
+<p style="font-size:20px;line-height:1.9;">The form is on paper and must arrive by <strong>15 January 2027, 5:00 PM</strong>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What Does a Para Legal Volunteer Do?</h2>
+
+<p style="font-size:20px;line-height:1.9;">Many people in villages do not know that they can get a lawyer free of cost, or how a Lok Adalat works. A Para Legal Volunteer tells them, helps with a simple application and brings them to the right office. You do not have to know the law. The office gives you the tasks.</p>
+
+<p style="font-size:20px;line-height:1.9;">It is useful work, but <strong>not a normal job</strong>. This is the most important point on this page.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Money</h2>
+
+<p style="font-size:20px;line-height:1.9;">You get an honorarium <strong>for each day on which you work</strong>. The rate is fixed by the Rajasthan State Legal Services Authority in Jaipur. The notice does not print it. There is no monthly salary and no other payment. In a month without tasks nothing comes.</p>
+
+<p style="font-size:20px;line-height:1.9;">So this fits people who already have a pension, a family income or a flexible job. It cannot feed a family. Before you apply, ask the office two things: the rate for a day, and how many days a volunteer usually got last month.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Who Can Apply</h2>
+
+<p style="font-size:20px;line-height:1.9;">You must be 10th pass, 18 to 65 years old, and <strong>live in the area</strong>. The notice names these groups:</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Retired staff of the government or public companies, and senior citizens</li>
+<li>Teachers, also retired ones</li>
+<li>Students and teachers of social work (MSW)</li>
+<li>Anganwadi workers</li>
+<li>Doctors</li>
+<li>Law students, until they begin to practise</li>
+<li>Members of NGOs or clubs who are not in politics</li>
+<li>Members of women's groups and self-help groups</li>
+<li>Educated prisoners with good behaviour who have served a long time</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">Two groups are kept out: people connected with a <strong>political party</strong>, and people in the <strong>legal profession</strong>. You sign a declaration on this. If it is wrong, the appointment ends at once.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Where the Places Are</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Area</th><th>Places</th></tr>
+<tr><td>Taluka Kanwas, Panchayat Samiti Sangod</td><td>3</td></tr>
+<tr><td>Taluka Sangod</td><td>1</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The form asks in which area you want to work, and also for your Panchayat Samiti and the nearest police station. Somebody from the city of Kota is therefore not the right person for these four places.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How People Are Chosen</h2>
+
+<p style="font-size:20px;line-height:1.9;">If more people apply than places exist, there is an interview. The date comes by phone or email, so write both clearly. For a good interview think of two or three problems in your own village: a pension that does not come, a quarrel about land, a woman who needs protection. Say whom you would call and where you would go.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Form, Step by Step</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Print pages 3 and 4 of the notice.</li>
+<li>Fill in name, father's or husband's name, category, address, date of birth in numbers and in words, and education.</li>
+<li>Retired people write from which post they retired.</li>
+<li>Answer the question on criminal cases honestly.</li>
+<li>Fill in and sign the <strong>undertaking</strong> on the last page.</li>
+<li>Paste a new photo with your signature on it.</li>
+<li>Add copies: Aadhaar, ration card or voter card for your address, a second ID, the 10th mark sheet and proof of work, if you have any.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Where to Give It</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Place</th><th>For whom</th></tr>
+<tr><td>District Legal Services Authority, Kota</td><td>everybody, by post or by hand</td></tr>
+<tr><td>Taluka Legal Services Committee, Sangod or Kanwas</td><td>by hand on working days</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">In Sangod or Kanwas you save the trip to Kota. A form that comes after 15 January is not looked at. Questions: phone 0744-2940015, email dlsa26kota@gmail.com.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+
+<h3 style="font-size:24px;">1. Is there a fee?</h3>
+
+<p style="font-size:20px;line-height:1.9;">The notice mentions none. Do not pay anybody.</p>
+
+<h3 style="font-size:24px;">2. Can it become a permanent post?</h3>
+
+<p style="font-size:20px;line-height:1.9;">No. The work is temporary, and a volunteer can be removed without notice.</p>
+
+<h3 style="font-size:24px;">3. Can a housewife apply?</h3>
+
+<p style="font-size:20px;line-height:1.9;">Yes, if she is 10th pass and lives in the area. Members of self-help groups are named in the notice.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Form, Careers page</td><td><a href="https://kota.dcourts.gov.in" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Official notice</td><td><a href="https://cdnbbsr.s3waas.gov.in/s3ec0252edc4a5890adc59cec82cb60f8a/uploads/2026/12/2026122390.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Official website</td><td><a href="https://kota.dcourts.gov.in" target="_blank" rel="nofollow noopener">kota.dcourts.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>Details on this page are based on the official notification, read on 28 December 2026. Please match dates, fee and eligibility with the official notification before you apply.</em></p>
+`;
+JOB_CONTENT["pune-metro-section-engineer-assistant-manager-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Pune Metro is growing, and Maha-Metro is looking for <strong>41 engineers with experience</strong>: 26 Section Engineers, 10 Assistant Managers and 5 people for higher posts. It is not for freshers.</p>
+
+<p style="font-size:20px;line-height:1.9;">The form is on paper and goes <strong>only by Speed Post</strong>. It must arrive by <strong>15 January 2027, 6:00 PM</strong>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Posts</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Field</th><th>Section Engineer</th><th>Assistant Manager</th></tr>
+<tr><td>Traction and Power Supply</td><td>12</td><td>2</td></tr>
+<tr><td>Electrical and Mechanical</td><td>10</td><td>3</td></tr>
+<tr><td>Fare collection and IT</td><td>2</td><td>none</td></tr>
+<tr><td>Signalling</td><td>1</td><td>1</td></tr>
+<tr><td>Rolling stock</td><td>1</td><td>none</td></tr>
+<tr><td>Telecom</td><td>none</td><td>2</td></tr>
+<tr><td>Operation planning</td><td>none</td><td>2</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">There are also four Deputy Chief Project Managers and one Chief Project Manager.</p>
+
+<p style="font-size:20px;line-height:1.9;">Of the 22 Section Engineer posts in the first two rows, 10 are general, 5 OBC, 3 SC, 2 ST and 2 EWS.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Pay and Age</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Scale</th><th>Age up to</th></tr>
+<tr><td>Section Engineer</td><td>Rs. 40,000 to 1,25,000</td><td>32</td></tr>
+<tr><td>Assistant Manager</td><td>Rs. 50,000 to 1,60,000</td><td>35</td></tr>
+<tr><td>Deputy Chief Project Manager</td><td>Rs. 70,000 to 2,00,000</td><td>45</td></tr>
+<tr><td>Chief Project Manager</td><td>Rs. 1,20,000 to 2,80,000</td><td>55</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">SC, ST and OBC get more years on their own seats. Age and experience are counted on 15 January 2027.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Do You Have the Right Experience?</h2>
+
+<p style="font-size:20px;line-height:1.9;">This decides everything, and the rule depends on where you work now.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>For Section Engineer:</strong></p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>You work in</th><th>You need</th></tr>
+<tr><td>Metro, railway company, PSU</td><td>now in scale S3; or 3 years in S2; or 5 years in S1</td></tr>
+<tr><td>Railways or government</td><td>now in Pay Level 7; or 5 years in Level 6</td></tr>
+<tr><td>Private metro industry</td><td>3 years as supervisor with Rs. 60,000 a month; or 6 years with Rs. 40,000</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><strong>For Assistant Manager:</strong></p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>You work in</th><th>You need</th></tr>
+<tr><td>Metro, railway company, PSU</td><td>5 years as supervisor, 3 of them in S3, or now in S4</td></tr>
+<tr><td>Railways or government</td><td>3 years as supervisor, now in Level 7 or 8</td></tr>
+<tr><td>Private metro industry</td><td>5 years as supervisor with Rs. 1,00,000 a month</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The amounts mean the full monthly cost to the company. Example: an engineer of a contractor with four years on a metro line and Rs. 52,000 a month does not fit yet. The three-year rule asks for Rs. 60,000, and the other rule asks for six years.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Three Things in the Small Print</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>It is a contract or deputation for five years</strong>, not a permanent post.</li>
+<li><strong>You sign a bond for at least three years.</strong> Leaving earlier costs money. Ask for the amount before you join.</li>
+<li><strong>You can be sent to any project of Maha-Metro</strong>, for example Nagpur.</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Selection</h2>
+
+<p style="font-size:20px;line-height:1.9;">There is no written exam. The company makes a short list and calls people to an interview. After that come the papers and a medical test, and the standards for it are on the website. Section Engineers in operation often need good eyes and colour vision, so read them before you spend money on the form.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Send the Form</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Print Annexure I and fill it in with your <strong>own handwriting, in capital letters</strong>.</li>
+<li>Paste a photo and add two more.</li>
+<li>Pay by UPI with the code in the notice: Rs. 400, or Rs. 100 for SC, ST and women. Name, date of birth and post must be on the receipt.</li>
+<li>Add copies: degree, experience letters or office orders, the <strong>latest pay slip</strong>, caste certificate, no-objection certificate.</li>
+<li>Write post and advertisement number on the envelope and send it to:</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;"><strong>General Manager (HR), Maharashtra Metro Rail Corporation Limited, Metro Bhawan, 3rd floor, District Court Metro Station, Nyayamurti Ranade Path, Shivajinagar, Pune 411005</strong></p>
+
+<p style="font-size:20px;line-height:1.9;">Post it by about 8 January. For two posts you need two forms and two payments.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+
+<h3 style="font-size:24px;">1. Can a diploma holder apply?</h3>
+
+<p style="font-size:20px;line-height:1.9;">No. All posts ask for a full-time B.E. or B.Tech.</p>
+
+<h3 style="font-size:24px;">2. I work for the government. Is a no-objection certificate needed at once?</h3>
+
+<p style="font-size:20px;line-height:1.9;">You can send the form through your office or bring the certificate to the interview.</p>
+
+<h3 style="font-size:24px;">3. Is travel money paid?</h3>
+
+<p style="font-size:20px;line-height:1.9;">No.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Form, Careers page</td><td><a href="https://www.mahametro.org/Career.aspx" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Official notice</td><td><a href="https://www.mahametro.org/pdf/Advt%2009_2026_OnM%20Proj.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Official website</td><td><a href="https://www.mahametro.org" target="_blank" rel="nofollow noopener">mahametro.org</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>Details on this page are based on the official notification, read on 28 December 2026. Please match dates, fee and eligibility with the official notification before you apply.</em></p>
+`;
+JOB_CONTENT["iit-kharagpur-security-inspector-officer-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">IIT Kharagpur is looking for <strong>3 Security Inspectors and 4 Assistant Security Officers</strong> for its campus. These are regular posts with central government pay, not jobs with a security agency.</p>
+
+<p style="font-size:20px;line-height:1.9;">The online form closes on <strong>16 January 2027</strong>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Two Posts</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Point</th><th>Security Inspector</th><th>Assistant Security Officer, Grade 2</th></tr>
+<tr><td>Posts</td><td>3</td><td>4</td></tr>
+<tr><td>Education</td><td>12th pass</td><td>Bachelor's degree</td></tr>
+<tr><td>Experience</td><td>3 years</td><td>3 years</td></tr>
+<tr><td>Age up to</td><td>25</td><td>30</td></tr>
+<tr><td>Pay level</td><td>3</td><td>6</td></tr>
+<tr><td>Basic pay</td><td>Rs. 21,700 to 69,100</td><td>Rs. 35,400 to 1,12,400</td></tr>
+<tr><td>Seats</td><td>UR 1, OBC 1, EWS 1</td><td>UR 2, OBC 1, EWS 1</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">No seat is reserved for SC or ST this time. SC and ST candidates can apply for the general seats.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Age Problem for Inspectors</h2>
+
+<p style="font-size:20px;line-height:1.9;">12th pass at 18, three years of security work, and not older than 25: this leaves a short window, from about 21 to 25. For many people with long experience the age is the obstacle and not the work. Check these ways:</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Ex-servicemen</strong> get relaxation under the government rules. The institute prefers them, above all with an arms licence.</li>
+<li><strong>OBC</strong> candidates get more years on the OBC seat.</li>
+<li><strong>Women</strong> may get relaxation of the upper age.</li>
+<li>If you are 26 to 30 and have a degree, look at Assistant Security Officer.</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">What the Work Asks of You</h2>
+
+<p style="font-size:20px;line-height:1.9;">For both posts: active habits and a sound body. The Assistant Security Officer must also be able to ride a <strong>motorcycle or drive a light vehicle</strong> and to handle firearms. The notice gives no height, chest or running times.</p>
+
+<p style="font-size:20px;line-height:1.9;">The campus is like a small town, with thousands of students, hostels, laboratories and staff houses. The work is less about guns and more about gates, night rounds, lost things, traffic and quarrels.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Make Your Experience Count</h2>
+
+<p style="font-size:20px;line-height:1.9;">The institute checks the short list only with the papers that you upload. So one bad letter can cost you the test. A good experience certificate has:</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Letterhead of the company and date of issue</li>
+<li>From which day to which day you worked</li>
+<li>Your post and your <strong>salary</strong></li>
+<li>Name, designation, signature and stamp of the person who signs</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">A company card or a bank statement does not replace it. If your agency has closed, ask the place where you were on duty for a letter.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Certificates With a Date</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Certificate</th><th>Must be issued</th></tr>
+<tr><td>OBC (non-creamy layer)</td><td>on or after 1 April 2026</td></tr>
+<tr><td>EWS</td><td>on or after 1 April 2026, for the income of 2025-26</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">An older one counts as nothing, and you are then treated as a general candidate, with the general age limit.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Selection</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Short list by papers and experience. Not everybody who is eligible is called.</li>
+<li>Written test, trade test or both. The date comes <strong>only by email</strong>.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">No syllabus is printed. Useful topics for such tests are fire safety, first aid, gate and visitor rules, basic law on arrest and evidence, reasoning and simple English.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open iitkgp.ac.in, then Jobs, then Staff Opening, and look for R/17/2026.</li>
+<li>Register with an email address that you read every day.</li>
+<li>Fill in the form with care. Nothing can be changed after you submit.</li>
+<li>Upload certificates and experience letters.</li>
+<li>Pay Rs. 500 online; women, SC, ST and PwD pay Rs. 250.</li>
+<li>Keep the printout. You need it at the test. Do not post it.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">Problems with the form: erp.nonfacrec@iitkgp.ac.in.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+
+<h3 style="font-size:24px;">1. Can a guard of a private agency apply?</h3>
+
+<p style="font-size:20px;line-height:1.9;">Yes, if the three years are proved and the work fits. The institute decides whether it is "relevant".</p>
+
+<h3 style="font-size:24px;">2. Is an arms licence compulsory?</h3>
+
+<p style="font-size:20px;line-height:1.9;">No. It is a preference for ex-servicemen.</p>
+
+<h3 style="font-size:24px;">3. Do government staff need a no-objection certificate?</h3>
+
+<p style="font-size:20px;line-height:1.9;">Yes, with vigilance clearance, uploaded or brought to the test.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Form, Careers page</td><td><a href="https://www.iitkgp.ac.in/non-teaching-positions" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Official notice</td><td><a href="https://www.iitkgp.ac.in/assets/uploads/ntp/1797491290_AdvtR_17_2026.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Official website</td><td><a href="https://www.iitkgp.ac.in" target="_blank" rel="nofollow noopener">iitkgp.ac.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>Details on this page are based on the official notification, read on 28 December 2026. Please match dates, fee and eligibility with the official notification before you apply.</em></p>
+`;
+JOB_CONTENT["iim-sambalpur-non-teaching-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">IIM Sambalpur has put <strong>42 posts of 32 kinds</strong> into one notice, from Junior Office Assistant to Chief Academic Officer. Nearly all ask for work experience, and the fee is high. So the first job is to find the one post that fits you.</p>
+
+<p style="font-size:20px;line-height:1.9;">The form closes on <strong>11 January 2027 at 5:00 PM</strong>. Another page of the institute says 5:30 PM. Go by the earlier time.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Posts With the Most Chances</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Posts</th><th>Level</th><th>Age up to</th></tr>
+<tr><td>Assistant Administrative Officer, Program</td><td>5</td><td>8</td><td>40</td></tr>
+<tr><td>Office Assistant (contract)</td><td>5</td><td>fixed pay</td><td>35</td></tr>
+<tr><td>Assistant Administrative Officer, other fields</td><td>6</td><td>8</td><td>40</td></tr>
+<tr><td>Office Assistant (IT)</td><td>2</td><td>6</td><td>35</td></tr>
+<tr><td>Security Officer (contract)</td><td>2</td><td>fixed pay</td><td>50</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">All others have one post each: Hindi Translator, Accountant, System Admin, Assistant Engineer (Civil, Mechanical), Junior Engineer (Electrical), Librarian posts, Sports Officer, Legal Officer, Internal Auditor and several senior officers.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Who Can Take the Seats?</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Seats for</th><th>Posts</th></tr>
+<tr><td>SC</td><td>2, Assistant Administrative Officer (Program)</td></tr>
+<tr><td>ST</td><td>1, the same post</td></tr>
+<tr><td>EWS</td><td>1, the same post</td></tr>
+<tr><td>OBC</td><td>6, among them Office Assistant (IT) 1 and Store and Purchase Assistant 1</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Most other regular posts are general. For contract posts the page of the institute shows no reservation.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Degree and Experience</h2>
+
+<p style="font-size:20px;line-height:1.9;">We read posts, age, fee and dates on the website of the institute. The points in this table come from a job portal, because the long PDF did not open for us. <strong>Compare them with the PDF before you pay.</strong></p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Degree</th><th>Work</th></tr>
+<tr><td>Junior Office Assistant, Store</td><td>Bachelor, 50%</td><td>3 years</td></tr>
+<tr><td>Office Assistant (IT)</td><td>B.E./B.Tech CS or IT, or MCA, 55%</td><td>5 years</td></tr>
+<tr><td>Store and Purchase Assistant</td><td>PG degree, 55%</td><td>5 years</td></tr>
+<tr><td>Accountant</td><td>M.Com, or B.Com with MBA Finance</td><td>5 years</td></tr>
+<tr><td>Assistant Administrative Officer</td><td>MBA or PG in Management, 55%</td><td>6 years</td></tr>
+<tr><td>Assistant Engineer</td><td>B.E. in the branch, 55%</td><td>6 years</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Regular or Contract?</h2>
+
+<p style="font-size:20px;line-height:1.9;">Regular posts come with a pay level and two years of probation. Contract posts run for <strong>two years first</strong> and can be extended, and the amount of the fixed pay is not on the website. If you leave a steady job for a contract post, ask for the amount by email first: recruitment@iimsambalpur.ac.in.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Fee: Think Before You Click</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Each post</th></tr>
+<tr><td>General</td><td>Rs. 2,000</td></tr>
+<tr><td>OBC</td><td>Rs. 1,000</td></tr>
+<tr><td>SC, ST, EWS, PwBD</td><td>nil</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">You may apply for two posts at most. For a general candidate two forms cost Rs. 4,000. If your experience is six months short, do not try your luck. The portal takes the money, and the short list then drops the form.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age</h2>
+
+<p style="font-size:20px;line-height:1.9;">Age and experience are counted on <strong>18 December 2026</strong>, not on the last date. A birthday in January does not matter. The limits are 30 years for the Junior Office Assistant, 35 for most assistant posts, 40 for Assistant Administrative Officer and Engineer, 45 to 55 for the higher officers.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Register with your name <strong>as on the 10th certificate</strong>. The link in the email is valid for 24 hours.</li>
+<li>Fill in the eight parts. The portal saves each part, so you can go on the next day.</li>
+<li>Files: photo up to 200 KB, signature up to 100 KB, each PDF up to 350 KB. Make the PDFs small before you start.</li>
+<li>One PDF for each certificate and one for each job.</li>
+<li>Look at the preview. After "Final Submit" nothing can be changed.</li>
+<li>Print the form and note the application number.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+
+<h3 style="font-size:24px;">1. Is there an exam?</h3>
+
+<p style="font-size:20px;line-height:1.9;">The website says that only short-listed people are called and that the call comes on the portal. It does not describe a test.</p>
+
+<h3 style="font-size:24px;">2. I work for the government. What do I need?</h3>
+
+<p style="font-size:20px;line-height:1.9;">A no-objection certificate, at the latest at the interview.</p>
+
+<h3 style="font-size:24px;">3. Is there work in Delhi?</h3>
+
+<p style="font-size:20px;line-height:1.9;">The institute has a centre in Delhi, but the page names Sambalpur as the place of these posts.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Form, Careers page</td><td><a href="https://ntrecruit.iimsambalpur.ac.in/" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Official notice</td><td><a href="https://iimsambalpur.ac.in/uploads/documents/20261218105948_263c6e95a19d9003.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Official website</td><td><a href="https://iimsambalpur.ac.in" target="_blank" rel="nofollow noopener">iimsambalpur.ac.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>Details on this page are based on the official notification, read on 28 December 2026. Please match dates, fee and eligibility with the official notification before you apply.</em></p>
+`;
+JOB_CONTENT["chandigarh-general-counsellor-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">The State Legal Services Authority in Chandigarh is looking for <strong>one General Counsellor</strong> for the counselling centre at the District Courts in Sector 43. The pay is Rs. 50,000 a month and Rs. 10,000 for travel.</p>
+
+<p style="font-size:20px;line-height:1.9;">The paper form must arrive by <strong>15 January 2027, 5:00 PM</strong>. A delay in the post is your risk.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Work</h2>
+
+<p style="font-size:20px;line-height:1.9;">Couples and families come here before or during a court case. The counsellor listens to both sides, finds out what the quarrel is really about and tries to bring them to a solution. The notice names:</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Marriage disputes</li>
+<li>Matters of women, children and senior citizens</li>
+<li>Custody of children, also shared parenting</li>
+<li>Complaints of old people about their own family</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">It is hard work with angry and sad people, several times a day. Somebody who has only studied it will find the first weeks difficult.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Who Can Apply</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Master's degree in <strong>Sociology, Social Work or Psychology</strong></li>
+<li>Indian citizen, not older than <strong>62 years</strong> on 15 January 2027</li>
+<li>The qualification is counted on 1 December 2026</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">Preferred are <strong>law graduates</strong> who worked with NGOs and in counselling for children and couples. So a person with an MSW and an LLB has the best papers. Without a law degree you can still apply.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Contract</h2>
+
+<p style="font-size:20px;line-height:1.9;">Six months at first. It can be extended if the work is good, and it can end at any time without notice. For a retired teacher of psychology or an experienced NGO worker this can fit very well. For somebody who has to move to Chandigarh, six months are short.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How the Choice Is Made</h2>
+
+<p style="font-size:20px;line-height:1.9;">There is no written test. The office makes a short list and talks to the people on it. Bring two or three cases from your work, without names: what the problem was, what you did, how it ended. Know the basics of the Domestic Violence Act, of custody and of mediation.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Form</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Print the form at the end of the notice (Annexure A).</li>
+<li>Paste a photo that is <strong>attested by a Gazetted Officer</strong>.</li>
+<li>Leave no line empty. An empty line can lead to rejection. Write "none" where nothing fits.</li>
+<li>Sign the declaration that no criminal case and no inquiry is open against you.</li>
+<li>Add copies of ID, date of birth, degrees and experience, all attested by a Gazetted Officer. Your own signature is not enough here.</li>
+<li>Send or bring it to: <strong>State Legal Services Authority, U.T. Chandigarh, Additional Deluxe Building, Sector 9-D, Chandigarh</strong></li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">The attestation takes the most time. Begin with it this week.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Form, Careers page</td><td><a href="https://chandigarh.dcourts.gov.in" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Official notice</td><td><a href="https://cdnbbsr.s3waas.gov.in/s3a1e926947e6e1f41bee96af62f1cf811/uploads/2026/12/2026122287286738.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Official website</td><td><a href="https://chandigarh.dcourts.gov.in" target="_blank" rel="nofollow noopener">chandigarh.dcourts.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>Details on this page are based on the official notification, read on 28 December 2026. Please match dates, fee and eligibility with the official notification before you apply.</em></p>
+`;
+JOB_CONTENT["daman-college-assistant-professor-english-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">The Government College in Daman is looking for <strong>one Assistant Professor of English</strong> for its postgraduate classes. The contract is for six months and pays Rs. 50,000 a month.</p>
+
+<p style="font-size:20px;line-height:1.9;">The form must reach the college by <strong>6 January 2027, 5:00 PM</strong>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Can You Apply?</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Point</th><th>Rule</th></tr>
+<tr><td>Degree</td><td>Master's with at least 55%</td></tr>
+<tr><td>Test</td><td>NET, SET or SLET</td></tr>
+<tr><td>Without NET</td><td>Ph.D. under the UGC rules of 2009</td></tr>
+<tr><td>Age</td><td>Not more than 35 on 22 December 2026</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The age limit is strict, and the notice names no relaxation. If you belong to a reserved group and are older, ask the college before you send the form.</p>
+
+<p style="font-size:20px;line-height:1.9;">If your Ph.D. was registered long ago, look at the certificate of your university. It has to say that the degree follows the 2009 rules. Without this line the Ph.D. does not replace NET.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Is It Worth Moving?</h2>
+
+<p style="font-size:20px;line-height:1.9;">Six months at Rs. 50,000 make Rs. 3,00,000. There is no right to a permanent post, and the contract can be ended at any time. On the other side, teaching PG classes at a government college is good experience for the next interview. For people from Vapi, Valsad or Surat it is an easy decision. From far away, count rent and travel first.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Send the Form</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Print pages 2 and 3 of the notice. They are the form.</li>
+<li>Write your age on 6 January 2027 in years, months and days. The form asks for it.</li>
+<li>Paste a photo and sign on it.</li>
+<li>Add self-attested copies: 12th, B.A., M.A., NET or SET, M.Phil and Ph.D. if you have them, experience, category.</li>
+<li>List research articles and books only if you attach a copy of each.</li>
+<li>Send it by Speed Post or bring it to: <strong>Government College, Bhenslore-Kunta Road, Daman 396210</strong></li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">With the holidays around New Year, post it by 31 December, or hand it in yourself.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">After That</h2>
+
+<p style="font-size:20px;line-height:1.9;">Nobody writes you a letter. The names, the date and the place of the interview come only on <strong>ddd.gov.in and govtcollegedaman.ac.in</strong>. Look there every day from 7 January. No travel money is paid.</p>
+
+<p style="font-size:20px;line-height:1.9;">For the interview be ready to teach for ten minutes. Choose a topic from an M.A. paper that you know well, for example literary theory or Indian writing in English, and prepare it with a board and not with slides.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Form, Careers page</td><td><a href="https://ddd.gov.in" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Official notice</td><td><a href="https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2026/12/202612221108730425.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Official website</td><td><a href="https://ddd.gov.in" target="_blank" rel="nofollow noopener">ddd.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>Details on this page are based on the official notification, read on 28 December 2026. Please match dates, fee and eligibility with the official notification before you apply.</em></p>
+`;
+JOB_CONTENT["kerala-psc-woman-police-constable-242-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Kerala PSC looks for <strong>one Woman Police Constable</strong> for the Women Police Battalion. The post is only for women of the <strong>Scheduled Caste Converted to Christianity (SCCC)</strong> community. All other forms are rejected without a message.</p>
+
+<p style="font-size:20px;line-height:1.9;">Since so few people can apply, the chance for each of them is better than in any open police recruitment. The last date is <strong>20 January 2027, midnight</strong>. There is no fee.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>Born between</th></tr>
+<tr><td>SCCC</td><td>2 January 1993 and 1 January 2008</td></tr>
+<tr><td>Converted after the age of 18, and their children</td><td>2 January 1991 and 1 January 2008</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Education and Body</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Higher Secondary (Plus Two) or an equal exam</li>
+<li>Height at least <strong>157 cm</strong></li>
+<li>Eyes: 6/6 far and 0.5 near in <strong>each eye, without glasses</strong></li>
+<li>Not accepted: colour blindness, squint, knock-knee, flat foot, varicose veins</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">Have your eyes and height checked at a government hospital before you train for months. Men and persons with disability cannot apply for this post.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Pass 5 of These 8 Events</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Event</th><th>You need</th></tr>
+<tr><td>100 m run</td><td>17 seconds</td></tr>
+<tr><td>200 m run</td><td>36 seconds</td></tr>
+<tr><td>Shuttle race, 4 x 25 m</td><td>26 seconds</td></tr>
+<tr><td>High jump</td><td>1.06 m</td></tr>
+<tr><td>Long jump</td><td>3.05 m</td></tr>
+<tr><td>Shot put, 4 kg</td><td>4.88 m</td></tr>
+<tr><td>Throw ball</td><td>14 m</td></tr>
+<tr><td>Skipping, one minute</td><td>80 times</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">You do not have to be good at all of them. A sensible plan: choose <strong>six</strong>, so that one can go wrong. Skipping, 100 m, shuttle race and 200 m can be trained at home and on a road. Long jump and throw ball need a ground and a person who shows you the technique. If you get hurt on the day, there is no second chance.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Extra Marks</h2>
+
+<p style="font-size:20px;line-height:1.9;">NCC certificates bring 2%, 3% or 5% more (A, B, C). A Student Police Cadet certificate and sports results also count. Upload them.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Do the One Time Registration on keralapsc.gov.in, or log in.</li>
+<li>The photo must not be older than six months, with name and date printed on it.</li>
+<li>Find category <strong>242/2026</strong> and press "Apply Now".</li>
+<li>Keep the printout under "My Applications".</li>
+<li>If there is a written test, PSC asks for a <strong>confirmation</strong> in your profile. Without it the form is cancelled. Look into the profile every week.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">The caste in the SSLC book must be the same as in the form. If it changed after conversion, you need the gazette notice and the community certificate. Start on this now.</p>
+
+<p style="font-size:20px;line-height:1.9;">The pay scale is Rs. 31,100 to 66,800.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Form, Careers page</td><td><a href="https://www.keralapsc.gov.in" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Official notice</td><td><a href="https://www.keralapsc.gov.in/sites/default/files/2026-12/noti-242-26.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Official website</td><td><a href="https://www.keralapsc.gov.in" target="_blank" rel="nofollow noopener">keralapsc.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>Details on this page are based on the official notification, read on 28 December 2026. Please match dates, fee and eligibility with the official notification before you apply.</em></p>
+`;
+JOB_CONTENT["wapcos-field-supervisor-engineer-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">WAPCOS is a government company that checks power and water projects for the states. It wants <strong>184 people with experience on contract</strong>, most of them for electricity networks. 107 posts are for Field Supervisors with a diploma.</p>
+
+<p style="font-size:20px;line-height:1.9;">The online form closes on <strong>3 January 2027</strong>, in a few days. No fee is known to us.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Field Supervisor: Where and How Much</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Place</th><th>Posts</th><th>A month</th></tr>
+<tr><td>Western UP (DVVNL)</td><td>40</td><td>Rs. 30,000</td></tr>
+<tr><td>Chhattisgarh (CSPDCL)</td><td>29</td><td>Rs. 31,000</td></tr>
+<tr><td>Central UP (MVVNL)</td><td>14</td><td>Rs. 30,000</td></tr>
+<tr><td>Haryana (DHBVN, UHBVN)</td><td>13</td><td>Rs. 28,000 to 31,000</td></tr>
+<tr><td>Kohima, Nagaland</td><td>8</td><td>Rs. 50,000</td></tr>
+<tr><td>Kanpur, Itanagar, Ladakh</td><td>3</td><td>Rs. 30,000 to 50,000</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Ladakh and Nagaland pay clearly more, but the way home is long and the winter is hard. In Kohima a B.E. or B.Tech is needed even for the Supervisor.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What You Need</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Course</th><th>Work</th></tr>
+<tr><td>Field Supervisor</td><td>Electrical diploma</td><td>2 years, in Haryana 4 or 5</td></tr>
+<tr><td>Field Engineer, 26 posts</td><td>B.E./B.Tech Electrical, in some places diploma</td><td>3 to 5 years</td></tr>
+<tr><td>Experts and Team Leaders</td><td>B.E., MCA, CA or MBA</td><td>7 to 18 years</td></tr>
+<tr><td>Site staff in Gujarat, 24 posts</td><td>Civil, Mechanical or Electrical</td><td>2 to 10 years</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Freshers cannot apply. Age: up to 58 years on 1 December 2026. This makes the notice interesting for <strong>retired staff of the electricity boards</strong>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Look Closely at the Gujarat Posts</h2>
+
+<p style="font-size:20px;line-height:1.9;">The site engineers and supervisors of the Tharad-Dhanera project get only about Rs. 20,000 a month, although up to 8 years of work are asked for. The same diploma brings Rs. 31,000 in Chhattisgarh. Compare before you choose the project.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Contract</h2>
+
+<p style="font-size:20px;line-height:1.9;">One year at first, and it can go on with the project. The pay is one fixed amount. Ask whether travel on the site and a motorcycle are paid separately, since a supervisor in a rural area drives a lot.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply Before 3 January</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Write down your work month by month. Only work after the course counts, up to 1 December 2026.</li>
+<li>Open the careers page of WAPCOS and the notice "TPI & RDSS".</li>
+<li>Choose post <strong>and</strong> project. You can send one form for each post code.</li>
+<li>Upload the papers (PDF up to 2 MB each), photo up to 100 KB and signature up to 50 KB.</li>
+<li>Type the percentage exactly as on the mark sheet. Do not round it.</li>
+<li>Submit. After that nothing can be changed.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">Best papers: a letter that names the kind of work, for example 11 kV lines, transformers, smart meters or billing checks. "Worked as engineer" alone says too little.</p>
+
+<p style="font-size:20px;line-height:1.9;">No written test is mentioned. The company makes a short list and informs by email.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Form, Careers page</td><td><a href="https://www.wapcos.co.in/english/career/" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Official website</td><td><a href="https://www.wapcos.co.in" target="_blank" rel="nofollow noopener">wapcos.co.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 28 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+JOB_CONTENT["wapcos-hindi-translator-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">WAPCOS, a government company in Gurugram, has <strong>two regular posts for translators</strong>: one Senior and one Junior Hindi Translator. Regular posts of this kind outside the SSC exam are rare.</p>
+
+<p style="font-size:20px;line-height:1.9;">The online form closes on <strong>6 January 2027</strong>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Two Posts</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Point</th><th>Junior</th><th>Senior</th></tr>
+<tr><td>Scale</td><td>Rs. 22,000 to 76,000</td><td>Rs. 24,000 to 82,000</td></tr>
+<tr><td>Translation work</td><td>2 years</td><td>3 years</td></tr>
+<tr><td>Age up to</td><td>30</td><td>30</td></tr>
+<tr><td>Place</td><td>New Delhi, Gurugram</td><td>New Delhi, Gurugram</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Age and experience are counted on 1 December 2026.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Does Your Degree Fit?</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>You have</th><th>Junior</th><th>Senior</th></tr>
+<tr><td>B.A. Hindi with English as a subject</td><td>yes</td><td>no</td></tr>
+<tr><td>B.A. English with Hindi as a subject</td><td>yes</td><td>no</td></tr>
+<tr><td>M.A. Hindi, English in the degree</td><td>yes</td><td>yes</td></tr>
+<tr><td>M.A. English, Hindi in the degree</td><td>yes</td><td>yes</td></tr>
+<tr><td>M.A. in another subject in Hindi medium, English in the degree</td><td>yes</td><td>yes</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Look at the mark sheets of your B.A. The second language must stand there <strong>as a subject</strong>. A certificate course does not replace it.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Experience That Counts</h2>
+
+<p style="font-size:20px;line-height:1.9;">The work must go in <strong>both directions</strong>, Hindi to English and English to Hindi. Work for a government office is an advantage. Freelance work is the difficult case: collect contracts, invoices and letters from clients with dates. If you worked at a newspaper, ask for a letter that uses the word "translation" and names both languages.</p>
+
+<p style="font-size:20px;line-height:1.9;">For the Senior post another modern Indian language is welcome.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Paying the Fee: A Rule Was Changed</h2>
+
+<p style="font-size:20px;line-height:1.9;">The portal shows a fee of Rs. 1,000 for each post. A correction of 18 December explains what to do if you pay by <strong>demand draft</strong>:</p>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Make it out to "WAPCOS Limited", payable at Gurugram.</li>
+<li>Upload a scan of the draft with the form.</li>
+<li>Send the original draft and the printout of the form to: <strong>General Manager (HR), WAPCOS Limited, 76-C, Sector 18, Institutional Area, Gurugram 122015</strong></li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">Both the scan and the paper are compulsory. If you pay online, you only upload the receipt. That is easier, and no letter can get lost.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open the page with the link below and start the application.</li>
+<li>Use an email address and a mobile number that stay active for a year.</li>
+<li>Type your percentage exactly as on the mark sheet, for example 58.67. Do not round it to 59.</li>
+<li>Upload CV, all mark sheets, 10th certificate, photo ID, photo and experience letters.</li>
+<li>Submit and save the PDF.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">The page does not describe the selection. For such posts a translation test on paper is common: official letters, a tender text, a press note. Practise with the official glossary of administrative terms, since the right office word counts more than beautiful language.</p>
+
+<p style="font-size:20px;line-height:1.9;">Questions: career@wapcos.co.in.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Form, Careers page</td><td><a href="https://rep.wapcos.co.in/careers/WAP/HR/REG/2026/02/" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Official notice</td><td><a href="https://www.wapcos.co.in/media/docs/Career/3017b4d7ade64b4eae25fb098447155b_Corrigendum_Hindi_a8UD4b.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Official website</td><td><a href="https://www.wapcos.co.in" target="_blank" rel="nofollow noopener">wapcos.co.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>Details on this page are based on the official notification, read on 28 December 2026. Please match dates, fee and eligibility with the official notification before you apply.</em></p>
+`;
+JOB_CONTENT["cochin-shipyard-storekeeper-andaman-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Cochin Shipyard needs <strong>one Storekeeper</strong> for its ship repair unit in Sri Vijaya Puram, the former Port Blair. It is a permanent post of the workmen category, and the seat is open to all.</p>
+
+<p style="font-size:20px;line-height:1.9;">The online form closes on <strong>5 January 2027</strong>. The help for the SAP portal may stop at 4 PM on the last day, so apply before.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Can You Apply?</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Degree <strong>and</strong> PG Diploma in Materials Management; or a Mechanical or Electrical diploma</li>
+<li><strong>4 years of work in a store</strong> of a shipyard, an engineering company or a government workshop, after the course</li>
+<li>Born on or after 6 January 1991</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">A B.Tech, M.Sc or MCA alone does not count. Work through a contractor counts only if the main company signs the letter and you have the ESI or EPF statement for the time.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Pay in Detail</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Part</th><th>A month</th></tr>
+<tr><td>Basic pay</td><td>Rs. 23,500</td></tr>
+<tr><td>Dearness allowance</td><td>Rs. 13,888</td></tr>
+<tr><td>House rent</td><td>Rs. 4,700</td></tr>
+<tr><td>Location allowance</td><td>Rs. 2,350</td></tr>
+<tr><td>Conveyance</td><td>Rs. 2,400</td></tr>
+<tr><td>Together</td><td>about Rs. 46,838</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Life on the islands is more expensive for vegetables, building material and flights. A trip to Chennai or Kolkata has to be planned months ahead.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Test</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Part</th><th>Questions or marks</th><th>Time</th></tr>
+<tr><td>Objective</td><td>70 questions, 70 marks</td><td>75 minutes</td></tr>
+<tr><td>Written answers</td><td>30 marks</td><td>60 minutes</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><strong>50 of the 70 questions are about store work</strong>: receiving and issuing goods, stock cards, ABC analysis, safety, dangerous goods, purchase papers and ERP. General knowledge, reasoning, maths and English have 5 questions each. Nothing is cut for a wrong answer, so answer every question. You need 50% in each part.</p>
+
+<p style="font-size:20px;line-height:1.9;">If two people are equal, the marks of the store questions decide. The rank list stays valid for 18 months. The second and third person can therefore still be called later.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Register once on the SAP portal through the Career page, under CANSRU.</li>
+<li>Upload age proof, diploma, experience letters, certificates and photo.</li>
+<li>Pay Rs. 400 online. SC, ST and PwBD pay nothing.</li>
+<li>Check that the status says <strong>"In process"</strong>. Any other status means that something is missing.</li>
+<li>Keep the printout. Do not send it.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Form, Careers page</td><td><a href="https://cochinshipyard.in/careerdetail/career_locations/836" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Official website</td><td><a href="https://www.cochinshipyard.in" target="_blank" rel="nofollow noopener">cochinshipyard.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 28 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+JOB_CONTENT["sainik-school-chittorgarh-matron-pti-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Sainik School Chittorgarh is looking for <strong>one woman as PEM/PTI cum Matron</strong>. She looks after the girl cadets in the hostel and leads sports. The pay is Rs. 36,000 a month, and a room and food in the mess are included as far as they are available.</p>
+
+<p style="font-size:20px;line-height:1.9;">There is a walk-in on <strong>7 January 2027 at 7:30 AM</strong>. Tests can go on until the next day, so plan for a night in Chittorgarh.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Who Can Come</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Woman, 18 to 50 years on 31 December 2026</li>
+<li>10th pass</li>
+<li>Speaks <strong>English and Hindi</strong></li>
+<li>Preferred: experience as hostel warden, good at sports</li>
+<li>An advantage: B.P.Ed and work in a boarding school</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">The seat is open to all categories.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Day in Three Steps</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Step</th><th>What</th><th>Marks</th></tr>
+<tr><td>1</td><td>Papers are checked</td><td>none</td></tr>
+<tr><td>2</td><td>Written test: subject 25, English 10, maths 10, general knowledge 5</td><td>50</td></tr>
+<tr><td>3</td><td>Skill test: games duty 30, 800 m run 10, child psychology and POCSO 10</td><td>50</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">You reach the next step only if you pass the one before.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Prepare in Ten Days</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>800 m:</strong> run every second day. Two rounds of a 400 m ground without a break is the first goal.</li>
+<li><strong>Games duty:</strong> be able to explain a warm-up and the rules of volleyball, basketball and kho-kho, and to blow the whistle with confidence.</li>
+<li><strong>POCSO:</strong> this is the law that protects children from abuse. Know whom you must inform, and that a promise to keep it secret is not allowed.</li>
+<li><strong>Child psychology:</strong> homesick cadets, quarrels in the dormitory, a girl who does not eat. Think what you would do first.</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Take With You</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>The form from the school website, printed <strong>on both sides of one sheet</strong>, filled in with a blue pen in capital letters</li>
+<li><strong>Demand draft</strong> for Rs. 500 (SC and ST Rs. 250) for "Sainik School Chittorgarh", payable at Chittorgarh. Go to the bank by 5 January</li>
+<li>Photo with white shirt and blue background</li>
+<li>Originals and copies: birth certificate, Aadhaar, education, courses, experience, category</li>
+<li>Sports clothes and running shoes</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Think About This</h2>
+
+<p style="font-size:20px;line-height:1.9;">It is a contract for one year, up to three years at most, with a break of one month after every eleven months. It is not a government post. You live with the children, so evenings and many weekends are working time. For a single woman or somebody whose children are grown, this can be a very good place.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Address:</strong> Sainik School Chittorgarh, Bhilwara Road, Chittorgarh 312021. Phone 01472-295322.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Form, Careers page</td><td><a href="https://sschittorgarh.edu.in/recruitments/" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Official notice</td><td><a href="https://sschittorgarh.edu.in/SSC_ADM/images/202038ADVERTISEMENT%20FOR%20SCHOOL%20WEBSITE%20-%20WALK-IN-RECRUITMENT-MATRON-10.12.26.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Official website</td><td><a href="https://sschittorgarh.edu.in" target="_blank" rel="nofollow noopener">sschittorgarh.edu.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 28 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+JOB_CONTENT["aiims-jodhpur-project-nurse-technical-support-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">The Department of Anaesthesiology at AIIMS Jodhpur is looking for <strong>two people for a research project</strong>: one Project Nurse and one Project Technical Support. The money comes from the ICMR.</p>
+
+<p style="font-size:20px;line-height:1.9;">There is no online form. Come to the walk-in on <strong>12 January 2027 at 9:00 AM</strong>. After 10:00 AM nobody is registered.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Two Posts</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Point</th><th>Project Nurse-II</th><th>Project Technical Support-II</th></tr>
+<tr><td>Posts</td><td>1</td><td>1</td></tr>
+<tr><td>Course</td><td>3-year GNM</td><td>3-year B.Sc in lab technology, biochemistry, biotechnology or life sciences</td></tr>
+<tr><td>Age up to</td><td>30</td><td>30</td></tr>
+<tr><td>Pay a month</td><td>Rs. 24,000</td><td>Rs. 24,000</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Experience is not compulsory for either of them. It helps, above all work in an operation theatre, in an ICU or with old patients. A registration with the State Nursing Council is an advantage for the nurse.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Project Post or Regular Post?</h2>
+
+<p style="font-size:20px;line-height:1.9;">Many people read "AIIMS Nurse" and think of the Nursing Officer. This is something else:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Point</th><th>Project Nurse</th><th>Nursing Officer</th></tr>
+<tr><td>How</td><td>Walk-in</td><td>National exam (NORCET)</td></tr>
+<tr><td>How long</td><td>6 months, then again and again, 25 months at most</td><td>Permanent</td></tr>
+<tr><td>Pay</td><td>Rs. 24,000 fixed</td><td>Pay Level 7 with allowances</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The project post does not turn into the other one. But you learn how a study works, you have "AIIMS" on your experience letter, and you can prepare for NORCET in the evenings.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What the Work Looks Like</h2>
+
+<p style="font-size:20px;line-height:1.9;">In such a project a nurse talks to patients before and after an operation, asks for their consent, fills in long forms and calls them again weeks later. The technical person takes care of samples, labels and data. Careful writing matters more than speed.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Prepare for the Interview</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>What is consent, and what do you do if a patient says no?</li>
+<li>Which signs after an anaesthesia are dangerous?</li>
+<li>How do you label a blood sample so that no mistake happens?</li>
+<li>For Technical Support: centrifuge, cold chain, Excel</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">The institute can also hold a short test before the interview.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Take With You</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>The application form from the last page of the notice, and your bio-data</li>
+<li>Originals: 10th for the date of birth, course, registration, experience</li>
+<li>One set of copies, signed by yourself</li>
+<li>A no-objection letter, if you work in a government office</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Place:</strong> Department of Anaesthesiology and Critical Care, 3rd floor, D and T Block, Emergency Building, AIIMS Jodhpur.</p>
+
+<p style="font-size:20px;line-height:1.9;">No travel money is paid. From Barmer, Jaisalmer or Pali, arrive the evening before, because the registration is open for only one hour.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Form, Careers page</td><td><a href="https://www.aiimsjodhpur.edu.in" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Official notice</td><td><a href="https://aiimsjodhpur.edu.in/recruitment/Research/2026/1798282174_Research%20Recruitement%20Advertisment.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Official website</td><td><a href="https://www.aiimsjodhpur.edu.in" target="_blank" rel="nofollow noopener">aiimsjodhpur.edu.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 28 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+JOB_CONTENT["iiit-kota-junior-assistant-technician-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">IIIT Kota has <strong>30 posts outside teaching</strong>, for its new campus at Ranpur. The largest groups are Junior Technician and Junior Assistant. Central institutes in Rajasthan do not open such posts often.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Hurry:</strong> the form closes 21 days after the notice appeared in Employment News. The notice itself prints no date. A job portal gives <strong>1 January 2027</strong>. Take this as the last day, and look at the portal today.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Posts</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Posts</th><th>Pay level</th></tr>
+<tr><td>Junior Technician</td><td>9</td><td>3</td></tr>
+<tr><td>Junior Assistant</td><td>6</td><td>3</td></tr>
+<tr><td>Junior Technical Superintendent</td><td>4</td><td>6</td></tr>
+<tr><td>Junior Superintendent</td><td>2</td><td>6</td></tr>
+<tr><td>Junior Engineer: Electrical 1, Civil 1</td><td>2</td><td>6</td></tr>
+<tr><td>Assistant Registrar</td><td>2</td><td>10</td></tr>
+<tr><td>Junior Technician (Library)</td><td>1</td><td>3</td></tr>
+<tr><td>Junior Superintendent (Library)</td><td>1</td><td>6</td></tr>
+<tr><td>Physical Training Instructor</td><td>1</td><td>6</td></tr>
+<tr><td>Registrar, Deputy Registrar</td><td>2</td><td>14 and 12</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The last two are on deputation, only for people who already hold such a post. Level 3 begins at Rs. 21,700 basic pay, Level 6 at Rs. 35,400, Level 10 at Rs. 56,100. Allowances come on top.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Seats by Category</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>UR</th><th>OBC</th><th>SC</th></tr>
+<tr><td>Junior Technician</td><td>6</td><td>2</td><td>1</td></tr>
+<tr><td>Junior Assistant</td><td>5</td><td>1</td><td>none</td></tr>
+<tr><td>Junior Technical Superintendent</td><td>3</td><td>1</td><td>none</td></tr>
+<tr><td>All others</td><td>11</td><td>none</td><td>none</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">There is no seat for ST or EWS. These candidates can apply for the general seats; ST candidates pay no fee.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Which Qualification?</h2>
+
+<p style="font-size:20px;line-height:1.9;">The notice puts qualification, experience and age into a separate list, <strong>Annexure-A</strong>, and this list is not in the PDF that we read. Some websites write "any graduate". We could not confirm that for a single post. So:</p>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open iiitkota.ac.in and look for the recruitment rules or Annexure-A.</li>
+<li>Compare your degree, marks and experience with the line of your post.</li>
+<li>Only then pay the fee. It does not come back.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">Two rules are certain. Experience counts only <strong>after</strong> the required degree. And it must come from a government office, a central institute, a university or a similar public body. Work in a private company or a coaching institute in Kota does not count as such. The institute can relax experience in special cases.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Selection</h2>
+
+<p style="font-size:20px;line-height:1.9;">There can be a selection test, a skill test and an interview. The notice gives no syllabus. The date comes by email and on the website, never by post. For office posts prepare typing, MS Office, noting and drafting; for technicians the practical work of your trade.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Fee and Forms</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Rs. 1,000 for each post, on the portal only</li>
+<li>Women, SC, ST and persons with disability pay nothing</li>
+<li>One form for each post</li>
+<li>An OBC certificate must be issued on or after <strong>1 April 2026</strong></li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">Two forms cost a general candidate Rs. 2,000. If you fit both Junior Assistant and Junior Technician, remember that the second one has more seats, but the test will be on technical work.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply Today</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Keep photo, signature, 10th certificate, degree and category certificate ready as files.</li>
+<li>Open the staff recruitment portal from the institute website.</li>
+<li>Check every line. Nothing can be changed later, not even the date of birth.</li>
+<li>Pay, submit and save the PDF. You do not send any paper for these posts.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">Questions: office@iiitkota.ac.in, phone 0141-2715071.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+
+<h3 style="font-size:24px;">1. Is the campus in Kota or Jaipur?</h3>
+
+<p style="font-size:20px;line-height:1.9;">In Kota, at Ranpur. The phone number still has the Jaipur code.</p>
+
+<h3 style="font-size:24px;">2. Is a stay order or a change possible?</h3>
+
+<p style="font-size:20px;line-height:1.9;">The institute can change the number of posts or stop the process. Follow the website.</p>
+
+<h3 style="font-size:24px;">3. Is there also a teaching notice?</h3>
+
+<p style="font-size:20px;line-height:1.9;">Yes, with 25 posts for people with a Ph.D., number 01/2026.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Form, Careers page</td><td><a href="https://www.iiitkota.ac.in" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Official notice</td><td><a href="https://cdn.iiitkota.ac.in/recruitment/2026-12-11_Non-Faculty%20Advertisement%202026.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Official website</td><td><a href="https://www.iiitkota.ac.in" target="_blank" rel="nofollow noopener">iiitkota.ac.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>Details on this page are based on the official notification, read on 28 December 2026. Please match dates, fee and eligibility with the official notification before you apply.</em></p>
+`;
 JOB_CONTENT["uiic-assistant-2026-27"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
