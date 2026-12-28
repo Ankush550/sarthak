@@ -4,7 +4,7 @@
 
 // Phone alerts (OneSignal). The buttons stay hidden until PUSH_ON is true. Turn it on only when scripts/push-alert.js
 // really sends (secret ONESIGNAL_API_KEY is set). The browser asks for permission only after a click on a button.
-var PUSH_ON = false, PUSH_APP = '29581707-6edd-44f7-b8c7-0b158df6a956';
+var PUSH_ON = true, PUSH_APP = '29581707-6edd-44f7-b8c7-0b158df6a956';
 var BELL = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a2 2 0 0 0-2 2v.6A7 7 0 0 0 5 11v5l-2 2v1h18v-1l-2-2v-5a7 7 0 0 0-5-6.4V4a2 2 0 0 0-2-2zM9.5 20a2.5 2.5 0 0 0 5 0z"/></svg>';
 function pushPossible() { return PUSH_ON && 'Notification' in window && 'serviceWorker' in navigator && 'PushManager' in window && Notification.permission === 'default'; }
 function pushAsk() {
