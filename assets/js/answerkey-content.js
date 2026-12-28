@@ -1,4 +1,45 @@
 const ANSWER_KEY_CONTENT = {};
+ANSWER_KEY_CONTENT["answer-keys-december-2026"] = `
+<div class="article-meta">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p>If you wrote an exam in December, your answer key may be open right now, and some objection windows close within days. Here are the last dates in one place.</p>
+<p><strong>Please note:</strong> we could not open every official notice on this page ourselves. The dates come from a job portal and can change. The links go to the official websites. Your own login or the official notice is always final.</p>
+<p>Tap the name of an exam to open the official website, or our own page if we have one.</p>
+<h2>Objections: Nearest Date First</h2>
+<table class="detail-table">
+<tr><th>Exam</th><th>Until</th><th>Fee for one question</th></tr>
+<tr><td><a href="/answer-key/ugc-net-december-2026-answer-key.html">UGC NET December 2026</a></td><td>29 December, 11:50 PM</td><td>Rs. 200</td></tr>
+<tr><td><a href="/answer-key/supreme-court-junior-court-attendant-answer-key-2026.html">Supreme Court Junior Court Attendant</a></td><td>29 December, 11:55 PM</td><td>Rs. 100</td></tr>
+<tr><td><a href="/answer-key/htet-2026-answer-key.html">HTET 2026</a></td><td>30 December, 5 PM</td><td>Rs. 1,000</td></tr>
+<tr><td><a href="https://msuniversity.ac.in/" target="_blank" rel="nofollow noopener">MSU Saharanpur Assistant Professor</a></td><td>31 December, 12 noon</td><td>None mentioned</td></tr>
+<tr><td><a href="https://upessc.up.gov.in/" target="_blank" rel="nofollow noopener">UP TGT 2026, Advt 07/2026</a></td><td>1 January, 11:59 PM</td><td>Rs. 100</td></tr>
+<tr><td><a href="https://cgssb.cgstate.gov.in/" target="_blank" rel="nofollow noopener">CGSSB Assistant Teacher (LSAT26)</a></td><td>4 January, 3 PM</td><td>Rs. 50</td></tr>
+<tr><td><a href="https://jac.jharkhand.gov.in/jac/" target="_blank" rel="nofollow noopener">JTET 2026, Jharkhand</a></td><td>Expected 30 December to 11 January, not confirmed</td><td>Not announced</td></tr>
+</table>
+<h2>Keys You Can Only Look At</h2>
+<p>For these keys we found no objection date. The first ones are online only until <strong>29 December</strong>, so save them today:</p>
+<ul>
+<li>BEL Probationary Engineer, 350 posts, until 3 PM: <a href="https://bel-india.in/" target="_blank" rel="nofollow noopener">bel-india.in</a></li>
+<li>UPSSSC Computer Operator, Vidhan Bhawan Guard and Fire Guard, Veterinary Pharmacist: <a href="https://upsssc.gov.in/AllNotifications.aspx" target="_blank" rel="nofollow noopener">upsssc.gov.in</a></li>
+<li>UPSSSC Auditor and Assistant Accountant, Livestock Extension Officer, no closing date found: <a href="https://upsssc.gov.in/AllNotifications.aspx" target="_blank" rel="nofollow noopener">upsssc.gov.in</a></li>
+<li>Tripura TPSC Assistant Tourist Officer: <a href="https://tpsc.tripura.gov.in/answer-key" target="_blank" rel="nofollow noopener">tpsc.tripura.gov.in</a></li>
+</ul>
+<h2>Final Keys: No Objection Possible</h2>
+<ul>
+<li><strong>SSC JHT (Hindi Translator) Paper I:</strong> final key and marks from 28 December to 27 January, with your login at <a href="https://ssc.gov.in/" target="_blank" rel="nofollow noopener">ssc.gov.in</a></li>
+<li><strong>RPSC RAS prelims:</strong> final key of 22 December. One question was removed. See <a href="https://rpsc.rajasthan.gov.in/" target="_blank" rel="nofollow noopener">rpsc.rajasthan.gov.in</a></li>
+</ul>
+<h2>Before You Pay</h2>
+<ol>
+<li>Check that you read the key of your own set or series.</li>
+<li>Find the answer in a school or college textbook. A website or a video is weak proof.</li>
+<li>Pay at least a few hours before the end. In most exams an unpaid objection does not count.</li>
+<li>Download the key and your answer sheet, even if you do not object. Both can disappear after the last day.</li>
+</ol>
+<p>Your marks can still change after this. Read <a href="/guide/normalisation-aur-percentile-kya-hai.html">what normalisation does</a>.</p>
+`;
 ANSWER_KEY_CONTENT["htet-2026-answer-key"] = `
 <div class="article-meta">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>

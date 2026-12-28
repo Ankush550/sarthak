@@ -1,5 +1,21 @@
 const ADMIT_CARDS_DATA = [
   {
+    "id": "admit-cards-out-january-2027",
+    "title": "Admit Cards Out: UPSC, J&K Bank PO, CG Power, AP DSC, HPRCA and More",
+    "organization": "Many boards, in one list",
+    "image": "Admit-Cards-January-2027.jpg",
+    "postName": "14 exams",
+    "postType": "Admit Card",
+    "releaseDate": "2026-12-28",
+    "releaseDateDisplay": "December 2026",
+    "examDate": "28 December 2026 to 15 January 2027",
+    "category": "Admit Card",
+    "description": "Admit cards for the exams until 15 January 2027 in one table, with dates and official websites: UPSC, J&K Bank PO, CG State Power, AP DSC, HPRCA, Forest Guard and more.",
+    "datePosted": "2026-12-28",
+    "isNew": true,
+    "noindex": true
+  },
+  {
     "id": "isro-ursc-technician-driver-admit-card-2026",
     "title": "ISRO URSC Technician-B and Driver Admit Card 2026 – Exam on 31 December",
     "organization": "U. R. Rao Satellite Centre (URSC), ISRO",

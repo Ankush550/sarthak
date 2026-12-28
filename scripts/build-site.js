@@ -101,7 +101,7 @@ function detailPage(t, x) {
   const author = t === 'job' ? 'Ankush Jain' : 'Nitesh Jain', line = `<strong>Content by ${author}</strong>`;
   article = article.replace(/<strong>By (Ankush Jain|Nitesh Jain|SarthakYojana Editorial Team)<\/strong>/, line);
   if (!article.includes(line)) article = `<p class="guide-meta">${line}</p>\n${article}`;
-  const index = words(article) >= MIN_WORDS;
+  const index = words(article) >= MIN_WORDS && !x.noindex; // "noindex": true keeps a list whose facts were not read in the official notice out of Google
   let desc = plain(x.seoDescription || x.description || x.shortDescription || x.title);
   if (desc.length > 158) desc = desc.slice(0, 155).replace(/\s+\S*$/, '') + '...';
   const org = x.organization || x.provider || '';

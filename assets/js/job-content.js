@@ -26,19 +26,21 @@ JOB_CONTENT["iocl-gujarat-refinery-apprentice-2026-27"] = `
 <h2 style="font-size:36px;margin-top:40px;">Find Your Code First</h2>
 <p style="font-size:20px;line-height:1.9;">Every group has a code. You may apply for <strong>one code only</strong>. Two applications lead to rejection.</p>
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
-<tr><th>Code</th><th>Group</th><th>Seats</th><th>Course</th><th>Months</th></tr>
-<tr><td>101</td><td>Attendant Operator (Chemical Plant)</td><td>50</td><td>B.Sc with Maths, Physics, Chemistry or Industrial Chemistry</td><td>12</td></tr>
-<tr><td>102</td><td>Fitter</td><td>33</td><td>10th and two-year ITI in Fitter</td><td>12</td></tr>
-<tr><td>103</td><td>Boiler</td><td>8</td><td>B.Sc, same subjects as code 101</td><td>24</td></tr>
-<tr><td>104</td><td>Chemical</td><td>31</td><td>Diploma in Chemical, Petrochemical or Refinery Engineering</td><td>12</td></tr>
-<tr><td>105</td><td>Mechanical</td><td>32</td><td>Diploma in Mechanical Engineering</td><td>12</td></tr>
-<tr><td>106</td><td>Electrical</td><td>36</td><td>Diploma in Electrical, or Electrical and Electronics</td><td>12</td></tr>
-<tr><td>107</td><td>Instrumentation</td><td>20</td><td>Diploma in Instrumentation or a listed related branch</td><td>12</td></tr>
-<tr><td>108</td><td>Secretarial Assistant</td><td>27</td><td>B.A., B.Sc or B.Com</td><td>15</td></tr>
-<tr><td>109</td><td>Accountant</td><td>1</td><td>B.Com</td><td>12</td></tr>
-<tr><td>110</td><td>Data Entry Operator, fresher</td><td>7</td><td>12th pass</td><td>12</td></tr>
-<tr><td>111</td><td>Data Entry Operator, with certificate</td><td>7</td><td>12th pass and the certificate "Domestic Data Entry Operator"</td><td>12</td></tr>
+<tr><th>Code and group</th><th>Seats</th><th>Course</th></tr>
+<tr><td>101 Attendant Operator (Chemical Plant)</td><td>50</td><td>B.Sc with Maths, Physics, Chemistry or Industrial Chemistry</td></tr>
+<tr><td>102 Fitter</td><td>33</td><td>10th and two-year ITI in Fitter</td></tr>
+<tr><td>103 Boiler</td><td>8</td><td>B.Sc, same subjects as code 101</td></tr>
+<tr><td>104 Chemical</td><td>31</td><td>Diploma in Chemical, Petrochemical or Refinery Engineering</td></tr>
+<tr><td>105 Mechanical</td><td>32</td><td>Diploma in Mechanical Engineering</td></tr>
+<tr><td>106 Electrical</td><td>36</td><td>Diploma in Electrical, or Electrical and Electronics</td></tr>
+<tr><td>107 Instrumentation</td><td>20</td><td>Diploma in Instrumentation or a listed related branch</td></tr>
+<tr><td>108 Secretarial Assistant</td><td>27</td><td>B.A., B.Sc or B.Com</td></tr>
+<tr><td>109 Accountant</td><td>1</td><td>B.Com</td></tr>
+<tr><td>110 Data Entry Operator, fresher</td><td>7</td><td>12th pass</td></tr>
+<tr><td>111 Data Entry Operator, with certificate</td><td>7</td><td>12th pass and the certificate "Domestic Data Entry Operator"</td></tr>
 </table>
+
+<p style="font-size:20px;line-height:1.9;">The training takes 12 months. Only code 103 (Boiler) takes 24 months and code 108 (Secretarial Assistant) 15 months.</p>
 <h2 style="font-size:36px;margin-top:40px;">Which Code Should a B.Sc or B.Com Graduate Choose?</h2>
 <p style="font-size:20px;line-height:1.9;">This is the real decision on this form, because many graduates fit more than one code.</p>
 <ul style="font-size:18px;line-height:1.8;">
@@ -276,11 +278,11 @@ JOB_CONTENT["csir-neist-technician-07-2026"] = `
 <h2 style="font-size:36px;margin-top:40px;">Exam: Paper I Opens the Door, Papers II and III Decide</h2>
 <p style="font-size:20px;line-height:1.9;">First a committee makes a short list. Then comes a trade test, a practical test in your trade. Only people who pass it write the exam of 150 questions in 2 hours 30 minutes.</p>
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
-<tr><th>Paper</th><th>Subject</th><th>Questions</th><th>Marks</th><th>Wrong answer</th></tr>
-<tr><td>I</td><td>Mental ability</td><td>50</td><td>100</td><td>nothing cut</td></tr>
-<tr><td>II</td><td>General awareness</td><td>25</td><td>75</td><td>1 mark cut</td></tr>
-<tr><td>II</td><td>English</td><td>25</td><td>75</td><td>1 mark cut</td></tr>
-<tr><td>III</td><td>Your trade</td><td>50</td><td>150</td><td>1 mark cut</td></tr>
+<tr><th>Paper</th><th>Subject</th><th>Qs</th><th>Marks</th><th>If wrong</th></tr>
+<tr><td>I</td><td>Mental ability</td><td>50</td><td>100</td><td>0</td></tr>
+<tr><td>II</td><td>General awareness</td><td>25</td><td>75</td><td>minus 1</td></tr>
+<tr><td>II</td><td>English</td><td>25</td><td>75</td><td>minus 1</td></tr>
+<tr><td>III</td><td>Your trade</td><td>50</td><td>150</td><td>minus 1</td></tr>
 </table>
 <p style="font-size:20px;line-height:1.9;">Paper I only has to be good enough. The committee fixes the limit, and Papers II and III are checked only for people above it. The merit list uses Papers II and III, together 300 marks. <strong>Half of these come from your own trade.</strong></p>
 <p style="font-size:20px;line-height:1.9;">An example for Paper III: 34 right, 10 wrong and 6 empty give 102 minus 10, which is <strong>92 of 150</strong>. In Paper I leave nothing empty, because a wrong answer costs nothing.</p>

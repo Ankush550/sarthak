@@ -1,4 +1,44 @@
 const ADMIT_CARD_CONTENT = {};
+ADMIT_CARD_CONTENT["admit-cards-out-january-2027"] = `
+<div class="article-meta">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p>Many exams fall into the first two weeks of January, and most of their admit cards are out. Here they are in one table, sorted by date, with the official website for each.</p>
+<p><strong>Please note:</strong> we could not open every official notice on this page ourselves. The dates come from a job portal and can change. The links go to the official websites. Your own login or the official notice is always final.</p>
+<p>Tap the name of an exam to open the official website, or our own page if we have one.</p>
+<h2>Exams Until 15 January 2027</h2>
+<table class="detail-table">
+<tr><th>Exam</th><th>Date</th></tr>
+<tr><td><a href="https://www.cspc.co.in/" target="_blank" rel="nofollow noopener">CG State Power Company, 1,501 posts</a></td><td>28 December to 15 January</td></tr>
+<tr><td><a href="https://tet2dsc.apcfss.in/" target="_blank" rel="nofollow noopener">AP DSC, 2,721 teacher posts</a></td><td>Until 9 January</td></tr>
+<tr><td><a href="https://hprca.hp.gov.in/latest-notifications" target="_blank" rel="nofollow noopener">HPRCA Teacher: Mathematics, Commerce</a></td><td>29 December</td></tr>
+<tr><td><a href="https://hprca.hp.gov.in/latest-notifications" target="_blank" rel="nofollow noopener">HPRCA Teacher: History</a></td><td>31 December</td></tr>
+<tr><td><a href="/admit-card/isro-ursc-technician-driver-admit-card-2026.html">ISRO URSC Technician-B and Driver</a></td><td>31 December</td></tr>
+<tr><td><a href="https://jkb.bank.in/career" target="_blank" rel="nofollow noopener">J&amp;K Bank PO, 343 posts</a></td><td>31 December, 4 and 5 January</td></tr>
+<tr><td><a href="https://rrb.indianrailways.gov.in/" target="_blank" rel="nofollow noopener">RRB NTPC Undergraduate, CEN 07/2026</a></td><td>2 to 11 January; card about 4 days before</td></tr>
+<tr><td><a href="https://cgssb.cgstate.gov.in/" target="_blank" rel="nofollow noopener">CGSSB Forest Guard</a></td><td>3 January</td></tr>
+<tr><td><a href="https://rectt.bsf.gov.in/" target="_blank" rel="nofollow noopener">BSF Air Wing, documents and medical</a></td><td>From 8 January, Gurugram</td></tr>
+<tr><td><a href="https://upsconline.nic.in/" target="_blank" rel="nofollow noopener">UPSC Principal and Vice Principal, 828 posts</a></td><td>9 January, 9:30 AM</td></tr>
+</table>
+<h2>Out, but We Know No Date</h2>
+<p>For these the card can be downloaded, but we found no exam date. It is printed on the card:</p>
+<ul>
+<li>Indian Overseas Bank Security Guard, Tamil language test: <a href="https://www.iob.bank.in/en/careers" target="_blank" rel="nofollow noopener">iob.bank.in</a></li>
+<li>Kerala High Court Assistant and Office Attendant: <a href="https://hckrecruitment.keralacourts.in/hckrecruitment/" target="_blank" rel="nofollow noopener">hckrecruitment.keralacourts.in</a></li>
+<li>Sports Authority of India: <a href="https://saijobs.sportsauthorityofindia.gov.in/CAT2026" target="_blank" rel="nofollow noopener">saijobs.sportsauthorityofindia.gov.in</a></li>
+<li>Sainik School Chittorgarh, TGT Computer Science: <a href="https://sschittorgarh.edu.in/recruitments/" target="_blank" rel="nofollow noopener">sschittorgarh.edu.in</a></li>
+</ul>
+<h2>Four Things That Differ From Exam to Exam</h2>
+<ul>
+<li><strong>UPSC:</strong> the gate closes at 9:00 AM, half an hour before the start. One third is cut for a wrong answer.</li>
+<li><strong>J&amp;K Bank PO:</strong> 100 questions in 60 minutes, and each of the three sections has its own 20 minutes. You cannot carry time over.</li>
+<li><strong>CG State Power:</strong> three shifts a day. The gate closes 30 minutes before each shift. The plan by post is not final, so check your own card.</li>
+<li><strong>HPRCA:</strong> the download closes at 6 PM on the exam day. Save the PDF now.</li>
+</ul>
+<h2>Card Does Not Open?</h2>
+<p>Try another browser, then the "forgot password" link, then the helpline of the board. Our guide shows it <a href="/guide/admit-card-nahi-khul-raha.html">step by step</a>. Do not pay anybody for a download. It is free everywhere.</p>
+`;
 ADMIT_CARD_CONTENT["isro-ursc-technician-driver-admit-card-2026"] = `
 <div class="article-meta">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>

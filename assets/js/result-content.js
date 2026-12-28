@@ -1,4 +1,41 @@
 const RESULT_CONTENT = {};
+RESULT_CONTENT["results-december-2026"] = `
+<div class="article-meta">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+</div>
+
+<p>Several boards put up results in the last days of December. This page tells you what was published, what kind of list it is and what comes next.</p>
+<p><strong>Please note:</strong> we could not open every official notice on this page ourselves. The dates come from a job portal and can change. The links go to the official websites. Your own login or the official notice is always final.</p>
+<p>Tap the name of an exam to open the official website, or our own page if we have one.</p>
+<h2>Rajasthan</h2>
+<table class="detail-table">
+<tr><th>Exam</th><th>What is out</th><th>Next step</th></tr>
+<tr><td><a href="https://energy.rajasthan.gov.in/rrvun/" target="_blank" rel="nofollow noopener">RVUNL Junior Engineer (Civil, Mechanical)</a></td><td>Result of 27 December. 284 people are called for documents: Civil 69, Mechanical 215</td><td>Document check on 3 and 4 January 2027 in Jaipur</td></tr>
+<tr><td><a href="https://rpsc.rajasthan.gov.in/" target="_blank" rel="nofollow noopener">RPSC RAS prelims</a></td><td>Result of 21 December. 12,744 people can write the mains</td><td>Mains, no date yet</td></tr>
+<tr><td><a href="https://rssb.rajasthan.gov.in/" target="_blank" rel="nofollow noopener">RSSB Lab Assistant (Geography)</a></td><td>Final result of 18 December</td><td>Appointment by the department</td></tr>
+<tr><td><a href="https://hcraj.nic.in/" target="_blank" rel="nofollow noopener">High Court Stenographer</a></td><td>Final result of 18 December. 149 selected</td><td>Appointment</td></tr>
+</table>
+<h2>Railways</h2>
+<table class="detail-table">
+<tr><th>Exam</th><th>What is out</th></tr>
+<tr><td><a href="https://rrb.indianrailways.gov.in/" target="_blank" rel="nofollow noopener">NTPC Graduate, CEN 06/2025</a></td><td>Lists for document verification, region by region, since 18 December</td></tr>
+<tr><td><a href="https://rrb.indianrailways.gov.in/" target="_blank" rel="nofollow noopener">Technician Grade I, CEN 02/2026</a></td><td>Lists of some regions since 28 December. Score card until 11 January</td></tr>
+<tr><td><a href="https://www.rrcpryj.org/" target="_blank" rel="nofollow noopener">Group D, CEN 08/2024, Prayagraj</a></td><td>First part panel with 1,603 roll numbers</td></tr>
+</table>
+<p>Railway results come region by region. If your region has no list yet, that is not a rejection.</p>
+<h2>Other States and Companies</h2>
+<table class="detail-table">
+<tr><th>Exam</th><th>What is out</th></tr>
+<tr><td><a href="https://upessc.up.gov.in/" target="_blank" rel="nofollow noopener">UP TGT 2021, court petitioners</a></td><td>66 people provisionally selected; documents on 2 January in Prayagraj</td></tr>
+<tr><td><a href="https://esb.mp.gov.in/" target="_blank" rel="nofollow noopener">MP ESB Subedar (Steno) and ASI</a></td><td>First phase result of 28 December</td></tr>
+<tr><td><a href="https://rites.com/" target="_blank" rel="nofollow noopener">RITES Apprentice</a></td><td>Merit list of 28 December</td></tr>
+<tr><td><a href="/result/ongc-apprentice-result-2026.html">ONGC Apprentice</a></td><td>Lists of five centres</td></tr>
+<tr><td><a href="/result/chandigarh-court-eligible-list-2026.html">Chandigarh District Court</a></td><td>Eligible lists</td></tr>
+</table>
+<h2>Which Kind of List Is It?</h2>
+<p>Read the title of the PDF before you celebrate. <strong>Shortlist</strong> means that you go to the next step. <strong>Provisional panel</strong> means selected, if your papers and the medical test are fine. <strong>Final</strong> means that the selection is over.</p>
+<p>If you are called for documents, you often have only a few days. Use our <a href="/guide/document-verification-checklist.html">checklist</a> today.</p>
+`;
 RESULT_CONTENT["ongc-apprentice-result-2026"] = `
 <div class="article-meta">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
@@ -8,15 +45,15 @@ RESULT_CONTENT["ongc-apprentice-result-2026"] = `
 <p>Not all of them mean the same thing. Only the Silchar list is called final. In the others, your name means that you go one step further, not that you have the seat. So first check which kind of list you are looking at.</p>
 <h2>All Lists Published So Far</h2>
 <table class="detail-table">
-<tr><th>Work centre</th><th>Date</th><th>What the list means</th><th>Link</th></tr>
-<tr><td>Silchar</td><td>24 December</td><td><strong>Final list</strong> of selected candidates</td><td><a href="https://ongcindia.com/documents/77751/2660534/SILCHAR241226.pdf/3e0bf521-9c76-eb7c-7031-a3adcf37af75" target="_blank" rel="nofollow noopener">PDF</a></td></tr>
-<tr><td>Uran Plant (NAPS)</td><td>26 December</td><td>Shortlisted for apprenticeship training</td><td><a href="https://ongcindia.com/documents/77751/2660534/uran261226.pdf/0ae4d555-e6d2-5565-c113-794034ea5374" target="_blank" rel="nofollow noopener">PDF</a></td></tr>
-<tr><td>Jorhat (NAPS and NATS)</td><td>26 December</td><td>Shortlisted for document verification</td><td><a href="https://ongcindia.com/documents/77751/2660534/jorhat261226.pdf/29c0c59f-f070-2cf9-06de-4f7e6b9f98bd" target="_blank" rel="nofollow noopener">PDF</a></td></tr>
-<tr><td>Bokaro (NAPS and NATS)</td><td>26 December</td><td>Shortlisted for document verification</td><td><a href="https://ongcindia.com/documents/77751/2660534/bokaro261226.pdf/ef180c36-ddbc-bb74-d9a2-f06a95403035" target="_blank" rel="nofollow noopener">PDF</a></td></tr>
-<tr><td>Dehradun (NATS)</td><td>24 December</td><td>Shortlisted for document verification</td><td><a href="https://ongcindia.com/documents/77751/2660534/NATS-Dehradun241226.pdf/127549f3-5330-29ad-e577-b7c9f6b65aaa" target="_blank" rel="nofollow noopener">PDF</a></td></tr>
-<tr><td>Dehradun (NAPS)</td><td>24 December</td><td>Shortlisted for document verification</td><td><a href="https://ongcindia.com/documents/77751/2660534/NAPS-Dehradun241226.pdf/0a5a39d9-c8b5-af49-7e78-16b0573160e4" target="_blank" rel="nofollow noopener">PDF</a></td></tr>
+<tr><th>Work centre</th><th>Date</th><th>What the list means</th></tr>
+<tr><td><a href="https://ongcindia.com/documents/77751/2660534/SILCHAR241226.pdf/3e0bf521-9c76-eb7c-7031-a3adcf37af75" target="_blank" rel="nofollow noopener">Silchar</a></td><td>24 December</td><td><strong>Final list</strong> of selected candidates</td></tr>
+<tr><td><a href="https://ongcindia.com/documents/77751/2660534/uran261226.pdf/0ae4d555-e6d2-5565-c113-794034ea5374" target="_blank" rel="nofollow noopener">Uran Plant (NAPS)</a></td><td>26 December</td><td>Shortlisted for apprenticeship training</td></tr>
+<tr><td><a href="https://ongcindia.com/documents/77751/2660534/jorhat261226.pdf/29c0c59f-f070-2cf9-06de-4f7e6b9f98bd" target="_blank" rel="nofollow noopener">Jorhat (NAPS and NATS)</a></td><td>26 December</td><td>Shortlisted for document verification</td></tr>
+<tr><td><a href="https://ongcindia.com/documents/77751/2660534/bokaro261226.pdf/ef180c36-ddbc-bb74-d9a2-f06a95403035" target="_blank" rel="nofollow noopener">Bokaro (NAPS and NATS)</a></td><td>26 December</td><td>Shortlisted for document verification</td></tr>
+<tr><td><a href="https://ongcindia.com/documents/77751/2660534/NATS-Dehradun241226.pdf/127549f3-5330-29ad-e577-b7c9f6b65aaa" target="_blank" rel="nofollow noopener">Dehradun (NATS)</a></td><td>24 December</td><td>Shortlisted for document verification</td></tr>
+<tr><td><a href="https://ongcindia.com/documents/77751/2660534/NAPS-Dehradun241226.pdf/0a5a39d9-c8b5-af49-7e78-16b0573160e4" target="_blank" rel="nofollow noopener">Dehradun (NAPS)</a></td><td>24 December</td><td>Shortlisted for document verification</td></tr>
 </table>
-<p>We took the names, dates and links from the official ONGC page. We could not open the lists themselves, so this page does not say how many people are on them.</p>
+<p>Tap the name of a centre to open its PDF. We took the names, dates and links from the official ONGC page. We could not open the lists themselves, so this page does not say how many people are on them.</p>
 <h2>Your Centre Is Not in the Table?</h2>
 <p>Then its list was not on the page when we read it on 28 December. ONGC publishes centre by centre, so a missing list is not a rejection. Look at the <a href="https://ongcindia.com/web/eng/career/apprenticeship-opportunities" target="_blank" rel="nofollow noopener">apprenticeship page of ONGC</a> every two or three days. New lists stand next to the older ones.</p>
 <h2>NAPS or NATS: Which PDF Is Yours?</h2>

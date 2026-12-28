@@ -1,5 +1,20 @@
 const ANSWER_KEYS_DATA = [
   {
+    "id": "answer-keys-december-2026",
+    "title": "Answer Keys of December 2026: UP TGT, CGSSB, BEL, UPSSSC, SSC JHT and More",
+    "organization": "Many boards, in one list",
+    "image": "Answer-Keys-December-2026.jpg",
+    "examName": "16 exams",
+    "examDate": "November and December 2026",
+    "releaseDateDisplay": "December 2026",
+    "category": "Answer Key",
+    "status": "released",
+    "description": "All objection dates in one table: UP TGT, CGSSB Assistant Teacher, HTET, UGC NET, MSU and JTET, and the keys of BEL, UPSSSC, SSC JHT and RAS.",
+    "datePosted": "2026-12-28",
+    "isNew": true,
+    "noindex": true
+  },
+  {
     "id": "htet-2026-answer-key",
     "title": "HTET 2026 Answer Key – Objections Until 30 December, 5 PM",
     "organization": "Board of School Education Haryana (BSEH)",

@@ -1,5 +1,20 @@
 const RESULTS_DATA = [
   {
+    "id": "results-december-2026",
+    "title": "Results of December 2026: RVUNL JE, RAS Prelims, RRB, UP TGT and More",
+    "organization": "Many boards, in one list",
+    "image": "Results-December-2026.jpg",
+    "postName": "12 exams",
+    "category": "Result",
+    "resultDate": "18 to 28 December 2026",
+    "publishedDate": "2026-12-28",
+    "status": "Released",
+    "description": "RVUNL JE, RPSC RAS prelims, RRB NTPC and Technician, UP TGT, MP ESB and other results of December 2026 in one place, with the next step and the official website.",
+    "datePosted": "2026-12-28",
+    "isNew": true,
+    "noindex": true
+  },
+  {
     "id": "ongc-apprentice-result-2026",
     "title": "ONGC Apprentice Result 2026: Silchar, Dehradun, Jorhat, Bokaro, Uran Lists",
     "organization": "Oil and Natural Gas Corporation (ONGC)",
