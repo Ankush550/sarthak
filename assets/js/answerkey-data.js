@@ -42,7 +42,7 @@ const ANSWER_KEYS_DATA = [
     "title": "Answer Keys of December 2026: UP TGT, CGSSB, BEL, UPSSSC, SSC JHT and More",
     "organization": "Many boards, in one list",
     "image": "Answer-Keys-December-2026.jpg",
-    "examName": "16 exams",
+    "examName": "18 exams",
     "examDate": "November and December 2026",
     "releaseDateDisplay": "December 2026",
     "category": "Answer Key",

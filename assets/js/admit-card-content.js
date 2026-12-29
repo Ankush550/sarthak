@@ -1,4 +1,105 @@
 const ADMIT_CARD_CONTENT = {};
+ADMIT_CARD_CONTENT["rrb-ntpc-undergraduate-cbt-1-admit-card-2027"] = `
+<div class="article-meta">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-29">Published: 29 December 2026</time>
+</div>
+
+<p>The railway exam for 12th pass candidates starts on <strong>2 January 2027</strong>. It is CBT 1 of <strong>CEN 07/2026, NTPC Undergraduate</strong>, for 1,688 posts of Commercial cum Ticket Clerk, Accounts Clerk cum Typist, Junior Clerk cum Typist and Trains Clerk.</p>
+
+<p>Your e-call letter does not come on the same day as your friend's. Each one opens <strong>four days before that person's own exam</strong>. So the first ones, for 2 January, are due on 29 December.</p>
+
+<p><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2>Which Day Do You Look?</h2>
+
+<p>Find your exam date on the city slip, then read the second column. We counted four days back. The link can come some hours later.</p>
+
+<table class="detail-table">
+<tr><th>Exam day</th><th>Call letter from</th></tr>
+<tr><td>Saturday, 2 January</td><td>29 December</td></tr>
+<tr><td>Monday, 4 January</td><td>31 December</td></tr>
+<tr><td>Tuesday, 5 January</td><td>1 January</td></tr>
+<tr><td>Wednesday, 6 January</td><td>2 January</td></tr>
+<tr><td>Thursday, 7 January</td><td>3 January</td></tr>
+<tr><td>Friday, 8 January</td><td>4 January</td></tr>
+<tr><td>Saturday, 9 January</td><td>5 January</td></tr>
+<tr><td>Monday, 11 January</td><td>7 January</td></tr>
+</table>
+
+<p>The railway calls this plan tentative. There is no exam on 3 and 10 January, both Sundays.</p>
+
+<h2>City Slip First, Call Letter Second</h2>
+
+<p>The city slip has been coming out in parts since 25 December. It shows the city and the day, so you can book a train. <strong>It does not let you in.</strong> The shift, the reporting time, the time when the gate closes and the address of the centre are only on the e-call letter.</p>
+
+<p>No city slip yet, although your friend has one? That is normal when your date is later. If your exam is less than a week away and the login still shows nothing, write to your own RRB.</p>
+
+<h2>Download in Five Steps</h2>
+
+<ol>
+<li>Open the RRB website with the button above and choose the RRB of your form.</li>
+<li>Look for CEN 07/2026 and then for the CBT 1 e-call letter.</li>
+<li>Log in with your registration number and date of birth.</li>
+<li>Compare name, photo, date and centre with your form.</li>
+<li>Print it. Read the instruction pages as well, not only the first page.</li>
+</ol>
+
+<h2>The Aadhaar Check Comes Before the Exam</h2>
+
+<p>At the centre your fingerprint or face is matched with Aadhaar before you may go in. Two things can spoil this, and both can be repaired at home today:</p>
+
+<ul>
+<li><strong>Biometric lock is on.</strong> Many people lock it in the Aadhaar app and forget it. Open the lock now and leave it open until the exam is over.</li>
+<li><strong>Aadhaar was never verified in the form.</strong> Log in at <a href="https://www.rrbapply.gov.in/" target="_blank" rel="nofollow noopener">rrbapply.gov.in</a> and see whether the verification is still open.</li>
+</ul>
+
+<h2>The Paper</h2>
+
+<table class="detail-table">
+<tr><th>Part</th><th>Questions</th><th>Marks</th></tr>
+<tr><td>General awareness</td><td>40</td><td>40</td></tr>
+<tr><td>Mathematics</td><td>30</td><td>30</td></tr>
+<tr><td>Reasoning</td><td>30</td><td>30</td></tr>
+<tr><td>Total in 90 minutes</td><td>100</td><td>100</td></tr>
+</table>
+
+<p>A wrong answer costs one third of a mark. Candidates with a disability who use a scribe get 120 minutes.</p>
+
+<h2>Is a Guess Worth It Here?</h2>
+
+<p>Take 12 questions where you have no idea at all. With four choices, about 3 will be right by luck and 9 wrong. That gives 3 marks and takes away 3 marks: nothing won. Now take 12 questions where you can cross out two choices. About 6 are right and 6 wrong, so 6 minus 2 leaves <strong>4 marks</strong>. Guess only when you can cross something out.</p>
+
+<p>And watch the clock. 100 questions in 90 minutes are 54 seconds for each. General awareness needs no working. If you finish its 40 questions in 20 minutes, you have 70 minutes for the other 60.</p>
+
+<h2>Put in Your Bag</h2>
+
+<ul>
+<li>The printed e-call letter</li>
+<li>The original Aadhaar card, or a print of e-verified Aadhaar</li>
+<li>A passport photo of the kind described on the call letter</li>
+<li>For SC and ST with the free train pass: the pass from the exam login and the original caste certificate</li>
+<li>For candidates with a scribe: the papers of the scribe</li>
+</ul>
+
+<p>Leave phone, calculator and smartwatch at home or with somebody outside.</p>
+
+<h2>Not Your Exam?</h2>
+
+<p>The graduate exam, CEN 06/2026, is a different one and ends on 31 December. See our page on the <a href="/admit-card/rrb-ntpc-graduate-cbt-1-admit-card-2026.html">graduate CBT 1 admit card</a>. If you filled in both forms, you have two registration numbers and two call letters. Do not mix them up.</p>
+
+<p>There is no date for CBT 2 yet. If the login page does not open, our guide shows <a href="/guide/admit-card-nahi-khul-raha.html">what to try next</a>.</p>
+
+<h2>Official Links</h2>
+<table class="detail-table">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>City slip and call letter</td><td><a href="https://rrb.indianrailways.gov.in/" target="_blank" rel="nofollow noopener">rrb.indianrailways.gov.in</a></td></tr>
+<tr><td>Schedule notice of the RRB</td><td><a href="https://rrb.indianrailways.gov.in/-/image/1796730171756Tentative_schedule_notice_for_CBT-1_under_CEN__07-2026__English_(1).pdf/examsDocuments" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Aadhaar verification</td><td><a href="https://www.rrbapply.gov.in/" target="_blank" rel="nofollow noopener">rrbapply.gov.in</a></td></tr>
+</table>
+
+<p><small>Written on 29 December 2026 with details from a job portal, because the official notice did not open for us. The official website is final.</small></p>
+
+`;
 ADMIT_CARD_CONTENT["jk-bank-po-prelims-admit-card-2026"] = `
 <div class="article-meta">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
@@ -402,7 +503,7 @@ ADMIT_CARD_CONTENT["admit-cards-out-january-2027"] = `
 <tr><td><a href="https://hprca.hp.gov.in/latest-notifications" target="_blank" rel="nofollow noopener">HPRCA Teacher: History</a></td><td>31 December</td></tr>
 <tr><td><a href="/admit-card/isro-ursc-technician-driver-admit-card-2026.html">ISRO URSC Technician-B and Driver</a></td><td>31 December</td></tr>
 <tr><td><a href="/admit-card/jk-bank-po-prelims-admit-card-2026.html">J&amp;K Bank PO, 343 posts</a></td><td>31 December, 4 and 5 January</td></tr>
-<tr><td><a href="https://rrb.indianrailways.gov.in/" target="_blank" rel="nofollow noopener">RRB NTPC Undergraduate, CEN 07/2026</a></td><td>2 to 11 January; card about 4 days before</td></tr>
+<tr><td><a href="/admit-card/rrb-ntpc-undergraduate-cbt-1-admit-card-2027.html">RRB NTPC Undergraduate, CEN 07/2026</a></td><td>2 to 11 January; card 4 days before</td></tr>
 <tr><td><a href="/admit-card/cgssb-forest-guard-admit-card-2026.html">CGSSB Forest Guard</a></td><td>3 January</td></tr>
 <tr><td><a href="https://rectt.bsf.gov.in/" target="_blank" rel="nofollow noopener">BSF Air Wing, documents and medical</a></td><td>From 8 January, Gurugram</td></tr>
 <tr><td><a href="/admit-card/upsc-principal-vice-principal-admit-card-2026.html">UPSC Principal and Vice Principal, 828 posts</a></td><td>9 January, 9:30 AM</td></tr>
@@ -413,6 +514,10 @@ ADMIT_CARD_CONTENT["admit-cards-out-january-2027"] = `
 <li>Indian Overseas Bank Security Guard, Tamil language test: <a href="https://www.iob.bank.in/en/careers" target="_blank" rel="nofollow noopener">iob.bank.in</a></li>
 <li>Kerala High Court Assistant and Office Attendant: <a href="https://hckrecruitment.keralacourts.in/hckrecruitment/" target="_blank" rel="nofollow noopener">hckrecruitment.keralacourts.in</a></li>
 <li>Sports Authority of India: <a href="https://saijobs.sportsauthorityofindia.gov.in/CAT2026" target="_blank" rel="nofollow noopener">saijobs.sportsauthorityofindia.gov.in</a></li>
+<li>CISF Assistant Sub Inspector (paramedical): <a href="https://cisfrectt.cisf.gov.in/" target="_blank" rel="nofollow noopener">cisfrectt.cisf.gov.in</a></li>
+<li>CRPF Tradesman, physical test: <a href="https://rect.crpf.gov.in/" target="_blank" rel="nofollow noopener">rect.crpf.gov.in</a></li>
+<li>BSF Paramedical Staff and Inspector (Librarian): <a href="https://rectt.bsf.gov.in/" target="_blank" rel="nofollow noopener">rectt.bsf.gov.in</a></li>
+<li>Assam DLRS, written exam for LRA: <a href="https://dlrs.assam.gov.in/document-details/notification-downloading-admit-card-written-exam-post-lra" target="_blank" rel="nofollow noopener">dlrs.assam.gov.in</a></li>
 <li>Sainik School Chittorgarh, TGT Computer Science: <a href="https://sschittorgarh.edu.in/recruitments/" target="_blank" rel="nofollow noopener">sschittorgarh.edu.in</a></li>
 </ul>
 <h2>Four Things That Differ From Exam to Exam</h2>

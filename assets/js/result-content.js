@@ -1,4 +1,102 @@
 const RESULT_CONTENT = {};
+RESULT_CONTENT["ssc-stenographer-result-2026"] = `
+<div class="article-meta">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-29">Published: 29 December 2026</time>
+</div>
+
+<p>The Staff Selection Commission published the <strong>Stenographer Grade C and D result on 23 December 2026</strong>. It belongs to the computer exam of 9 to 12 September. 5,744 people go on for Grade C and 18,666 for Grade D. The next step is the shorthand test, planned for the <strong>last week of January 2027</strong>.</p>
+
+<p><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2>Cut-Off by Category</h2>
+
+<table class="detail-table">
+<tr><th>Category</th><th>Grade C</th><th>Grade D</th></tr>
+<tr><td>UR</td><td>153.36</td><td>141.95</td></tr>
+<tr><td>EWS</td><td>153.36</td><td>133.68</td></tr>
+<tr><td>OBC</td><td>153.36</td><td>139.83</td></tr>
+<tr><td>SC</td><td>144.49</td><td>126.18</td></tr>
+<tr><td>ST</td><td>140.86</td><td>105.25</td></tr>
+<tr><td>Ex-servicemen</td><td>no list</td><td>40.00</td></tr>
+<tr><td>OH</td><td>131.02</td><td>87.29</td></tr>
+<tr><td>HH</td><td>64.30</td><td>40.00</td></tr>
+<tr><td>VH</td><td>66.77</td><td>77.77</td></tr>
+<tr><td>Other PwD</td><td>no list</td><td>40.00</td></tr>
+</table>
+
+<p>The marks are normalised and rounded here to two places. OH means a disability of movement, HH of hearing, VH of sight.</p>
+
+<p>For Grade C one line surprises many: UR, OBC and EWS have the <strong>same cut-off</strong>. In Grade D they differ, and EWS is about 8 marks below UR.</p>
+
+<h2>How Many Are Called</h2>
+
+<table class="detail-table">
+<tr><th>Category</th><th>Grade C</th><th>Grade D</th></tr>
+<tr><td>UR</td><td>1,676</td><td>3,760</td></tr>
+<tr><td>EWS</td><td>706</td><td>2,895</td></tr>
+<tr><td>OBC</td><td>1,683</td><td>5,593</td></tr>
+<tr><td>SC</td><td>1,088</td><td>3,394</td></tr>
+<tr><td>ST</td><td>186</td><td>1,789</td></tr>
+<tr><td>Ex-servicemen</td><td>0</td><td>312</td></tr>
+<tr><td>PwD, all groups</td><td>405</td><td>923</td></tr>
+<tr><td>Total</td><td>5,744</td><td>18,666</td></tr>
+</table>
+
+<p>A candidate can stand in both lists. Look in both PDFs if you applied for both grades. Five more results are held back, and SSC did not process 27 people who are barred from its exams.</p>
+
+<h2>Find Your Roll Number</h2>
+
+<ol>
+<li>Open ssc.gov.in and go to the results, then to Stenographer.</li>
+<li>Open List 1 for Grade C or List 2 for Grade D.</li>
+<li>Press Ctrl and F on a computer, or use the search of your PDF app on the phone, and type the roll number without spaces.</li>
+<li>Check the name next to it, and save the PDF.</li>
+</ol>
+
+<p>Your own marks and the final answer key are not out yet. SSC says they will follow, but gives no day. So if your number is missing, you cannot see today by how much.</p>
+
+<h2>Four Weeks for Your Speed</h2>
+
+<p>The written marks brought you here. In the next step the pen decides. In the SSC rules of past years the dictation lasts ten minutes, at <strong>100 words a minute for Grade C and 80 for Grade D</strong>. Compare this with your own notice of 2026.</p>
+
+<table class="detail-table">
+<tr><th>Grade</th><th>Words in 10 minutes</th><th>What it means</th></tr>
+<tr><td>C</td><td>about 1,000</td><td>5 words in 3 seconds</td></tr>
+<tr><td>D</td><td>about 800</td><td>4 words in 3 seconds</td></tr>
+</table>
+
+<p>A plan that fits until the last week of January:</p>
+
+<ul>
+<li><strong>Week 1:</strong> ten minutes of dictation each day, 10 words below your target. Finish every passage, even with gaps.</li>
+<li><strong>Week 2:</strong> the target speed, but in two pieces of five minutes.</li>
+<li><strong>Week 3:</strong> the full ten minutes at target speed. Type it out on a computer at once and count the mistakes.</li>
+<li><strong>Week 4:</strong> one full test a day with a voice you do not know. In the exam it will not be your teacher.</li>
+</ul>
+
+<p>Most people lose marks not in the dictation but when they type it out, because they cannot read their own signs. Mark the outlines you misread and write each of them twenty times.</p>
+
+<h2>Called for Both Grades?</h2>
+
+<p>Practise for 100 words a minute. A person who holds 100 finds 80 easy, but not the other way round. Keep one or two dictations a week at 80, because at a slow speed some people begin to write too much and lose the thread.</p>
+
+<h2>Is This a Selection?</h2>
+
+<p>No. The result is provisional, for the skill test only. The shorthand test, the check of your documents and the posts of the departments still follow. Start with the papers now: 10th and 12th certificate, category certificate in the right form, and photo ID. Our <a href="/guide/document-verification-checklist.html">document checklist</a> helps.</p>
+
+<p>If you wonder why your marks are different from your own count, read <a href="/guide/normalisation-aur-percentile-kya-hai.html">how normalisation works</a>.</p>
+
+<h2>Official Links</h2>
+<table class="detail-table">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Result notice with cut-off</td><td><a href="https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_steno_2026_23122026.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Notice board of SSC</td><td><a href="https://ssc.gov.in/home/notice-board" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Official website</td><td><a href="https://ssc.gov.in" target="_blank" rel="nofollow noopener">ssc.gov.in</a></td></tr>
+</table>
+
+<p><small>Written on 29 December 2026 with details from a job portal, because the official notice did not open for us. The official website is final.</small></p>
+
+`;
 RESULT_CONTENT["rvunl-junior-engineer-result-2026"] = `
 <div class="article-meta">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
@@ -182,12 +280,21 @@ RESULT_CONTENT["results-december-2026"] = `
 <tr><td><a href="https://www.rrcpryj.org/" target="_blank" rel="nofollow noopener">Group D, CEN 08/2024, Prayagraj</a></td><td>First part panel with 1,603 roll numbers</td></tr>
 </table>
 <p>Railway results come region by region. If your region has no list yet, that is not a rejection.</p>
+<h2>SSC, UPSC and Banks</h2>
+<table class="detail-table">
+<tr><th>Exam</th><th>What is out</th></tr>
+<tr><td><a href="/result/ssc-stenographer-result-2026.html">SSC Stenographer Grade C and D</a></td><td>Result of 23 December. Skill test planned for the last week of January</td></tr>
+<tr><td><a href="https://ssc.gov.in/" target="_blank" rel="nofollow noopener">Delhi Police Constable (Executive)</a></td><td>Final result of 23 December</td></tr>
+<tr><td><a href="https://upsc.gov.in/" target="_blank" rel="nofollow noopener">UPSC Engineering Services (ESE)</a></td><td>Final result of 23 December</td></tr>
+<tr><td><a href="https://canarabank.bank.in/" target="_blank" rel="nofollow noopener">Canara Bank Apprentice</a></td><td>Result of 22 December</td></tr>
+</table>
 <h2>Other States and Companies</h2>
 <table class="detail-table">
 <tr><th>Exam</th><th>What is out</th></tr>
 <tr><td><a href="https://upessc.up.gov.in/" target="_blank" rel="nofollow noopener">UP TGT 2021, court petitioners</a></td><td>66 people provisionally selected; documents on 2 January in Prayagraj</td></tr>
 <tr><td><a href="https://esb.mp.gov.in/" target="_blank" rel="nofollow noopener">MP ESB Subedar (Steno) and ASI</a></td><td>First phase result of 28 December</td></tr>
 <tr><td><a href="https://rites.com/" target="_blank" rel="nofollow noopener">RITES Apprentice</a></td><td>Merit list of 28 December</td></tr>
+<tr><td><a href="https://www.secl-cil.in/" target="_blank" rel="nofollow noopener">SECL Mining Sirdar</a></td><td>Result of 22 December</td></tr>
 <tr><td><a href="/result/ongc-apprentice-result-2026.html">ONGC Apprentice</a></td><td>Lists of five centres</td></tr>
 <tr><td><a href="/result/chandigarh-court-eligible-list-2026.html">Chandigarh District Court</a></td><td>Eligible lists</td></tr>
 </table>

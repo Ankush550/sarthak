@@ -1,5 +1,23 @@
 const RESULTS_DATA = [
   {
+    "id": "ssc-stenographer-result-2026",
+    "title": "SSC Stenographer Result 2026: Cut-Off and Skill Test in January",
+    "organization": "Staff Selection Commission (SSC)",
+    "image": "SSC-Stenographer-Result-2026.jpg",
+    "postName": "Stenographer Grade C and D",
+    "totalPosts": "5,744 (Grade C) and 18,666 (Grade D) called for the skill test",
+    "resultDate": "23 December 2026",
+    "publishedDate": "2026-12-29",
+    "resultLink": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_steno_2026_23122026.pdf",
+    "nextStage": "Shorthand skill test, planned for the last week of January 2027",
+    "status": "Released",
+    "category": "Result",
+    "officialWebsite": "https://ssc.gov.in",
+    "datePosted": "2026-12-29",
+    "isNew": true,
+    "description": "SSC Stenographer Grade C and D result of 23 December 2026: cut-off by category, number of candidates called and a four-week plan for the shorthand test."
+  },
+  {
     "id": "rvunl-junior-engineer-result-2026",
     "title": "RVUNL JE Result 2026: 284 Called for Documents on 3 and 4 January",
     "organization": "Rajasthan Rajya Vidyut Utpadan Nigam Limited (RVUNL)",
@@ -40,10 +58,10 @@ const RESULTS_DATA = [
   {
     "id": "results-december-2026",
     "noindex": true,
-    "title": "Results of December 2026: RVUNL JE, RAS Prelims, RRB, UP TGT and More",
+    "title": "Results of December 2026: SSC Steno, RVUNL JE, RAS Prelims, RRB and More",
     "organization": "Many boards, in one list",
     "image": "Results-December-2026.jpg",
-    "postName": "12 exams",
+    "postName": "17 exams",
     "category": "Result",
     "resultDate": "18 to 28 December 2026",
     "publishedDate": "2026-12-28",

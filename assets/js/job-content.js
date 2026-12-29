@@ -1,5 +1,84 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
+JOB_CONTENT["hju-jaipur-guest-faculty-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-29">Published: 29 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">The journalism university in Jaipur, Haridev Joshi University (HJU), needs <strong>14 guest teachers</strong> for the session 2026-27. The form goes on paper and must be in the office by <strong>2 January 2027, 4:00 PM</strong>. That is a Saturday, and only a few days are left.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">14 Places in Five Subjects</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Subject</th><th>Places</th></tr>
+<tr><td>Media Studies</td><td>5</td></tr>
+<tr><td>Electronic Media</td><td>3</td></tr>
+<tr><td>Advertisement and Public Relations</td><td>3</td></tr>
+<tr><td>New Media</td><td>2</td></tr>
+<tr><td>Development Communication</td><td>1</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The title is Assistant Professor, but as guest faculty. You are paid for each class of one hour, at the rate fixed by the Rajasthan government. The amount is not given. There is no monthly salary and no allowance, and tax is cut from the payment.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Can You Apply?</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Master's degree with at least <strong>55%</strong>. SC, ST, backward classes (non-creamy layer) and persons with disabilities need 5% less</li>
+<li><strong>NET, SLET or SET</strong></li>
+<li>Without NET: a Ph.D. under the UGC rules of 2009 or 2016, or from a foreign university among the top 500 of the world</li>
+<li>Not older than <strong>65 years</strong> on 2 January 2027. Retired teachers may apply too</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">If you have a master's degree but neither NET nor such a Ph.D., save the fee. The qualification is the same for all five subjects.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Only a Few Days Left: Do It in This Order</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li><strong>First:</strong> download the form. It is on pages 9 to 12 of the official notice. Print only these four pages.</li>
+<li><strong>Before the bank closes:</strong> get the demand draft in the name of "Registrar, HJU, Jaipur". General: Rs. 250. SC and ST: Rs. 125. The money is not given back.</li>
+<li><strong>The same evening:</strong> paste the photo and sign across it. Copy and sign the mark sheets, the NET or Ph.D. certificate, and the proof of experience, publications and awards.</li>
+<li><strong>By hand if you can:</strong> give it in at the office before 4:00 PM on 2 January. A letter that arrives on Monday is too late, whatever the stamp on it says.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">If you live outside Jaipur, a normal letter will hardly arrive in time. Ask a friend or a relative in Jaipur to hand it in, and let them ask for a receipt on a copy.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Address:</strong> Registrar, at the Office of the Coordinator (Academic and Administration), HJU, Plot No. 7, JDA Institutional Scheme, Village Dahmi Kalan, Ajmer Road, Jaipur 303007. This is well outside the old city on the road to Ajmer, so plan the way.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How They Choose</h2>
+
+<p style="font-size:20px;line-height:1.9;">There is no written test. A committee gives points for your graduation, NET, SLET or SET, publications, teaching experience and awards. Then three people for each place are called for counselling and a check of the papers. For 14 places that is about <strong>42 people</strong>. For Development Communication it is only 3, for Media Studies about 15.</p>
+
+<p style="font-size:20px;line-height:1.9;">Points come only from papers that lie in the envelope. An article without its cover page or a job without a certificate brings nothing. Number your copies and write a short list on top.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Is Guest Teaching Right for You?</h2>
+
+<p style="font-size:20px;line-height:1.9;">Good: you can enter a university with an experience that counts later, and you may keep time for your Ph.D. or for work in the media. Less good: the place ends with the session, or earlier when regular teachers come. It gives no right to a permanent post. No class in a week means no money in that week. The university can also ask you for online classes.</p>
+
+<p style="font-size:20px;line-height:1.9;">Important: you may not be guest faculty in more than one place at the same time. If you already teach as a guest somewhere, settle this first.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Questions Before You Send It</h2>
+
+<h3 style="font-size:22px;">Can I apply for two subjects?</h3>
+<p style="font-size:20px;line-height:1.9;">We found no rule about it in the details we have. Ask the office of the coordinator before you pay a second draft.</p>
+<h3 style="font-size:22px;">Must I be from Rajasthan?</h3>
+<p style="font-size:20px;line-height:1.9;">No such condition is mentioned.</p>
+<h3 style="font-size:22px;">When is the counselling?</h3>
+<p style="font-size:20px;line-height:1.9;">There is no date yet. Look at the university website after 2 January.</p>
+
+<p style="font-size:20px;line-height:1.9;">More posts in the state are on our page for <a href="/pages/rajasthan-govt-jobs.html">Rajasthan government jobs</a>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Notice with the form</td><td><a href="https://hju.ac.in/announcements/communique/Notification%20of%20Vidya%20Sambal%202026-27.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Official website</td><td><a href="http://www.hju.ac.in" target="_blank" rel="nofollow noopener">hju.ac.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 29 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+
+`;
 JOB_CONTENT["jkssb-constable-executive-police-15-2026"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-29">Published: 29 December 2026</time>
@@ -1048,9 +1127,9 @@ JOB_CONTENT["belagavi-district-court-peon-typist-2027"] = `
 
 <p style="font-size:20px;line-height:1.9;">All forms are online and close on <strong>21 January 2027, 11:59 PM</strong>. The fee can be paid until 25 January.</p>
 
-<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+<p style="font-size:20px;line-height:1.9;"><strong>What we checked:</strong> we read the official notice for the <strong>Peon posts</strong> (No. 05/2026 of 22 December, 12 pages, in Kannada) ourselves. For the Typist, Typist-Copyist, Stenographer and Process Server posts we could not open the notice. Those details come from a job portal, so match them with the notice before you apply.</p>
 
-<p style="font-size:20px;line-height:1.9;">We could open the recruitment page of the court. It shows all five notices of 2026 and a separate form for each post, but it does not print the dates and the fee.</p>
+<p style="font-size:20px;line-height:1.9;">Court staff do not take forms by hand or by post. Only the online form counts.</p>
 
 <h2 style="font-size:36px;margin-top:40px;">The Five Posts</h2>
 
@@ -1065,10 +1144,28 @@ JOB_CONTENT["belagavi-district-court-peon-typist-2027"] = `
 
 <p style="font-size:20px;line-height:1.9;">The one Process Server post is <strong>reserved for ST</strong>. If you are from another group, that form cannot help you.</p>
 
+<h2 style="font-size:36px;margin-top:40px;">Who Gets the 72 Peon Posts</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>Posts</th></tr>
+<tr><td>General Merit</td><td>36</td></tr>
+<tr><td>SC, groups A, B and C</td><td>4 + 4 + 3</td></tr>
+<tr><td>ST</td><td>3</td></tr>
+<tr><td>Category 1</td><td>2</td></tr>
+<tr><td>2A</td><td>10</td></tr>
+<tr><td>2B</td><td>3</td></tr>
+<tr><td>3A</td><td>3</td></tr>
+<tr><td>3B</td><td>4</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Inside these numbers there are special places: <strong>23 for women, 20 for rural candidates</strong>, 9 for persons with disabilities, 5 for ex-servicemen, 2 for people who studied in Kannada medium, 2 for families displaced by projects, and 1 each for a sportsperson and a transgender candidate. Only 9 of the 72 posts have no such condition.</p>
+
+<p style="font-size:20px;line-height:1.9;">So a certificate can matter more than a few marks. The rural certificate is for those who studied <strong>Classes 1 to 10 in a rural area</strong>, and the head of the school and the Block Education Officer must sign it. General Merit candidates need a second paper for it from the Tahsildar. All certificates must be in the prescribed form and valid on 21 January 2027.</p>
+
 <h2 style="font-size:36px;margin-top:40px;">What You Need</h2>
 
 <ul style="font-size:18px;line-height:1.8;">
-<li><strong>Peon:</strong> SSLC or 10th. You read and write Kannada</li>
+<li><strong>Peon:</strong> SSLC or an equal exam: 10th of CBSE, ICSE or another state board, NIOS or the Karnataka open school. You read and write Kannada</li>
 <li><strong>Process Server:</strong> the same, and a driving licence is a plus</li>
 <li><strong>Typist, Typist-Copyist:</strong> second PUC or a three-year diploma in Commercial Practice, and senior grade typewriting in Kannada <strong>and</strong> English</li>
 <li><strong>Stenographer:</strong> the same, with senior grade shorthand in both languages too</li>
@@ -1081,11 +1178,13 @@ JOB_CONTENT["belagavi-district-court-peon-typist-2027"] = `
 <tr><td>SC, ST, Category 1</td><td>18 to 45 years</td></tr>
 </table>
 
+<p style="font-size:20px;line-height:1.9;">These ages already include five extra years, which Karnataka gives once for this recruitment. Widows, persons with disabilities and freed bonded labourers get up to ten more years, with a certificate.</p>
+
 <h2 style="font-size:36px;margin-top:40px;">How Good Must Your 10th Marks Be?</h2>
 
 <p style="font-size:20px;line-height:1.9;">For Peon there is no written exam. The court makes a list by SSLC marks and calls ten people for each post, so about <strong>720 candidates</strong> go to the interview. The interview itself has only 10 marks. Your 10th marks open the door, and good, calm answers in the interview help you at the end.</p>
 
-<p style="font-size:20px;line-height:1.9;">If your mark sheet shows grades and not marks, ask your school or board for a conversion certificate now. Without it, the court cannot place you on the list.</p>
+<p style="font-size:20px;line-height:1.9;">If your mark sheet shows grades and not marks, ask your board for a paper that turns them into marks. You must have it by 21 January. Without it, the court cannot place you on the list.</p>
 
 <h2 style="font-size:36px;margin-top:40px;">The Skill Test for Typists and Stenographers</h2>
 
@@ -1114,10 +1213,22 @@ JOB_CONTENT["belagavi-district-court-peon-typist-2027"] = `
 <ol style="font-size:18px;line-height:1.8;">
 <li>Open the recruitment page of the court with the link below and choose the notice of your post.</li>
 <li>Keep the photo ready: 5 cm by 3.6 cm, white background, JPG, up to 50 KB.</li>
-<li>The signature must be JPG and not more than 25 KB. Mark sheets go in as PDF.</li>
+<li>Sign on white paper with a black or blue ball pen: 2.5 cm by 7.5 cm, JPG, up to 25 KB. The SSLC mark sheet goes in as a PDF.</li>
 <li>Enter your marks exactly as on the SSLC card.</li>
-<li>Pay through State Bank Collect and save the receipt with the form.</li>
+<li>Pay through State Bank Collect: net banking, card, UPI or QR code. Cash, challan and demand draft are not taken, and the fee is never given back.</li>
+<li>Print the form and the receipt. You need both at the interview.</li>
 </ol>
+
+<p style="font-size:20px;line-height:1.9;">One form for Peon is enough, even if you claim two or three kinds of reservation. Mark all of them in the same form, because nothing can be changed later.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">After the Form</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>The list of people called and the interview dates appear on the court website. No letter comes by post. Look there once a week from February on.</li>
+<li>Download your interview letter and bring Voter ID, Aadhaar, driving licence or PAN.</li>
+<li>Bring two character certificates from respected persons and one from your last school, not older than six months before 21 January 2027.</li>
+<li>You travel at your own cost. Whoever is selected is on probation for two years.</li>
+</ul>
 
 <p style="font-size:20px;line-height:1.9;">A smaller court in the same state is also taking staff: see the <a href="/jobs/raichur-district-court-typist-peon-stenographer-2027.html">Raichur District Court posts</a>, open until 8 January.</p>
 
@@ -1126,12 +1237,13 @@ JOB_CONTENT["belagavi-district-court-peon-typist-2027"] = `
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
 <tr><th>Purpose</th><th>Link</th></tr>
 <tr><td>All five notices and forms</td><td><a href="https://belagavi.dcourts.gov.in/online-requirtment/" target="_blank" rel="nofollow noopener">belagavi.dcourts.gov.in</a></td></tr>
+<tr><td>Peon notice, in Kannada</td><td><a href="https://cdnbbsr.s3waas.gov.in/s3ec01a74c3bae3e13616104c1b25f9da1/uploads/2026/12/2026122273.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
 <tr><td>Peon form</td><td><a href="https://judiciary.karnataka.gov.in/recruitment/district/bgv/gdp/home.php" target="_blank" rel="nofollow noopener">Open</a></td></tr>
 <tr><td>Typist form</td><td><a href="https://judiciary.karnataka.gov.in/recruitment/district/bgv/typ/home.php" target="_blank" rel="nofollow noopener">Open</a></td></tr>
 <tr><td>Stenographer form</td><td><a href="https://judiciary.karnataka.gov.in/recruitment/district/bgv/stg/home.php" target="_blank" rel="nofollow noopener">Open</a></td></tr>
 </table>
 
-<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 29 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+<p style="font-size:20px;line-height:1.9;"><em>Peon details: from the official notice of 22 December 2026, read on 29 December 2026. Other posts: from a job portal, because those notices did not open for us. The official notices are final.</em></p>
 `;
 
 JOB_CONTENT["bel-chennai-apprentice-walk-in-2027"] = `

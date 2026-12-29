@@ -1,6 +1,37 @@
 // Auto structure: one object per job. Newest first.
 const JOBS_DATA = [
   {
+    "id": "hju-jaipur-guest-faculty-2027",
+    "shortName": "HJU Jaipur Guest Faculty",
+    "needShort": "Master's 55% with NET, SET or Ph.D.",
+    "title": "HJU Jaipur Guest Faculty 2026-27 – 14 Posts, Journalism and Media",
+    "organization": "Haridev Joshi University of Journalism and Mass Communication, Jaipur",
+    "image": "HJU-Jaipur-Guest-Faculty-2027.jpg",
+    "totalPosts": 14,
+    "lastDate": "2027-01-02",
+    "lastDateDisplay": "2 January 2027 (4:00 PM)",
+    "validThrough": "2027-01-02T16:00:00+05:30",
+    "employmentType": "TEMPORARY",
+    "location": "Jaipur, Rajasthan",
+    "addressLocality": "Jaipur",
+    "addressRegion": "Rajasthan",
+    "qualification": "Master's degree with 55% and NET, SLET or SET, or a Ph.D. under UGC rules",
+    "ageLimit": "Up to 65 Years on 2 January 2027",
+    "fee": "Rs. 250 | SC/ST: Rs. 125 (demand draft)",
+    "description": "HJU Jaipur needs 14 guest teachers in Media Studies, Electronic Media, Advertising and PR, New Media. Paper form must arrive by 2 January 2027, 4 PM.",
+    "category": "State Government Jobs",
+    "applyLink": "https://hju.ac.in/announcements/communique/Notification%20of%20Vidya%20Sambal%202026-27.pdf",
+    "officialNotification": "https://hju.ac.in/announcements/communique/Notification%20of%20Vidya%20Sambal%202026-27.pdf",
+    "officialWebsite": "http://www.hju.ac.in",
+    "fits": [
+      "pg"
+    ],
+    "addressCountry": "IN",
+    "status": "open",
+    "isNew": true,
+    "datePosted": "2026-12-29"
+  },
+  {
     "id": "jkssb-constable-executive-police-15-2026",
     "shortName": "J&K Police Constable, Executive",
     "needShort": "10th, J&K domicile",

@@ -182,6 +182,8 @@ ANSWER_KEY_CONTENT["answer-keys-december-2026"] = `
 <li>BEL Probationary Engineer, 350 posts, until 3 PM: <a href="https://bel-india.in/" target="_blank" rel="nofollow noopener">bel-india.in</a></li>
 <li>UPSSSC Computer Operator, Vidhan Bhawan Guard and Fire Guard, Veterinary Pharmacist: <a href="https://upsssc.gov.in/AllNotifications.aspx" target="_blank" rel="nofollow noopener">upsssc.gov.in</a></li>
 <li>UPSSSC Auditor and Assistant Accountant, Livestock Extension Officer, no closing date found: <a href="https://upsssc.gov.in/AllNotifications.aspx" target="_blank" rel="nofollow noopener">upsssc.gov.in</a></li>
+<li>HP TET, key of 24 December: <a href="https://www.hpbose.org/" target="_blank" rel="nofollow noopener">hpbose.org</a>. We found no last date for objections, so look there today</li>
+<li>Konkan Railway JE, Assistant Loco Pilot and more, key of 23 December: <a href="https://konkanrailway.com/" target="_blank" rel="nofollow noopener">konkanrailway.com</a></li>
 <li>Tripura TPSC Assistant Tourist Officer: <a href="https://tpsc.tripura.gov.in/answer-key" target="_blank" rel="nofollow noopener">tpsc.tripura.gov.in</a></li>
 </ul>
 <h2>Final Keys: No Objection Possible</h2>
