@@ -1,5 +1,320 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
+JOB_CONTENT["kptcl-junior-powerman-station-attendant-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-29">Published: 29 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">The electricity companies of Karnataka are taking <strong>1,375 people</strong> who have passed the 10th (SSLC): 1,126 Junior Powermen and 249 Junior Station Attendants. There is no written exam. Your 10th marks decide, and you have to pass a physical test in which you climb an electric pole.</p>
+
+<p style="font-size:20px;line-height:1.9;">The online form opens on <strong>1 January 2027</strong> and closes on <strong>31 January 2027</strong>. The fee can be paid until 1 February.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from job portals, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Which Company Has How Many Posts?</h2>
+
+<p style="font-size:20px;line-height:1.9;">There are two separate notices. One is for the Kalyana Karnataka (KK) region with 507 posts. The other is for the rest of the state (NKK) with 868 posts.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Company</th><th>Rest of state</th><th>KK region</th><th>Total</th></tr>
+<tr><td>GESCOM</td><td>4</td><td>387</td><td>391</td></tr>
+<tr><td>BESCOM</td><td>306</td><td>54</td><td>360</td></tr>
+<tr><td>KPTCL</td><td>206</td><td>66</td><td>272</td></tr>
+<tr><td>MESCOM</td><td>179</td><td>0</td><td>179</td></tr>
+<tr><td>CESC Mysuru</td><td>116</td><td>0</td><td>116</td></tr>
+<tr><td>HESCOM</td><td>57</td><td>0</td><td>57</td></tr>
+<tr><td><strong>All</strong></td><td><strong>868</strong></td><td><strong>507</strong></td><td><strong>1,375</strong></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">All 249 Station Attendant posts are in KPTCL. KPTCL has only 23 Powerman posts. The other 1,103 Powerman posts are in the five supply companies. Of all posts, 149 are backlog posts, and you do not send a second form for them.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">One Choice That You Cannot Change</h2>
+
+<p style="font-size:20px;line-height:1.9;">For Junior Powerman you may choose <strong>only one company</strong>, and the choice is final. So look at the table before you fill in the form:</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>If you belong to the Kalyana Karnataka region, GESCOM has by far the most posts for you.</li>
+<li>In the rest of the state, BESCOM has the most posts, but many people may choose it for the same reason.</li>
+<li>MESCOM has 179 posts and CESC Mysuru has 116. If you live on that side of the state, compare the posts of your own category there.</li>
+<li>HESCOM has just 57 posts.</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">The total of a company tells only half of the story. Look in the notice for the number of posts of your own category in that company.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Who Can Apply</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>10th pass (SSLC or an equal exam) from a school in Karnataka</li>
+<li>You can read and write Kannada</li>
+<li>The result must be there by 31 January 2027. If you are still waiting for it, you cannot apply this time</li>
+<li>Certificates of open schools and bridge courses are reported as not accepted</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">Do you have an ITI, PUC or a degree? You may still apply if you meet the rules above, but the 10th marks are what counts.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age on 31 January 2027</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>Age</th></tr>
+<tr><td>General</td><td>18 to 40</td></tr>
+<tr><td>Category 2A, 2B, 3A, 3B</td><td>18 to 43</td></tr>
+<tr><td>SC, ST, Category 1</td><td>18 to 45</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">These limits already contain five extra years that the state gives once. One portal shows only the general limit of 40, so check your own group in the notice. Persons with disability and widows are reported to get up to 10 years more.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Fee</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Fee with GST</th></tr>
+<tr><td>General, Category 1, 2A, 2B, 3A, 3B</td><td>Rs. 590</td></tr>
+<tr><td>SC, ST</td><td>Rs. 354</td></tr>
+<tr><td>Persons with disability</td><td>Nil</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">You can pay by UPI, card or net banking. The fee does not come back.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How the Selection Works</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>A list is made from the 10th marks. About five people are called for each post.</li>
+<li>Documents are checked and the physical test takes place.</li>
+<li>Those who pass the physical test are ranked <strong>by their 10th marks</strong>, within their category.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">An example: Ravi has 82% in the 10th and runs the 100 metres in 13.9 seconds. Suresh has 76% and needs only 12.5 seconds. Both pass the test. Ravi is still ahead, because being faster gives no extra marks. The test only has to be passed.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Physical Test</h2>
+
+<p style="font-size:20px;line-height:1.9;">There are five parts. You must pass at least three, and the pole is always one of them.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Part</th><th>What you must do</th></tr>
+<tr><td><strong>Electric pole (must pass)</strong></td><td>Climb up and down, 8 metres</td></tr>
+<tr><td>100 m run</td><td>14 seconds</td></tr>
+<tr><td>800 m run</td><td>3 minutes</td></tr>
+<tr><td>Skipping</td><td>50 times in 1 minute</td></tr>
+<tr><td>Shot put, 12 pounds</td><td>8 metres, 3 tries</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Bring a fitness certificate from a government doctor. The date of the test is not announced yet.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">A Simple Plan Until the Test</h2>
+
+<p style="font-size:20px;line-height:1.9;">If you fail on the pole, good results in the other four parts do not help. So start there. Never climb a live pole on your own: ask a training centre or an experienced lineman who has a practice pole and a safety belt. Train your grip, arms and legs in the meantime.</p>
+
+<p style="font-size:20px;line-height:1.9;">Next, choose two of the other parts in which you are safe. For most people skipping and the 800 metres are easier to improve in a few weeks than the 100 metres. Practise a third one as well, in case one goes wrong on the day.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Training and Pay</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Time</th><th>Money per month</th></tr>
+<tr><td>First year</td><td>Rs. 17,000</td></tr>
+<tr><td>Second year</td><td>Rs. 19,000</td></tr>
+<tr><td>Third year</td><td>Rs. 21,000</td></tr>
+<tr><td>After training</td><td>Scale Rs. 28,550 to 63,000</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">In the three training years this adds up to Rs. 6,84,000. After that there are two years of probation.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>From 1 January, open the website of KPTCL or of the supply company that you want.</li>
+<li>Choose the right notice (KK or the rest of the state) and the post. For Powerman, choose the company too.</li>
+<li>Type your name and date of birth as they stand on the 10th marks card, and check your Aadhaar details.</li>
+<li>Upload your photo and signature.</li>
+<li>Check marks and category once more, then submit.</li>
+<li>Pay the fee and save the form and the receipt.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Keep These Ready</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>10th marks card</li>
+<li>Aadhaar card</li>
+<li>Photo and signature as image files</li>
+<li>Caste or category certificate, if you claim one</li>
+<li>For the KK notice: the certificate that shows you belong to the region</li>
+<li>Later, for the physical test: the fitness certificate</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+
+<h3 style="font-size:24px;">1. Can I apply before 1 January?</h3>
+
+<p style="font-size:20px;line-height:1.9;">No. If somebody offers you a form for money before that day, do not pay.</p>
+
+<h3 style="font-size:24px;">2. Can people from other states apply?</h3>
+
+<p style="font-size:20px;line-height:1.9;">The 10th has to be from a school in Karnataka, and you must read and write Kannada. For most people from other states this means no.</p>
+
+<h3 style="font-size:24px;">3. Is electrical knowledge needed?</h3>
+
+<p style="font-size:20px;line-height:1.9;">No ITI is asked for. You learn the work in the three years of training.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Form (from 1 January)</td><td><a href="https://kptcl.karnataka.gov.in" target="_blank" rel="nofollow noopener">KPTCL website</a></td></tr>
+<tr><td>Official notice</td><td><a href="https://kptcl.karnataka.gov.in/uploads/media_to_upload1797335586.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Official website</td><td><a href="https://kptcl.karnataka.gov.in" target="_blank" rel="nofollow noopener">kptcl.karnataka.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 29 December 2026 with details from job portals, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+JOB_CONTENT["naval-dockyard-visakhapatnam-iti-apprentice-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-29">Published: 29 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">The Naval Dockyard in Visakhapatnam, Andhra Pradesh, repairs the ships and submarines of the Indian Navy. Its Apprentices School is taking <strong>320 ITI pass candidates</strong> in 15 trades for one year of paid training.</p>
+
+<p style="font-size:20px;line-height:1.9;">This form has two halves. You apply on the internet, and then you send a printed set by post. The post must <strong>arrive in Visakhapatnam by 25 January 2027</strong>. The day on which you send it does not count.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from job portals, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Seats in Each Trade</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Trade</th><th>Seats</th></tr>
+<tr><td>Fitter</td><td>40</td></tr>
+<tr><td>Electrician</td><td>35</td></tr>
+<tr><td>Electronics Mechanic</td><td>35</td></tr>
+<tr><td>Mechanic Diesel</td><td>30</td></tr>
+<tr><td>Sheet Metal Worker</td><td>25</td></tr>
+<tr><td>Pipe Fitter</td><td>23</td></tr>
+<tr><td>Welder (Gas and Electric)</td><td>20</td></tr>
+<tr><td>Shipwright (Wood)</td><td>20</td></tr>
+<tr><td>Machinist</td><td>17</td></tr>
+<tr><td>Instrument Mechanic</td><td>15</td></tr>
+<tr><td>Mechanic, Central AC and Cooling Plant</td><td>15</td></tr>
+<tr><td>Mechanic Mechatronics</td><td>15</td></tr>
+<tr><td>Computer Operator (COPA)</td><td>15</td></tr>
+<tr><td>Painter (General)</td><td>10</td></tr>
+<tr><td>Foundryman</td><td>5</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">By category it is reported as 167 open, 87 OBC, 46 SC and 20 ST. The numbers can still change.</p>
+
+<p style="font-size:20px;line-height:1.9;">The name on your ITI certificate can differ from the name of the trade here. It is reported that Plumbers can apply for Pipe Fitter, and Carpenters for Shipwright. The list of accepted ITI trades is in Annexure III of the notice. Check it before you spend money on the post.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Who Can Apply</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>10th pass with at least <strong>50%</strong></li>
+<li>ITI (NCVT or SCVT) in the trade with at least <strong>65%</strong></li>
+<li>Indian citizen</li>
+<li>Certificates that show marks or a percentage</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Age: Look at Your Date of Birth</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Kind of trade</th><th>Born on or before</th></tr>
+<tr><td>Not dangerous (from 14 years)</td><td>2 May 2013</td></tr>
+<tr><td>Dangerous (from 18 years)</td><td>2 May 2009</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">There is no upper age limit, so an ITI certificate from some years ago is no problem. Which trades count as dangerous is written in the notice. If you are under 18, look there first.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Will You Be Called? Work It Out</h2>
+
+<p style="font-size:20px;line-height:1.9;">Not everybody who applies can write the exam. The school first makes a list for each trade: <strong>70% of your 10th marks plus 30% of your ITI marks</strong>.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Person</th><th>10th</th><th>ITI</th><th>Points</th></tr>
+<tr><td>Lakshmi</td><td>72%</td><td>80%</td><td>50.4 + 24 = <strong>74.4</strong></td></tr>
+<tr><td>Imran</td><td>60%</td><td>92%</td><td>42 + 27.6 = <strong>69.6</strong></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Imran is much better in the ITI, but Lakshmi is ahead, because the 10th counts more than double. One portal says that seven people are called for each seat. In Fitter that would be about 280 people, in Foundryman only about 35.</p>
+
+<p style="font-size:20px;line-height:1.9;">These points only bring you to the exam. After that, the marks of the exam decide.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Written Exam</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Subject</th><th>Questions</th></tr>
+<tr><td>Mathematics</td><td>35</td></tr>
+<tr><td>General Science</td><td>35</td></tr>
+<tr><td>General Knowledge</td><td>30</td></tr>
+<tr><td><strong>Total</strong></td><td><strong>100 in 2 hours</strong></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">You mark the answers on an OMR sheet. The paper is only in English. A wrong answer takes nothing away, so <strong>leave no question empty</strong>. If you learned in Telugu, Tamil, Hindi or another language, begin now with the English words of school maths and science: "ratio", "density", "resistance", "average speed". Ten words a day until April make about 900 words.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">All Dates</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Step</th><th>Date</th></tr>
+<tr><td>Printed set must be there</td><td>25 January 2027</td></tr>
+<tr><td>Written exam in Visakhapatnam</td><td>4 April 2027</td></tr>
+<tr><td>Result</td><td>9 April 2027</td></tr>
+<tr><td>Documents are checked</td><td>13 April 2027</td></tr>
+<tr><td>Medical check</td><td>from 16 April 2027</td></tr>
+<tr><td>Training begins</td><td>2 May 2027</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Between the exam and the medical check there are only 12 days. If you come from far away, think about where you can stay before you book a ticket back.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Register on apprenticeshipindia.gov.in. Name and date of birth must be the same as in Aadhaar and in the 10th certificate.</li>
+<li>Complete your profile and activate it through the email.</li>
+<li>Look under the apprenticeship opportunities for "NAVAL DOCKYARD", Visakhapatnam. The number of the establishment is E08152800002.</li>
+<li>Choose your trade, click Apply and print your profile.</li>
+<li>Print the hall ticket form (Annexure I) twice, fill it in by hand with a ball pen and paste your photos.</li>
+<li>Post everything to the address below and write your trade on the envelope.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">What Goes Into the Envelope</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Printed apprenticeship profile</li>
+<li>Two hall ticket forms with photo</li>
+<li>Copies of the 10th and ITI marksheets and certificates</li>
+<li>Copy of the Aadhaar card</li>
+<li>Category or disability certificate, if you claim it</li>
+<li>The check list (Annexure II)</li>
+<li>A second, empty envelope with <strong>your own address and stamps of Rs. 56</strong>. The hall ticket comes back in it</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Address:</strong> The Officer-in-Charge (for Apprenticeship), Naval Dockyard Apprentices School, VM Naval Base S.O., P.O., Visakhapatnam - 530 014, Andhra Pradesh.</p>
+
+<p style="font-size:20px;line-height:1.9;">A letter from a small town can take a week or more. Try to send it by <strong>12 January</strong> and keep the tracking number. No application fee is reported, so you pay only for the stamps and the post.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Money and What Comes After</h2>
+
+<p style="font-size:20px;line-height:1.9;">The stipend is Rs. 9,600 to Rs. 10,560 a month. This is training and not a permanent job, and the dockyard does not have to employ you afterwards. What you take home is one year of work on naval ships and an apprentice certificate, which many public companies ask for.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+
+<h3 style="font-size:24px;">1. Is the online form alone enough?</h3>
+
+<p style="font-size:20px;line-height:1.9;">No. Without the printed set by post, the application is not complete.</p>
+
+<h3 style="font-size:24px;">2. My ITI has 63%. Can I try?</h3>
+
+<p style="font-size:20px;line-height:1.9;">No, 65% is the minimum that is reported.</p>
+
+<h3 style="font-size:24px;">3. Can I write the exam in my own city?</h3>
+
+<p style="font-size:20px;line-height:1.9;">No, Visakhapatnam is the only place named.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Online form</td><td><a href="https://www.apprenticeshipindia.gov.in" target="_blank" rel="nofollow noopener">apprenticeshipindia.gov.in</a></td></tr>
+<tr><td>Official notice</td><td><a href="https://indiannavy.gov.in/sites/default/files/2026-12/Advertisement%20for%20Enrollment%20of%20Designated%20Trade%20Apprentices%20at%20Naval%20Dockyard%20Apprentices%20School%2C%20Visakhapatnam%20for%202027-28%20Batch.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Official website</td><td><a href="https://indiannavy.gov.in" target="_blank" rel="nofollow noopener">indiannavy.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 29 December 2026 with details from job portals, because the official notice did not open for us. The official notice is final.</em></p>
+`;
 JOB_CONTENT["raichur-district-court-typist-peon-stenographer-2027"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>

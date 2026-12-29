@@ -1,5 +1,26 @@
 [
  {
+  "id": "chikkaballapur-court-peon-typist-adm-01-2026",
+  "added": "2026-12-29",
+  "title": "Chikkaballapur District Court Peon, Process Server, Typist, Typist-Copyist and Stenographer",
+  "org": "Principal District and Sessions Court, Chikkaballapur",
+  "posts": 45,
+  "need": "Peon and Process Server: 10th (SSLC). Typist and Stenographer: PUC or commercial diploma with typing",
+  "level": "10th",
+  "state": "Karnataka",
+  "last": "2027-01-19",
+  "age": "18 to 40 years; 43 for 2A, 2B, 3A, 3B; 45 for SC, ST, Category 1",
+  "pay": "Peon Rs 27,000 to 46,675; Stenographer Rs 44,425 to 83,700",
+  "apply": "Online on the website of the court",
+  "note": "Notification ADM.01/2026. Check the fee in the notice. We could not open the official notice ourselves. These details are as reported by a job portal, so match them with the notice before you apply.",
+  "link": "https://cdnbbsr.s3waas.gov.in/s3ec01e4a93f0332b2519177ed55741ea4/uploads/2026/12/2026121914-1.pdf",
+  "fits": [
+   "10",
+   "12",
+   "dip"
+  ]
+ },
+ {
   "id": "kptcl-station-attendant-powerman-2026-12",
   "added": "2026-12-29",
   "title": "KPTCL Junior Station Attendant (249) and Junior Powerman (1,126)",
@@ -18,7 +39,8 @@
   "link": "https://kptcl.karnataka.gov.in/uploads/media_to_upload1797335586.pdf",
   "fits": [
    "10"
-  ]
+  ],
+  "page": "/jobs/kptcl-junior-powerman-station-attendant-2027.html"
  },
  {
   "id": "naval-dockyard-visakhapatnam-apprentice-2027",
@@ -37,7 +59,8 @@
   "link": "https://indiannavy.gov.in/content/civilian",
   "fits": [
    "iti"
-  ]
+  ],
+  "page": "/jobs/naval-dockyard-visakhapatnam-iti-apprentice-2027.html"
  },
  {
   "id": "hprca-fireman-sub-fire-officer-17-2026",
