@@ -499,6 +499,7 @@ ADMIT_CARD_CONTENT["admit-cards-out-january-2027"] = `
 <tr><th>Exam</th><th>Date</th></tr>
 <tr><td><a href="/admit-card/cg-state-power-company-admit-card-2026.html">CG State Power Company, 1,501 posts</a></td><td>28 December to 15 January</td></tr>
 <tr><td><a href="/admit-card/ap-dsc-hall-ticket-2026.html">AP DSC, 2,721 teacher posts</a></td><td>Until 9 January</td></tr>
+<tr><td><a href="https://recruitment.crpf.gov.in/login" target="_blank" rel="nofollow noopener">CRPF Tradesman physical test, 9,183 posts</a></td><td>Until 13 January; day on your card</td></tr>
 <tr><td><a href="https://hprca.hp.gov.in/latest-notifications" target="_blank" rel="nofollow noopener">HPRCA Teacher: Mathematics, Commerce</a></td><td>29 December</td></tr>
 <tr><td><a href="https://hprca.hp.gov.in/latest-notifications" target="_blank" rel="nofollow noopener">HPRCA Teacher: History</a></td><td>31 December</td></tr>
 <tr><td><a href="/admit-card/isro-ursc-technician-driver-admit-card-2026.html">ISRO URSC Technician-B and Driver</a></td><td>31 December</td></tr>
@@ -514,18 +515,17 @@ ADMIT_CARD_CONTENT["admit-cards-out-january-2027"] = `
 <li>Indian Overseas Bank Security Guard, Tamil language test: <a href="https://www.iob.bank.in/en/careers" target="_blank" rel="nofollow noopener">iob.bank.in</a></li>
 <li>Kerala High Court Assistant and Office Attendant: <a href="https://hckrecruitment.keralacourts.in/hckrecruitment/" target="_blank" rel="nofollow noopener">hckrecruitment.keralacourts.in</a></li>
 <li>Sports Authority of India: <a href="https://saijobs.sportsauthorityofindia.gov.in/CAT2026" target="_blank" rel="nofollow noopener">saijobs.sportsauthorityofindia.gov.in</a></li>
-<li>CISF Assistant Sub Inspector (paramedical): <a href="https://cisfrectt.cisf.gov.in/" target="_blank" rel="nofollow noopener">cisfrectt.cisf.gov.in</a></li>
-<li>CRPF Tradesman, physical test: <a href="https://rect.crpf.gov.in/" target="_blank" rel="nofollow noopener">rect.crpf.gov.in</a></li>
 <li>BSF Paramedical Staff and Inspector (Librarian): <a href="https://rectt.bsf.gov.in/" target="_blank" rel="nofollow noopener">rectt.bsf.gov.in</a></li>
 <li>Assam DLRS, written exam for LRA: <a href="https://dlrs.assam.gov.in/document-details/notification-downloading-admit-card-written-exam-post-lra" target="_blank" rel="nofollow noopener">dlrs.assam.gov.in</a></li>
 <li>Sainik School Chittorgarh, TGT Computer Science: <a href="https://sschittorgarh.edu.in/recruitments/" target="_blank" rel="nofollow noopener">sschittorgarh.edu.in</a></li>
 </ul>
-<h2>Four Things That Differ From Exam to Exam</h2>
+<h2>Five Things That Differ From Exam to Exam</h2>
 <ul>
 <li><strong>UPSC:</strong> the gate closes at 9:00 AM, half an hour before the start. One third is cut for a wrong answer.</li>
 <li><strong>J&amp;K Bank PO:</strong> 100 questions in 60 minutes, and each of the three sections has its own 20 minutes. You cannot carry time over.</li>
 <li><strong>CG State Power:</strong> three shifts a day. The gate closes 30 minutes before each shift. The plan by post is not final, so check your own card.</li>
 <li><strong>HPRCA:</strong> the download closes at 6 PM on the exam day. Save the PDF now.</li>
+<li><strong>CRPF Tradesman:</strong> the centre at 44th Bn SSB, Narkatiaganj was moved to the CRPF Group Centre, Mokamaghat, Patna. Your day and time stay the same.</li>
 </ul>
 <h2>Card Does Not Open?</h2>
 <p>Try another browser, then the "forgot password" link, then the helpline of the board. Our guide shows it <a href="/guide/admit-card-nahi-khul-raha.html">step by step</a>. Do not pay anybody for a download. It is free everywhere.</p>
