@@ -293,6 +293,7 @@ RESULT_CONTENT["results-december-2026"] = `
 <tr><th>Exam</th><th>What is out</th></tr>
 <tr><td><a href="https://upessc.up.gov.in/" target="_blank" rel="nofollow noopener">UP TGT 2021, court petitioners</a></td><td>66 people provisionally selected; documents on 2 January in Prayagraj</td></tr>
 <tr><td><a href="https://esb.mp.gov.in/" target="_blank" rel="nofollow noopener">MP ESB Subedar (Steno) and ASI</a></td><td>First phase result of 28 December</td></tr>
+<tr><td><a href="https://cetonline.karnataka.gov.in/kea/" target="_blank" rel="nofollow noopener">KEA SDA, Karnataka</a></td><td>Final score list of 29 December with the marks of Paper 1 and Paper 2. It names no cut-off</td></tr>
 <tr><td><a href="https://rites.com/" target="_blank" rel="nofollow noopener">RITES Apprentice</a></td><td>Merit list of 28 December</td></tr>
 <tr><td><a href="https://www.secl-cil.in/" target="_blank" rel="nofollow noopener">SECL Mining Sirdar</a></td><td>Result of 22 December</td></tr>
 <tr><td><a href="/result/ongc-apprentice-result-2026.html">ONGC Apprentice</a></td><td>Lists of five centres</td></tr>

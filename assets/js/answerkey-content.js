@@ -177,11 +177,11 @@ ANSWER_KEY_CONTENT["answer-keys-december-2026"] = `
 <tr><td><a href="https://jac.jharkhand.gov.in/jac/" target="_blank" rel="nofollow noopener">JTET 2026, Jharkhand</a></td><td>Expected 30 December to 11 January, not confirmed</td><td>Not announced</td></tr>
 </table>
 <h2>Keys You Can Only Look At</h2>
-<p>For these keys we found no objection date. The first ones are online only until <strong>29 December</strong>, so save them today:</p>
+<p>For these keys we found no objection date. The first one is online only until <strong>29 December</strong>, so save it today:</p>
 <ul>
-<li>BEL Probationary Engineer, 350 posts, until 3 PM: <a href="https://bel-india.in/" target="_blank" rel="nofollow noopener">bel-india.in</a></li>
 <li>UPSSSC Computer Operator, Vidhan Bhawan Guard and Fire Guard, Veterinary Pharmacist: <a href="https://upsssc.gov.in/AllNotifications.aspx" target="_blank" rel="nofollow noopener">upsssc.gov.in</a></li>
 <li>UPSSSC Auditor and Assistant Accountant, Livestock Extension Officer, no closing date found: <a href="https://upsssc.gov.in/AllNotifications.aspx" target="_blank" rel="nofollow noopener">upsssc.gov.in</a></li>
+<li>UGVCL (Gujarat) AMIT, second tier, provisional key of 28 December for sets A to D: <a href="https://ugvcl.com/recresults" target="_blank" rel="nofollow noopener">ugvcl.com</a></li>
 <li>HP TET, key of 24 December: <a href="https://www.hpbose.org/" target="_blank" rel="nofollow noopener">hpbose.org</a>. We found no last date for objections, so look there today</li>
 <li>Konkan Railway JE, Assistant Loco Pilot and more, key of 23 December: <a href="https://konkanrailway.com/" target="_blank" rel="nofollow noopener">konkanrailway.com</a></li>
 <li>Tripura TPSC Assistant Tourist Officer: <a href="https://tpsc.tripura.gov.in/answer-key" target="_blank" rel="nofollow noopener">tpsc.tripura.gov.in</a></li>

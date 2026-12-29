@@ -39,7 +39,7 @@ const ANSWER_KEYS_DATA = [
   {
     "id": "answer-keys-december-2026",
     "noindex": true,
-    "title": "Answer Keys of December 2026: UP TGT, CGSSB, BEL, UPSSSC, SSC JHT and More",
+    "title": "Answer Keys of December 2026: UP TGT, CGSSB, UGVCL, UPSSSC, SSC JHT and More",
     "organization": "Many boards, in one list",
     "image": "Answer-Keys-December-2026.jpg",
     "examName": "18 exams",
@@ -47,7 +47,7 @@ const ANSWER_KEYS_DATA = [
     "releaseDateDisplay": "December 2026",
     "category": "Answer Key",
     "status": "released",
-    "description": "All objection dates in one table: UP TGT, CGSSB Assistant Teacher, HTET, UGC NET, MSU and JTET, and the keys of BEL, UPSSSC, SSC JHT and RAS.",
+    "description": "All objection dates in one table: UP TGT, CGSSB Assistant Teacher, HTET, UGC NET, MSU and JTET, and the keys of UGVCL, UPSSSC, SSC JHT and RAS.",
     "datePosted": "2026-12-28",
     "isNew": true,
   },

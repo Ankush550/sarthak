@@ -1,6 +1,41 @@
 // Auto structure: one object per job. Newest first.
 const JOBS_DATA = [
   {
+    "id": "karnataka-agriculture-officer-aao-2027",
+    "shortName": "Karnataka Agriculture Officer",
+    "needShort": "B.Sc Agriculture",
+    "title": "KEA Agriculture Officer and Assistant Officer 2026-27 – 1,082 Posts",
+    "organization": "Karnataka Examinations Authority (KEA), Agriculture Department",
+    "image": "KEA-Agriculture-Officer-2027.jpg",
+    "totalPosts": 1082,
+    "lastDate": "2026-12-31",
+    "lastDateDisplay": "31 December 2026",
+    "validThrough": "2026-12-31T23:59:00+05:30",
+    "employmentType": "FULL_TIME",
+    "salaryMin": 65950,
+    "salaryMax": 134200,
+    "location": "Karnataka",
+    "addressRegion": "Karnataka",
+    "qualification": "B.Sc or B.Sc (Hons.) Agriculture; some posts for food technology, agricultural engineering, biotechnology or agri marketing degrees",
+    "ageLimit": "18 to 40 Years on 31 December 2026 | 2A/2B/3A/3B: 43 | SC/ST/Cat-1: 45",
+    "fee": "Rs. 750 | SC/ST/Cat-1: Rs. 500 | PwD: Rs. 250",
+    "description": "Karnataka needs 86 Agriculture Officers and 996 Assistant Agriculture Officers. Apply online by 31 December 2026. Exam on 24 January 2027.",
+    "category": "State Government Jobs",
+    "advertisementNo": "ED/KEA/08/2026 (RPC)",
+    "applicationStartDate": "2026-12-17",
+    "applyLink": "https://cetonline.karnataka.gov.in/kea/",
+    "officialNotification": "https://cetonline.karnataka.gov.in/kea/",
+    "officialWebsite": "https://cetonline.karnataka.gov.in/kea/",
+    "fits": [
+      "bsc",
+      "be"
+    ],
+    "addressCountry": "IN",
+    "status": "open",
+    "isNew": true,
+    "datePosted": "2026-12-29"
+  },
+  {
     "id": "hju-jaipur-guest-faculty-2027",
     "shortName": "HJU Jaipur Guest Faculty",
     "needShort": "Master's 55% with NET, SET or Ph.D.",

@@ -1,5 +1,93 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
+JOB_CONTENT["karnataka-agriculture-officer-aao-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-29">Published: 29 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">The Agriculture Department of Karnataka is filling <strong>1,082 posts</strong>: 86 Agriculture Officers and 996 Assistant Agriculture Officers. The Karnataka Examinations Authority (KEA) runs the exam.</p>
+
+<p style="font-size:20px;line-height:1.9;">The online form closes on <strong>31 December 2026</strong>. The fee can be paid until 1 January 2027.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Did You Apply in May 2026? Read This First</h2>
+
+<p style="font-size:20px;line-height:1.9;">An older notice of 30 May 2026 for the same work was withdrawn in August, and its exam was put off. The new notice is dated 17 December 2026. <strong>Your old form does not count any more.</strong> You have to fill in a new one.</p>
+
+<p style="font-size:20px;line-height:1.9;">The money is not lost: if you paid in May, you do not pay again for the same post.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Which Group Is Yours?</h2>
+
+<p style="font-size:20px;line-height:1.9;">The posts are split into two groups, and your degree decides the group.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Your degree</th><th>Officer</th><th>Assistant</th></tr>
+<tr><td>B.Sc or B.Sc (Hons.) Agriculture</td><td>73</td><td>847</td></tr>
+<tr><td>Food technology, agricultural engineering, biotechnology, agri marketing or agri business</td><td>13</td><td>149</td></tr>
+<tr><td>Total</td><td>86</td><td>996</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">So the first group has 920 posts and the second 162. One form covers both posts of your group. Each extra post costs Rs. 100, and your marks count only for the posts that you paid for.</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>The degree must come from an agricultural university recognised by ICAR or a college affiliated to one.</li>
+<li>You need the degree by the last date of the form. If you still wait for your result, you cannot apply.</li>
+<li>A plain B.Sc in physics, chemistry or biology is not on the list.</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Age and Fee</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Age</th><th>Fee</th></tr>
+<tr><td>General Merit</td><td>18 to 40</td><td>Rs. 750</td></tr>
+<tr><td>2A, 2B, 3A, 3B</td><td>18 to 43</td><td>Rs. 750</td></tr>
+<tr><td>SC, ST, Category 1</td><td>18 to 45</td><td>Rs. 500</td></tr>
+<tr><td>Persons with disability</td><td>10 years more</td><td>Rs. 250</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Age is counted on 31 December 2026. A one-time relaxation of five years is already in these limits. Ex-servicemen and third gender candidates also pay Rs. 500. The fee does not come back.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Exam: 24 and 25 January 2027</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Paper</th><th>Day and time</th><th>Marks</th></tr>
+<tr><td>General paper</td><td>24 January, 10:30 AM</td><td>300</td></tr>
+<tr><td>Subject paper</td><td>24 January, 2:30 PM</td><td>300</td></tr>
+<tr><td>Kannada test</td><td>25 January, 3:00 PM</td><td>150</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Every paper lasts two hours and is written on an OMR sheet. A wrong answer costs one fourth of the marks of that question. Each question also has a fifth circle for "not answered". Fill that circle if you skip the question, because an empty row is reported to lose marks too.</p>
+
+<p style="font-size:20px;line-height:1.9;">You need at least 35% in the main papers. In the Kannada test you need 50 of 150. It only has to be passed and does not change your rank. If you passed SSLC in Karnataka or studied in Kannada medium, you may be free from it.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">A Plan for the 24 Days After the Form</h2>
+
+<p style="font-size:20px;line-height:1.9;">From 31 December there are 24 days until the exam. The two main papers carry the same marks, so give them the same time. Use the first 14 days for the notes of your degree in the morning, and the history, geography and economy of Karnataka in the evening. Keep the last 10 days for two-hour tests on paper. This is our suggestion, not a rule of KEA.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Pay</h2>
+
+<p style="font-size:20px;line-height:1.9;">An Agriculture Officer starts at <strong>Rs. 69,250</strong> basic pay (scale up to Rs. 1,34,200), an Assistant Agriculture Officer at <strong>Rs. 65,950</strong> (up to Rs. 1,24,900). The first two years are probation.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open the <a href="https://cetonline.karnataka.gov.in/kea/" target="_blank" rel="nofollow noopener">website of KEA</a> and choose the link for the Agriculture Officer recruitment.</li>
+<li>Keep your caste or income certificate ready. The form asks for its RD number, and a wrong number can cost you the reservation.</li>
+<li>Upload a new photo with a white background (JPEG, 50 to 200 KB) and your signature.</li>
+<li>Choose the posts and check every line. Nothing can be changed after you send the form.</li>
+<li>Pay online by 1 January 2027 and save the form and the receipt.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Form, notice and admit card</td><td><a href="https://cetonline.karnataka.gov.in/kea/" target="_blank" rel="nofollow noopener">cetonline.karnataka.gov.in/kea</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 29 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
 JOB_CONTENT["hju-jaipur-guest-faculty-2027"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-29">Published: 29 December 2026</time>
