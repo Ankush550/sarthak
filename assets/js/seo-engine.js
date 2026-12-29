@@ -228,6 +228,9 @@ function _buildJobPostingSchema(job, url) {
   // the salary fallback above.
   if (job.addressLocality || job.location) address.addressLocality = job.addressLocality || job.location;
   if (job.addressRegion) address.addressRegion = job.addressRegion;
+  // Only for jobs at one known workplace. State-wide jobs have no street or PIN: never invent one.
+  if (job.streetAddress) address.streetAddress = job.streetAddress;
+  if (job.postalCode) address.postalCode = String(job.postalCode);
 
   var schema = {
     "@context": "https://schema.org/",

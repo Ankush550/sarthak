@@ -59,7 +59,7 @@ function rowsFor(t, x) {
     add('Organisation', esc(x.organization)); add('Post', esc(x.postName || x.title));
     add('Total posts', esc(/^\d+$/.test(show(x.totalPosts)) ? Number(x.totalPosts).toLocaleString('en-IN') : show(x.totalPosts)));
     add('Qualification', esc(show(x.qualification))); add('Age', esc(show(x.ageLimit)));
-    add('Pay', x.salaryMin ? `₹${Number(x.salaryMin).toLocaleString('en-IN')}${x.salaryMax && x.salaryMax !== x.salaryMin ? ' – ₹' + Number(x.salaryMax).toLocaleString('en-IN') : ''} / month` : esc(show(x.salary)));
+    add('Pay', x.salary ? esc(show(x.salary)) : x.salaryMin ? `₹${Number(x.salaryMin).toLocaleString('en-IN')}${x.salaryMax && x.salaryMax !== x.salaryMin ? ' – ₹' + Number(x.salaryMax).toLocaleString('en-IN') : ''} / month` : '');
     add('Location', esc(show(x.location))); add('Fee', esc(show(x.fee)));
     add('Last date', esc(x.lastDateDisplay)); add('Exam date', esc(show(x.examDate)));
   } else {
