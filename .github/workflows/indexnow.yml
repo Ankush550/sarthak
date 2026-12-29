@@ -1,0 +1,43 @@
+name: Bing and IndexNow
+
+# Tells Bing and the other IndexNow search engines about new and changed pages (see scripts/indexnow.js). Needs no secret.
+on:
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths:
+      - 'sitemap.xml'
+      - 'scripts/indexnow.js'
+      - '.github/workflows/indexnow.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: indexnow
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Wait until the new pages are live
+        run: sleep 240
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Send
+        run: node scripts/indexnow.js
+      - name: Remember what was sent
+        if: always()
+        run: |
+          [ -f data/indexnow-sent.json ] || exit 0
+          git add data/indexnow-sent.json
+          if git diff --cached --quiet; then echo "Nothing to remember"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Remember pages sent to IndexNow"
+          git pull --rebase origin master
+          git push
