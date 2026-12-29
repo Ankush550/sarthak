@@ -1,4 +1,101 @@
 const RESULT_CONTENT = {};
+RESULT_CONTENT["rrb-je-cbt-1-result-cen-04-2026"] = `
+<div class="article-meta">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-29">Published: 29 December 2026</time>
+</div>
+
+<p>The railway boards have been publishing the <strong>CBT 1 result for Junior Engineer, Depot Material Superintendent and Chemical and Metallurgical Assistant</strong> since 21 December 2026. It belongs to CEN 04/2026 with 4,487 posts. The next exam, CBT 2, is planned for <strong>19 January 2027</strong>.</p>
+
+<p><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2>Two Dates to Write Down</h2>
+
+<table class="detail-table">
+<tr><th>What</th><th>When</th></tr>
+<tr><td>Score card online</td><td>Until 5 January 2027, 11:55 PM</td></tr>
+<tr><td>CBT 2</td><td>19 January 2027, still marked as tentative</td></tr>
+</table>
+
+<p>Open your score card even if you are not on the list. After 5 January the link closes, and then you cannot see any more how far away you were.</p>
+
+<h2>Regions With a List</h2>
+
+<p>On 25 December the lists of these six regions were reported. Tap a name to open the PDF:</p>
+
+<table class="detail-table">
+<tr><th>Region</th><th>What the PDF has</th></tr>
+<tr><td><a href="https://rrb.indianrailways.gov.in/-/image/1797853203671CBT_1_publishing.pdf/examsDocuments" target="_blank" rel="nofollow noopener">Ahmedabad</a></td><td>Roll numbers; 2,122 people go to CBT 2. <a href="https://rrb.indianrailways.gov.in/-/image/1797853297604cut_off.pdf/examsDocuments" target="_blank" rel="nofollow noopener">Cut-off</a></td></tr>
+<tr><td><a href="https://rrb.indianrailways.gov.in/-/image/1797930402911CEN_04_26_RRB_JE_DMS_CMA__RESULT&amp;CUTOFF_for_CBT-2.pdf/examsDocuments" target="_blank" rel="nofollow noopener">Ajmer</a></td><td>Roll numbers and cut-off</td></tr>
+<tr><td><a href="https://rrb.indianrailways.gov.in/-/image/1797921215722042026JE-CBT1_Result.pdf/examsDocuments" target="_blank" rel="nofollow noopener">Chandigarh</a></td><td>Roll numbers. <a href="https://rrb.indianrailways.gov.in/-/image/1797921215723042026JE-CBT1_ResultCut-Off.pdf/examsDocuments" target="_blank" rel="nofollow noopener">Cut-off</a></td></tr>
+<tr><td>Malda</td><td>Roll numbers and cut-off, on the <a href="https://rrb.indianrailways.gov.in/" target="_blank" rel="nofollow noopener">RRB website</a></td></tr>
+<tr><td><a href="https://rrb.indianrailways.gov.in/-/image/1797921041979PG_JE_RESULT_CUT_OFF_04_2026_CBT_II_SHORTLISTING.pdf/examsDocuments" target="_blank" rel="nofollow noopener">Mumbai</a></td><td>Roll numbers and cut-off</td></tr>
+<tr><td><a href="https://rrb.indianrailways.gov.in/-/image/1797923316941Result_04_2026_merged.pdf/examsDocuments" target="_blank" rel="nofollow noopener">Ranchi</a></td><td>Roll numbers and cut-off</td></tr>
+</table>
+
+<p>Patna, Prayagraj, Kolkata, Secunderabad, Chennai, Bhopal and the others had no list on that day. More can be out by now. Look at the RRB website and choose your own region, the one from your form. A missing list is not a rejection.</p>
+
+<h2>How to Find Your Number</h2>
+
+<ol>
+<li>Open the PDF of your region.</li>
+<li>Search for your roll number without spaces. On a phone, use the search sign of the PDF app.</li>
+<li>Look at the heading above it. It tells you for which post you are called.</li>
+<li>Compare your marks with the cut-off of your own category and post.</li>
+<li>Save the PDF and the score card together.</li>
+</ol>
+
+<p>For the score card you need your registration number and your date of birth.</p>
+
+<h2>Passing Is Not Enough</h2>
+
+<table class="detail-table">
+<tr><th>Category</th><th>Minimum marks</th></tr>
+<tr><td>UR, EWS</td><td>40%</td></tr>
+<tr><td>OBC (non-creamy layer), SC</td><td>30%</td></tr>
+<tr><td>ST</td><td>25%</td></tr>
+</table>
+
+<p>With these marks you have only passed. The boards then call people by merit and by the order of posts in their form. That is why somebody with 45% can be missing from the list.</p>
+
+<h2>CBT 2: Where the Marks Are</h2>
+
+<table class="detail-table">
+<tr><th>Subject</th><th>Marks</th></tr>
+<tr><td>Technical part</td><td>100</td></tr>
+<tr><td>General awareness</td><td>15</td></tr>
+<tr><td>Physics and chemistry</td><td>15</td></tr>
+<tr><td>Computer basics</td><td>10</td></tr>
+<tr><td>Environment and pollution</td><td>10</td></tr>
+<tr><td>Total, in 120 minutes</td><td>150</td></tr>
+</table>
+
+<p>Two thirds of the paper is your own engineering subject. You have 48 seconds for a question, and a wrong answer costs one third of a mark.</p>
+
+<p>An example: 90 right and 30 wrong give 90 minus 10, so <strong>80 marks</strong>. If you leave 15 of those 30 doubtful questions empty, you have 85.</p>
+
+<h2>Three Weeks, One Plan</h2>
+
+<ul>
+<li><strong>Until 5 January:</strong> download the score card. Go through the three technical chapters you know best, so that they are safe.</li>
+<li><strong>6 to 12 January:</strong> learn formulas and solve numerical questions. The slip with your exam city should come about ten days before the exam, so around 9 January.</li>
+<li><strong>13 to 18 January:</strong> one full paper of 120 minutes each day. The e-call letter opens four days before, around 15 January.</li>
+</ul>
+
+<p>Do not book a ticket that you cannot cancel before the city slip is there. The date can still move.</p>
+
+<h2>After CBT 2</h2>
+
+<p>The check of documents and the medical test follow. We found no dates for them. Our <a href="/guide/document-verification-checklist.html">document checklist</a> shows what you can prepare now. If the marks on the score card differ from your own count, read <a href="/guide/normalisation-aur-percentile-kya-hai.html">how normalisation works</a>.</p>
+
+<h2>Official Links</h2>
+
+<table class="detail-table">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Results of all regions</td><td><a href="https://rrb.indianrailways.gov.in/" target="_blank" rel="nofollow noopener">rrb.indianrailways.gov.in</a></td></tr>
+</table>
+
+<p><small>Written on 29 December 2026 with details from a job portal, because the official notice did not open for us. The official website is final.</small></p>
+`;
 RESULT_CONTENT["ssc-stenographer-result-2026"] = `
 <div class="article-meta">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-29">Published: 29 December 2026</time>
@@ -270,12 +367,14 @@ RESULT_CONTENT["results-december-2026"] = `
 <tr><td><a href="/result/rvunl-junior-engineer-result-2026.html">RVUNL Junior Engineer (Civil, Mechanical)</a></td><td>Result of 27 December. 284 people are called for documents: Civil 69, Mechanical 215</td><td>Document check on 3 and 4 January 2027 in Jaipur</td></tr>
 <tr><td><a href="https://rpsc.rajasthan.gov.in/" target="_blank" rel="nofollow noopener">RPSC RAS prelims</a></td><td>Result of 21 December. 12,744 people can write the mains</td><td>Mains, no date yet</td></tr>
 <tr><td><a href="https://rssb.rajasthan.gov.in/" target="_blank" rel="nofollow noopener">RSSB Lab Assistant (Geography)</a></td><td>Final result of 18 December</td><td>Appointment by the department</td></tr>
+<tr><td><a href="https://rpsc.rajasthan.gov.in/news" target="_blank" rel="nofollow noopener">RPSC Assistant Professor, A.B.S.T.</a></td><td>Final lists of 24 December. 26 in the main list, 19 in the reserve list. Cut-off UR 135.49</td><td>Appointment; a High Court case is still open</td></tr>
 <tr><td><a href="https://hcraj.nic.in/" target="_blank" rel="nofollow noopener">High Court Stenographer</a></td><td>Final result of 18 December. 149 selected</td><td>Appointment</td></tr>
 </table>
 <h2>Railways</h2>
 <table class="detail-table">
 <tr><th>Exam</th><th>What is out</th></tr>
 <tr><td><a href="/result/rrb-ntpc-graduate-result-cen-06-2025.html">NTPC Graduate, CEN 06/2025</a></td><td>Lists for document verification, region by region, since 18 December</td></tr>
+<tr><td><a href="/result/rrb-je-cbt-1-result-cen-04-2026.html">Junior Engineer, CEN 04/2026</a></td><td>CBT 1 lists, region by region, since 21 December. Score card until 5 January. CBT 2 planned for 19 January</td></tr>
 <tr><td><a href="https://rrb.indianrailways.gov.in/" target="_blank" rel="nofollow noopener">Technician Grade I, CEN 02/2026</a></td><td>Result of the test of 9 October. Lists are reported for Ajmer, Bengaluru, Ranchi, Siliguri and Thiruvananthapuram. Next: documents and medical test. Score card until 11 January</td></tr>
 <tr><td><a href="https://www.rrcpryj.org/" target="_blank" rel="nofollow noopener">Group D, CEN 08/2024, Prayagraj</a></td><td>First part panel with 1,603 roll numbers</td></tr>
 </table>
@@ -292,6 +391,7 @@ RESULT_CONTENT["results-december-2026"] = `
 <table class="detail-table">
 <tr><th>Exam</th><th>What is out</th></tr>
 <tr><td><a href="https://upessc.up.gov.in/" target="_blank" rel="nofollow noopener">UP TGT 2021, court petitioners</a></td><td>66 people provisionally selected; documents on 2 January in Prayagraj</td></tr>
+<tr><td><a href="https://upcisb.upsdc.gov.in/Home/ResultDetails" target="_blank" rel="nofollow noopener">UP Cooperative Bank Assistant/Cashier, and Junior Engineer</a></td><td>Final result of 28 December: 66 and 7 selected. UR cut-off 153.25 and 142.75 of 200</td></tr>
 <tr><td><a href="https://esb.mp.gov.in/" target="_blank" rel="nofollow noopener">MP ESB Subedar (Steno) and ASI</a></td><td>First phase result of 28 December</td></tr>
 <tr><td><a href="https://cetonline.karnataka.gov.in/kea/" target="_blank" rel="nofollow noopener">KEA SDA, Karnataka</a></td><td>Final score list of 29 December with the marks of Paper 1 and Paper 2. It names no cut-off</td></tr>
 <tr><td><a href="https://rites.com/" target="_blank" rel="nofollow noopener">RITES Apprentice</a></td><td>Merit list of 28 December</td></tr>

@@ -1,5 +1,23 @@
 const RESULTS_DATA = [
   {
+    "id": "rrb-je-cbt-1-result-cen-04-2026",
+    "title": "RRB JE Result 2026 (CEN 04/2026): CBT 1 Lists, Score Card and CBT 2 Date",
+    "organization": "Railway Recruitment Boards (RRB)",
+    "image": "RRB-JE-Result-2026.jpg",
+    "postName": "Junior Engineer, DMS and CMA",
+    "totalPosts": "4,487",
+    "resultDate": "From 21 December 2026, region by region",
+    "publishedDate": "2026-12-29",
+    "resultLink": "https://rrb.indianrailways.gov.in/",
+    "nextStage": "CBT 2, planned for 19 January 2027",
+    "status": "Released",
+    "category": "Result",
+    "officialWebsite": "https://rrb.indianrailways.gov.in",
+    "datePosted": "2026-12-29",
+    "isNew": true,
+    "description": "RRB JE CBT 1 result for 4,487 posts comes region by region. See the lists that are out, the score card date of 5 January and a plan for CBT 2 on 19 January."
+  },
+  {
     "id": "ssc-stenographer-result-2026",
     "title": "SSC Stenographer Result 2026: Cut-Off and Skill Test in January",
     "organization": "Staff Selection Commission (SSC)",
@@ -61,7 +79,7 @@ const RESULTS_DATA = [
     "title": "Results of December 2026: SSC Steno, RVUNL JE, RAS Prelims, RRB and More",
     "organization": "Many boards, in one list",
     "image": "Results-December-2026.jpg",
-    "postName": "18 exams",
+    "postName": "21 exams",
     "category": "Result",
     "resultDate": "18 to 29 December 2026",
     "publishedDate": "2026-12-28",

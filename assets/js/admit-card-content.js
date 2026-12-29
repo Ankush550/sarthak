@@ -505,8 +505,10 @@ ADMIT_CARD_CONTENT["admit-cards-out-january-2027"] = `
 <tr><td><a href="/admit-card/jk-bank-po-prelims-admit-card-2026.html">J&amp;K Bank PO, 343 posts</a></td><td>31 December, 4 and 5 January</td></tr>
 <tr><td><a href="/admit-card/rrb-ntpc-undergraduate-cbt-1-admit-card-2027.html">RRB NTPC Undergraduate, CEN 07/2026</a></td><td>2 to 11 January; card 4 days before</td></tr>
 <tr><td><a href="/admit-card/cgssb-forest-guard-admit-card-2026.html">CGSSB Forest Guard</a></td><td>3 January</td></tr>
+<tr><td><a href="https://exams.nta.nic.in/acccee/" target="_blank" rel="nofollow noopener">Army Cadet College entrance (NTA)</a></td><td>4 January, 12 noon to 3 PM</td></tr>
 <tr><td><a href="https://rectt.bsf.gov.in/" target="_blank" rel="nofollow noopener">BSF Air Wing, documents and medical</a></td><td>From 8 January, Gurugram</td></tr>
 <tr><td><a href="/admit-card/upsc-principal-vice-principal-admit-card-2026.html">UPSC Principal and Vice Principal, 828 posts</a></td><td>9 January, 9:30 AM</td></tr>
+<tr><td><a href="https://www.wbsetcl.in/" target="_blank" rel="nofollow noopener">WBSETCL, West Bengal: JE, Linesman and more, 202 posts</a></td><td>13 and 14 January</td></tr>
 </table>
 <p><strong>Postponed:</strong> the JKSSB exams for <a href="/admit-card/jkssb-constable-photographer-admit-card-2026.html">Constable (Photographer) and Constable (Telecommunication)</a> of 30 and 31 December. New dates are not announced.</p>
 <h2>Out, but We Know No Date</h2>

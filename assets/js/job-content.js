@@ -1,5 +1,89 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
+JOB_CONTENT["cgssb-constable-jail-guard-excise-5659-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-29">Published: 29 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Chhattisgarh opened the form for <strong>5,659 uniformed posts</strong> on 29 December 2026: police constables, jail guards, excise constables and a few special posts. One form, one exam code (G40027) and one exam day cover them all.</p>
+
+<p style="font-size:20px;line-height:1.9;">The form closes on <strong>18 January 2027 at 5:00 PM</strong>, not at midnight. The written exam is on Sunday, 4 April 2027.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Where the 5,659 Posts Are</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Posts</th></tr>
+<tr><td>Constable (GD), district police</td><td>4,000</td></tr>
+<tr><td>Constable (GD), CG Armed Force</td><td>1,417</td></tr>
+<tr><td>Excise Constable</td><td>100</td></tr>
+<tr><td>Jail Guard (Prahari)</td><td>100</td></tr>
+<tr><td>Constable (Band)</td><td>14</td></tr>
+<tr><td>Constable (Dog Squad)</td><td>14</td></tr>
+<tr><td>Sepoy, Class IV, Mineral Resources</td><td>10</td></tr>
+<tr><td>Constable (Mounted)</td><td>4</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Two posts make up almost everything. The district police and the Armed Force together have 5,417 posts, about 96 of every 100. The jail and excise posts are only 100 each. If you want one of those, still think about the two big groups when the form asks for your choice.</p>
+
+<p style="font-size:20px;line-height:1.9;">We found no split by category or district. The notice should show it.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Qualification: Check This First</h2>
+
+<p style="font-size:20px;line-height:1.9;">Here our sources are not equal. One portal reports <strong>12th pass</strong>, "as prescribed for the respective post". Two others print no qualification at all. So the rule can be different for a constable, a jail guard and a Class IV sepoy.</p>
+
+<p style="font-size:20px;line-height:1.9;">If you passed only the 10th, do not give up and do not pay yet. Open the notice with the link below, look for your post and read its line.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age</h2>
+
+<p style="font-size:20px;line-height:1.9;">One portal gives <strong>18 to 28 years on 1 January 2026</strong> for the constable posts. Reported relaxation: up to 5 years for SC, ST and OBC, and up to 10 years for women of Chhattisgarh.</p>
+
+<p style="font-size:20px;line-height:1.9;">Note the year. The day that counts is in 2026, not 2027. Somebody born in March 2008 is 18 today, but was still 17 on that day and would be too young. Somebody born in June 2007 was already 18.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">All Dates</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>What</th><th>When</th></tr>
+<tr><td>Form</td><td>29 December 2026 to 18 January 2027, 5:00 PM</td></tr>
+<tr><td>Correction</td><td>19 to 21 January, until 5:00 PM</td></tr>
+<tr><td>Admit card</td><td>23 March 2027, not fixed yet</td></tr>
+<tr><td>Written exam</td><td>4 April 2027, 10:00 AM to 12:15 PM</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">The Fee Can Come Back</h2>
+
+<p style="font-size:20px;line-height:1.9;">Our sources do not name the amount. But they report a useful rule: local residents of Chhattisgarh who <strong>really sit in the exam</strong> get the fee back, into the <strong>same bank account</strong> from which it was paid.</p>
+
+<p style="font-size:20px;line-height:1.9;">So do not pay from the account of a cyber cafe or a friend. The refund would go there. Use your own account or that of a parent, and keep the receipt until the money is back.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Selection</h2>
+
+<p style="font-size:20px;line-height:1.9;">The written exam is the only stage with a date. One portal also lists the measurement of height and chest, a physical test, the check of papers and a medical test. We found no height, running time or number of questions, so we give none here.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open the website of the Board and read the notice for your post.</li>
+<li>Keep your 10th and 12th mark sheets, domicile and caste certificate, photo and signature ready.</li>
+<li>Fill in the form for exam code G40027. Compare name and birth date with your 10th mark sheet.</li>
+<li>Pay online from your own account.</li>
+<li>Save the form as a PDF. Read it again on 19 January, when corrections open.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Form and website</td><td><a href="https://cgssb.cgstate.gov.in" target="_blank" rel="nofollow noopener">cgssb.cgstate.gov.in</a></td></tr>
+<tr><td>Official notice</td><td><a href="https://cgssb.cgstate.gov.in/uploads/pdfs/1798548105154-99491880.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Graduates in the state can also look at the <a href="/jobs/cgpsc-state-service-exam-143-posts-2027.html">CGPSC State Service Exam</a>. All other open forms are on the page of <a href="/pages/chhattisgarh-govt-jobs.html">Chhattisgarh government jobs</a>.</p>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 29 December 2026 with details from job portals, because the official notice did not open for us. The official notice is final.</em></p>
+
+`;
 JOB_CONTENT["hppa-haryana-information-manager-programmer-2027"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-29">Published: 29 December 2026</time>

@@ -122,7 +122,7 @@ const ADMIT_CARDS_DATA = [
     "title": "Admit Cards Out: UPSC, J&K Bank PO, CG Power, AP DSC, HPRCA and More",
     "organization": "Many boards, in one list",
     "image": "Admit-Cards-January-2027.jpg",
-    "postName": "16 exams",
+    "postName": "18 exams",
     "postType": "Admit Card",
     "releaseDate": "2026-12-28",
     "releaseDateDisplay": "December 2026",

@@ -1,6 +1,38 @@
 // Auto structure: one object per job. Newest first.
 const JOBS_DATA = [
   {
+    "id": "cgssb-constable-jail-guard-excise-5659-2027",
+    "shortName": "CG Police Constable, Jail Guard",
+    "needShort": "12th (check by post)",
+    "title": "Chhattisgarh Constable, Jail Guard and Excise Constable 2027 – 5,659 Posts",
+    "organization": "Chhattisgarh Staff Selection Board (CGSSB)",
+    "image": "CGSSB-Constable-2027.jpg",
+    "totalPosts": 5659,
+    "lastDate": "2027-01-18",
+    "lastDateDisplay": "18 January 2027, 5:00 PM",
+    "validThrough": "2027-01-18T17:00:00+05:30",
+    "employmentType": "FULL_TIME",
+    "location": "Chhattisgarh",
+    "addressRegion": "Chhattisgarh",
+    "qualification": "12th pass as reported by one portal; can differ by post, see the notice",
+    "ageLimit": "18 to 28 Years on 1 January 2026, as reported",
+    "fee": "Amount not given in our source; refunded to local residents who sit the exam",
+    "description": "Chhattisgarh has 5,659 posts for police constables, jail guards and excise constables. Form until 18 January 2027, 5 PM. Written exam on 4 April 2027.",
+    "category": "Police Jobs",
+    "advertisementNo": "S.S.B./Exam F-20/2026/5074",
+    "applicationStartDate": "2026-12-29",
+    "applyLink": "https://cgssb.cgstate.gov.in",
+    "officialNotification": "https://cgssb.cgstate.gov.in/uploads/pdfs/1798548105154-99491880.pdf",
+    "officialWebsite": "https://cgssb.cgstate.gov.in",
+    "fits": [
+      "12"
+    ],
+    "addressCountry": "IN",
+    "status": "open",
+    "isNew": true,
+    "datePosted": "2026-12-29"
+  },
+  {
     "id": "hppa-haryana-information-manager-programmer-2027",
     "shortName": "HPPA Haryana Manager, Programmer",
     "needShort": "B.Tech + 4 years of work",
