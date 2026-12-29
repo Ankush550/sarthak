@@ -122,7 +122,7 @@ const ADMIT_CARDS_DATA = [
     "title": "Admit Cards Out: UPSC, J&K Bank PO, CG Power, AP DSC, HPRCA and More",
     "organization": "Many boards, in one list",
     "image": "Admit-Cards-January-2027.jpg",
-    "postName": "17 exams",
+    "postName": "16 exams",
     "postType": "Admit Card",
     "releaseDate": "2026-12-28",
     "releaseDateDisplay": "December 2026",
@@ -153,7 +153,7 @@ const ADMIT_CARDS_DATA = [
   },
   {
     "id": "jkssb-constable-photographer-admit-card-2026",
-    "title": "JKSSB Constable Photographer Admit Card 2026 – Exam on 30 December",
+    "title": "JKSSB Constable Photographer and Telecom Exam 2026 Postponed",
     "organization": "Jammu and Kashmir Services Selection Board (JKSSB)",
     "image": "JKSSB-Constable-Photographer-Admit-2026.jpg",
     "postName": "Constable (Photographer), Home Department",
@@ -161,14 +161,14 @@ const ADMIT_CARDS_DATA = [
     "releaseDate": "2026-12-27",
     "datePosted": "2026-12-28",
     "releaseDateDisplay": "27 December 2026",
-    "examDate": "30 December 2026",
+    "examDate": "Postponed; new date not announced",
     "officialWebsite": "https://jkssb.nic.in",
     "admitCardLink": "https://jkssb.nic.in",
     "notificationPdf": "https://jkssb.nic.in/Pdf/ADMIT_CARD_NOTICE_18122026.pdf",
-    "status": "Released",
+    "status": "Postponed",
     "category": "Admit Card",
     "isNew": true,
-    "description": "The admit card for the JKSSB Constable (Photographer) written exam of 30 December 2026 can be downloaded since 27 December. You need your username, password and an OTP."
+    "description": "JKSSB has postponed the written exams for Constable (Photographer) of 30 December and Constable (Telecommunication) of 31 December 2026. New dates are not announced yet."
   },
   {
     "id": "rrb-ntpc-graduate-cbt-1-admit-card-2026",

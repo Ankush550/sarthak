@@ -1,5 +1,372 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
+JOB_CONTENT["hppa-haryana-information-manager-programmer-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-29">Published: 29 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Haryana's family ID, the Parivar Pehchan Patra, needs people who run its data in the districts. The authority behind it, HPPA, is hiring <strong>275 people on contract</strong>, almost all of them engineers with some years of work behind them.</p>
+
+<p style="font-size:20px;line-height:1.9;">The online form closes on <strong>7 January 2027</strong>. The notice is dated 29 December, so there are only ten days.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Three Posts, Three Sets of Rules</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Posts</th><th>Work years</th><th>Pay a month</th></tr>
+<tr><td>Zonal Manager (ZCRIM)</td><td>200</td><td>4</td><td>Rs. 25,200</td></tr>
+<tr><td>Field Coordinator-Programmer</td><td>50</td><td>4</td><td>Rs. 25,200</td></tr>
+<tr><td>District Manager (DCRIM)</td><td>25</td><td>7</td><td>Rs. 39,200</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The long names of the two manager posts are Zonal and District Citizen Resources Information Manager.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Is Your Degree the Right One?</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Zonal and District Manager:</strong> B.E. or B.Tech in Computer Science or IT, studied in regular mode. A distance degree is not enough.</li>
+<li><strong>Field Coordinator-Programmer:</strong> B.E., B.Tech, M.Sc or MBA.</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">So an MBA or M.Sc holder should look only at the 50 Field Coordinator posts. A BCA or MCA is not named in what we read. If that is your degree, ask HPPA before you spend an evening on the form.</p>
+
+<p style="font-size:20px;line-height:1.9;">Freshers cannot apply for any of the three posts.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Which Post Gives You the Better Chance?</h2>
+
+<p style="font-size:20px;line-height:1.9;">The way of selection is not the same, and that should decide where you put your energy:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>How people are chosen</th></tr>
+<tr><td>Zonal Manager</td><td>Marks of the skill test only</td></tr>
+<tr><td>District Manager</td><td>Skill test 75%, interview 25%</td></tr>
+<tr><td>Field Coordinator</td><td>Skill test; the exact weight is not clear in our source</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><strong>An example for District Manager.</strong> Asha has 80 of 100 in the test and 50 of 100 in the interview. Her total is 60 + 12.5 = <strong>72.5</strong>. Ravi has 70 and 80. His total is 52.5 + 20 = <strong>72.5</strong> as well. Ten marks more in the test are worth the same as thirty marks more in the interview. So prepare for the test first.</p>
+
+<p style="font-size:20px;line-height:1.9;">There is one common skill test for all posts. We found no syllabus, no number of questions and no test date. Nobody pays for your travel to the test or the interview.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Think About the Pay Before You Leave a Job</h2>
+
+<p style="font-size:20px;line-height:1.9;">Rs. 25,200 a month is Rs. 3,02,400 a year, for an engineer with four years of work. This is a contract, not a permanent government post. If you already earn more in a private company in Gurugram or Chandigarh, compare the two offers calmly. If you live in a small town in Haryana and want to work near home, it can still fit.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Keep These Files Small</h2>
+
+<p style="font-size:20px;line-height:1.9;">Size limits stop many forms on the last evening. Prepare this set first:</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Photo in JPG, not more than 100 KB</li>
+<li>Signed CV as PDF, not more than 100 KB. A scan from a phone is usually far bigger, so reduce it with a PDF tool</li>
+<li>Mark sheets and certificates of Class 10, Class 12 and your degree</li>
+<li>A government photo ID</li>
+<li>The page with terms and conditions, signed and scanned</li>
+<li>No Objection Certificate, if you already work for a government office or a public company</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">The last one takes the longest. Ask your office for the NOC today, not on 6 January. Your experience letters should show the first and the last day of each job, because the four or seven years are counted from them.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What We Do Not Know Yet</h2>
+
+<p style="font-size:20px;line-height:1.9;">Our source gives <strong>no age limit and no application fee</strong>. That does not mean that there is none. Look for both in the official PDF. The city is also not clear: the office is in Panchkula, but another place is named as well.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Notice, Advt 01/19-21 HPPA(HQ)-12</td><td><a href="https://hppa.haryana.gov.in/Docs/Detail_Document.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Form and website</td><td><a href="https://hppa.haryana.gov.in/" target="_blank" rel="nofollow noopener">hppa.haryana.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">You find more open posts from Haryana in our list of <a href="/pages/new-jobs.html">new government jobs</a>.</p>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 29 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+
+JOB_CONTENT["neepco-apprentice-2026-27"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-29">Published: 29 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">This one is only for young people <strong>from the North East</strong>. The power company NEEPCO has <strong>140 apprentice seats</strong> for one year at its power stations and in Shillong, for engineers, diploma holders, ITI pass and also for B.A., B.Sc and B.Com graduates.</p>
+
+<p style="font-size:20px;line-height:1.9;">Time is short: the last date is <strong>2 January 2027</strong>. There is no fee and no written test.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Seats in Each State</h2>
+
+<p style="font-size:20px;line-height:1.9;">We added up the seats of all power stations, because the state matters here. For each seat, people from the state of the power station come first, and people from other North East states after them.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>State</th><th>Seats</th><th>Of these ITI</th></tr>
+<tr><td>Arunachal Pradesh</td><td>37</td><td>11</td></tr>
+<tr><td>Tripura</td><td>30</td><td>4</td></tr>
+<tr><td>Assam</td><td>28</td><td>3</td></tr>
+<tr><td>Meghalaya</td><td>15</td><td>4</td></tr>
+<tr><td>Mizoram</td><td>15</td><td>6</td></tr>
+<tr><td>Nagaland</td><td>15</td><td>4</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">There is no power station in Manipur or Sikkim on the list. From there you stand in the second group for every seat.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Four Groups and Their Money</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>Seats</th><th>Stipend a month</th></tr>
+<tr><td>Engineering degree</td><td>62</td><td>Rs. 18,000</td></tr>
+<tr><td>ITI trade</td><td>32</td><td>Rs. 14,877</td></tr>
+<tr><td>Engineering diploma</td><td>25</td><td>Rs. 15,000</td></tr>
+<tr><td>B.A., B.Sc, B.Com</td><td>21</td><td>Rs. 15,000</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The degree and diploma seats are for Electrical or Mechanical, Civil and IT. The ITI trades are Electrician, Lineman, Plumber and one seat for a Fitter.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Check These Five Points</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>You live in one of the North East states</li>
+<li>You were 18 to 28 years old on <strong>1 September 2025</strong>. This date is more than a year back, so do not count with today's age. SC, ST, OBC, disabled people and ex-servicemen get extra years</li>
+<li>Marks: at least 40% for engineers and diploma holders, 35% for B.A., B.Sc and B.Com</li>
+<li>Degree or diploma finished on or after 31 March 2025. ITI needs a completed course; for Electrician and Plumber after Class 10, for Lineman after Class 8</li>
+<li>No earlier apprenticeship, and less than one year of work experience</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">If you still wait for your final result, you cannot apply this time.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Two Portals: Do Not Take the Wrong One</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>You have</th><th>Portal</th><th>Search by</th></tr>
+<tr><td>Degree or diploma</td><td><a href="https://nats.education.gov.in/" target="_blank" rel="nofollow noopener">NATS</a></td><td>Advertisement ID</td></tr>
+<tr><td>ITI</td><td><a href="https://www.apprenticeshipindia.gov.in" target="_blank" rel="nofollow noopener">NAPS</a></td><td>Opportunity Code</td></tr>
+</table>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open the official PDF and find your power station and your trade in the seat table. Write down the code next to it.</li>
+<li>Log in to the right portal. A first registration needs Aadhaar, and your bank account should be linked with it.</li>
+<li>Search for NEEPCO. On NAPS the company has the number E02161700001.</li>
+<li>Apply on the line with <strong>your exact code</strong>. A form without the right code does not count.</li>
+<li>Save a screenshot that shows the code and the date.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Choose a Station</h2>
+
+<p style="font-size:20px;line-height:1.9;">There is no exam, only a list by your marks. So the choice of the seat is your only tool. Two examples:</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>A Mechanical engineer from Arunachal finds 12 Electrical/Mechanical seats at Kimi (KaHPS) and 6 at Doimukh (PHPS). With average marks, Kimi is the better bet.</li>
+<li>A B.Com graduate from Meghalaya looks at the Shillong office first. It has 6 of the 21 general seats, more than any other place.</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">Think about rent too. Some stations are far from a town. Ask at the station if there is a hostel; we found nothing about it.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">After the Year</h2>
+
+<p style="font-size:20px;line-height:1.9;">An apprenticeship is training, not a job with NEEPCO. What stays is a certificate and a year in a power station, and that helps in later forms of power companies.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Notice NEEPCO/TM/02 with all codes</td><td><a href="https://neepco.co.in/neepco/sites/default/files/2026-12/appadvtneepcotm02_241226_0.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Website</td><td><a href="https://www.neepco.co.in" target="_blank" rel="nofollow noopener">neepco.co.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 29 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+
+JOB_CONTENT["ladakh-lssssb-matriculation-posts-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-29">Published: 29 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Class 10 is enough for most of the <strong>120 posts</strong> that Ladakh opened on 29 December 2026: Orderly, Chowkidar, Helper, Driver, Store Khalasi and more. The Staff Selection Board of Ladakh (LSSSSB) takes the form online until <strong>28 January 2027, 6 PM</strong>.</p>
+
+<p style="font-size:20px;line-height:1.9;">Read two lines before you go on. You need a <strong>Ladakh domicile</strong>. And of the 120 posts, <strong>118 are for Scheduled Tribes and 2 for EWS</strong>.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Which Posts Need Only Class 10?</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Posts</th><th>More than Class 10?</th></tr>
+<tr><td>Orderly</td><td>24</td><td>No</td></tr>
+<tr><td>Mali, Gardener, Chowkidar</td><td>11</td><td>No</td></tr>
+<tr><td>Mineral Guard, Mining Helper</td><td>11</td><td>No</td></tr>
+<tr><td>Orderly, Chowkidar, Gatekeeper</td><td>9</td><td>No</td></tr>
+<tr><td>Groundsman, Sweeper, Chowkidar</td><td>8</td><td>No</td></tr>
+<tr><td>Chowkidar</td><td>6</td><td>No</td></tr>
+<tr><td>Other support posts</td><td>14</td><td>No</td></tr>
+<tr><td>Driver, Traffic Assistant</td><td>15</td><td>Car licence with transport entry</td></tr>
+<tr><td>Drill Helper</td><td>9</td><td>2-year diesel or motor course</td></tr>
+<tr><td>Bearer</td><td>4</td><td>Diploma in food service</td></tr>
+<tr><td>Tailoring, Hosiery Assistant</td><td>4</td><td>1-year course</td></tr>
+<tr><td>Electrician, Fitter, Instrument Repairer, Pump Operator</td><td>5</td><td>Trade certificate</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">So 83 posts are open with Class 10 alone. For the other 37 you need a paper that takes a year or more to get. Do not pay for those posts if you do not have it already.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Pay</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Electrician, Fitter, Instrument Repairer: Rs. 25,500 to 81,100</li>
+<li>Driver, Pump Operator, Tailoring, Hosiery: Rs. 19,900 to 63,200</li>
+<li>Orderly, Chowkidar, Drill Helper, Bearer and the other support posts: Rs. 14,800 to 47,100</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">This is basic pay; allowances come on top.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age on 1 January 2026</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Candidate</th><th>Age</th></tr>
+<tr><td>General, EWS</td><td>18 to 40</td></tr>
+<tr><td>SC, ST, ALC</td><td>Up to 45</td></tr>
+<tr><td>Person with disability</td><td>Up to 50</td></tr>
+<tr><td>Disability and SC, ST or ALC</td><td>Up to 55</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">What It Costs to Apply for Several Posts</h2>
+
+<p style="font-size:20px;line-height:1.9;">Every post code needs its own form and its own fee of Rs. 200. Persons with disability pay nothing.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Forms</th><th>Fee</th></tr>
+<tr><td>1 post code</td><td>Rs. 200</td></tr>
+<tr><td>3 post codes</td><td>Rs. 600</td></tr>
+<tr><td>5 post codes</td><td>Rs. 1,000</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">If your money is enough for two forms, take the codes with the most seats in your category, and not two posts with one seat each. Pay on the same day as the form: our source names two different last dates for the fee, and 28 January is the safe one.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Exam Is on a Tablet</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Class 10 posts have one paper with 100 questions. Technical posts have a second paper with 100 more.</li>
+<li>A wrong answer costs 0.25.</li>
+<li>To qualify you need 35% (open), 30% (EWS) or 25% (all others).</li>
+<li>Some posts also have a skill test. Then your papers are checked.</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;"><strong>What guessing does:</strong> with one mark for a right answer, 40 right and 20 wrong give 40 minus 5, so 35 marks. With 40 right and the 20 left empty it is 40. If you can rule out two of four answers, a guess is still worth it.</p>
+
+<p style="font-size:20px;line-height:1.9;">The exam date is not announced. Never used a tablet? Do a few mock tests on a phone, so that tapping and scrolling do not cost you time.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Apply Step by Step</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Register on <a href="https://lssssb.ladakh.gov.in/register" target="_blank" rel="nofollow noopener">lssssb.ladakh.gov.in</a>.</li>
+<li>Fill in your details, domicile and category as on the certificates.</li>
+<li>Choose the post code, from LSB2660 to LSB2680.</li>
+<li>Upload the papers, pay, and save the confirmation page.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">Forms by post or email are not accepted. Do you also have Class 12, a diploma or a degree? Then look at the <a href="/jobs/ladakh-lssssb-technical-posts-recruitment-2027.html">150 technical posts of the same board</a>, open until 22 January.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Advertisement LSSSSB/2026/03</td><td><a href="https://lssssb.ladakh.gov.in/storage/uploads/advertisements/ZNUJVNckKqqgmRnx073s9MCUHNS1mReUhoxkz5ev.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Website</td><td><a href="https://lssssb.ladakh.gov.in/" target="_blank" rel="nofollow noopener">lssssb.ladakh.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 29 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+
+JOB_CONTENT["cgpsc-state-service-exam-143-posts-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-29">Published: 29 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Chhattisgarh has published its big yearly exam for officers. The State Service Examination of the CGPSC has <strong>143 posts</strong> this time, from Naib Tehsildar to Deputy Collector, for graduates of any subject.</p>
+
+<p style="font-size:20px;line-height:1.9;">You cannot fill in the form today. It opens on <strong>4 January 2027</strong> and closes on <strong>2 February 2027</strong>. The first exam is on 25 April 2027.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Posts, Sorted by Starting Pay</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Posts</th><th>Basic pay from</th></tr>
+<tr><td>Deputy SP (Police)</td><td>16</td><td>Rs. 56,100</td></tr>
+<tr><td>Deputy Collector</td><td>10</td><td>Rs. 56,100</td></tr>
+<tr><td>Assistant Director, Women and Child Development</td><td>10</td><td>Rs. 56,100</td></tr>
+<tr><td>Finance, tax, excise and urban officers</td><td>9</td><td>Rs. 56,100</td></tr>
+<tr><td>Subordinate Accounts Service Officer</td><td>21</td><td>Rs. 43,200</td></tr>
+<tr><td>Chief Municipal Officer, Grade C</td><td>9</td><td>Rs. 38,100</td></tr>
+<tr><td>Child Development Project Officer</td><td>4</td><td>Rs. 38,100</td></tr>
+<tr><td>Naib Tehsildar</td><td>25</td><td>Rs. 35,400</td></tr>
+<tr><td>Assistant Superintendent, Land Records</td><td>18</td><td>Rs. 35,400</td></tr>
+<tr><td>Sub-Registrar</td><td>10</td><td>Rs. 28,700</td></tr>
+<tr><td>State Tax Inspector</td><td>7</td><td>Rs. 28,700</td></tr>
+<tr><td>Assistant Jail Superintendent</td><td>4</td><td>Rs. 25,300</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">45 posts start at Rs. 56,100. The two largest groups, Naib Tehsildar and Accounts, stand in the middle of the table. When you are asked for your order of posts, think about the work and not only about the name.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age: Where You Live Matters</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Candidate</th><th>Age on 1 January 2026</th></tr>
+<tr><td>Domicile of Chhattisgarh</td><td>21 to 35 years</td></tr>
+<tr><td>From another state</td><td>21 to 30 years</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The date is easy to misread: it is the first day of <strong>2026</strong>, not of 2027. Somebody from Raipur who turned 36 in March 2026 was still 35 on that day. There can be more years for reserved groups, and the police and jail posts can have limits of their own. Our source does not list them, so look into the notice.</p>
+
+<p style="font-size:20px;line-height:1.9;">In the last year of your degree? You may write the first exam. The proof that you passed is needed by the last date of the main exam form.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">All Dates in One Place</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>What</th><th>When</th></tr>
+<tr><td>Form and fee</td><td>4 January to 2 February 2027</td></tr>
+<tr><td>Free correction</td><td>3 to 5 February</td></tr>
+<tr><td>Correction with a fee</td><td>6 to 8 February</td></tr>
+<tr><td>First exam</td><td>25 April 2027</td></tr>
+<tr><td>Main exam</td><td>3 to 6 August 2027</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">How the Exam Counts</h2>
+
+<p style="font-size:20px;line-height:1.9;">The first exam has two papers on one day, each with 100 questions, 200 marks and two hours. <strong>General Studies decides who goes on.</strong> The Aptitude Test only has to be passed. A wrong answer costs one third of the marks of the question.</p>
+
+<p style="font-size:20px;line-height:1.9;">Each question has 2 marks, so a wrong one takes away about 0.67. With 60 right and 30 wrong you have 120 minus 20, which is <strong>100 marks</strong>. With 60 right and only 15 wrong you have 110.</p>
+
+<p style="font-size:20px;line-height:1.9;">The main exam has seven written papers of 200 marks: Language, Essay and five in General Studies. Together with 100 marks for the interview that makes 1,500. The marks of the first exam are not part of this sum.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Four Months: A Simple Plan</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>January:</strong> history, geography and Constitution of India. Send the form in the first week.</li>
+<li><strong>February:</strong> everything on Chhattisgarh: rivers, tribes, districts, state schemes.</li>
+<li><strong>March:</strong> economy, science and current affairs. One old Aptitude paper each Sunday.</li>
+<li><strong>April:</strong> only revision and full papers with a clock.</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Before the Form Opens</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Scan photo and signature as JPG</li>
+<li>Find your domicile and caste certificates, and check that the names match your 10th mark sheet</li>
+<li>Look up the fee in the notice. We found no amount in our source</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Advertisement 06/2026, form and website</td><td><a href="https://psc.cg.gov.in/" target="_blank" rel="nofollow noopener">psc.cg.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Other open forms in the state are on our page of <a href="/pages/chhattisgarh-govt-jobs.html">Chhattisgarh government jobs</a>.</p>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 29 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+
 JOB_CONTENT["karnataka-agriculture-officer-aao-2027"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-29">Published: 29 December 2026</time>
@@ -503,7 +870,7 @@ JOB_CONTENT["jkssb-constable-telecommunication-photographer-17-2026"] = `
 
 <h2 style="font-size:36px;margin-top:40px;">This Is Not the Exam of 30 December</h2>
 
-<p style="font-size:20px;line-height:1.9;">JKSSB also holds an exam for Constable (Photographer) on 30 December 2026. That exam belongs to an older notice, and its <a href="/admit-card/jkssb-constable-photographer-admit-card-2026.html">admit card is already out</a>. If you applied then, that card is for you. The 8 Photographer posts here are new, and they need a new form.</p>
+<p style="font-size:20px;line-height:1.9;">Do not mix this up with the older exam for Constable (Photographer), which was planned for 30 December 2026. That exam belongs to a notice of 2025 and has been <a href="/admit-card/jkssb-constable-photographer-admit-card-2026.html">postponed without a new date</a>. The 8 Photographer posts here are new, and they need a new form.</p>
 
 <h2 style="font-size:36px;margin-top:40px;">Which of the Two Posts Can You Apply For?</h2>
 

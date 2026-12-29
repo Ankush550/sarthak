@@ -500,7 +500,6 @@ ADMIT_CARD_CONTENT["admit-cards-out-january-2027"] = `
 <tr><td><a href="/admit-card/cg-state-power-company-admit-card-2026.html">CG State Power Company, 1,501 posts</a></td><td>28 December to 15 January</td></tr>
 <tr><td><a href="/admit-card/ap-dsc-hall-ticket-2026.html">AP DSC, 2,721 teacher posts</a></td><td>Until 9 January</td></tr>
 <tr><td><a href="https://recruitment.crpf.gov.in/login" target="_blank" rel="nofollow noopener">CRPF Tradesman physical test, 9,183 posts</a></td><td>Until 13 January; day on your card</td></tr>
-<tr><td><a href="https://hprca.hp.gov.in/latest-notifications" target="_blank" rel="nofollow noopener">HPRCA Teacher: Mathematics, Commerce</a></td><td>29 December</td></tr>
 <tr><td><a href="https://hprca.hp.gov.in/latest-notifications" target="_blank" rel="nofollow noopener">HPRCA Teacher: History</a></td><td>31 December</td></tr>
 <tr><td><a href="/admit-card/isro-ursc-technician-driver-admit-card-2026.html">ISRO URSC Technician-B and Driver</a></td><td>31 December</td></tr>
 <tr><td><a href="/admit-card/jk-bank-po-prelims-admit-card-2026.html">J&amp;K Bank PO, 343 posts</a></td><td>31 December, 4 and 5 January</td></tr>
@@ -509,6 +508,7 @@ ADMIT_CARD_CONTENT["admit-cards-out-january-2027"] = `
 <tr><td><a href="https://rectt.bsf.gov.in/" target="_blank" rel="nofollow noopener">BSF Air Wing, documents and medical</a></td><td>From 8 January, Gurugram</td></tr>
 <tr><td><a href="/admit-card/upsc-principal-vice-principal-admit-card-2026.html">UPSC Principal and Vice Principal, 828 posts</a></td><td>9 January, 9:30 AM</td></tr>
 </table>
+<p><strong>Postponed:</strong> the JKSSB exams for <a href="/admit-card/jkssb-constable-photographer-admit-card-2026.html">Constable (Photographer) and Constable (Telecommunication)</a> of 30 and 31 December. New dates are not announced.</p>
 <h2>Out, but We Know No Date</h2>
 <p>For these the card can be downloaded, but we found no exam date. It is printed on the card:</p>
 <ul>
@@ -630,12 +630,25 @@ ADMIT_CARD_CONTENT["isro-ursc-technician-driver-admit-card-2026"] = `
 `;
 ADMIT_CARD_CONTENT["jkssb-constable-photographer-admit-card-2026"] = `
 <div class="article-meta">
-<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time> | Updated: 29 December 2026
 </div>
 
-<p>JKSSB has opened the admit card for the <strong>Constable (Photographer)</strong> exam in the Home Department. The written exam is on <strong>30 December 2026</strong>, and the card can be downloaded since 27 December.</p>
+<p><strong>Do not travel on 30 December.</strong> JKSSB has postponed the written exam for <strong>Constable (Photographer)</strong>. The exam for <strong>Constable (Telecommunication)</strong>, which had been moved to 31 December, is postponed too. Both belong to Notification No. 15 of 2025.</p>
 
-<p>Do not leave the download for the last evening. You need your username, your password <strong>and an OTP</strong>. If your old mobile number is switched off, you need time to sort that out.</p>
+<p>The Board has not given new dates yet. They will come on jkssb.nic.in.</p>
+
+<p><strong>Please note:</strong> the postponement notice of 29 December did not open for us. We take this news from several news websites that report it. Please look at the <a href="https://jkssb.nic.in/" target="_blank" rel="nofollow noopener">website of the Board</a> too before you cancel your trip.</p>
+
+<h2>What to Do Now</h2>
+
+<ul>
+<li>Cancel the bus, train or room for this week, if you can still get money back.</li>
+<li>Keep the admit card you have. Nobody has said yet if it stays valid, so expect to download a new one.</li>
+<li>Look at the notices of the Board every two or three days. In this recruitment a date has already moved more than once.</li>
+<li>Use the extra days for old question papers, on paper and with an OMR sheet.</li>
+</ul>
+
+<p>The part below is from the notice of 18 December. It helps you again when the new admit card comes.</p>
 
 <h2>Exam Details</h2>
 
@@ -643,8 +656,8 @@ ADMIT_CARD_CONTENT["jkssb-constable-photographer-admit-card-2026"] = `
 <tr><th>Point</th><th>Detail</th></tr>
 <tr><td>Post</td><td>Constable (Photographer), Home Department</td></tr>
 <tr><td>Advertisement</td><td>Notification No. 15 of 2025, Item No. 326</td></tr>
-<tr><td>Exam</td><td>30 December 2026, written exam on OMR sheet</td></tr>
-<tr><td>Admit card</td><td>From 27 December 2026</td></tr>
+<tr><td>Exam</td><td>Was planned for 30 December 2026; postponed. Written exam on OMR sheet</td></tr>
+<tr><td>Admit card</td><td>Was out from 27 December 2026 for the old date</td></tr>
 <tr><td>Reporting time</td><td>At least two hours before the exam</td></tr>
 <tr><td>Exam time and centre</td><td>Printed on your own admit card</td></tr>
 </table>
@@ -654,13 +667,13 @@ ADMIT_CARD_CONTENT["jkssb-constable-photographer-admit-card-2026"] = `
 <p>The same notice covers three posts. Check that you are looking at the right line:</p>
 
 <table class="detail-table">
-<tr><th>Post</th><th>Exam date</th><th>Admit card from</th></tr>
-<tr><td>Sub-Inspector (Telecommunication)</td><td>23 December 2026</td><td>20 December</td></tr>
-<tr><td>Constable (Telecommunication)</td><td>27 December 2026</td><td>24 December</td></tr>
-<tr><td><strong>Constable (Photographer)</strong></td><td><strong>30 December 2026</strong></td><td><strong>27 December</strong></td></tr>
+<tr><th>Post</th><th>Planned date</th><th>Now</th></tr>
+<tr><td>Sub-Inspector (Telecommunication)</td><td>23 December 2026</td><td>Held</td></tr>
+<tr><td>Constable (Telecommunication)</td><td>27 December, then 31 December 2026</td><td>Postponed</td></tr>
+<tr><td><strong>Constable (Photographer)</strong></td><td><strong>30 December 2026</strong></td><td><strong>Postponed</strong></td></tr>
 </table>
 
-<p>The first two exams are over. The <a href="/answer-key/jkssb-si-telecommunication-answer-key-2026.html">answer key of the Sub-Inspector exam</a> is already out.</p>
+<p>Only the Sub-Inspector exam is over. Its <a href="/answer-key/jkssb-si-telecommunication-answer-key-2026.html">answer key</a> is already out.</p>
 
 <h2>How to Download the Admit Card</h2>
 
@@ -679,9 +692,9 @@ ADMIT_CARD_CONTENT["jkssb-constable-photographer-admit-card-2026"] = `
 <tr><th>Line</th><th>Why</th></tr>
 <tr><td>Post name</td><td>Many people applied for more than one JKSSB post</td></tr>
 <tr><td>Name and date of birth</td><td>They should match your photo ID</td></tr>
-<tr><td>Photo</td><td>If it is not yours, or cannot be recognised, contact the Board now</td></tr>
+<tr><td>Photo</td><td>If it is not yours, or cannot be recognised, contact the Board at once</td></tr>
 <tr><td>Exam time</td><td>Count two hours back. That is your latest arrival time</td></tr>
-<tr><td>Centre address</td><td>Look it up on a map today, not in the morning of the exam</td></tr>
+<tr><td>Centre address</td><td>Look it up on a map some days before. It can be another centre than on the old card</td></tr>
 </table>
 
 <h2>Card Does Not Open or the Photo Is Wrong?</h2>
@@ -696,7 +709,7 @@ ADMIT_CARD_CONTENT["jkssb-constable-photographer-admit-card-2026"] = `
 <li>Proof that you applied and paid the fee online</li>
 </ul>
 
-<p>The notice also lets you visit the Board in person <strong>two days before the exam</strong> with the proof of your application and fee. For this exam that means 28 December. The staff at the exam centre will not solve such problems on the exam day.</p>
+<p>The notice also lets you visit the Board in person <strong>two days before the exam</strong> with the proof of your application and fee. The staff at the exam centre will not solve such problems on the exam day.</p>
 
 <h2>Plan Your Morning</h2>
 
@@ -710,7 +723,7 @@ ADMIT_CARD_CONTENT["jkssb-constable-photographer-admit-card-2026"] = `
 <tr><td>2:00 PM</td><td>12:00 noon</td><td>10:45 AM</td></tr>
 </table>
 
-<p>These are examples with 15 extra minutes. The notice does not give the start time. At the end of December, snow and fog can close or slow down roads in Jammu and Kashmir, so people from far away should reach the city one day earlier.</p>
+<p>These are examples with 15 extra minutes. The notice does not give the start time. In winter, snow and fog can close or slow down roads in Jammu and Kashmir, so people from far away should reach the city one day earlier.</p>
 
 <h2>What to Take With You</h2>
 
@@ -746,7 +759,7 @@ ADMIT_CARD_CONTENT["jkssb-constable-photographer-admit-card-2026"] = `
 <h2>FAQs</h2>
 
 <h3>1. When is the JKSSB Constable Photographer exam?</h3>
-<p>30 December 2026.</p>
+<p>It is not known yet. The exam of 30 December 2026 is postponed, and the Board will announce a new date.</p>
 
 <h3>2. Can I download the card without the OTP?</h3>
 <p>No. The notice asks for username, password and OTP.</p>
@@ -757,7 +770,7 @@ ADMIT_CARD_CONTENT["jkssb-constable-photographer-admit-card-2026"] = `
 <h3>4. Will the admit card come by post?</h3>
 <p>The notice speaks only of the download from the website.</p>
 
-<p><small>Source: JKSSB admit card notice of December 2026 for Notifications 11 and 15 of 2025. Your own admit card is final for time and centre.</small></p>
+<p><small>Source: JKSSB admit card notice of December 2026 for Notifications 11 and 15 of 2025; news reports of 29 December 2026 for the postponement. Your own admit card is final for time and centre.</small></p>
 `;
 
 ADMIT_CARD_CONTENT["rrb-ntpc-graduate-cbt-1-admit-card-2026"] = `
