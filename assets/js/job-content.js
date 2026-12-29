@@ -1,5 +1,969 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
+JOB_CONTENT["kptcl-junior-powerman-station-attendant-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-29">Published: 29 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Can you climb an eight-metre electric pole and come down again? In this recruitment that matters more than any written paper. The power companies of Karnataka want <strong>1,375 people</strong> who have passed the 10th: 1,126 Junior Powermen and 249 Junior Station Attendants.</p>
+
+<p style="font-size:20px;line-height:1.9;">The online form opens on <strong>1 January 2027</strong> and closes on <strong>31 January 2027</strong>. The fee can be paid until 1 February.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Which Company Has the Most Posts?</h2>
+
+<p style="font-size:20px;line-height:1.9;">A Junior Powerman candidate may choose only one company, so this choice is worth some thought. The table counts both posts together. "KK" are the posts for the Kalyana Karnataka region, "Other" is the rest of the state.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Company</th><th>Other</th><th>KK</th><th>Total</th></tr>
+<tr><td>GESCOM (Kalaburagi)</td><td>4</td><td>387</td><td>391</td></tr>
+<tr><td>BESCOM (Bengaluru)</td><td>306</td><td>54</td><td>360</td></tr>
+<tr><td>KPTCL</td><td>206</td><td>66</td><td>272</td></tr>
+<tr><td>MESCOM (Mangaluru)</td><td>179</td><td>0</td><td>179</td></tr>
+<tr><td>CESC (Mysuru)</td><td>116</td><td>0</td><td>116</td></tr>
+<tr><td>HESCOM (Hubballi)</td><td>57</td><td>0</td><td>57</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">All 249 Station Attendant posts are in KPTCL itself. A candidate with a Kalyana Karnataka certificate finds the most seats at GESCOM. Without this certificate, GESCOM has only four posts for you, and BESCOM is the largest choice.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Who Can Apply</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>SSLC or 10th passed in Karnataka, with the marks card in your hand by 31 January</li>
+<li>You read and write Kannada</li>
+<li>Open-school and bridge-course certificates are not accepted</li>
+<li>For the KK posts, a certificate under Article 371(J)</li>
+</ul>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>Age on 31 January 2027</th></tr>
+<tr><td>General Merit</td><td>18 to 40 years</td></tr>
+<tr><td>2A, 2B, 3A, 3B</td><td>18 to 43 years</td></tr>
+<tr><td>SC, ST, Category 1</td><td>18 to 45 years</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">These limits already include five extra years that are given only this time. Widows and persons with disability get up to 10 more years.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Two Steps: Marks, Then Your Body</h2>
+
+<p style="font-size:20px;line-height:1.9;">First comes a list by 10th marks. About <strong>five candidates for each post</strong> are called. For a company with 360 posts that means around 1,800 people. Then there is an endurance test. It gives no marks, you only have to pass it.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Event</th><th>What you must do</th></tr>
+<tr><td>Pole climbing (must be passed)</td><td>8 metres up and down</td></tr>
+<tr><td>100 m run</td><td>14 seconds</td></tr>
+<tr><td>800 m run</td><td>3 minutes</td></tr>
+<tr><td>Rope skipping</td><td>50 times in 1 minute</td></tr>
+<tr><td>Shot put, 12 lb</td><td>8 metres, 3 chances</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">You need three of the five, and the pole must be one of them. So choose two more events that suit you. A steady runner can take the 800 metres, a strong person the shot put. Learn the pole from someone who does this work, with a safety belt, and never on a live line.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Training Pay and Later Salary</h2>
+
+<p style="font-size:20px;line-height:1.9;">The first three years are training. You get Rs. 17,000 a month in the first year, Rs. 19,000 in the second and Rs. 21,000 in the third. Two years of probation follow in the scale of <strong>Rs. 28,550 to 63,000</strong>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Fee</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>Fee</th></tr>
+<tr><td>General Merit, Category 1, 2A, 2B, 3A, 3B</td><td>Rs. 590</td></tr>
+<tr><td>SC, ST</td><td>Rs. 354</td></tr>
+<tr><td>Persons with disability</td><td>No fee</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">A KK candidate who also wants a post in the rest of the state needs a second form and a second fee.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What to Do Before 1 January</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Look for your SSLC marks card, Aadhaar and caste or income certificate. An income certificate can take days.</li>
+<li>If you studied in a village or in Kannada medium, ask the school for that certificate now.</li>
+<li>Decide on one company with the table above.</li>
+<li>From 1 January, open the KPTCL website and fill in the form. Read it twice, because it cannot be changed after you send it.</li>
+<li>Pay online and keep the receipt.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Questions People Ask</h2>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Is there a written exam?</strong> No. The list is made from 10th marks and the endurance test.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>I have an ITI in Electrical. Does it give me extra marks?</strong> We found nothing about extra marks for ITI. The 10th marks count.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>When is the endurance test?</strong> The date is not out yet. Start to train now.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Notice for the rest of the state</td><td><a href="https://kptcl.karnataka.gov.in/uploads/media_to_upload1797335586.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Notice for Kalyana Karnataka</td><td><a href="https://kptcl.karnataka.gov.in/uploads/media_to_upload1797337434.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Form (from 1 January) and website</td><td><a href="https://kptcl.karnataka.gov.in/" target="_blank" rel="nofollow noopener">kptcl.karnataka.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 29 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+
+JOB_CONTENT["mppsc-state-service-exam-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-29">Published: 29 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Deputy Collector, DSP, Naib Tehsildar: in Madhya Pradesh, one exam leads to all of them. The State Service Examination 2027 of the MPPSC has <strong>361 posts</strong>, and any degree is enough.</p>
+
+<p style="font-size:20px;line-height:1.9;">The normal form is open only from 26 December 2026 to <strong>8 January 2027</strong>, just two weeks. The first exam follows on <strong>7 February 2027</strong>.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What the 361 Posts Are</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Posts</th></tr>
+<tr><td>Naib Tehsildar</td><td>117</td></tr>
+<tr><td>Excise Sub-Inspector</td><td>37</td></tr>
+<tr><td>Cooperative Inspector</td><td>37</td></tr>
+<tr><td>Commercial Tax Inspector</td><td>24</td></tr>
+<tr><td>Deputy Superintendent of Police</td><td>22</td></tr>
+<tr><td>CEO, Janpad Panchayat</td><td>22</td></tr>
+<tr><td>Deputy Collector</td><td>13</td></tr>
+<tr><td>Commercial Tax Officer</td><td>13</td></tr>
+<tr><td>Assistant Director, School Education</td><td>12</td></tr>
+<tr><td>Sub-Registrar</td><td>12</td></tr>
+<tr><td>Chief Municipal Officer, Grade C</td><td>10</td></tr>
+<tr><td>Seven other posts together</td><td>42</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Almost every third post is Naib Tehsildar. Many people write this exam only for Deputy Collector, but that is 13 seats in the whole state. So think about the large groups too, and not only about the famous names.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Who Can Apply</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Degree in any subject. Final-year students may write the first exam, but need the degree by the last date of the main exam form</li>
+<li>21 to 40 years on 1 January 2027</li>
+<li>Age relaxation and reserved seats only for people of Madhya Pradesh</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">For the uniform posts, such as DSP, Excise and Transport, the body is measured. Men need 168 cm and a chest of 84 cm (89 cm expanded), women need 155 cm. If you are shorter, count on the other posts, for example Naib Tehsildar.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What the Form Costs</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Candidate</th><th>Fee</th><th>With Rs. 40 portal fee</th></tr>
+<tr><td>SC, ST, OBC, EWS, disability, from MP</td><td>Rs. 250</td><td>Rs. 290</td></tr>
+<tr><td>All others and all from outside MP</td><td>Rs. 500</td><td>Rs. 540</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Late is expensive.</strong> A form with a late fee of Rs. 3,000 is reported for 9 to 12 January. The dates around this are not the same in every part of our source, so do not plan with it. Fill in the form by 8 January.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Thirty Days to the First Exam</h2>
+
+<p style="font-size:20px;line-height:1.9;">From the last day of the form to 7 February there are 30 days. A simple plan for someone who has read the basics before:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Days</th><th>What to do</th></tr>
+<tr><td>1 to 10</td><td>Madhya Pradesh: history, rivers, tribes, schemes, census</td></tr>
+<tr><td>11 to 18</td><td>Constitution, economy, geography of India</td></tr>
+<tr><td>19 to 24</td><td>Science, computer, current affairs of the last 12 months</td></tr>
+<tr><td>25 to 28</td><td>One old paper each day, with the real time limit</td></tr>
+<tr><td>29 to 30</td><td>Only repeat your own notes</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">If you begin from zero, take this exam as practice and aim at the next one. The admit card is planned for 28 January. There are two sessions on the same day, in the district headquarters. Be there 90 minutes early.</p>
+
+<p style="font-size:20px;line-height:1.9;">After the first exam come the main exam and the interview.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Fill In the Form Without a Mistake</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open mponline.gov.in or mppsc.mp.gov.in and choose Advertisement <strong>15/2026</strong>.</li>
+<li>Write name, surname and date of birth exactly as on the 10th mark sheet. <strong>The name cannot be corrected later.</strong></li>
+<li>Upload photo and signature, each between 25 and 200 KB.</li>
+<li>Pay by card or net banking, or in cash at an MPOnline kiosk.</li>
+<li>Print the copy that shows "Payment Done". Without these words the form is not complete.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">Other mistakes can be corrected online for Rs. 50 each time.</p>
+
+<p style="font-size:20px;line-height:1.9;">One paper is often forgotten: people from Madhya Pradesh need a live registration at the employment exchange before the interview. It is done online, so do it this month.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Advertisement 15/2026</td><td><a href="https://mppsc.mp.gov.in/uploads/advertisement/Advt_State_Service_Exam_2027_Dated_24_12_2026.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Online form</td><td><a href="https://www.mponline.gov.in" target="_blank" rel="nofollow noopener">mponline.gov.in</a></td></tr>
+<tr><td>Website</td><td><a href="https://www.mppsc.mp.gov.in" target="_blank" rel="nofollow noopener">mppsc.mp.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 29 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+
+JOB_CONTENT["naval-dockyard-visakhapatnam-apprentice-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-29">Published: 29 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">The Naval Dockyard in Visakhapatnam repairs the ships of the Indian Navy, and it trains young ITI holders in its own Apprentices School. For the new batch there are <strong>320 seats in 15 trades</strong>.</p>
+
+<p style="font-size:20px;line-height:1.9;">This is a form in two halves. You apply online, and then you also send the printed papers by post. The envelope must <strong>reach</strong> Visakhapatnam by <strong>25 January 2027</strong>.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Seats in Every Trade</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Trade</th><th>Seats</th><th>Your ITI</th></tr>
+<tr><td>Fitter</td><td>40</td><td>Fitter</td></tr>
+<tr><td>Electrician</td><td>35</td><td>Electrician</td></tr>
+<tr><td>Electronics Mechanic</td><td>35</td><td>Electronics trades</td></tr>
+<tr><td>Mechanic Diesel</td><td>30</td><td>Mechanic Diesel or Marine Engine Fitter</td></tr>
+<tr><td>Sheet Metal Worker</td><td>25</td><td>Sheet Metal Worker</td></tr>
+<tr><td>Pipe Fitter</td><td>23</td><td>Plumber</td></tr>
+<tr><td>Welder</td><td>20</td><td>Welder</td></tr>
+<tr><td>Shipwright (Wood)</td><td>20</td><td>Carpenter or Wood Work Technician</td></tr>
+<tr><td>Machinist</td><td>17</td><td>Machinist or Machinist (Grinder)</td></tr>
+<tr><td>AC and Cooling Mechanic</td><td>15</td><td>Refrigeration and AC</td></tr>
+<tr><td>Instrument Mechanic</td><td>15</td><td>Instrument Mechanic</td></tr>
+<tr><td>Mechatronics</td><td>15</td><td>Mechatronics or Machine Tool Maintenance</td></tr>
+<tr><td>Computer Operator</td><td>15</td><td>COPA</td></tr>
+<tr><td>Painter (General)</td><td>10</td><td>Painter (General)</td></tr>
+<tr><td>Foundryman</td><td>5</td><td>Foundryman</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Two names can confuse you. A plumber applies as <strong>Pipe Fitter</strong>, and a carpenter applies as <strong>Shipwright</strong>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Marks You Need</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>ITI in the trade with at least <strong>65 percent</strong></li>
+<li>10th with at least <strong>50 percent</strong></li>
+<li>Age from 14 years, but from 18 years for dangerous trades. There is no upper limit</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">How the Call List Is Made</h2>
+
+<p style="font-size:20px;line-height:1.9;">Your 10th marks count for 70 parts and your ITI marks for 30 parts. For each seat, about seven people are called to the exam. Look at two friends:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th></th><th>10th</th><th>ITI</th><th>Points</th></tr>
+<tr><td>Ravi</td><td>70%</td><td>75%</td><td>49 + 22.5 = 71.5</td></tr>
+<tr><td>Suresh</td><td>58%</td><td>95%</td><td>40.6 + 28.5 = 69.1</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Ravi stands higher although his ITI result is much lower. If your 10th marks are weak, choose with care: a trade with 40 seats calls around 280 people, a trade with 5 seats only around 35.</p>
+
+<p style="font-size:20px;line-height:1.9;">After this list, old marks are not used any more. <strong>Only the written exam</strong> decides who gets the seat.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Exam</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Subject</th><th>Questions</th></tr>
+<tr><td>Mathematics</td><td>35</td></tr>
+<tr><td>General Science</td><td>35</td></tr>
+<tr><td>General Knowledge</td><td>30</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">There are 100 questions in two hours, on an OMR sheet, in English. Wrong answers cost nothing, so do not leave any question empty.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Dates</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Step</th><th>Date</th></tr>
+<tr><td>Papers must arrive</td><td>25 January 2027</td></tr>
+<tr><td>Written exam</td><td>4 April 2027</td></tr>
+<tr><td>Result</td><td>9 April 2027</td></tr>
+<tr><td>Checking of documents</td><td>13 April 2027</td></tr>
+<tr><td>Medical test</td><td>16 April 2027</td></tr>
+<tr><td>Training starts</td><td>2 May 2027</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Money</h2>
+
+<p style="font-size:20px;line-height:1.9;">The stipend is between Rs. 9,600 and Rs. 10,560 a month, for one year. This is training under the Apprentices Act and not a permanent job. We found no application fee.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Register on apprenticeshipindia.gov.in and complete your profile.</li>
+<li>Search for the Naval Dockyard with the number <strong>E08152800002</strong> and apply for your trade.</li>
+<li>Print the full profile and the form.</li>
+<li>Add copies of the 10th and ITI mark sheets, Aadhaar, and the caste or disability certificate if you use one.</li>
+<li>Write the trade on the envelope and send it to: The Officer-in-Charge (for Apprenticeship), Naval Dockyard Apprentices School, VM Naval Base S.O., P.O., Visakhapatnam 530 014, Andhra Pradesh.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">Post it by 15 January if you live far away. A letter from North India can need a week, and an incomplete envelope is rejected.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Online form</td><td><a href="https://www.apprenticeshipindia.gov.in" target="_blank" rel="nofollow noopener">apprenticeshipindia.gov.in</a></td></tr>
+<tr><td>Civilian jobs of the Navy</td><td><a href="https://indiannavy.gov.in/content/civilian" target="_blank" rel="nofollow noopener">indiannavy.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 29 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+
+JOB_CONTENT["hprca-fireman-sub-fire-officer-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-29">Published: 29 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Read one line before you pay Rs. 800 for this form. The <strong>220 Fireman posts</strong> in Himachal Pradesh are not open to every 12th pass. They are for members of the HP Home Guards and for ex-servicemen. For all others with a science degree or B.E., there are <strong>12 Sub Fire Officer</strong> posts.</p>
+
+<p style="font-size:20px;line-height:1.9;">The form of the Himachal Pradesh Rajya Chayan Aayog (HPRCA) is open since 21 December 2026 and closes on <strong>15 January 2027, 11:59 PM</strong>.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Find Your Post</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>You are</th><th>Post for you</th></tr>
+<tr><td>HP Home Guard, 12th pass, basic training and Elementary Fire Course done</td><td>Fireman</td></tr>
+<tr><td>Ex-serviceman, 12th pass or Army 1st Class certificate</td><td>Fireman; the fire course can be done within one year of joining</td></tr>
+<tr><td>B.Sc or B.E. in any branch</td><td>Sub Fire Officer</td></tr>
+<tr><td>12th pass, no Home Guard or army service</td><td>None of the two</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Seats by Category</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Fireman</th><th>Sub Fire Officer</th></tr>
+<tr><td>Unreserved</td><td>94</td><td>7</td></tr>
+<tr><td>SC</td><td>49</td><td>2</td></tr>
+<tr><td>OBC</td><td>42</td><td>2</td></tr>
+<tr><td>EWS</td><td>27</td><td>1</td></tr>
+<tr><td>ST</td><td>8</td><td>0</td></tr>
+<tr><td>Total</td><td>220</td><td>12</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The number is not final, and posts can be added later. Reserved seats are only for residents of Himachal Pradesh. Candidates from other states count as unreserved.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Pay Was Corrected</h2>
+
+<p style="font-size:20px;line-height:1.9;">A correction of 23 December changed the Fireman pay. An older figure of Rs. 21,500 is still found on some websites. The new figure is much lower.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Pay per month</th></tr>
+<tr><td>Fireman (Job Trainee)</td><td>Rs. 12,120</td></tr>
+<tr><td>Sub Fire Officer (Job Trainee)</td><td>Rs. 22,860</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">"Job Trainee" means a fixed amount at the start and not the full government scale. Think about this if you would have to move and pay rent.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Body and Fitness</h2>
+
+<p style="font-size:20px;line-height:1.9;">Both posts need a height of 165 cm, a chest of 80 cm (85 cm when expanded), a weight of 52 kg and eyesight of 6/6 without glasses.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Fireman</th><th>Sub Fire Officer</th></tr>
+<tr><td>100 m with a 50 kg sand bag in 1 minute</td><td>100 m in 15 seconds</td></tr>
+<tr><td>Rope climbing, 12 feet</td><td>800 m in 3 minutes</td></tr>
+<tr><td></td><td>High jump 120 cm</td></tr>
+<tr><td></td><td>Broad jump 3 m 60 cm</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The sand bag weighs nearly as much as the smallest allowed candidate. Begin with 20 kg and add a little every week, and keep your back straight when you lift.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Written Test First</h2>
+
+<p style="font-size:20px;line-height:1.9;">The written test has 120 questions of one mark in one and a half hours. That is 45 seconds for each question. It asks about Himachal Pradesh, current affairs, everyday science, reasoning, social science, English and Hindi.</p>
+
+<p style="font-size:20px;line-height:1.9;">The pass mark is 45 percent, or 40 percent for SC, ST, OBC and wards of freedom fighters. In questions this means 54 or 48 right answers. After that come the fitness test, which you only have to pass, and the documents.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age and Fee</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>18 to 45 years on <strong>1 January 2026</strong></li>
+<li>Up to 5 years more for SC, ST, OBC and persons with disability of Himachal Pradesh</li>
+<li>Rs. 800 for everybody. No category is free</li>
+<li>A change in the form later costs Rs. 100</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Steps for the Form</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Do the one time registration on hprca.hp.gov.in.</li>
+<li>Complete the profile with your 10th certificate beside you.</li>
+<li>Choose Advertisement <strong>17/2026</strong> and your post.</li>
+<li>Choose the district for the exam.</li>
+<li>Pay. The form counts only when the payment is successful.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">For questions the office has the number 01972-222204, on working days from 10 to 5.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Form and website</td><td><a href="https://hprca.hp.gov.in" target="_blank" rel="nofollow noopener">hprca.hp.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 29 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+
+JOB_CONTENT["mahatransco-assistant-engineer-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-29">Published: 29 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">MAHATRANSCO carries electricity from the power stations to the cities of Maharashtra. It has <strong>231 Assistant Engineer posts for new engineers</strong>: 224 in Transmission for electrical engineers and 7 in Telecom. Work experience is not needed.</p>
+
+<p style="font-size:20px;line-height:1.9;">Other websites write 307 posts. This is also right, but <strong>76 of them are only for people who already work in the company</strong>. The last date is <strong>29 January 2027</strong>.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Seats for New Candidates in Transmission</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Seats</th><th>Of these for women</th></tr>
+<tr><td>Open</td><td>84</td><td>25</td></tr>
+<tr><td>OBC</td><td>38</td><td>11</td></tr>
+<tr><td>SEBC</td><td>23</td><td>7</td></tr>
+<tr><td>EWS</td><td>23</td><td>7</td></tr>
+<tr><td>SC</td><td>18</td><td>5</td></tr>
+<tr><td>ST</td><td>14</td><td>4</td></tr>
+<tr><td>NT-C</td><td>8</td><td>2</td></tr>
+<tr><td>NT-B</td><td>6</td><td>2</td></tr>
+<tr><td>VJA</td><td>5</td><td>2</td></tr>
+<tr><td>NT-D</td><td>3</td><td>1</td></tr>
+<tr><td>SBC</td><td>2</td><td>0</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The seven Telecom seats are different: SC 1, ST 1, NT-B 1, OBC 1, SEBC 1 and EWS 2. There is <strong>no open seat in Telecom</strong>. An electronics engineer from the open category should know this before paying Rs. 1,000.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Who Can Apply</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Transmission:</strong> degree in Electrical Engineering or Technology</li>
+<li><strong>Telecom:</strong> B.E. or B.Tech in Electronics and Telecommunication</li>
+<li>A domicile certificate of Maharashtra. A simple residence certificate is not enough</li>
+<li>Up to 38 years on 29 January 2027; reserved groups, EWS and sports 43; persons with disability 45</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">You should know Marathi. Who has no Marathi certificate must pass a departmental test within three years after joining.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">One Subject Decides the Test</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Part</th><th>Questions</th><th>Marks</th><th>Marks for one question</th></tr>
+<tr><td>Engineering subject</td><td>50</td><td>110</td><td>2.2</td></tr>
+<tr><td>Reasoning</td><td>40</td><td>20</td><td>0.5</td></tr>
+<tr><td>Aptitude</td><td>20</td><td>10</td><td>0.5</td></tr>
+<tr><td>Marathi</td><td>20</td><td>10</td><td>0.5</td></tr>
+<tr><td>Total</td><td>130</td><td>150</td><td></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">You have 120 minutes. One right engineering answer is worth more than four right reasoning answers. So do the engineering part first, while your head is fresh, and give it at least 70 minutes.</p>
+
+<p style="font-size:20px;line-height:1.9;">A wrong answer costs one fourth of the marks of that question. In the engineering part this is 0.55. If you hesitate between two options, a guess is still worth it. If you know nothing about the question, leave it.</p>
+
+<p style="font-size:20px;line-height:1.9;">You must try all four parts. The pass mark is 30 out of 100 for open candidates and 20 for reserved seats, after the marks are changed to a scale of 100. The test is planned for March or April 2027, but this is not fixed.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Pay and Fee</h2>
+
+<p style="font-size:20px;line-height:1.9;">The scale is <strong>Rs. 58,560 to 1,42,050</strong>. With allowances, the first salary is about Rs. 1,15,209 a month.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>Fee with GST</th></tr>
+<tr><td>Open, or anybody who applies for an open seat</td><td>Rs. 1,000</td></tr>
+<tr><td>Reserved groups, SEBC, EWS</td><td>Rs. 900</td></tr>
+<tr><td>Persons with disability, reserved seat</td><td>No fee</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">The Form May Not Be Open Yet</h2>
+
+<p style="font-size:20px;line-height:1.9;">When these details were published, the link for the form was still missing. The company will show it on its website. Use the days until then:</p>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Apply for the domicile certificate and, if you need it, the non-creamy layer or EWS certificate for 2026-27. They must be valid on 29 January.</li>
+<li>Make the four pictures: photo (20 to 50 KB), signature (10 to 20 KB), left thumb (20 to 50 KB) and a declaration in English in your own handwriting (50 to 100 KB).</li>
+<li>Think of three cities for the test. There are 16, among them Pune, Nagpur and Mumbai.</li>
+<li>Look at mahatransco.in every two or three days, under Career.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">If you send two forms for the same post, only the last one counts, and the first fee is lost.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Advertisement 06/2026</td><td><a href="https://www.mahatransco.in/uploads/career/career_1797862909.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Website</td><td><a href="https://www.mahatransco.in" target="_blank" rel="nofollow noopener">mahatransco.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 29 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+
+JOB_CONTENT["mancherial-anganwadi-teacher-helper-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-29">Published: 29 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">For women in the Bellampally project area of Mancherial district, Telangana, there is work close to home: <strong>71 Anganwadi Teachers and 73 Helpers</strong> are needed. Both posts ask for the same thing, Intermediate (12th) pass.</p>
+
+<p style="font-size:20px;line-height:1.9;">The form is only online and closes on <strong>10 January 2027 at 5 PM</strong>.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">First Check Your Village, Then Your Marks</h2>
+
+<p style="font-size:20px;line-height:1.9;">You must live in the same Gram Panchayat, ward or division as the Anganwadi centre. A woman from the next village is rejected, even with 90 percent. So start in this order:</p>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open the notice with the link below and go to the list of centres at the end.</li>
+<li>Search for your own village or ward.</li>
+<li>See for which category the seat at this centre is kept.</li>
+<li>Only if the place <strong>and</strong> the category fit you, fill in the form.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">If your centre is not in the list, there is no seat for you this time. If you moved after marriage, the place where you live now is what you have to prove, with a residence certificate from the Tahsildar.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Who Can Apply</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Women only</li>
+<li>Intermediate pass</li>
+<li>18 to 35 years on <strong>1 July 2026</strong></li>
+<li>The right category for the centre</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">A candidate with a disability can apply if she is able to do the work with small children on her own.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">100 Marks and No Exam</h2>
+
+<p style="font-size:20px;line-height:1.9;">There is no written test. The points come from your papers and a short interview:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>For what</th><th>Marks</th></tr>
+<tr><td>Intermediate marks</td><td>70</td></tr>
+<tr><td>Orphan</td><td>10</td></tr>
+<tr><td>Widow</td><td>5</td></tr>
+<tr><td>Disability</td><td>5</td></tr>
+<tr><td>Interview</td><td>10</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Added up, this makes 100. For most women only two lines count, the Intermediate marks and the interview, which is 80 at the most. An orphan or a widow gets her points only with the paper that proves it, so do not forget to upload it.</p>
+
+<p style="font-size:20px;line-height:1.9;">For the interview, think about simple things: how you would keep twenty small children busy for an hour, what a healthy meal is, and what you do when a child has fever.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Papers to Scan</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>10th certificate, for your date of birth</li>
+<li>Intermediate marks memo</li>
+<li>Caste certificate and residence certificate from the Tahsildar</li>
+<li>Proof that you live in the area of the centre</li>
+<li>Aadhaar card</li>
+<li>SADAREM certificate, if you have a disability</li>
+<li>Husband's death certificate, if you are a widow</li>
+<li>Orphan certificate, if it applies to you</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">Is your name different on the 10th certificate and on Aadhaar? A change of name is accepted only with a gazette notice or a court order. Go to the MeeSeva centre early, because the Tahsildar certificates can take some days.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Teacher or Helper?</h2>
+
+<p style="font-size:20px;line-height:1.9;">The Teacher runs the centre: she teaches the children below school age, keeps the registers and weighs the children. The Helper cooks, cleans and brings the children from home. The needed certificate is the same here, so look at which seat is free in your village.</p>
+
+<p style="font-size:20px;line-height:1.9;">We do not write a salary here, because the source did not give one. Ask the CDPO office in Bellampally before you decide.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Mistakes That Cost You the Seat</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Papers handed in at the office, in Prajavani, by post or by email are <strong>not accepted</strong>. Only the online form counts</li>
+<li>The last day is a Sunday, and the form closes at 5 PM, not at midnight</li>
+<li>We found no fee. If somebody asks for money for a seat, do not pay</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Notice and list of centres</td><td><a href="https://cdn.s3waas.gov.in/s33dd48ab31d016ffcbf3314df2b3cb9ce/uploads/2026/12/17981086761792.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Online form</td><td><a href="http://wdcw.tg.nic.in" target="_blank" rel="nofollow noopener">wdcw.tg.nic.in</a></td></tr>
+<tr><td>District website</td><td><a href="https://mancherial.telangana.gov.in/" target="_blank" rel="nofollow noopener">mancherial.telangana.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 29 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+
+JOB_CONTENT["belagavi-district-court-peon-typist-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-29">Published: 29 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">The District Court in Belagavi, Karnataka has put out five notices at once. Together they have <strong>95 posts</strong>, and 72 of them are for Peons with 10th pass. The other 23 are for typists, stenographers and one Process Server.</p>
+
+<p style="font-size:20px;line-height:1.9;">All forms are online and close on <strong>21 January 2027, 11:59 PM</strong>. The fee can be paid until 25 January.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<p style="font-size:20px;line-height:1.9;">We could open the recruitment page of the court. It shows all five notices of 2026 and a separate form for each post, but it does not print the dates and the fee.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Five Posts</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Posts</th><th>Pay per month</th></tr>
+<tr><td>Peon</td><td>72</td><td>Rs. 27,000 to 46,675</td></tr>
+<tr><td>Typist</td><td>11</td><td>Rs. 34,100 to 67,600</td></tr>
+<tr><td>Stenographer Grade III</td><td>8</td><td>Rs. 44,425 to 83,700</td></tr>
+<tr><td>Typist-Copyist</td><td>3</td><td>Rs. 34,100 to 67,600</td></tr>
+<tr><td>Process Server</td><td>1</td><td>Rs. 31,775 to 61,300</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The one Process Server post is <strong>reserved for ST</strong>. If you are from another group, that form cannot help you.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What You Need</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Peon:</strong> SSLC or 10th. You read and write Kannada</li>
+<li><strong>Process Server:</strong> the same, and a driving licence is a plus</li>
+<li><strong>Typist, Typist-Copyist:</strong> second PUC or a three-year diploma in Commercial Practice, and senior grade typewriting in Kannada <strong>and</strong> English</li>
+<li><strong>Stenographer:</strong> the same, with senior grade shorthand in both languages too</li>
+</ul>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>Age on 21 January 2027</th></tr>
+<tr><td>General Merit</td><td>18 to 40 years</td></tr>
+<tr><td>2A, 2B, 3A, 3B</td><td>18 to 43 years</td></tr>
+<tr><td>SC, ST, Category 1</td><td>18 to 45 years</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">How Good Must Your 10th Marks Be?</h2>
+
+<p style="font-size:20px;line-height:1.9;">For Peon there is no written exam. The court makes a list by SSLC marks and calls ten people for each post, so about <strong>720 candidates</strong> go to the interview. The interview itself has only 10 marks. Your 10th marks open the door, and good, calm answers in the interview help you at the end.</p>
+
+<p style="font-size:20px;line-height:1.9;">If your mark sheet shows grades and not marks, ask your school or board for a conversion certificate now. Without it, the court cannot place you on the list.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Skill Test for Typists and Stenographers</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Test</th><th>Time</th><th>Pass mark</th></tr>
+<tr><td>Kannada typing</td><td>15 minutes</td><td>50 of 100</td></tr>
+<tr><td>English typing</td><td>15 minutes</td><td>50 of 100</td></tr>
+<tr><td>Shorthand dictation, each language</td><td>5 minutes at 120 words a minute</td><td>50 of 100</td></tr>
+<tr><td>Writing out the shorthand</td><td>45 minutes</td><td></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">At 120 words a minute, five minutes are about <strong>600 words</strong>. That is quick. For practice, let a friend read a newspaper aloud at this speed, or use a recorded court order.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Fee</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>General, 2A, 2B, 3A, 3B</th><th>SC, ST, Category 1, disability</th></tr>
+<tr><td>Peon</td><td>Rs. 250</td><td>No fee</td></tr>
+<tr><td>Typist, Typist-Copyist, Stenographer</td><td>Rs. 300</td><td>No fee</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Each post is a separate form. A typist who fills in Typist, Typist-Copyist and Peon pays 300 + 300 + 250 = Rs. 850.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Fill In the Form</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open the recruitment page of the court with the link below and choose the notice of your post.</li>
+<li>Keep the photo ready: 5 cm by 3.6 cm, white background, JPG, up to 50 KB.</li>
+<li>The signature must be JPG and not more than 25 KB. Mark sheets go in as PDF.</li>
+<li>Enter your marks exactly as on the SSLC card.</li>
+<li>Pay through State Bank Collect and save the receipt with the form.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">A smaller court in the same state is also taking staff: see the <a href="/jobs/raichur-district-court-typist-peon-stenographer-2027.html">Raichur District Court posts</a>, open until 8 January.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>All five notices and forms</td><td><a href="https://belagavi.dcourts.gov.in/online-requirtment/" target="_blank" rel="nofollow noopener">belagavi.dcourts.gov.in</a></td></tr>
+<tr><td>Peon form</td><td><a href="https://judiciary.karnataka.gov.in/recruitment/district/bgv/gdp/home.php" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Typist form</td><td><a href="https://judiciary.karnataka.gov.in/recruitment/district/bgv/typ/home.php" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Stenographer form</td><td><a href="https://judiciary.karnataka.gov.in/recruitment/district/bgv/stg/home.php" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 29 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+
+JOB_CONTENT["bel-chennai-apprentice-walk-in-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-29">Published: 29 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Bharat Electronics in Chennai makes electronics for the defence forces, and in January it opens its gate for young engineers and graduates. For <strong>84 apprentice seats</strong> there is no long online form: you come to Nandambakkam yourself, on <strong>11 or 12 January 2027</strong>.</p>
+
+<p style="font-size:20px;line-height:1.9;">Only candidates from <strong>Tamil Nadu and Puducherry</strong> can take part.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">On Which Day Must You Come?</h2>
+
+<p style="font-size:20px;line-height:1.9;">The day depends on your subject. Do not mix them up, because each group is called only for its own day.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Day</th><th>Who</th></tr>
+<tr><td>Monday, 11 January, 9:30 AM</td><td>B.E. or B.Tech in ECE, EEE, Computer Science, Civil</td></tr>
+<tr><td>Tuesday, 12 January, 9:30 AM</td><td>B.E. or B.Tech in Mechanical; diploma in ECE or Mechanical; B.Com, BBA, BBM</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Place: Bharat Electronics Limited, Nandambakkam, Chennai 600 089.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Seats and Stipend</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>Seats</th><th>Stipend per month</th></tr>
+<tr><td>B.E. or B.Tech, ECE</td><td>29</td><td>Rs. 17,500</td></tr>
+<tr><td>B.E. or B.Tech, Mechanical</td><td>25</td><td>Rs. 17,500</td></tr>
+<tr><td>B.E. or B.Tech, EEE</td><td>5</td><td>Rs. 17,500</td></tr>
+<tr><td>B.E. or B.Tech, Computer Science</td><td>3</td><td>Rs. 17,500</td></tr>
+<tr><td>B.E. or B.Tech, Civil</td><td>2</td><td>Rs. 17,500</td></tr>
+<tr><td>Diploma, ECE</td><td>5</td><td>Rs. 12,500</td></tr>
+<tr><td>Diploma, Mechanical</td><td>5</td><td>Rs. 12,500</td></tr>
+<tr><td>B.Com, BBA, BBM</td><td>10</td><td>Rs. 12,500</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The training is for one year. It is not a permanent job, but a year at BEL is a strong line in the CV of an electronics or mechanical engineer.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Check These Five Points First</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>You passed on or after <strong>1 April 2022</strong></li>
+<li>Engineers and diploma holders have 60 percent, SC and ST 50 percent. For B.Com, BBA and BBM it is 50 percent</li>
+<li>You are not older than 25 years on 1 January 2027. SC and ST get 5 years more, OBC 3 years, persons with disability 10 years</li>
+<li>You have not done an apprenticeship before with the same qualification, and have not worked for more than one year</li>
+<li>You have no higher degree. A B.E. holder with M.E. cannot apply</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">The subject on your certificate must be the same as in the table. With a similar name, for example Mechatronics in place of Mechanical, call the office before you travel: 044-2233 8135.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Registration Comes Before the Bus</h2>
+
+<p style="font-size:20px;line-height:1.9;">You must be registered on the NATS portal of the government before you come. This is the part where most people lose time, because it needs an APAAR ID and an e-KYC with Aadhaar.</p>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open nats.education.gov.in and register as a student.</li>
+<li>Finish the e-KYC and write down your NATS registration number. Do this in the first days of January.</li>
+<li>Print the BEL form from the end of the advertisement and fill it in, with the photo and the NATS number.</li>
+<li>Put the originals and one set of copies in a folder: 10th, 12th, all mark sheets, degree or diploma, Aadhaar, community certificate.</li>
+<li>Travel so that you are at the gate before 9:30 AM.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">How People Are Chosen</h2>
+
+<p style="font-size:20px;line-height:1.9;">The percentage in your degree or diploma decides. It is called a walk-in, but do not expect an answer on the same day: selected people are told by email, and the list comes on the BEL website. So write your email address clearly on the form.</p>
+
+<p style="font-size:20px;line-height:1.9;">An example: two ECE engineers come, one with 78 percent and one with 71. Both did well in college projects. The first one stands higher, because only the percentage is compared.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What to Expect on the Day</h2>
+
+<p style="font-size:20px;line-height:1.9;">Bags, phones and calculators cannot be taken inside. Leave them at home or with a friend, and carry a pen and some cash for the canteen. BEL pays no travel money and gives no room. We found no fee for this walk-in.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Advertisement with form</td><td><a href="https://bel-india.in/wp-content/uploads/2026/12/FINAL_2026-27_GAPP-Advt.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>NATS registration</td><td><a href="https://nats.education.gov.in" target="_blank" rel="nofollow noopener">nats.education.gov.in</a></td></tr>
+<tr><td>Website of BEL</td><td><a href="https://bel-india.in/job-notifications/" target="_blank" rel="nofollow noopener">bel-india.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 29 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+
+JOB_CONTENT["gpssb-statistical-assistant-research-assistant-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-29">Published: 29 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Did you study Statistics, Economics or Mathematics and stay in Gujarat? Then your subject is worth a job in the district panchayats. The Gujarat Panchayat Service Selection Board (GPSSB) has <strong>73 posts for Statistical Assistants and 6 for Research Assistants</strong>.</p>
+
+<p style="font-size:20px;line-height:1.9;">Time is short. The form on OJAS closes on <strong>8 January 2027, 11:59 PM</strong>.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Is Your Degree the Right One?</h2>
+
+<p style="font-size:20px;line-height:1.9;">A bachelor's or master's degree counts when one of these was a <strong>main subject</strong>:</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Statistics, also Applied, Mathematical or Business Statistics</li>
+<li>Economics or Econometrics</li>
+<li>Mathematics or Applied Mathematics</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">A B.Com with one paper of statistics is a doubtful case. Look at your last mark sheet: if the subject is not there as a principal subject, call the board before you pay. The degree must be complete by 8 January, so a final-year student whose result is still open cannot apply.</p>
+
+<p style="font-size:20px;line-height:1.9;">You also need basic computer knowledge and Gujarati or Hindi.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Where the 73 Statistical Assistant Seats Are</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Seats</th></tr>
+<tr><td>General</td><td>27</td></tr>
+<tr><td>SEBC</td><td>22</td></tr>
+<tr><td>ST</td><td>18</td></tr>
+<tr><td>EWS</td><td>4</td></tr>
+<tr><td>SC</td><td>2</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Ten seats are for women and five for persons with disability, inside these numbers. All 6 Research Assistant seats are general. Reserved seats are only for people whose home is Gujarat.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Pay for the First Five Years</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Fixed pay per month</th><th>In five years</th></tr>
+<tr><td>Statistical Assistant</td><td>Rs. 40,800</td><td>about Rs. 24.5 lakh</td></tr>
+<tr><td>Research Assistant</td><td>Rs. 49,600</td><td>about Rs. 29.8 lakh</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">For five years the pay stays fixed and does not grow. After good service you can get the regular scale.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age on 8 January 2027</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Candidate</th><th>Upper limit</th></tr>
+<tr><td>General man</td><td>37</td></tr>
+<tr><td>General woman</td><td>42</td></tr>
+<tr><td>SC, ST, SEBC, EWS man</td><td>42</td></tr>
+<tr><td>SC, ST, SEBC, EWS woman</td><td>45</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Nobody can be older than 45, whatever relaxation applies. The lower limit is 18.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Half of the Marks Are Your Own Subject</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Part</th><th>Marks</th></tr>
+<tr><td>Technical, about the job</td><td>100</td></tr>
+<tr><td>General awareness</td><td>35</td></tr>
+<tr><td>Maths, reasoning, data</td><td>25</td></tr>
+<tr><td>Gujarati grammar</td><td>20</td></tr>
+<tr><td>English</td><td>20</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">There is one paper of 200 marks in 3 hours. The Gujarati part has as many marks as the English part. Somebody who studied in English medium often forgets it, and 20 marks can decide between two good candidates. Read again: sampling, index numbers, averages, probability and how a survey is made.</p>
+
+<p style="font-size:20px;line-height:1.9;">The date is not fixed. The exam can be on a computer or on paper.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Form and Fee</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Go to ojas.gujarat.gov.in and finish the One Time Registration. <strong>This is not yet an application.</strong></li>
+<li>Choose GPSSB, Advertisement <strong>09/2026-27</strong>, and your post.</li>
+<li>Check the form. You can edit it until the last day.</li>
+<li>Confirm it and note the confirmation number.</li>
+<li>General candidates pay Rs. 100 and bank charges online. SC, ST, SEBC, EWS, ex-servicemen and persons with disability pay nothing.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">If a general candidate has confirmed the form but the payment failed, there is a last chance from 11 to 15 January: Rs. 500 in cash at the GPSSB office. It is much cheaper to pay in time.</p>
+
+<p style="font-size:20px;line-height:1.9;">Already in a government job? Tell your department within 7 days after you apply, and bring an NOC later.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Advertisement 09/2026-27</td><td><a href="https://gpssb.gujarat.gov.in/writereaddata/Portal/EventActivity/107/1575_1_1_09_2026-27_RA_SA_DETAILED_ADVT.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Online form</td><td><a href="https://ojas.gujarat.gov.in/" target="_blank" rel="nofollow noopener">ojas.gujarat.gov.in</a></td></tr>
+<tr><td>Website</td><td><a href="https://gpssb.gujarat.gov.in/" target="_blank" rel="nofollow noopener">gpssb.gujarat.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 29 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+
+JOB_CONTENT["hppsc-allied-services-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-29">Published: 29 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Two very different jobs are inside this one exam of the Himachal Pradesh Public Service Commission. <strong>42 Assistant State Taxes and Excise Officers</strong> get a regular post with a full pay scale. <strong>10 Election Kanungos</strong> start as job trainees with a fixed Rs. 18,000.</p>
+
+<p style="font-size:20px;line-height:1.9;">Any degree is enough. The form is open until <strong>18 January 2027, 11:59 PM</strong>.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Compare the Two Posts</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th></th><th>Tax and Excise Officer</th><th>Election Kanungo</th></tr>
+<tr><td>Department</td><td>Excise and Taxation</td><td>Election</td></tr>
+<tr><td>Posts</td><td>42</td><td>10</td></tr>
+<tr><td>Start</td><td>Regular post</td><td>Job trainee</td></tr>
+<tr><td>Pay per month</td><td>Rs. 38,100 to 1,20,400</td><td>Rs. 18,000 fixed</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">You give your order of choice in the form for the main exam. After that form is sent, you cannot change the order. For most people the first post is the better first choice.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Seats by Category</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Tax and Excise</th><th>Kanungo</th></tr>
+<tr><td>Unreserved</td><td>18</td><td>5</td></tr>
+<tr><td>Unreserved, ward of freedom fighter</td><td>0</td><td>1</td></tr>
+<tr><td>SC of HP</td><td>8</td><td>1</td></tr>
+<tr><td>SC of HP, BPL</td><td>1</td><td>0</td></tr>
+<tr><td>ST of HP</td><td>2</td><td>2</td></tr>
+<tr><td>OBC of HP</td><td>7</td><td>1</td></tr>
+<tr><td>OBC of HP, BPL</td><td>1</td><td>0</td></tr>
+<tr><td>EWS of HP</td><td>5</td><td>0</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Can Somebody from Another State Apply?</h2>
+
+<p style="font-size:20px;line-height:1.9;">Yes, but with a condition. You need the 10th and the 12th from a school in Himachal Pradesh, or you must be a real resident of the state. Reserved candidates from other states are counted as unreserved.</p>
+
+<p style="font-size:20px;line-height:1.9;">The age is 18 to below 45 years on <strong>1 January 2026</strong>. SC, ST, OBC, persons with disability and wards of freedom fighters of Himachal Pradesh get 5 more years. The fee is Rs. 600 for everybody.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The First Exam Only Opens the Door</h2>
+
+<p style="font-size:20px;line-height:1.9;">The first exam has 200 questions in 3 hours. A right answer gives 1 mark, a wrong one takes 0.25 away.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Subject</th><th>Marks</th></tr>
+<tr><td>Himachal Pradesh: history, geography, development</td><td>60</td></tr>
+<tr><td>Current affairs and general science</td><td>60</td></tr>
+<tr><td>Modern India, polity, economy, environment and more</td><td>80</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">About 20 people for each post go on, so around <strong>1,040 candidates</strong> write the main exam. The marks of the first exam are then forgotten.</p>
+
+<p style="font-size:20px;line-height:1.9;">Sixty marks about one small state are a lot. A candidate who knows the districts, rivers, fairs, old kingdoms and schemes of Himachal has a clear advantage over someone who learned only from national books.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">A Trap in the Main Exam</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Paper</th><th>Marks</th><th>35 percent</th></tr>
+<tr><td>English</td><td>150</td><td>52.5</td></tr>
+<tr><td>Hindi</td><td>150</td><td>52.5</td></tr>
+<tr><td>General Knowledge</td><td>200</td><td>70</td></tr>
+<tr><td>Total</td><td>500</td><td>175</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">You need 35 percent in every paper, and also 40 percent of the total, which is 200 marks. Somebody who just passes all three papers has 175 and <strong>still fails</strong>. So you need at least 25 marks more from your best subject.</p>
+
+<p style="font-size:20px;line-height:1.9;">English and Hindi are written answers, not multiple choice. Write one page by hand every day in each language. There is no interview at the end, only the checking of documents.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Apply in This Order</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Do the One Time Registration on hppsc.hp.gov.in, or log in with your old one.</li>
+<li>Open Advertisement <strong>71/12-2026</strong>.</li>
+<li>Upload photo, signature and certificates. Check them, because a sent form cannot be corrected.</li>
+<li>Pay Rs. 600 online on the same day.</li>
+<li>If you already work for the government, ask your office for an NOC. It is needed when the documents are checked.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">The dates of both exams are not out yet. Admit cards come only on the website, not by post.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Form and notice</td><td><a href="https://hppsc.hp.gov.in/" target="_blank" rel="nofollow noopener">hppsc.hp.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 29 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+
 JOB_CONTENT["raichur-district-court-typist-peon-stenographer-2027"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
