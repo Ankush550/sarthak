@@ -1,5 +1,455 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
+JOB_CONTENT["jkssb-constable-executive-police-15-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-29">Published: 29 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Class 10 is enough for this one. The Jammu and Kashmir Police wants <strong>1,346 constables for the Executive Police</strong>, and the notice asks for nothing above Matriculation. No ITI, no 12th, no work experience.</p>
+
+<p style="font-size:20px;line-height:1.9;">You also have time. The form opens on <strong>8 February 2027</strong> and closes on <strong>9 March 2027</strong>. Use these weeks well, because a written exam and a running track are both waiting.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Recruiting Body</th><td>Jammu and Kashmir Services Selection Board (JKSSB)</td></tr>
+<tr><th>Post</th><td>Constable (Executive Police), divisional cadre</td></tr>
+<tr><th>Total Posts</th><td>1,346</td></tr>
+<tr><th>Advertisement No.</th><td>15 of 2026</td></tr>
+<tr><th>Form Opens</th><td>8 February 2027</td></tr>
+<tr><th>Last Date</th><td><strong>9 March 2027</strong></td></tr>
+<tr><th>Pay</th><td>Level 2, Rs. 19,900 to 63,200</td></tr>
+<tr><th>Fee</th><td>Rs. 700. SC, ST-1, ST-2 and EWS: Rs. 600</td></tr>
+<tr><th>Official Website</th><td><a href="https://www.jkssb.nic.in" target="_blank" rel="nofollow noopener">jkssb.nic.in</a></td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Jammu Has 1,204 Posts, Kashmir Has 142</h2>
+
+<p style="font-size:20px;line-height:1.9;">This is a divisional post, so the notice has two separate items. The difference between them is large:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Jammu (Item 345)</th><th>Kashmir (Item 346)</th></tr>
+<tr><td>Open Merit</td><td>482</td><td>57</td></tr>
+<tr><td>ST-1</td><td>121</td><td>14</td></tr>
+<tr><td>ST-2</td><td>120</td><td>14</td></tr>
+<tr><td>RBA</td><td>120</td><td>14</td></tr>
+<tr><td>EWS</td><td>120</td><td>14</td></tr>
+<tr><td>SC</td><td>97</td><td>12</td></tr>
+<tr><td>OBC</td><td>96</td><td>11</td></tr>
+<tr><td>ALC/IB</td><td>48</td><td>6</td></tr>
+<tr><td>Total</td><td>1,204</td><td>142</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Inside these numbers, 15 percent of the seats are for women, 15 percent for Special Police Officers (SPO), 4 percent for VHG members and 10 percent for former Agniveers.</p>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You have a J&amp;K domicile certificate, you have passed Class 10, and you were born between 1 January 1998 and 1 January 2008.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> SC, ST, OBC, RBA and EWS candidates get no extra years. The limit is 28 for all of them. Persons with benchmark disabilities are not eligible for this post.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Age Limit on 1 January 2026</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Candidate</th><th>Maximum Age</th><th>Born On or After</th></tr>
+<tr><td>All categories</td><td>28 years</td><td>1 January 1998</td></tr>
+<tr><td>Police staff in service</td><td>30 years</td><td>1 January 1996</td></tr>
+<tr><td>SPO and VHG</td><td>40 years</td><td>1 January 1986</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The minimum is 18 years for everybody. Former Agniveers get three more years. Ex-servicemen take their years of service off their age first; the result may be up to 3 years above the limit.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How the Selection Works</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li><strong>Written exam.</strong> Objective questions in English. This is where the merit is made. One wrong answer takes away one-fourth of the marks of a question.</li>
+<li><strong>Physical Standard Test.</strong> Height and chest are measured. You pass or you do not.</li>
+<li><strong>Physical Endurance Test.</strong> Running and strength, also only to pass.</li>
+<li><strong>Documents and medical examination.</strong></li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">The syllabus, the exam date and the centres are not in this notice. JKSSB will publish them separately.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What the Ground Test Asks</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Test</th><th>Men</th><th>Women</th></tr>
+<tr><td>Height</td><td>5 feet 6 inches</td><td>5 feet 2 inches</td></tr>
+<tr><td>Chest</td><td>32 inches, expanded 33.5 inches</td><td>Not asked</td></tr>
+<tr><td>Race</td><td>1,600 metres in 6.5 minutes</td><td>1,000 metres in 6.5 minutes</td></tr>
+<tr><td>Strength</td><td>20 push-ups</td><td>4 kg shot put, 14.5 feet, three attempts</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Gorkha and Bot Tribe candidates may be two inches shorter.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How Many People Reach the Ground?</h2>
+
+<p style="font-size:20px;line-height:1.9;">For every vacancy, six candidates of the same category are called after the written exam. Here is our calculation for some groups:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Jammu</th><th>Kashmir</th></tr>
+<tr><td>Open Merit</td><td>2,892 called</td><td>342 called</td></tr>
+<tr><td>SC</td><td>582 called</td><td>72 called</td></tr>
+<tr><td>OBC</td><td>576 called</td><td>66 called</td></tr>
+<tr><td>ALC/IB</td><td>288 called</td><td>36 called</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">So in Jammu more than 7,200 people will run in total. Five of every six will still go home without a post. That is why it pays to score well above the call line in the exam, and not just at it.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">A Simple Plan Until the Form Opens</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>This week:</strong> look at your domicile and category certificates. Both must be valid on 9 March 2027, and a new one can take time.</li>
+<li><strong>In January:</strong> read short English texts every day. The question paper has no Hindi or Urdu version.</li>
+<li><strong>Three days a week:</strong> jog slowly for 15 minutes, then do push-ups in small sets. Men need one round of a 400 metre track in about 97 seconds, four times.</li>
+<li><strong>From 8 February:</strong> fill in the form in the first week, not on the last night.</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open jkssb.nic.in on or after 8 February 2027.</li>
+<li>Choose the item number: 345 for Jammu, 346 for Kashmir. Only one form is allowed for each item.</li>
+<li>Copy your name and date of birth letter by letter from the Class 10 certificate.</li>
+<li>Upload the photo, the signature (10 to 20 KB) and each certificate as a PDF of up to 200 KB.</li>
+<li>Pay online. The fee is never returned.</li>
+<li>Keep a printout. Nothing has to be sent by post.</li>
+</ol>
+
+<div style="background:#fff4f0;border-left:4px solid #c0392b;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#a93226;margin-top:0;">Check Before You Submit</h3>
+<ul style="font-size:18px;line-height:1.8;">
+<li>The preferences in the form cannot be changed later.</li>
+<li>The domicile certificate must be there on or before 9 March 2027.</li>
+<li>The notice does not say clearly if one person may apply for both divisions. Ask JKSSB before you pay twice.</li>
+</ul>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online (from 8 February 2027)</td><td><a href="https://www.jkssb.nic.in" target="_blank" rel="nofollow noopener">jkssb.nic.in</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://jkssb.nic.in/Pdf/Advertisement_15OF2026_28122026.pdf" target="_blank" rel="nofollow noopener">Open PDF</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://www.jkssb.nic.in" target="_blank" rel="nofollow noopener">jkssb.nic.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Two more constable notices came out on the same day: <a href="/jobs/jkssb-constable-armed-sdrf-16-2026.html">1,111 posts in the Armed Police and SDRF</a> for Class 10, and <a href="/jobs/jkssb-constable-telecommunication-photographer-17-2026.html">187 Telecommunication and Photographer posts</a> for Class 12 with Science.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+
+<h3 style="font-size:22px;">1. Is Class 12 needed for the Executive Police?</h3>
+
+<p style="font-size:20px;line-height:1.9;">No. The notice asks only for Matriculation, which is Class 10.</p>
+
+<h3 style="font-size:22px;">2. Can a candidate from Punjab or Himachal apply?</h3>
+
+<p style="font-size:20px;line-height:1.9;">No. You must have the domicile of the Union Territory of Jammu and Kashmir.</p>
+
+<h3 style="font-size:22px;">3. Do I get marks for running fast?</h3>
+
+<p style="font-size:20px;line-height:1.9;">No. The race only has to be passed. The written exam makes the merit.</p>
+
+<h3 style="font-size:22px;">4. Does an NCC certificate help?</h3>
+
+<p style="font-size:20px;line-height:1.9;">Yes. An NCC "C" certificate adds 5 percent of the maximum marks, "B" adds 3 percent and "A" adds 2 percent.</p>
+
+<p style="font-size:20px;line-height:1.9;"><em>Source: JKSSB Advertisement Notification No. 15 of 2026, dated 28 December 2026. Dates can be extended and the number of posts can change, so look at jkssb.nic.in before you fill in the form.</em></p>
+`;
+JOB_CONTENT["jkssb-constable-armed-sdrf-16-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-29">Published: 29 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Nine out of ten posts in this notice are in the Armed Police. The other 113 are in the <strong>SDRF</strong>, the force that is called when there is a flood, a landslide or an avalanche. If you like the second kind of work, the new JKSSB notice is worth a careful look.</p>
+
+<p style="font-size:20px;line-height:1.9;">Together these are <strong>1,111 constable posts</strong> in Jammu and Kashmir for people who have passed Class 10. The form can be filled in from <strong>15 February to 16 March 2027</strong>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Recruiting Body</th><td>Jammu and Kashmir Services Selection Board (JKSSB)</td></tr>
+<tr><th>Posts</th><td>Constable (Armed) 998, Constable (SDRF) 113</td></tr>
+<tr><th>Cadre</th><td>UT cadre</td></tr>
+<tr><th>Advertisement No.</th><td>16 of 2026</td></tr>
+<tr><th>Qualification</th><td>Matriculation (Class 10)</td></tr>
+<tr><th>Form Opens</th><td>15 February 2027</td></tr>
+<tr><th>Last Date</th><td><strong>16 March 2027</strong></td></tr>
+<tr><th>Pay</th><td>Level 2, Rs. 19,900 to 63,200</td></tr>
+<tr><th>Fee</th><td>Rs. 700, or Rs. 600 for SC, ST-1, ST-2 and EWS</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Armed Police or SDRF: The Seats</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Armed (Item 347)</th><th>SDRF (Item 348)</th></tr>
+<tr><td>Open Merit</td><td>399</td><td>46</td></tr>
+<tr><td>SC</td><td>80</td><td>9</td></tr>
+<tr><td>ST-1</td><td>100</td><td>11</td></tr>
+<tr><td>ST-2</td><td>100</td><td>11</td></tr>
+<tr><td>OBC</td><td>80</td><td>9</td></tr>
+<tr><td>ALC/IB</td><td>40</td><td>5</td></tr>
+<tr><td>RBA</td><td>100</td><td>11</td></tr>
+<tr><td>EWS</td><td>99</td><td>11</td></tr>
+<tr><td>Total</td><td>998</td><td>113</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">UT cadre means that the seats are not split between Jammu and Kashmir. In the notice for the Executive Police, which came out on the same day, they are.</p>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You have a J&amp;K domicile, a Class 10 certificate, and you are fit enough to train for a timed race.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> The form for this post closes later than the other two, but the written exam is hard to prepare for in a hurry. JKSSB has not given the syllabus yet.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Am I Too Old? Six Examples</h2>
+
+<p style="font-size:20px;line-height:1.9;">The age is counted on <strong>1 January 2026</strong>, not on the day you fill in the form. Many people get this wrong, so here are six made-up candidates:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Candidate</th><th>Born</th><th>Can Apply?</th></tr>
+<tr><td>Open Merit</td><td>15 March 1998</td><td>Yes</td></tr>
+<tr><td>SC</td><td>20 December 1997</td><td>No, 12 days too old</td></tr>
+<tr><td>OBC</td><td>1 January 2008</td><td>Yes, exactly 18</td></tr>
+<tr><td>EWS</td><td>10 February 2008</td><td>No, too young</td></tr>
+<tr><td>Police staff in service</td><td>5 June 1996</td><td>Yes, limit is 30</td></tr>
+<tr><td>SPO</td><td>2 August 1987</td><td>Yes, limit is 40</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Former Agniveers get three years more than the normal limit of 28. Ex-servicemen first take away the years they served. If the age that is left is not more than 3 years above the limit, they are in.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Seats Kept for Special Groups</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Women: 15 percent</li>
+<li>Special Police Officers (SPO): 15 percent</li>
+<li>Former Agniveers: 10 percent</li>
+<li>VHG members: 4 percent</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">These shares are inside the category seats of the table above. They are not extra posts.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">From the Exam Hall to the Uniform</h2>
+
+<p style="font-size:20px;line-height:1.9;">First there is a written exam with objective questions, in English only. Each wrong answer costs a quarter of the marks of that question, so a blind guess can hurt you. The merit is made here.</p>
+
+<p style="font-size:20px;line-height:1.9;">Then six candidates are called for each vacancy, category by category. For the SDRF this is a small group: 46 Open Merit seats mean 276 calls, and 9 SC seats mean 54. For the Armed Police it is 2,394 calls in Open Merit.</p>
+
+<p style="font-size:20px;line-height:1.9;">On the ground you must pass these tests. They give no marks:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Test</th><th>Men</th><th>Women</th></tr>
+<tr><td>Height</td><td>At least 5 ft 6 in</td><td>At least 5 ft 2 in</td></tr>
+<tr><td>Chest</td><td>32 in, and 33.5 in expanded</td><td>Not asked</td></tr>
+<tr><td>Long race</td><td>1,600 m, 6 min 30 sec</td><td>1,000 m, 6 min 30 sec</td></tr>
+<tr><td>Strength</td><td>20 push-ups</td><td>Shot put 4 kg, 14.5 ft, 3 tries</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">For ex-servicemen between 30 and 40 years the race time is 7 minutes 30 seconds, and men do 16 push-ups. Above 40 it is 8 minutes 30 seconds and 12 push-ups. Women in these two groups throw the shot 12.5 feet and 10.5 feet.</p>
+
+<p style="font-size:20px;line-height:1.9;">At the end come the document check and the medical examination.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Fill in the Form</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Wait for 15 February 2027, then open jkssb.nic.in. JKSSB will put the online steps there.</li>
+<li>Pick the item: 347 for Armed, 348 for SDRF. One item takes only one form from you.</li>
+<li>If you choose more than one item, think about the order. The notice says that posts are given by merit and by your preference, and you cannot change the preference later.</li>
+<li>Upload a live photo, your signature (10 to 20 KB) and the certificates (PDF, up to 200 KB each).</li>
+<li>Pay by net banking or card, and save the printout.</li>
+</ol>
+
+<div style="background:#fff4f0;border-left:4px solid #c0392b;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#a93226;margin-top:0;">Do Not Lose Your Place for These Reasons</h3>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Your domicile certificate is dated after 16 March 2027.</li>
+<li>Your category certificate was not uploaded.</li>
+<li>The spelling of your name is not the same as in the Class 10 certificate.</li>
+<li>You are a person with benchmark disability. The notice says that these posts are not open to you.</li>
+</ul>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Papers for the Document Check</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Class 10 certificate</li>
+<li>J&amp;K domicile certificate</li>
+<li>Category certificate, if you use one</li>
+<li>Photo ID and two passport photos</li>
+<li>Printout of the online form</li>
+<li>For staff in service: a certificate through the head of the department</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online (from 15 February 2027)</td><td><a href="https://www.jkssb.nic.in" target="_blank" rel="nofollow noopener">jkssb.nic.in</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://jkssb.nic.in/Pdf/Advertisement_16OF2026_28122026.pdf" target="_blank" rel="nofollow noopener">Open PDF</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://www.jkssb.nic.in" target="_blank" rel="nofollow noopener">jkssb.nic.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Want to stay in your own division? See the <a href="/jobs/jkssb-constable-executive-police-15-2026.html">1,346 Executive Police posts</a>. Graduates can also look at the <a href="/jobs/jkssb-sub-inspector-14-2026.html">274 Sub Inspector posts</a>, where the form closes on 20 February 2027.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+
+<h3 style="font-size:22px;">1. Is there a separate exam for the SDRF?</h3>
+
+<p style="font-size:20px;line-height:1.9;">The notice does not say so. It names one kind of written exam, and it will give the date and the syllabus later.</p>
+
+<h3 style="font-size:22px;">2. Is swimming or rescue experience needed for the SDRF?</h3>
+
+<p style="font-size:20px;line-height:1.9;">No. The notice asks for no experience, only for Class 10 and the physical tests.</p>
+
+<h3 style="font-size:22px;">3. Is the fee returned if I miss the exam?</h3>
+
+<p style="font-size:20px;line-height:1.9;">No. JKSSB does not return the fee in any case.</p>
+
+<h3 style="font-size:22px;">4. How much is the pay at the start?</h3>
+
+<p style="font-size:20px;line-height:1.9;">Pay Level 2 begins at Rs. 19,900 a month as basic pay. Allowances are paid by the rules of the government.</p>
+
+<p style="font-size:20px;line-height:1.9;"><em>Source: JKSSB Advertisement Notification No. 16 of 2026, dated 28 December 2026. Dates can be extended and the number of posts can change, so look at jkssb.nic.in before you fill in the form.</em></p>
+`;
+JOB_CONTENT["jkssb-constable-telecommunication-photographer-17-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-29">Published: 29 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Science in Class 12 opens a smaller and quieter door into the J&amp;K Police. While thousands will fill in the form for the big constable notices, this one has <strong>179 Telecommunication posts and 8 Photographer posts</strong>, and only people with 10+2 in Science can apply.</p>
+
+<p style="font-size:20px;line-height:1.9;">It is also the first of the three new constable forms to open: <strong>30 January 2027</strong>. The last date is <strong>28 February 2027</strong>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Recruiting Body</th><td>Jammu and Kashmir Services Selection Board (JKSSB)</td></tr>
+<tr><th>Posts</th><td>Constable (Telecommunication) 179, Constable (Photographer) 8</td></tr>
+<tr><th>Advertisement No.</th><td>17 of 2026</td></tr>
+<tr><th>Cadre</th><td>UT cadre</td></tr>
+<tr><th>Form Opens</th><td>30 January 2027</td></tr>
+<tr><th>Last Date</th><td><strong>28 February 2027</strong></td></tr>
+<tr><th>Age</th><td>18 to 28 years on 1 January 2026</td></tr>
+<tr><th>Pay</th><td>Level 2, Rs. 19,900 to 63,200</td></tr>
+<tr><th>Fee</th><td>Rs. 700. SC, ST-1, ST-2, EWS: Rs. 600</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">This Is Not the Exam of 30 December</h2>
+
+<p style="font-size:20px;line-height:1.9;">JKSSB also holds an exam for Constable (Photographer) on 30 December 2026. That exam belongs to an older notice, and its <a href="/admit-card/jkssb-constable-photographer-admit-card-2026.html">admit card is already out</a>. If you applied then, that card is for you. The 8 Photographer posts here are new, and they need a new form.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Which of the Two Posts Can You Apply For?</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>What You Have</th><th>Telecommunication</th><th>Photographer</th></tr>
+<tr><td>12th with Science</td><td>Yes</td><td>Not enough</td></tr>
+<tr><td>12th Science and 6-month computer course</td><td>Yes</td><td>Not enough</td></tr>
+<tr><td>12th Science, computer course and 2 years of photo or video work</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>12th Arts or Commerce</td><td>No</td><td>No</td></tr>
+<tr><td>Class 10 only</td><td>No</td><td>No</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">For the Photographer post the details matter. The computer course must be from an institute that the UT or the Central Government has registered or recognised. The two years of work with a digital camera must also be from a recognised institute. A friend's wedding album or your own social media page will not prove this, so ask your institute for a proper certificate now.</p>
+
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You passed Class 12 with Science, you have a J&amp;K domicile, and you were born between 1 January 1998 and 1 January 2008.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> Eight Photographer posts are very few, and in ALC/IB and EWS there is none. If you can apply for Telecommunication too, look at both.</p>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Seats by Category</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Telecom (Item 349)</th><th>Photographer (Item 350)</th></tr>
+<tr><td>Open Merit</td><td>71</td><td>3</td></tr>
+<tr><td>ST-1</td><td>18</td><td>1</td></tr>
+<tr><td>ST-2</td><td>18</td><td>1</td></tr>
+<tr><td>RBA</td><td>18</td><td>1</td></tr>
+<tr><td>EWS</td><td>18</td><td>0</td></tr>
+<tr><td>OBC</td><td>15</td><td>1</td></tr>
+<tr><td>SC</td><td>14</td><td>1</td></tr>
+<tr><td>ALC/IB</td><td>7</td><td>0</td></tr>
+<tr><td>Total</td><td>179</td><td>8</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Six candidates are called to the physical test for each seat. For the Photographer post that is only 48 people in all of Jammu and Kashmir. For Telecommunication it is 1,074.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">A Police Post, So There Is a Race Too</h2>
+
+<p style="font-size:20px;line-height:1.9;">Some people think that a technical constable does not have to run. This notice says something else. The tests are the same as for the other constables:</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Men:</strong> height 5 feet 6 inches, chest 32 inches and 33.5 inches expanded, 1,600 metres in 6 minutes 30 seconds, and 20 push-ups.</li>
+<li><strong>Women:</strong> height 5 feet 2 inches, 1,000 metres in 6 minutes 30 seconds, and a 4 kg shot put to 14.5 feet in three attempts.</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">You only have to pass. Before that comes the written exam, and there the merit is made. It has objective questions in English, and a wrong answer takes away one-fourth of the marks of the question. The notice does not yet name the subjects, so do not buy a book that promises the "exact syllabus".</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Is a Guess Worth It? A Small Sum</h2>
+
+<p style="font-size:20px;line-height:1.9;">Suppose a question has four choices and one mark. Of four blind guesses, one is right on average: plus 1. Three are wrong: minus 0.75. You gain almost nothing. If you can rule out two choices, two guesses bring one right and one wrong: plus 0.75. So guess only when you can cross out at least one or two answers. The number of choices is our example, not a fact from the notice.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age: Who Gets More Years?</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>Upper Limit</th></tr>
+<tr><td>Open Merit, SC, ST, OBC, RBA, ALC/IB, EWS</td><td>28 years</td></tr>
+<tr><td>Police staff in service</td><td>30 years</td></tr>
+<tr><td>Former Agniveers</td><td>3 years more than the normal limit</td></tr>
+<tr><td>SPO and VHG</td><td>40 years</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Steps for the Form</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>From 30 January 2027, open jkssb.nic.in.</li>
+<li>Use item 349 for Telecommunication and item 350 for Photographer. Send one form for an item, not two.</li>
+<li>Type your details as they stand in the Class 10 certificate.</li>
+<li>Add the live photo, the signature of 10 to 20 KB and the certificates as PDF files of at most 200 KB.</li>
+<li>Pay Rs. 700 or Rs. 600 online and print the form.</li>
+</ol>
+
+<div style="background:#fff4f0;border-left:4px solid #c0392b;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#a93226;margin-top:0;">Certificates That Must Be Ready by 28 February 2027</h3>
+<ul style="font-size:18px;line-height:1.8;">
+<li>J&amp;K domicile certificate</li>
+<li>Class 12 certificate that shows Science</li>
+<li>Category certificate, if you claim a category</li>
+<li>For the Photographer post: the computer course and the two years of work</li>
+</ul>
+</div>
+
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Apply Online (from 30 January 2027)</td><td><a href="https://www.jkssb.nic.in" target="_blank" rel="nofollow noopener">jkssb.nic.in</a></td></tr>
+<tr><td>Official Notification</td><td><a href="https://jkssb.nic.in/Pdf/Advertisement_17OF2026_28122026.pdf" target="_blank" rel="nofollow noopener">Open PDF</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://www.jkssb.nic.in" target="_blank" rel="nofollow noopener">jkssb.nic.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">No Science in Class 12? With Class 10 you can apply for the <a href="/jobs/jkssb-constable-executive-police-15-2026.html">1,346 Executive Police posts</a> or the <a href="/jobs/jkssb-constable-armed-sdrf-16-2026.html">1,111 Armed Police and SDRF posts</a>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+
+<h3 style="font-size:22px;">1. Do I need a diploma in electronics for Telecommunication?</h3>
+
+<p style="font-size:20px;line-height:1.9;">No. The notice asks only for 10+2 with Science.</p>
+
+<h3 style="font-size:22px;">2. Can I apply if my computer course ends in March 2027?</h3>
+
+<p style="font-size:20px;line-height:1.9;">Not for the Photographer post. The certificates must be valid on or before 28 February 2027.</p>
+
+<h3 style="font-size:22px;">3. Is there a practical camera test?</h3>
+
+<p style="font-size:20px;line-height:1.9;">The notice names a written exam, two physical tests, the document check and a medical examination. It does not name a camera test.</p>
+
+<h3 style="font-size:22px;">4. Can persons with disabilities apply?</h3>
+
+<p style="font-size:20px;line-height:1.9;">No. The notice says that persons with benchmark disabilities are not eligible for these posts.</p>
+
+<p style="font-size:20px;line-height:1.9;"><em>Source: JKSSB Advertisement Notification No. 17 of 2026, dated 28 December 2026. Dates can be extended and the number of posts can change, so look at jkssb.nic.in before you fill in the form.</em></p>
+`;
 JOB_CONTENT["kptcl-junior-powerman-station-attendant-2027"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-29">Published: 29 December 2026</time>
