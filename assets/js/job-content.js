@@ -7,8 +7,6 @@ JOB_CONTENT["krfb-kerala-site-supervisor-project-engineer-2027"] = `
 
 <p style="font-size:20px;line-height:1.9;">Kerala Road Fund Board (KRFB) wants <strong>241 civil engineers and diploma holders</strong> to look after its road works: 166 Site Supervisors and 75 Project Engineers. The form opened today, 30 December 2026, at 10 AM and closes on <strong>15 January 2027 at 5:00 PM</strong>.</p>
 
-<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
-
 <h2 style="font-size:36px;margin-top:40px;">The Two Posts Side by Side</h2>
 
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
@@ -25,11 +23,11 @@ JOB_CONTENT["krfb-kerala-site-supervisor-project-engineer-2027"] = `
 
 <p style="font-size:20px;line-height:1.9;">With a degree in Civil you fit both. The Project Engineer earns Rs. 17,000 more each month, which makes Rs. 2,04,000 in the contract year. But the Site Supervisor has more than twice as many posts, and there you also compete with diploma holders.</p>
 
-<p style="font-size:20px;line-height:1.9;">The report does not say whether one person may apply for both posts, or whether two fees are due. Look for this point in the notice before you pay. If only one is allowed, let your site experience decide: two years on a road or bridge site speak for Project Engineer.</p>
+<p style="font-size:20px;line-height:1.9;">The notice does not say whether one person may apply for both posts, or whether two fees are due. Ask the help desk before you pay twice. If you choose only one, let your site experience decide: two years on a road or bridge site speak for Project Engineer.</p>
 
 <h2 style="font-size:36px;margin-top:40px;">Is Experience Needed?</h2>
 
-<p style="font-size:20px;line-height:1.9;">It is not reported as a must. People with <strong>two years of work after the qualification</strong> in government, public sector or private infrastructure or transport projects are preferred. The years count until 30 December 2026. Freshers can apply, but should know that they stand behind experienced people when the list is made.</p>
+<p style="font-size:20px;line-height:1.9;">No. People with <strong>two years of work after the qualification</strong> in government, public sector or private infrastructure or transport projects are preferred. The years count until 30 December 2026. Freshers can apply, but should know that they stand behind experienced people when the list is made.</p>
 
 <p style="font-size:20px;line-height:1.9;">Read this before you upload anything as proof of experience:</p>
 
@@ -46,7 +44,7 @@ JOB_CONTENT["krfb-kerala-site-supervisor-project-engineer-2027"] = `
 <h2 style="font-size:36px;margin-top:40px;">Age and Fee</h2>
 
 <ul style="font-size:18px;line-height:1.8;">
-<li>Not older than <strong>50 years</strong> on 30 December 2026. No relaxation is reported for any group.</li>
+<li>Not older than <strong>50 years</strong> on 30 December 2026. The notice says nothing about more years for any group.</li>
 <li>General category: <strong>Rs. 500</strong></li>
 <li>SC and ST: <strong>Rs. 250</strong></li>
 <li>The bank may add its own charge. The fee does not come back.</li>
@@ -76,6 +74,8 @@ JOB_CONTENT["krfb-kerala-site-supervisor-project-engineer-2027"] = `
 
 <p style="font-size:20px;line-height:1.9;">Questions are answered on 0471 2320101, Monday to Friday, 10 AM to 5 PM.</p>
 
+<p style="font-size:20px;line-height:1.9;">Three things are not in the notice at all: the place of work, the travel money and a possible second year. If you live outside Kerala, ask the help desk about the place of work before you pay the fee, because the board works on roads in the whole state.</p>
+
 <h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
 <tr><th>Purpose</th><th>Link</th></tr>
@@ -83,7 +83,7 @@ JOB_CONTENT["krfb-kerala-site-supervisor-project-engineer-2027"] = `
 <tr><td>Official notice</td><td><a href="https://cmd.kerala.gov.in/wp-content/uploads/2026/12/Notification-KRFB.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
 </table>
 
-<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 30 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+<p style="font-size:20px;line-height:1.9;"><em>Checked against the official notice on 30 December 2026. The official notice is final.</em></p>
 `;
 JOB_CONTENT["rrc-ser-act-apprentice-3565-2027"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
@@ -667,8 +667,6 @@ JOB_CONTENT["iit-kharagpur-junior-executive-78-2027"] = `
 
 <p style="font-size:20px;line-height:1.9;">The word "Junior" is misleading. Every post asks for <strong>three years of work</strong> after the course, so this is not a list for people who finished college last summer. Apply online by 29 January 2027.</p>
 
-<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
-
 <h2 style="font-size:36px;margin-top:40px;">The Four Posts Side by Side</h2>
 
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
@@ -705,9 +703,22 @@ JOB_CONTENT["iit-kharagpur-junior-executive-78-2027"] = `
 
 <p style="font-size:20px;line-height:1.9;">An example: 20 months in a college office and 14 months in a company office make 34 months. That is two months short. Do not round up; the papers are checked later. If your old employer gave you only a one-line letter, ask for a better one now. Our guide on the <a href="/guide/experience-certificate-kaise-banvayein.html">experience certificate</a> shows what must be in it.</p>
 
+<h2 style="font-size:36px;margin-top:40px;">What the Experience Letter Must Show</h2>
+
+<p style="font-size:20px;line-height:1.9;">The notice is strict here. The letter has to be on the letterhead of the employer and must have all of these points:</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Date of issue</li>
+<li>The exact period of your work</li>
+<li>Your salary</li>
+<li>Name and post of the person who signs, with signature and stamp</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">A letter without the salary is the usual weak point. The institute may relax the experience only in exceptional cases, or for people who already hold a similar post in a centrally funded institute or university. Do not count on it.</p>
+
 <h2 style="font-size:36px;margin-top:40px;">Age and Fee</h2>
 
-<p style="font-size:20px;line-height:1.9;">The upper age is 30 years, counted on the last day of the form, 29 January 2027. Reserved groups get more years under the rules of the central government.</p>
+<p style="font-size:20px;line-height:1.9;">The notice says "preferably 30 years", counted on the last day of the form, 29 January 2027. Reserved groups get more years under the rules of the central government.</p>
 
 <p style="font-size:20px;line-height:1.9;">The fee is Rs. 500. Women, SC, ST and PwD candidates pay Rs. 250. It is not paid back.</p>
 
@@ -720,7 +731,18 @@ JOB_CONTENT["iit-kharagpur-junior-executive-78-2027"] = `
 <li>Check of the original papers</li>
 </ol>
 
-<p style="font-size:20px;line-height:1.9;">The first step is done from your uploads alone. A missing experience letter can therefore end your chance before any exam. The invitation comes only by email.</p>
+<p style="font-size:20px;line-height:1.9;">The first step is done from your uploads alone. A missing experience letter can therefore end your chance before any exam. All letters come by email, and only as many people are called as the institute needs.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Dates on Your Category Certificates</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Certificate</th><th>Rule</th></tr>
+<tr><td>OBC (non-creamy layer)</td><td>Issued on or after 1 April 2026, not later than the last day of the form</td></tr>
+<tr><td>EWS</td><td>For the income of 2025-26, issued on or after 1 April 2026</td></tr>
+<tr><td>Disability</td><td>Must show the percentage</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">An OBC certificate from 2025 does not help you here, even if the income of your family has not changed. If you need a new one, apply this week, because the form closes on 29 January.</p>
 
 <h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
 
@@ -731,9 +753,11 @@ JOB_CONTENT["iit-kharagpur-junior-executive-78-2027"] = `
 <li>Print the form for yourself. No paper is sent to Kharagpur.</li>
 </ol>
 
-<p style="font-size:20px;line-height:1.9;">Government staff need a no-objection letter and a vigilance clearance from their office.</p>
+<p style="font-size:20px;line-height:1.9;">Government staff need a no-objection letter and a vigilance clearance from their office. They can upload both now or bring them to the test.</p>
 
 <p style="font-size:20px;line-height:1.9;">One portal writes "offline" at the top of its page. Its own text, and the steps it gives, say online only. Trust the page of the institute.</p>
+
+<p style="font-size:20px;line-height:1.9;">The form does not work? Write to <strong>erp.nonfacrec@iitkgp.ac.in</strong>. The fee is never paid back and cannot be kept for another post, so check the post and the category before you pay.</p>
 
 <h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
 
@@ -745,7 +769,7 @@ JOB_CONTENT["iit-kharagpur-junior-executive-78-2027"] = `
 
 <p style="font-size:20px;line-height:1.9;">The institute also has a second open form, for a <a href="/jobs/iit-kharagpur-security-inspector-officer-2027.html">Security Inspector and Assistant Security Officer</a>, until 16 January.</p>
 
-<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 30 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+<p style="font-size:20px;line-height:1.9;"><em>Checked against the official notice on 30 December 2026. The official notice is final.</em></p>
 
 `;
 JOB_CONTENT["karnataka-motor-vehicle-inspector-84-2027"] = `
@@ -2884,8 +2908,6 @@ JOB_CONTENT["bel-chennai-apprentice-walk-in-2027"] = `
 
 <p style="font-size:20px;line-height:1.9;">Only candidates from <strong>Tamil Nadu and Puducherry</strong> can take part.</p>
 
-<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
-
 <h2 style="font-size:36px;margin-top:40px;">On Which Day Must You Come?</h2>
 
 <p style="font-size:20px;line-height:1.9;">The day depends on your subject. Do not mix them up, because each group is called only for its own day.</p>
@@ -2924,7 +2946,7 @@ JOB_CONTENT["bel-chennai-apprentice-walk-in-2027"] = `
 <li>You have no higher degree. A B.E. holder with M.E. cannot apply</li>
 </ul>
 
-<p style="font-size:20px;line-height:1.9;">The subject on your certificate must be the same as in the table. With a similar name, for example Mechatronics in place of Mechanical, call the office before you travel: 044-2233 8135.</p>
+<p style="font-size:20px;line-height:1.9;">The subject on your certificate must be the same as in the table. With a similar name, for example Mechatronics in place of Mechanical, you are not eligible: the notice does not accept equivalent subjects, integrated degrees, minor degrees or double specialisations. Questions: 044-2233 8135 or 8136.</p>
 
 <h2 style="font-size:36px;margin-top:40px;">Registration Comes Before the Bus</h2>
 
@@ -2938,6 +2960,12 @@ JOB_CONTENT["bel-chennai-apprentice-walk-in-2027"] = `
 <li>Travel so that you are at the gate before 9:30 AM.</li>
 </ol>
 
+<h2 style="font-size:36px;margin-top:40px;">Dates on the Certificates</h2>
+
+<p style="font-size:20px;line-height:1.9;">An old community certificate is a common reason for trouble at the table. For OBC (non-creamy layer) the certificate must be from 1 April 2026 or later. For EWS it must be for 2026-27. A disability certificate needs 40 percent or more from a Medical Board. If your college gives CGPA, bring the paper that shows how it is changed into percent.</p>
+
+<p style="font-size:20px;line-height:1.9;">Bring the PAN card as well as the Aadhaar card.</p>
+
 <h2 style="font-size:36px;margin-top:40px;">How People Are Chosen</h2>
 
 <p style="font-size:20px;line-height:1.9;">The percentage in your degree or diploma decides. It is called a walk-in, but do not expect an answer on the same day: selected people are told by email, and the list comes on the BEL website. So write your email address clearly on the form.</p>
@@ -2946,7 +2974,7 @@ JOB_CONTENT["bel-chennai-apprentice-walk-in-2027"] = `
 
 <h2 style="font-size:36px;margin-top:40px;">What to Expect on the Day</h2>
 
-<p style="font-size:20px;line-height:1.9;">Bags, phones and calculators cannot be taken inside. Leave them at home or with a friend, and carry a pen and some cash for the canteen. BEL pays no travel money and gives no room. We found no fee for this walk-in.</p>
+<p style="font-size:20px;line-height:1.9;">Bags, <strong>cash</strong>, phones and calculators cannot be taken inside. Leave them with a friend outside, and carry only your folder and a pen. The canteen is not free, so eat before you come. BEL pays no travel money and gives no room. We found no fee for this walk-in.</p>
 
 <h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
 
@@ -2957,7 +2985,7 @@ JOB_CONTENT["bel-chennai-apprentice-walk-in-2027"] = `
 <tr><td>Website of BEL</td><td><a href="https://bel-india.in/job-notifications/" target="_blank" rel="nofollow noopener">bel-india.in</a></td></tr>
 </table>
 
-<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 29 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+<p style="font-size:20px;line-height:1.9;"><em>Checked against the official notice on 30 December 2026. The official notice is final.</em></p>
 `;
 
 JOB_CONTENT["gpssb-statistical-assistant-research-assistant-2026"] = `
@@ -4821,8 +4849,6 @@ JOB_CONTENT["nalco-manager-deputy-manager-2027"] = `
 
 <p style="font-size:20px;line-height:1.9;">The form opens on 30 December 2026 at 10 AM and closes on <strong>19 January 2027 at 5 PM</strong>. The fee must be paid by 4 PM on that day.</p>
 
-<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
-
 <h2 style="font-size:36px;margin-top:40px;">The Posts</h2>
 
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
@@ -4851,7 +4877,21 @@ JOB_CONTENT["nalco-manager-deputy-manager-2027"] = `
 <tr><td>DGM</td><td>17 years</td><td>48</td><td>Rs. 1,20,000</td></tr>
 </table>
 
-<p style="font-size:20px;line-height:1.9;">SC and ST get 5 years more, OBC 3 years, persons with disability 10 or more. Everything is counted on 19 January 2027.</p>
+<p style="font-size:20px;line-height:1.9;">SC and ST get 5 years more and OBC 3 years, if there is a seat for them. Persons with disability get 10, 13 or 15 years, by category. Nobody may be older than 56. Everything is counted on 19 January 2027.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Pay Rule That Stops Many People</h2>
+
+<p style="font-size:20px;line-height:1.9;">Years of work alone are not enough. The notice also looks at your present position:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Private company: yearly CTC at least</th></tr>
+<tr><td>Deputy Manager</td><td>Rs. 15.57 lakh</td></tr>
+<tr><td>Manager</td><td>Rs. 23.63 lakh</td></tr>
+<tr><td>Senior Manager</td><td>Rs. 27.55 lakh</td></tr>
+<tr><td>DGM</td><td>Rs. 35.90 lakh</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">From a government office or PSU you need <strong>2 years in the next lower pay scale</strong> instead. An example: a chemical engineer with 9 years in a private plant and a CTC of Rs. 18 lakh has enough years for Manager, but not the pay. He fits Deputy Manager, if he is not older than 35. Check this line first, before you collect any papers.</p>
 
 <h2 style="font-size:36px;margin-top:40px;">Special Certificates</h2>
 
@@ -4862,15 +4902,17 @@ JOB_CONTENT["nalco-manager-deputy-manager-2027"] = `
 <li><strong>HR:</strong> two-year PG degree or diploma in HR or a related subject</li>
 </ul>
 
-<h2 style="font-size:36px;margin-top:40px;">Your Papers Decide</h2>
+<p style="font-size:20px;line-height:1.9;">In the degree no minimum percentage is named. For DGM the marks count when the short list is made.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Which Papers to Collect</h2>
 
 <p style="font-size:20px;line-height:1.9;">You should be in a job when you apply. The company compares your grade and your pay with its own grades. Keep ready:</p>
 
 <ul style="font-size:18px;line-height:1.8;">
 <li>The last three pay slips, signed by yourself</li>
-<li>A pay statement from your employer</li>
+<li>If your pay is not on a government or PSU scale: every part of your pay, certified by the employer</li>
 <li>Experience letters with dates and grade for each job</li>
-<li>Income tax returns, if your company is private</li>
+<li>Papers of your present employer or your yearly income tax return</li>
 <li>For government and PSU staff: the application through the office, or a no-objection certificate</li>
 </ul>
 
@@ -4886,9 +4928,15 @@ JOB_CONTENT["nalco-manager-deputy-manager-2027"] = `
 
 <p style="font-size:20px;line-height:1.9;">About ten people for each post are called to the interview. You may apply for <strong>one post only</strong>, so choose the one where your experience fits the text of the notice best.</p>
 
+<p style="font-size:20px;line-height:1.9;">To pass the test or the interview you need 50% in the open category, 40% as SC, ST, OBC or open category with a disability, and 30% as SC, ST or OBC with a disability. The notice gives neither the number of questions nor the subjects of the test, so do not trust a "NALCO pattern" from a website.</p>
+
+<p style="font-size:20px;line-height:1.9;">For the interview the company pays the train in second class AC, for DGM an economy flight. For the written test only SC, ST and disabled candidates get their travel money back.</p>
+
 <h2 style="font-size:36px;margin-top:40px;">Fee</h2>
 
 <p style="font-size:20px;line-height:1.9;">Rs. 1,000 for general, OBC and EWS, Rs. 500 for SC, ST and PwBD, through SBI Collect. Note the reference number for the form.</p>
+
+<p style="font-size:20px;line-height:1.9;">Three seats are kept for persons with disability: one each in Civil (Manager), Materials and Chemical (both Deputy Manager). A medical test by the company comes before you join.</p>
 
 <h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
@@ -4898,7 +4946,7 @@ JOB_CONTENT["nalco-manager-deputy-manager-2027"] = `
 <tr><td>Official website</td><td><a href="https://nalcoindia.com" target="_blank" rel="nofollow noopener">nalcoindia.com</a></td></tr>
 </table>
 
-<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 28 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+<p style="font-size:20px;line-height:1.9;"><em>Checked against the official notice on 30 December 2026. The official notice is final.</em></p>
 `;
 JOB_CONTENT["bisag-n-young-professional-2027"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
@@ -4966,20 +5014,31 @@ JOB_CONTENT["goa-samagra-shiksha-contract-teacher-2027"] = `
 
 <p style="font-size:20px;line-height:1.9;">Samagra Shiksha Goa is looking for <strong>94 contract teachers for the youngest classes</strong> and 6 other people. There is no online form and no written exam. You go to the walk-in interview with your papers.</p>
 
-<p style="font-size:20px;line-height:1.9;">The interviews are <strong>from 4 to 8 January 2027</strong> at the Directorate of Education, Alto Porvorim. Come at 9:30 AM. After 11:00 AM nobody is accepted.</p>
-
-<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+<p style="font-size:20px;line-height:1.9;">The interviews are <strong>from 4 to 8 January 2027</strong> at the Directorate of Education, Alto Porvorim. They start at 9:30 AM, and you should be there half an hour before. After 11:00 AM nobody is accepted.</p>
 
 <h2 style="font-size:36px;margin-top:40px;">Which Day Is Yours?</h2>
 
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
 <tr><th>Date</th><th>Who</th></tr>
 <tr><td>4, 5 and 6 January</td><td>Contract Teachers. The day depends on the block</td></tr>
-<tr><td>7 January</td><td>Block Resource Person, Cluster Resource Person, Technical Assistant</td></tr>
-<tr><td>8 January</td><td>Accountant, Physical Education Teacher</td></tr>
+<tr><td>7 January</td><td>Block Resource Person; also reported for Cluster Resource Person and Technical Assistant</td></tr>
+<tr><td>8 January</td><td>Accountant; also reported for the Physical Education Teacher</td></tr>
 </table>
 
-<p style="font-size:20px;line-height:1.9;">The list of blocks and days is in the notice. Look there first, so that you do not make the trip on the wrong day.</p>
+<p style="font-size:20px;line-height:1.9;">The days for the Block Resource Person and the Accountant are from the notice. For the other three single posts we could not confirm the day in our copy, so look at the notice once more before you travel.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Teachers: Find Your Block</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Day</th><th>Blocks and seats</th></tr>
+<tr><td>Monday, 4 January</td><td>Sattari 16, Bicholim 10, Ponda 3, Mormugao 3</td></tr>
+<tr><td>Tuesday, 5 January</td><td>Canacona 16, Quepem 7, Tiswadi 4</td></tr>
+<tr><td>Wednesday, 6 January</td><td>Pernem 15, Bardez 11, Sanguem 6, Dharbandora 3</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Four blocks have more than half of all seats: Sattari, Canacona, Pernem and Bardez together 58 of 94. If you can teach in more than one block, look at these first. An example: somebody who lives in Mapusa is in Bardez, with 11 seats on Wednesday, and Pernem next door is called on the same day.</p>
+
+<p style="font-size:20px;line-height:1.9;">The two Block Resource Persons are for Bicholim and Canacona, the Cluster Resource Person is for Salcete. The Accountant and the Technical Assistant work in the State Project Office.</p>
 
 <h2 style="font-size:36px;margin-top:40px;">Posts, Pay and Seats</h2>
 
@@ -5007,6 +5066,8 @@ JOB_CONTENT["goa-samagra-shiksha-contract-teacher-2027"] = `
 
 <p style="font-size:20px;line-height:1.9;"><strong>Konkani is required for every post.</strong></p>
 
+<p style="font-size:20px;line-height:1.9;">Marathi is a plus for the foundational classes, but not a must. The Cluster Resource Person is the only post with an age in the notice: up to 60 years for new people and below 61 for retired teachers. For this post you need 12th with D.Ed. and two years of teaching, or a degree with B.Ed. and one year.</p>
+
 <h2 style="font-size:36px;margin-top:40px;">It Is a Short Contract</h2>
 
 <p style="font-size:20px;line-height:1.9;">The contract runs only <strong>until 31 March 2027</strong>, so less than three months. We know of nothing after that. It makes sense for teachers who live in Goa and need experience. Moving to Goa for it does not.</p>
@@ -5024,6 +5085,12 @@ JOB_CONTENT["goa-samagra-shiksha-contract-teacher-2027"] = `
 
 <p style="font-size:20px;line-height:1.9;">No travel money is paid.</p>
 
+<h2 style="font-size:36px;margin-top:40px;">Is the Trip Worth It?</h2>
+
+<p style="font-size:20px;line-height:1.9;">Count before you go. From the second week of January until 31 March a teacher gets about two and a half salaries, so roughly Rs. 50,000 in all. That is good for somebody who lives near the school. The second gain is the experience: many teacher posts ask for one year in a classroom, and these months count towards it if you get a proper letter at the end. Ask for this letter in March, not later.</p>
+
+<p style="font-size:20px;line-height:1.9;">Your folder also needs a valid residence certificate. The notice asks for it next to the Employment Exchange card.</p>
+
 <h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
 <tr><th>Purpose</th><th>Link</th></tr>
@@ -5032,7 +5099,7 @@ JOB_CONTENT["goa-samagra-shiksha-contract-teacher-2027"] = `
 <tr><td>Official website</td><td><a href="https://goa.gov.in" target="_blank" rel="nofollow noopener">goa.gov.in</a></td></tr>
 </table>
 
-<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 28 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+<p style="font-size:20px;line-height:1.9;"><em>Checked against the official notice on 30 December 2026. The official notice is final.</em></p>
 `;
 JOB_CONTENT["esic-hyderabad-senior-resident-faculty-2027"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
@@ -5324,8 +5391,6 @@ JOB_CONTENT["iim-mumbai-it-manager-executive-assistant-2027"] = `
 
 <p style="font-size:20px;line-height:1.9;">IIM Mumbai in Powai has <strong>9 posts, and 7 of them are for IT people</strong>. They are filled on contract or on deputation. The form closes on <strong>7 January 2027 at 5:00 PM</strong>.</p>
 
-<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
-
 <h2 style="font-size:36px;margin-top:40px;">The Posts</h2>
 
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
@@ -5337,7 +5402,7 @@ JOB_CONTENT["iim-mumbai-it-manager-executive-assistant-2027"] = `
 <tr><td>Manager (CDS)</td><td>1</td><td>10</td><td>45</td></tr>
 </table>
 
-<p style="font-size:20px;line-height:1.9;">Two of the posts are for OBC, the others are open to all.</p>
+<p style="font-size:20px;line-height:1.9;">One seat of Assistant Manager (IT, System Analyst) and one of Junior Assistant (IT) are for OBC. The other seven are open to all.</p>
 
 <h2 style="font-size:36px;margin-top:40px;">What Each Post Needs</h2>
 
@@ -5345,9 +5410,20 @@ JOB_CONTENT["iim-mumbai-it-manager-executive-assistant-2027"] = `
 <li><strong>Junior Assistant (IT):</strong> B.E., B.Tech, M.Sc, MCA, BCA or B.Sc in computers with 55%. Freshers with a degree are welcome. With a diploma you need 3 years of work</li>
 <li><strong>Assistant Manager (IT):</strong> B.E., B.Tech, M.Sc or MCA in computers or IT with 55%, and 1 year of IT administration</li>
 <li><strong>Software Developer:</strong> the same degrees and 1 year of Java or full-stack work; with BCA or B.Sc 2 years</li>
-<li><strong>Executive Assistant:</strong> PG degree with 55% and 4 years of office work. Typing and stenography help</li>
-<li><strong>Manager:</strong> MBA or PGDM with 60% and 10 years of work</li>
+<li><strong>Executive Assistant:</strong> PG degree in any subject with 55% and 4 years of office work at level 4 or equal. Typing and stenography help</li>
+<li><strong>Manager:</strong> MBA or PGDM with 60% and 10 years of administrative work, of these 5 years in level 7 or 7 years in level 6</li>
 </ul>
+
+<h2 style="font-size:36px;margin-top:40px;">What You Would Do All Day</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Assistant Manager (IT):</strong> servers, networks, the ERP and learning software, security, and the service contracts with outside companies</li>
+<li><strong>Software Developer:</strong> web applications in Java, Spring Boot and React, and the interfaces between them</li>
+<li><strong>Executive Assistant:</strong> letters, meetings, files and confidential notes in the office of the Director or the Chief Administrative Officer</li>
+<li><strong>Manager (CDS):</strong> the career office, with company contacts, internships and placements</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">The notice has no description for the Junior Assistant. An example for the choice: with an MCA and 14 months of server work you fit the four seats of System Analyst. With an MCA and 14 months of Java you fit only the one seat of Software Developer. With a fresh BCA of 55% the Junior Assistant is your post.</p>
 
 <h2 style="font-size:36px;margin-top:40px;">Contract or Deputation: Read This First</h2>
 
@@ -5355,11 +5431,23 @@ JOB_CONTENT["iim-mumbai-it-manager-executive-assistant-2027"] = `
 
 <h2 style="font-size:36px;margin-top:40px;">Fee</h2>
 
-<p style="font-size:20px;line-height:1.9;">Rs. 590 for each post. SC, ST and persons with disability pay nothing. You can apply for two posts at most. If you send three, only the first two count.</p>
+<p style="font-size:20px;line-height:1.9;">Rs. 590 for each application, and every post needs its own application. SC, ST and persons with disability pay nothing. You can apply for two posts at most. If you send three, only the first two count.</p>
 
 <h2 style="font-size:36px;margin-top:40px;">Selection</h2>
 
 <p style="font-size:20px;line-height:1.9;">A committee makes a short list. These people get a written test, a skill test or an interview. For IT posts prepare to show your work: a project on your laptop or on GitHub says more than a list of courses.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Five Mistakes That End Your Chance</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>You applied for a similar post at this institute within the last year. Then you cannot apply again now</li>
+<li>An OBC certificate for the creamy layer, or one that is no longer valid on 7 January</li>
+<li>Asking later to change the category. The institute does not do that</li>
+<li>Empty fields in the form. Incomplete forms are rejected</li>
+<li>Asking somebody to put in a word for you</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">The institute does not answer questions about whether you are eligible. Help with technical trouble comes from disc.website@iimmumbai.ac.in. For the interview bring the originals and one set of copies.</p>
 
 <h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
 
@@ -5368,7 +5456,7 @@ JOB_CONTENT["iim-mumbai-it-manager-executive-assistant-2027"] = `
 <li>Upload your certificates. The OBC certificate must be valid on 7 January.</li>
 <li>Pay and save the receipt.</li>
 <li>Government staff need a no-objection certificate.</li>
-<li>Agniveers also send a paper copy, which must arrive within 7 days after the last date.</li>
+<li>Agniveers also send a paper copy to the Chief Administrative Officer, IIM Mumbai, Near Vihar Lake Road, Powai, Mumbai 400087. It must arrive within 7 days after the last date.</li>
 </ol>
 
 <h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
@@ -5379,7 +5467,7 @@ JOB_CONTENT["iim-mumbai-it-manager-executive-assistant-2027"] = `
 <tr><td>Official website</td><td><a href="https://www.iimmumbai.ac.in" target="_blank" rel="nofollow noopener">iimmumbai.ac.in</a></td></tr>
 </table>
 
-<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 28 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+<p style="font-size:20px;line-height:1.9;"><em>Checked against the official notice on 30 December 2026. The official notice is final.</em></p>
 `;
 JOB_CONTENT["delhi-university-technical-laboratory-assistant-328"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
