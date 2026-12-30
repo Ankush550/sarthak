@@ -92,6 +92,15 @@ function shareBox(t, x, url) {
 <div><strong>Get new jobs free on your phone</strong><p class="follow">${G.followLinks()}</p></div></div>`;
 }
 
+// Books box with Amazon affiliate links (data/affiliate-books.json). No tag, no box; closed jobs get none.
+const BOOKS = JSON.parse(read('data/affiliate-books.json')), BOOK_TAG = process.env.AFFILIATE_TAG || BOOKS.tag;
+function booksBox(t, x, status) {
+  const list = t === 'job' && BOOK_TAG && status !== 'expired' && BOOKS.jobs[x.id];
+  if (!list || !list.length) return '';
+  const url = b => `https://www.amazon.in/s?k=${encodeURIComponent(b.search)}&tag=${encodeURIComponent(BOOK_TAG)}`;
+  return `<div class="books"><h2>Books for this exam</h2><p class="books-ad"><strong>Affiliate links.</strong> If you buy through them, we may get a commission. You pay nothing extra. As an Amazon Associate I earn from qualifying purchases.</p>${list.map(b => `<a href="${esc(url(b))}" target="_blank" rel="sponsored nofollow noopener">${esc(b.text)}<small>Search on Amazon.in</small></a>`).join('')}<p class="books-ad">No book is needed to apply. Check the syllabus in the official notification before you buy.</p></div>\n`;
+}
+
 const pages = [];                 // for sitemap and feed
 function detailPage(t, x) {
   const K = KIND[t], url = G.itemUrl(t, x.id), status = t === 'job' ? G.resolveJobStatus(x) : '';
@@ -165,7 +174,7 @@ ${img && (t === 'job' || t === 'admit') ? `<div class="job-banner"><img src="${i
 ${article}
 </article>
 <p class="source-note">SarthakYojana.in is an independent information website, not ${esc(org) || 'the recruiting body'}. Check dates, fees and eligibility on the official website before you act. Found a mistake? <a href="/pages/contact.html">Tell us</a>.</p>
-</main>
+${booksBox(t, x, status)}</main>
 <aside>
 <div class="tip"><h2>${t === 'job' ? 'Help with this form' : 'Useful guides'}</h2>${helpFor(t, x).map(g => `<a href="${G.itemUrl('guide', g.id)}">${esc(g.title)}</a>`).join('')}</div>
 <div class="list"><h2>${{ job: 'More jobs', result: 'More results', admit: 'More admit cards', answer: 'More answer keys' }[t]}</h2>${related(t, x).map(y => `<a href="${G.itemUrl(t, y.id)}">${t === 'job' ? `<strong>${esc(G.shortName(y))}</strong><small>${sideLine(y)}</small>` : esc(y.title)}</a>`).join('')}<a class="all" href="${K.list}">See all</a></div>

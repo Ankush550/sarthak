@@ -1,0 +1,47 @@
+{
+  "about": "Books box on exam job pages. It shows only when tag is filled in, and never on closed jobs. Links open an Amazon.in search, so no single book, price or rating is claimed. text = words on the page, search = what Amazon looks for.",
+  "tag": "sarthakyojana-21",
+  "jobs": {
+    "rrb-group-d-cen-10-2026-level-1": [
+      { "text": "RRB Group D practice sets", "search": "RRB Group D practice set book" },
+      { "text": "RRB Group D previous year papers", "search": "RRB Group D previous year solved papers book" },
+      { "text": "General Science for railway exams", "search": "general science book railway exam" }
+    ],
+    "up-police-constable-18-2026": [
+      { "text": "UP Police Constable practice sets", "search": "UP Police Constable practice set book" },
+      { "text": "UP Police Constable previous year papers", "search": "UP Police Constable previous year solved papers book" }
+    ],
+    "cgssb-constable-jail-guard-excise-5659-2027": [
+      { "text": "Chhattisgarh general knowledge", "search": "Chhattisgarh general knowledge book" },
+      { "text": "CG Police Constable exam books", "search": "CG Police Constable exam book" }
+    ],
+    "jkssb-constable-executive-police-15-2026": [
+      { "text": "JKSSB Constable exam books", "search": "JKSSB Constable exam book" },
+      { "text": "Jammu and Kashmir general knowledge", "search": "Jammu Kashmir general knowledge JKSSB book" }
+    ],
+    "jkssb-constable-armed-sdrf-16-2026": [
+      { "text": "JKSSB Constable exam books", "search": "JKSSB Constable exam book" },
+      { "text": "Reasoning for competitive exams", "search": "reasoning book competitive exams" }
+    ],
+    "jkssb-junior-assistant-recruitment-2027": [
+      { "text": "JKSSB Junior Assistant exam books", "search": "JKSSB Junior Assistant exam book" },
+      { "text": "English grammar for competitive exams", "search": "English grammar book competitive exams" }
+    ],
+    "jkssb-sub-inspector-14-2026": [
+      { "text": "JKSSB Sub Inspector exam books", "search": "JKSSB Sub Inspector exam book" },
+      { "text": "Jammu and Kashmir general knowledge", "search": "Jammu Kashmir general knowledge JKSSB book" }
+    ],
+    "pspcl-clerk-recruitment-319-2026": [
+      { "text": "PSPCL Clerk exam books", "search": "PSPCL Clerk exam book" },
+      { "text": "Punjabi grammar for competitive exams", "search": "Punjabi grammar book competitive exams" }
+    ],
+    "uiic-assistant-2026-27": [
+      { "text": "UIIC Assistant exam books", "search": "UIIC Assistant exam book" },
+      { "text": "Practice sets for insurance assistant exams", "search": "insurance assistant prelims practice set book" }
+    ],
+    "cgpsc-state-service-exam-143-posts-2027": [
+      { "text": "CGPSC prelims books", "search": "CGPSC prelims book" },
+      { "text": "CGPSC previous year papers", "search": "CGPSC previous year solved papers book" }
+    ]
+  }
+}

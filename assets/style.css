@@ -377,3 +377,9 @@ a[href*="whatsapp.com/"]::before,a[href*="wa.me/"]::before{background-image:url(
 .push-btn{gap:10px;margin-top:10px}.hero-so .push-btn{margin-top:0}
 .so.bell{cursor:pointer;font-family:inherit;color:var(--green)}.so.bell::before{display:none}
 @media(max-width:480px){.push-btn{width:100%}.follow .push-btn{grid-column:1/-1}}
+.books{border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin-top:32px}
+.books h2{font-size:27px;margin:0 0 6px}
+.books a{display:block;padding:11px 0 8px;font-weight:600;color:var(--link);border-top:1px solid var(--line)}
+.books a small{display:block;font-weight:400;color:var(--grey)}
+.books-ad{font-size:16px;color:var(--grey);margin:0 0 12px}
+.books a+.books-ad{border-top:1px solid var(--line);padding-top:12px;margin:0}
