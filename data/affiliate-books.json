@@ -1,6 +1,44 @@
 {
-  "about": "Books box on exam job pages. It shows only when tag is filled in, and never on closed jobs. Links open an Amazon.in search, so no single book, price or rating is claimed. text = words on the page, search = what Amazon looks for. Only for jobs whose page confirms a written or computer exam: not for walk-ins, interviews or lists made by marks.",
+  "about": "Box with Amazon links on all open job pages. It shows only when tag is filled in, and never on closed jobs. Links open an Amazon.in search, so no single book, price or rating is claimed. text = words on the page, search = what Amazon looks for. \"jobs\" is only for jobs whose page confirms a written or computer exam: not for walk-ins, interviews or lists made by marks. Every other open job gets \"interview\" (if its id is in interviewJobs) or \"general\", under the heading \"Useful for job seekers\".",
   "tag": "sarthakyojana-21",
+  "general": [
+    {"text": "Folder for certificates", "search": "document file folder for certificates A4"},
+    {"text": "General knowledge books", "search": "general knowledge book competitive exams"}
+  ],
+  "interview": [
+    {"text": "Folder for certificates", "search": "document file folder for certificates A4"},
+    {"text": "Interview preparation books", "search": "job interview preparation book"}
+  ],
+  "interviewJobs": [
+    "iit-kharagpur-junior-executive-78-2027",
+    "hppa-haryana-information-manager-programmer-2027",
+    "belagavi-district-court-peon-typist-2027",
+    "pune-metro-section-engineer-assistant-manager-2027",
+    "iiit-kota-junior-assistant-technician-2027",
+    "nalco-manager-deputy-manager-2027",
+    "bisag-n-young-professional-2027",
+    "goa-samagra-shiksha-contract-teacher-2027",
+    "esic-hyderabad-senior-resident-faculty-2027",
+    "iim-mumbai-it-manager-executive-assistant-2027",
+    "gsvm-medical-college-kanpur-faculty-2027",
+    "ludhiana-court-peon-process-server-2026",
+    "gurugram-court-peon-process-server-2026",
+    "nmdc-cmdc-mining-mate-foreman-08-2026",
+    "madras-fertilizers-recruitment-003-2026",
+    "csir-neist-part-time-doctor-2027",
+    "iiit-lucknow-non-teaching-recruitment-2026-27",
+    "tata-memorial-varanasi-recruitment-2026-27",
+    "upsc-veterinary-officer-psychology-officer-16-2026",
+    "aiims-nagpur-faculty-recruitment-2026",
+    "upsc-assistant-legislative-counsel-15-2026",
+    "ippb-assistant-manager-junior-associate-2026",
+    "ed-legal-consultant-recruitment-2026",
+    "indian-navy-10-2-btech-cadet-entry-july-2027",
+    "indian-navy-ssc-officer-january-2028",
+    "rpcau-subject-matter-specialist-kvk-2026",
+    "ecil-manager-deputy-manager-advt-13-2026",
+    "sbi-market-research-process-analyst-2026"
+  ],
   "jobs": {
     "rrb-group-d-cen-10-2026-level-1": [
       {"text": "RRB Group D practice sets", "search": "RRB Group D practice set book"},
@@ -232,6 +270,10 @@
     ],
     "barc-oces-dgfs-scientific-officer-2027": [
       {"text": "BARC OCES exam books", "search": "BARC OCES exam book"}
+    ],
+    "sebi-grade-a-assistant-manager-2026": [
+      {"text": "SEBI Grade A exam books", "search": "SEBI Grade A exam book"},
+      {"text": "Reasoning for competitive exams", "search": "reasoning book competitive exams"}
     ]
   }
 }
