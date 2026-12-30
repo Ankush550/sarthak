@@ -502,6 +502,7 @@ RESULT_CONTENT["results-december-2026"] = `
 <table class="detail-table">
 <tr><th>Exam</th><th>What is out</th></tr>
 <tr><td><a href="/result/ssc-stenographer-result-2026.html">SSC Stenographer Grade C and D</a></td><td>Result of 23 December. Skill test planned for the last week of January</td></tr>
+<tr><td><a href="https://sbi.bank.in/webfiles/uploads/files_2627/12/SBIPO-RESULT-2026-27-15-COL-FORMAT.pdf" target="_blank" rel="nofollow noopener">SBI Probationary Officer</a></td><td>Final result of 29 December: roll numbers of the people provisionally selected. No marks and no cut-off with this list</td></tr>
 <tr><td><a href="https://ssc.gov.in/" target="_blank" rel="nofollow noopener">Delhi Police Constable (Executive)</a></td><td>Final result of 23 December</td></tr>
 <tr><td><a href="https://upsc.gov.in/" target="_blank" rel="nofollow noopener">UPSC Engineering Services (ESE)</a></td><td>Final result of 23 December</td></tr>
 <tr><td><a href="https://canarabank.bank.in/" target="_blank" rel="nofollow noopener">Canara Bank Apprentice</a></td><td>Result of 22 December</td></tr>
@@ -509,6 +510,8 @@ RESULT_CONTENT["results-december-2026"] = `
 <h2>Other States and Companies</h2>
 <table class="detail-table">
 <tr><th>Exam</th><th>What is out</th></tr>
+<tr><td><a href="/admit-card/haryana-police-constable-pst-admit-card-2027.html">Haryana Police Constable, men</a></td><td>Measurement test (PMT) list. Next: physical screening from 1 to 7 January</td></tr>
+<tr><td><a href="https://nhmssd.assam.gov.in/eHRMIS_latest/uploadAdmin/uploads/job245-doc-2.pdf" target="_blank" rel="nofollow noopener">Assam Food Safety Officer (MHRB)</a></td><td>Shortlist of 29 December. Interview on 12 and 13 January in Guwahati</td></tr>
 <tr><td><a href="https://upessc.up.gov.in/" target="_blank" rel="nofollow noopener">UP TGT 2021, court petitioners</a></td><td>66 people provisionally selected; documents on 2 January in Prayagraj</td></tr>
 <tr><td><a href="https://upcisb.upsdc.gov.in/Home/ResultDetails" target="_blank" rel="nofollow noopener">UP Cooperative Bank Assistant/Cashier, and Junior Engineer</a></td><td>Final result of 28 December: 66 and 7 selected. UR cut-off 153.25 and 142.75 of 200</td></tr>
 <tr><td><a href="https://esb.mp.gov.in/" target="_blank" rel="nofollow noopener">MP ESB Subedar (Steno) and ASI</a></td><td>First phase result of 28 December</td></tr>

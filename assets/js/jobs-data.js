@@ -1,6 +1,41 @@
 // Auto structure: one object per job. Newest first.
 const JOBS_DATA = [
   {
+    "id": "krfb-kerala-site-supervisor-project-engineer-2027",
+    "shortName": "Kerala Road Fund Board",
+    "needShort": "Civil diploma or degree",
+    "title": "KRFB Kerala Site Supervisor, Project Engineer 2027 – 241 Posts",
+    "organization": "Kerala Road Fund Board (KRFB)",
+    "image": "KRFB-Site-Supervisor-2027.jpg",
+    "totalPosts": 241,
+    "lastDate": "2027-01-15",
+    "lastDateDisplay": "15 January 2027, 5:00 PM",
+    "validThrough": "2027-01-15T17:00:00+05:30",
+    "employmentType": "CONTRACTOR",
+    "salaryMin": 25000,
+    "salaryMax": 42000,
+    "location": "Kerala",
+    "addressRegion": "Kerala",
+    "qualification": "Site Supervisor: diploma or degree in Civil Engineering; Project Engineer: B.Tech/B.E. in Civil",
+    "ageLimit": "Up to 50 Years on 30 December 2026",
+    "fee": "Rs. 500 | SC/ST: Rs. 250",
+    "description": "Kerala Road Fund Board has 241 contract posts for civil diploma and degree holders: 166 Site Supervisors, 75 Project Engineers. Apply by 15 January 2027, 5 PM.",
+    "category": "State Government Jobs",
+    "advertisementNo": "CMD/KRFB/002/2026",
+    "applicationStartDate": "2026-12-30",
+    "applyLink": "https://www.cmd.kerala.gov.in",
+    "officialNotification": "https://cmd.kerala.gov.in/wp-content/uploads/2026/12/Notification-KRFB.pdf",
+    "officialWebsite": "https://www.cmd.kerala.gov.in",
+    "fits": [
+      "dip",
+      "be"
+    ],
+    "addressCountry": "IN",
+    "status": "open",
+    "isNew": true,
+    "datePosted": "2026-12-30"
+  },
+  {
     "id": "rrc-ser-act-apprentice-3565-2027",
     "shortName": "RRC SER Railway Apprentice",
     "needShort": "10th + ITI",

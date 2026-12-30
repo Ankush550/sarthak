@@ -1,5 +1,90 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
+JOB_CONTENT["krfb-kerala-site-supervisor-project-engineer-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-30">Published: 30 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Kerala Road Fund Board (KRFB) wants <strong>241 civil engineers and diploma holders</strong> to look after its road works: 166 Site Supervisors and 75 Project Engineers. The form opened today, 30 December 2026, at 10 AM and closes on <strong>15 January 2027 at 5:00 PM</strong>.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Two Posts Side by Side</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th></th><th>Site Supervisor</th><th>Project Engineer</th></tr>
+<tr><td>Posts</td><td>166</td><td>75</td></tr>
+<tr><td>Needed</td><td>Diploma or degree in Civil</td><td>B.Tech/B.E. in Civil</td></tr>
+<tr><td>Pay a month</td><td>Rs. 25,000</td><td>Rs. 42,000</td></tr>
+<tr><td>Contract</td><td>1 year</td><td>1 year</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">For both posts you should be able to use a computer: MS Office, MS Project and engineering software. Knowing how a work bill is prepared is a plus.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Degree Holder: Which Post?</h2>
+
+<p style="font-size:20px;line-height:1.9;">With a degree in Civil you fit both. The Project Engineer earns Rs. 17,000 more each month, which makes Rs. 2,04,000 in the contract year. But the Site Supervisor has more than twice as many posts, and there you also compete with diploma holders.</p>
+
+<p style="font-size:20px;line-height:1.9;">The report does not say whether one person may apply for both posts, or whether two fees are due. Look for this point in the notice before you pay. If only one is allowed, let your site experience decide: two years on a road or bridge site speak for Project Engineer.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Is Experience Needed?</h2>
+
+<p style="font-size:20px;line-height:1.9;">It is not reported as a must. People with <strong>two years of work after the qualification</strong> in government, public sector or private infrastructure or transport projects are preferred. The years count until 30 December 2026. Freshers can apply, but should know that they stand behind experienced people when the list is made.</p>
+
+<p style="font-size:20px;line-height:1.9;">Read this before you upload anything as proof of experience:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Paper</th><th>Accepted?</th></tr>
+<tr><td>Certificate with joining date, leaving date and duties, signed and sealed</td><td>Yes</td></tr>
+<tr><td>Appointment letter</td><td>No</td></tr>
+<tr><td>Salary certificate or pay slip</td><td>No</td></tr>
+<tr><td>Affidavit</td><td>Only for your latest job</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">If your old company gave you only an appointment letter, ask for a proper certificate this week. Our guide shows <a href="/guide/experience-certificate-kaise-banvayein.html">what has to be in it</a>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age and Fee</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Not older than <strong>50 years</strong> on 30 December 2026. No relaxation is reported for any group.</li>
+<li>General category: <strong>Rs. 500</strong></li>
+<li>SC and ST: <strong>Rs. 250</strong></li>
+<li>The bank may add its own charge. The fee does not come back.</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open the website of the Centre for Management Development (CMD), which handles the applications.</li>
+<li>Find the notification <strong>CMD/KRFB/002/2026</strong> and read it once from start to end.</li>
+<li>Fill in the form with your own email and mobile number. Calls for a test or interview come there.</li>
+<li>Upload your photo as JPG, under 200 KB.</li>
+<li>Upload your full signature on white paper as JPG, under 50 KB. Initials or capital letters are not accepted.</li>
+<li>Upload the degree or provisional certificate. A mark sheet alone does not count.</li>
+<li>Pay online and submit before 5 PM on 15 January.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">Is your degree from a university that needs an equivalency certificate? Start with that paper first, since without it the form is not looked at. For the photo and signature see our guide on <a href="/guide/photo-signature-size-kb-kaise-kare.html">file size in KB</a>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How People Are Chosen</h2>
+
+<p style="font-size:20px;line-height:1.9;">The way is left open. It may be a screening of forms, a written test, a group discussion, a skill test, an interview, or several of them. Only people on the shortlist are told. So look into your email and SMS every few days from the middle of January, also into the spam folder.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">One Year Only: Is It Worth It?</h2>
+
+<p style="font-size:20px;line-height:1.9;">This is a contract, not a permanent government post. We found no word about an extension. For a young diploma holder it can still be useful: a year on public road works, with a proper certificate at the end, is the kind of experience that many later notices ask for. If you already have a permanent job, think twice. Read <a href="/guide/contract-aur-permanent-naukri.html">contract or permanent job</a> first.</p>
+
+<p style="font-size:20px;line-height:1.9;">Questions are answered on 0471 2320101, Monday to Friday, 10 AM to 5 PM.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Form and website</td><td><a href="https://www.cmd.kerala.gov.in" target="_blank" rel="nofollow noopener">cmd.kerala.gov.in</a></td></tr>
+<tr><td>Official notice</td><td><a href="https://cmd.kerala.gov.in/wp-content/uploads/2026/12/Notification-KRFB.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 30 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
 JOB_CONTENT["rrc-ser-act-apprentice-3565-2027"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-30">Published: 30 December 2026</time>

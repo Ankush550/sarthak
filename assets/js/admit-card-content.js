@@ -1,4 +1,187 @@
 const ADMIT_CARD_CONTENT = {};
+ADMIT_CARD_CONTENT["haryana-police-constable-pst-admit-card-2027"] = `
+<div class="article-meta">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-30">Published: 30 December 2026</time>
+</div>
+
+<p>Haryana Police calls the men who passed the measurement test to the <strong>Physical Screening Test (PST) from 1 to 7 January 2027</strong>. The admit card is out since 29 December 2026. Your day depends on your registration number, and the first group has to be there on New Year's Day.</p>
+
+<p><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2>Who Is Called</h2>
+
+<p>The call is for two groups under Advertisement 01/2026 of the Haryana Staff Selection Commission (HSSC):</p>
+
+<ul>
+<li>Male Constable (General Duty)</li>
+<li>Male Constable (Government Railway Police)</li>
+</ul>
+
+<p>Both had their Physical Measurement Test (PMT) from 18 to 28 December 2026. Only those who passed it may come. The plan below is <strong>not</strong> for women: do not read a date for a female constable post out of it.</p>
+
+<h2>Find Your Day by Registration Number</h2>
+
+<table class="detail-table">
+<tr><th>Day</th><th>Registration numbers</th><th>Batches</th></tr>
+<tr><td>Fri, 1 January</td><td>146 to 109347</td><td>4</td></tr>
+<tr><td>Sat, 2 January</td><td>109413 to 213110</td><td>4</td></tr>
+<tr><td>Sun, 3 January</td><td>213146 to 337168</td><td>4</td></tr>
+<tr><td>Mon, 4 January</td><td>337195 to 499989</td><td>4</td></tr>
+<tr><td>Tue, 5 January</td><td>500099 to 690386</td><td>4</td></tr>
+<tr><td>Wed, 6 January</td><td>690422 to 996662</td><td>4</td></tr>
+<tr><td>Thu, 7 January</td><td>996677 to 1723388</td><td>3</td></tr>
+</table>
+
+<p><strong>Example:</strong> with the number 250000 you look for the row that starts below it and ends above it. That is 213146 to 337168, so Sunday, 3 January.</p>
+
+<p>Being inside a range does not mean that you passed. The ranges only name the first and the last number of each day. Your number must also be in the list of those who qualified in the PMT.</p>
+
+<h2>Batch Time and Closing of the Gate</h2>
+
+<table class="detail-table">
+<tr><th>Batch starts</th><th>Entry closes</th></tr>
+<tr><td>8:00 AM</td><td>8:30 AM</td></tr>
+<tr><td>10:00 AM</td><td>10:30 AM</td></tr>
+<tr><td>12:00 noon</td><td>12:30 PM</td></tr>
+<tr><td>2:00 PM (not on 7 January)</td><td>2:30 PM</td></tr>
+</table>
+
+<p>The table by number tells you the day, not the batch. The batch, the venue and your reporting time are on your own admit card. If the card shows another time than this page, follow the card.</p>
+
+<h2>How to Download the Admit Card</h2>
+
+<ol>
+<li>Open the portal for Advertisement 01/2026 with the button above.</li>
+<li>Choose the login or admit card option.</li>
+<li>Enter your login details from the application form.</li>
+<li>Read name, day, batch, reporting time and venue before you close the page.</li>
+<li>Save the PDF on your phone and print two copies.</li>
+</ol>
+
+<p>No card in your login? First look for your number in the PMT list, then in the schedule. A separate list names those who did not qualify. If you are in the first list and still see no card, contact HSSC through its website the same day.</p>
+
+<h2>Plan Your Trip Backwards</h2>
+
+<p>Take the 8:00 AM batch as an example. The gate shuts at 8:30 AM, and early January is the time of thick fog in Haryana. Plan to be at the venue by 7:00 AM. If your bus needs three hours on a clear day, do not leave at 4:00 AM: travel the evening before and stay close by.</p>
+
+<table class="detail-table">
+<tr><th>When</th><th>What to do</th></tr>
+<tr><td>Today</td><td>Download the card, note day, batch and venue</td></tr>
+<tr><td>Two days before</td><td>Only easy running, no new shoes, no hard test</td></tr>
+<tr><td>Evening before</td><td>Pack the card and the ID, reach the city</td></tr>
+<tr><td>Test morning</td><td>Light food early, warm clothes until your batch is called</td></tr>
+</table>
+
+<h2>What to Take</h2>
+
+<p>The report we used only speaks of "identification documents required by HSSC" and does not list them. So read the instructions on your card. Have the printed admit card and an original photo ID ready in any case, with the same name as in your form.</p>
+
+<h2>What We Do Not Know</h2>
+
+<p>The report we used gives no race distance, no time limit and no number of people who qualified. We do not print figures from older years here, because rules can change. The HSSC notice below is the place to check them.</p>
+
+<h2>Official Links</h2>
+<table class="detail-table">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Admit card</td><td><a href="https://adv012026.hryssc.com/" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>PST notice and schedule</td><td><a href="https://www.hssc.gov.in/index.php/file/ac1f23cd-a1e2-1e66-81a2-c259a107003b/publicNotice" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>HSSC website</td><td><a href="https://www.hssc.gov.in/" target="_blank" rel="nofollow noopener">hssc.gov.in</a></td></tr>
+</table>
+
+<p><small>Written on 30 December 2026 with details from a job portal, because the official notice did not open for us. The official website is final.</small></p>
+`;
+ADMIT_CARD_CONTENT["tg-tet-hall-ticket-january-2027"] = `
+<div class="article-meta">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-30">Published: 30 December 2026</time>
+</div>
+
+<p>The hall ticket for the <strong>Telangana Teacher Eligibility Test (TG TET) of January 2027</strong> can be downloaded. The computer based test runs on five days, from <strong>3 to 7 January 2027</strong>, with a morning and an afternoon session on each day.</p>
+
+<p><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2>Which Paper on Which Day</h2>
+
+<table class="detail-table">
+<tr><th>Day</th><th>Paper</th><th>Reported subjects</th></tr>
+<tr><td>Sun, 3 January</td><td>Paper I</td><td>English/Telugu and minor languages</td></tr>
+<tr><td>Mon, 4 January</td><td>Paper II</td><td>Social Studies, English/Telugu</td></tr>
+<tr><td>Tue, 5 January</td><td>Paper I</td><td>English/Telugu</td></tr>
+<tr><td>Wed, 6 January</td><td>Paper II</td><td>Minor languages; Mathematics and Science</td></tr>
+<tr><td>Thu, 7 January</td><td>Paper II</td><td>Mathematics and Science, English/Telugu</td></tr>
+</table>
+
+<p>So Paper I has two days and Paper II has three. This table helps you to plan. The day and the session on your own hall ticket decide.</p>
+
+<h2>Session Times</h2>
+
+<table class="detail-table">
+<tr><th>Session</th><th>Time</th></tr>
+<tr><td>Morning</td><td>9:00 AM to 11:30 AM</td></tr>
+<tr><td>Afternoon</td><td>2:00 PM to 4:30 PM</td></tr>
+</table>
+
+<p>Each session lasts two and a half hours. These are the times of the test itself. When the gate closes is printed on the hall ticket, and it can be well before the start.</p>
+
+<h2>Keep Four Things Ready for the Login</h2>
+
+<ul>
+<li>Your 12-digit Aadhaar number</li>
+<li>The <strong>Journal Number</strong> of your fee payment</li>
+<li>The mobile number from the form</li>
+<li>Date of birth as DD/MM/YYYY, for example 05/08/1999 for 5 August 1999</li>
+</ul>
+
+<p>The Journal Number is the one that most people have to search for. It was given to you when you paid the fee, not when you sent the form. Look for the payment receipt in your downloads, in your email, or ask at the centre where you paid.</p>
+
+<h2>Download Step by Step</h2>
+
+<ol>
+<li>Open the hall ticket page with the button above.</li>
+<li>Type the Aadhaar number, the Journal Number and the mobile number.</li>
+<li>Add the date of birth and submit.</li>
+<li>Check name, photo, paper, day, session and centre.</li>
+<li>Print it. Without the hall ticket nobody is let in.</li>
+</ol>
+
+<p>Do you write both papers? Then check that you have the details for both, and compare the two centres. They may not be in the same town.</p>
+
+<h2>Something Wrong on the Ticket?</h2>
+
+<p>Then you have to go there yourself. The place is the office of the Director, SCERT, at Basheerbagh in Hyderabad, on working days from <strong>10:30 AM to 5:00 PM</strong>. This help is reported to run until 15 January 2027, but for you it ends with your own exam day. Take along:</p>
+
+<ul>
+<li>The Journal Number and the reference of the payment</li>
+<li>A printout of the application form</li>
+<li>One photo, the same as the one you uploaded</li>
+</ul>
+
+<p>The first exam day is a Sunday. If you write on 3 January, do not wait: go on the next working day. After the exam no second copy of the hall ticket is given, so keep the PDF as well as the paper.</p>
+
+<h2>The Last Days Before the Test</h2>
+
+<table class="detail-table">
+<tr><th>Your day</th><th>Use the time for</th></tr>
+<tr><td>3 or 5 January, Paper I</td><td>Child development and the two languages, then one full test at your own session time</td></tr>
+<tr><td>4 January, Social Studies</td><td>Class 6 to 8 school books, one short round for each chapter</td></tr>
+<tr><td>6 or 7 January, Mathematics and Science</td><td>Formulas in the morning, 30 mixed questions with a clock in the evening</td></tr>
+</table>
+
+<p>This plan is our own advice, not a rule of the board. Practise at the hour of your session: somebody with the 9 AM session should not learn until 2 AM.</p>
+
+<h2>What Comes After</h2>
+
+<p>We found no date for the answer key or the result yet. TET is an eligibility test. Passing it does not give a job, but it opens the way to teacher recruitment in Telangana.</p>
+
+<h2>Official Links</h2>
+<table class="detail-table">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Hall ticket</td><td><a href="https://tgtet.aptonline.in/UI/HallTicket/Generate_HallTicket.aspx" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Exam schedule</td><td><a href="https://tgtet.aptonline.in/Documents/TGTET-JAN-2027%20Exam%20Schedule.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>TG TET website</td><td><a href="https://tgtet.aptonline.in/UI/HomePage/HomePage.aspx" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+</table>
+
+<p><small>Written on 30 December 2026 with details from a job portal, because the official notice did not open for us. The official website is final.</small></p>
+`;
 ADMIT_CARD_CONTENT["rvunl-junior-assistant-admit-card-january-2027"] = `
 <div class="article-meta">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-30">Published: 30 December 2026</time>
@@ -608,8 +791,10 @@ ADMIT_CARD_CONTENT["admit-cards-out-january-2027"] = `
 <tr><td><a href="/admit-card/isro-ursc-technician-driver-admit-card-2026.html">ISRO URSC Technician-B and Driver</a></td><td>31 December</td></tr>
 <tr><td><a href="/admit-card/jk-bank-po-prelims-admit-card-2026.html">J&amp;K Bank PO, 343 posts</a></td><td>31 December, 4 and 5 January</td></tr>
 <tr><td><a href="/admit-card/rvunl-junior-assistant-admit-card-january-2027.html">RVUNL Junior Assistant, Rajasthan, 765 posts</a></td><td>1 January</td></tr>
+<tr><td><a href="/admit-card/haryana-police-constable-pst-admit-card-2027.html">Haryana Police Constable, men: physical screening</a></td><td>1 to 7 January, by registration number</td></tr>
 <tr><td><a href="/admit-card/rrb-ntpc-undergraduate-cbt-1-admit-card-2027.html">RRB NTPC Undergraduate, CEN 07/2026</a></td><td>2 to 11 January; card 4 days before</td></tr>
 <tr><td><a href="/admit-card/cgssb-forest-guard-admit-card-2026.html">CGSSB Forest Guard</a></td><td>3 January</td></tr>
+<tr><td><a href="/admit-card/tg-tet-hall-ticket-january-2027.html">TG TET, Telangana</a></td><td>3 to 7 January</td></tr>
 <tr><td><a href="https://exams.nta.nic.in/acccee/" target="_blank" rel="nofollow noopener">Army Cadet College entrance (NTA)</a></td><td>4 January, 12 noon to 3 PM</td></tr>
 <tr><td><a href="https://rectt.bsf.gov.in/" target="_blank" rel="nofollow noopener">BSF Air Wing, documents and medical</a></td><td>From 8 January, Gurugram</td></tr>
 <tr><td><a href="/admit-card/upsc-principal-vice-principal-admit-card-2026.html">UPSC Principal and Vice Principal, 828 posts</a></td><td>9 January, 9:30 AM</td></tr>
