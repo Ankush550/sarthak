@@ -98,7 +98,7 @@ function booksBox(t, x, status) {
   const list = t === 'job' && BOOK_TAG && status !== 'expired' && BOOKS.jobs[x.id];
   if (!list || !list.length) return '';
   const url = b => `https://www.amazon.in/s?k=${encodeURIComponent(b.search)}&tag=${encodeURIComponent(BOOK_TAG)}`;
-  return `<div class="books"><h2>Books for this exam</h2><p class="books-ad"><strong>Affiliate links.</strong> If you buy through them, we may get a commission. You pay nothing extra. As an Amazon Associate I earn from qualifying purchases.</p>${list.map(b => `<a href="${esc(url(b))}" target="_blank" rel="sponsored nofollow noopener">${esc(b.text)}<small>Search on Amazon.in</small></a>`).join('')}<p class="books-ad">No book is needed to apply. Check the syllabus in the official notification before you buy.</p></div>\n`;
+  return `<div class="books"><h2>Books for this exam</h2><p class="books-ad">Affiliate links</p>${list.map(b => `<a href="${esc(url(b))}" target="_blank" rel="sponsored nofollow noopener">${esc(b.text)}<small>Search on Amazon.in</small></a>`).join('')}<p class="books-ad">No book is needed to apply. Check the syllabus in the official notification before you buy.</p></div>\n`;
 }
 
 const pages = [];                 // for sitemap and feed
