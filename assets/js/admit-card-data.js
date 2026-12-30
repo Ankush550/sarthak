@@ -1,5 +1,24 @@
 const ADMIT_CARDS_DATA = [
   {
+    "id": "rvunl-junior-assistant-admit-card-january-2027",
+    "title": "RVUNL Junior Assistant Admit Card – Exam on 1 January 2027",
+    "organization": "Rajasthan Rajya Vidyut Utpadan Nigam Limited (RVUNL)",
+    "image": "RVUNL-Junior-Assistant-Admit-2027.jpg",
+    "postName": "Junior Assistant / Commercial Assistant-II",
+    "postType": "Admit Card",
+    "totalPosts": 765,
+    "releaseDate": "2026-12-30",
+    "releaseDateDisplay": "28 December 2026",
+    "examDate": "1 January 2027",
+    "admitCardLink": "https://ibpsreg.ibps.in/rrvunljun26/joecla_nov26/login.php?appid=a71bd986aac4e5fd76e48fcd32480228",
+    "status": "Released",
+    "category": "Admit Card",
+    "officialWebsite": "https://energy.rajasthan.gov.in/",
+    "datePosted": "2026-12-30",
+    "isNew": true,
+    "description": "The admit card for the RVUNL Junior Assistant pre-exam on 1 January 2027 is out. 70 questions in 60 minutes, and 60 of 100 marks come from GK."
+  },
+  {
     "id": "rrb-ntpc-undergraduate-cbt-1-admit-card-2027",
     "title": "RRB NTPC Undergraduate Admit Card 2027 – CBT 1 From 2 January",
     "organization": "Railway Recruitment Boards (RRB)",

@@ -1,5 +1,24 @@
 const RESULTS_DATA = [
   {
+    "id": "rrb-alp-cbt-1-result-cen-01-2026",
+    "title": "RRB ALP CBT 1 Result 2026 (CEN 01/2026): Cut-Off, Score Card and CBT 2",
+    "organization": "Railway Recruitment Boards (RRB)",
+    "image": "RRB-ALP-CBT-1-Result-2026.jpg",
+    "postName": "Assistant Loco Pilot",
+    "advertisementNo": "CEN 01/2026",
+    "totalPosts": "11,127 posts",
+    "resultDate": "From 29 December 2026, region by region",
+    "publishedDate": "2026-12-30",
+    "resultLink": "https://rrb.indianrailways.gov.in/",
+    "nextStage": "CBT 2, planned for 2 and 3 February 2027",
+    "status": "Released",
+    "category": "Result",
+    "officialWebsite": "https://rrb.indianrailways.gov.in",
+    "datePosted": "2026-12-30",
+    "isNew": true,
+    "description": "The RRBs have started to publish the ALP CBT 1 result, CEN 01/2026. Ajmer cut-off, how many each region calls for CBT 2, and what comes next."
+  },
+  {
     "id": "rrb-je-cbt-1-result-cen-04-2026",
     "title": "RRB JE Result 2026 (CEN 04/2026): CBT 1 Lists, Score Card and CBT 2 Date",
     "organization": "Railway Recruitment Boards (RRB)",

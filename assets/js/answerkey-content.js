@@ -168,18 +168,16 @@ ANSWER_KEY_CONTENT["answer-keys-december-2026"] = `
 <h2>Objections: Nearest Date First</h2>
 <table class="detail-table">
 <tr><th>Exam</th><th>Until</th><th>Fee for one question</th></tr>
-<tr><td><a href="/answer-key/ugc-net-december-2026-answer-key.html">UGC NET December 2026</a></td><td>29 December, 11:50 PM</td><td>Rs. 200</td></tr>
-<tr><td><a href="/answer-key/supreme-court-junior-court-attendant-answer-key-2026.html">Supreme Court Junior Court Attendant</a></td><td>29 December, 11:55 PM</td><td>Rs. 100</td></tr>
 <tr><td><a href="/answer-key/htet-2026-answer-key.html">HTET 2026</a></td><td>30 December, 5 PM</td><td>Rs. 1,000</td></tr>
 <tr><td><a href="https://msuniversity.ac.in/" target="_blank" rel="nofollow noopener">MSU Saharanpur Assistant Professor</a></td><td>31 December, 12 noon</td><td>None mentioned</td></tr>
 <tr><td><a href="/answer-key/up-tgt-2026-answer-key.html">UP TGT 2026, Advt 07/2026</a></td><td>1 January, 11:59 PM</td><td>Rs. 100</td></tr>
 <tr><td><a href="/answer-key/cgssb-assistant-teacher-lsat26-answer-key.html">CGSSB Assistant Teacher (LSAT26)</a></td><td>4 January, 3 PM</td><td>Rs. 50</td></tr>
 <tr><td><a href="https://jac.jharkhand.gov.in/jac/" target="_blank" rel="nofollow noopener">JTET 2026, Jharkhand</a></td><td>Expected 30 December to 11 January, not confirmed</td><td>Not announced</td></tr>
 </table>
+<p><strong>Closed on 29 December:</strong> <a href="/answer-key/ugc-net-december-2026-answer-key.html">UGC NET December 2026</a> and <a href="/answer-key/supreme-court-junior-court-attendant-answer-key-2026.html">Supreme Court Junior Court Attendant</a>. Our pages show how to count your marks.</p>
 <h2>Keys You Can Only Look At</h2>
-<p>For these keys we found no objection date. The first one is online only until <strong>29 December</strong>, so save it today:</p>
+<p>For these keys we found no objection date:</p>
 <ul>
-<li>UPSSSC Computer Operator, Vidhan Bhawan Guard and Fire Guard, Veterinary Pharmacist: <a href="https://upsssc.gov.in/AllNotifications.aspx" target="_blank" rel="nofollow noopener">upsssc.gov.in</a></li>
 <li>UPSSSC Auditor and Assistant Accountant, Livestock Extension Officer, no closing date found: <a href="https://upsssc.gov.in/AllNotifications.aspx" target="_blank" rel="nofollow noopener">upsssc.gov.in</a></li>
 <li>UGVCL (Gujarat) AMIT, second tier, provisional key of 28 December for sets A to D: <a href="https://ugvcl.com/recresults" target="_blank" rel="nofollow noopener">ugvcl.com</a></li>
 <li>HP TET, key of 24 December: <a href="https://www.hpbose.org/" target="_blank" rel="nofollow noopener">hpbose.org</a>. We found no last date for objections, so look there today</li>
@@ -434,7 +432,7 @@ ANSWER_KEY_CONTENT["supreme-court-junior-court-attendant-answer-key-2026"] = `
 
 <p>The Supreme Court held the Objective Type Test for <strong>130 posts of Junior Court Attendant</strong> on Saturday, 26 December 2026. Two days later, on 28 December, the Recruitment Cell put up the answer keys.</p>
 
-<p>You have very little time to object: the link closes on <strong>29 December 2026 at 11:55 PM</strong>. If you wrote this test, check your answers today.</p>
+<p><strong>The time for objections ended on 29 December 2026 at 11:55 PM.</strong> You can still use this page to work out your score and to see what comes after the test.</p>
 
 <h2>Key Facts</h2>
 
@@ -566,7 +564,7 @@ ANSWER_KEY_CONTENT["ugc-net-december-2026-answer-key"] = `
 
 <p>NTA has put up the <strong>provisional answer key of UGC NET December 2026</strong> for all 87 subjects, together with your question paper and the answers you marked. The notice is dated 27 December 2026.</p>
 
-<p>The window is short. You can challenge an answer only until <strong>29 December 2026, 11:50 PM</strong>, and the fee must also be paid by that time. A challenge that is saved but not paid does not count.</p>
+<p><strong>The challenge window closed on 29 December 2026 at 11:50 PM.</strong> You cannot send a new challenge now, unless NTA extends the date on its website. A challenge that was saved but not paid does not count. Below you find how to work out your score and what comes next.</p>
 
 <h2>Dates and Fee</h2>
 

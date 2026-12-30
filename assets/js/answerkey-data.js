@@ -71,7 +71,7 @@ const ANSWER_KEYS_DATA = [
   },
   {
     "id": "ugc-net-december-2026-answer-key",
-    "title": "UGC NET December 2026 Answer Key – Challenge It by 29 December",
+    "title": "UGC NET December 2026 Answer Key – Score and Next Steps",
     "organization": "National Testing Agency (NTA)",
     "image": "UGC-NET-Answer-Key-Dec-2026.jpg",
     "examName": "UGC NET December 2026 (87 subjects)",
@@ -86,7 +86,7 @@ const ANSWER_KEYS_DATA = [
     "notificationPdf": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/12/202612271409987623.pdf",
     "status": "released",
     "isNew": true,
-    "description": "The provisional answer key of UGC NET December 2026 is out for all 87 subjects. You can challenge an answer until 29 December 2026, 11:50 PM, for Rs. 200 per question."
+    "description": "The provisional answer key of UGC NET December 2026 is out for all 87 subjects. The challenge window closed on 29 December 2026. How to work out your score."
   },
   {
     "id": "supreme-court-junior-court-attendant-answer-key-2026",
@@ -106,7 +106,7 @@ const ANSWER_KEYS_DATA = [
     "notificationPdf": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026122863.pdf",
     "status": "released",
     "isNew": true,
-    "description": "The Supreme Court has put up the answer keys of the Junior Court Attendant test held on 26 December 2026. Objections are open only until 29 December 2026, 11:55 PM."
+    "description": "The Supreme Court has put up the answer keys of the Junior Court Attendant test held on 26 December 2026. The time for objections ended on 29 December 2026. How to work out your score."
   },
   {
     "id": "jkssb-si-telecommunication-answer-key-2026",

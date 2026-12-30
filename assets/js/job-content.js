@@ -1,5 +1,224 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
+JOB_CONTENT["rrc-ser-act-apprentice-3565-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-30">Published: 30 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">South Eastern Railway takes <strong>3,565 Act Apprentices</strong> for 2026-27. The form opened today, 30 December 2026, and closes on <strong>29 January 2027 at 11:59 PM</strong>.</p>
+
+<p style="font-size:20px;line-height:1.9;">So far only a short notice is reported. It gives the number of seats and the dates, but not the age, the fee or the marks. Those stand in the detailed notification on the website of RRC SER.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<p style="font-size:20px;line-height:1.9;">What we could read is the official notice of <strong>last year</strong>, dated 14 November 2025. Wherever this page says "last year", the rule is from there. It shows what to expect, but the new notice can differ.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Seats: Now and Last Year</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Unit</th><th>2026-27</th><th>2025-26</th></tr>
+<tr><td>Kharagpur Division</td><td>1,156</td><td>612</td></tr>
+<tr><td>Chakradharpur Division</td><td>958</td><td>388</td></tr>
+<tr><td>Adra Division</td><td>675</td><td>238</td></tr>
+<tr><td>Ranchi Division</td><td>309</td><td>80</td></tr>
+<tr><td>Kharagpur Workshop</td><td>360</td><td>360</td></tr>
+<tr><td>Sini Workshop</td><td>107</td><td>107</td></tr>
+<tr><td><strong>Total</strong></td><td><strong>3,565</strong></td><td><strong>1,785</strong></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">We added up the 30 small tables of last year for the right column. The seats have doubled, but not everywhere: both workshops stay exactly the same, while Ranchi has almost four times as many. If you were just below the line in a division last year, this is a better year to try again.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Who Could Apply Last Year</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>10th pass with at least <strong>50% in total</strong>; additional subjects were not counted</li>
+<li>ITI certificate in the trade, from NCVT or SCVT</li>
+<li>15 years completed, 24 not completed, on 1 January of the training year</li>
+<li>Upper age: SC and ST 5 years more, OBC 3 years, persons with disabilities 10 years</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">The portal repeats the 10th and ITI rule for this year too, but says openly that it is taken from the last notice. Read the age date in the new one before you count.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Your 10th Marks Decide, Not the ITI Marks</h2>
+
+<p style="font-size:20px;line-height:1.9;">Last year there was no exam and no interview. The list was made trade by trade from the <strong>10th percentage alone</strong>, and all subjects were counted. The ITI certificate was needed, but its marks were not in the sum. Other websites write that 10th and ITI marks are added. That is not what the official notice of last year says.</p>
+
+<p style="font-size:20px;line-height:1.9;">An example with two electricians:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Person</th><th>10th</th><th>ITI</th><th>Place</th></tr>
+<tr><td>Ravi</td><td>78%</td><td>65%</td><td>1</td></tr>
+<tr><td>Sunita</td><td>71%</td><td>90%</td><td>2</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">At equal marks the older person came first. If the birthday was the same too, the one who had passed 10th earlier.</p>
+
+<p style="font-size:20px;line-height:1.9;">For the document check they called 1.5 times as many people as there were seats. So a call is not yet a seat: with 20 seats 30 people come, and 10 go home.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Which Trades Were Wanted</h2>
+
+<p style="font-size:20px;line-height:1.9;">The split by trade for this year is not reported yet. Last year these stood out:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Place</th><th>Largest trades last year</th></tr>
+<tr><td>Kharagpur Workshop</td><td>Fitter 100, Electrician 80, Welder 70</td></tr>
+<tr><td>Track Machine Workshop, Kharagpur</td><td>Fitter 54, Electronics Mechanic 30</td></tr>
+<tr><td>Sini Engineering Workshop</td><td>Fitter 30, Welder 30, Electrician 20</td></tr>
+<tr><td>Wagon depot, Adra</td><td>Fitter 40, Welder 20</td></tr>
+<tr><td>Wagon depot, Ranchi</td><td>Fitter 20, Welder 10</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Carpenters and painters had few seats, mostly in the works offices. You could name three units in order of your wish. The place was then given by merit.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Fee and Stipend</h2>
+
+<p style="font-size:20px;line-height:1.9;">Last year the form cost Rs. 100, paid online. SC, ST, women and persons with disabilities paid nothing. For this year no fee is reported. The stipend was described only as "the prescribed rate", so we give no figure.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open rrcser.co.in and look for the Act Apprentice notification 2026-27.</li>
+<li>Read the age date, the fee and the seats of your trade there.</li>
+<li>Register with your own mobile number and email.</li>
+<li>Enter your 10th marks exactly as on the mark sheet, all subjects.</li>
+<li>Choose your trade and your units.</li>
+<li>Upload photo and signature. Last year a form without signature was rejected at once.</li>
+<li>Submit before 11:59 PM on 29 January 2027 and keep a printout for the document check.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Get These Ready This Week</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>10th mark sheet and certificate</li>
+<li>ITI mark sheet and certificate of the trade</li>
+<li>Caste, EWS or disability certificate in the format of the central government</li>
+<li>A colour photo, last year not older than three months, without cap or sunglasses</li>
+<li>For the document check: a medical certificate signed by a government doctor</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Is an Apprentice a Railway Employee?</h2>
+
+<p style="font-size:20px;line-height:1.9;">No. It is training with a stipend for a fixed time, not a job. But a completed apprenticeship brings a national certificate, and the railway keeps a part of its Level 1 posts for such people. The <a href="/jobs/rrb-group-d-cen-10-2026-level-1.html">RRB Group D recruitment of 2027</a> also accepts the National Apprenticeship Certificate, as reported from its short notice.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Notifications</td><td><a href="https://www.rrcser.co.in/notification.html" target="_blank" rel="nofollow noopener">rrcser.co.in</a></td></tr>
+<tr><td>Notice of last year (closed)</td><td><a href="https://www.rrcser.co.in/pdf/Notification%20for%20Act%20Apprentices%202025-26.pdf" target="_blank" rel="nofollow noopener">PDF</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 30 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+
+`;
+JOB_CONTENT["assam-rifles-technical-tradesman-354-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-30">Published: 30 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">The form for <strong>354 technical and tradesman posts in the Assam Rifles</strong> is open a second time. It first closed on 14 December 2026. Now it is reported open from 29 December 2026 until <strong>18 January 2027</strong>.</p>
+
+<p style="font-size:20px;line-height:1.9;">The posts are Group C, in 17 trades, for <strong>men only</strong>, from all states. Most of them need 10th or 12th and a technical course.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Find Your Trade by Your Education</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>You have</th><th>Trade</th><th>Posts</th></tr>
+<tr><td>10th</td><td>Electrical Fitter Signal (with Science, Maths, English)</td><td>32</td></tr>
+<tr><td>10th</td><td>Armourer</td><td>29</td></tr>
+<tr><td>10th</td><td>Mason</td><td>29</td></tr>
+<tr><td>10th</td><td>Store Keeper Technical (with English, Maths, Physics)</td><td>16</td></tr>
+<tr><td>10th + ITI Motor Mechanic</td><td>Electrician Mechanic Vehicle</td><td>22</td></tr>
+<tr><td>10th + ITI or diploma</td><td>Vehicle Mechanic, Fitter</td><td>23</td></tr>
+<tr><td>10th + ITI Electrician</td><td>Lineman Field</td><td>21</td></tr>
+<tr><td>10th + ITI in the trade</td><td>Metalsmith</td><td>19</td></tr>
+<tr><td>10th + ITI in the trade</td><td>Recovery Vehicle Mechanic</td><td>13</td></tr>
+<tr><td>10th + ITI in the trade</td><td>Engineer Equipment Mechanic</td><td>10</td></tr>
+<tr><td>10th + ITI in the trade</td><td>Upholster 3, Welder 2</td><td>5</td></tr>
+<tr><td>12th + 2-year ITI in Radio and TV or Electronics</td><td>Warrant Officer Cipher</td><td>124</td></tr>
+<tr><td>12th + ITI Instrumentation</td><td>Havildar Instrument Repairer</td><td>6</td></tr>
+<tr><td>12th + diploma</td><td>Physiotherapist 2, Draughtsman 2, Operation Theatre 1</td><td>5</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">For Cipher a bachelor degree in Electronics or IT is also accepted. This one trade has more than a third of all posts, so an electronics ITI after 12th is worth the most here.</p>
+
+<p style="font-size:20px;line-height:1.9;">Add the first four lines and you get <strong>106 posts for which 10th is enough</strong>, without any ITI. You still need the skill: a trade test comes later.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age</h2>
+
+<p style="font-size:20px;line-height:1.9;">The age is counted on <strong>1 July 2026</strong>. The minimum is 18. The upper limit is 23 for most trades and 25 for Cipher, Recovery Vehicle Mechanic and Draughtsman.</p>
+
+<p style="font-size:20px;line-height:1.9;">Example: you were born on 15 August 2008. When you fill the form, you are 18. But on 1 July 2026 you were still 17, so you cannot apply this time.</p>
+
+<p style="font-size:20px;line-height:1.9;">SC and ST get 5 years more, OBC 3 years. Former soldiers have their own rules. The birth date on the 10th certificate counts.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Posts by Category</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>UR</th><th>OBC</th><th>SC</th><th>ST</th><th>EWS</th></tr>
+<tr><td>145</td><td>97</td><td>53</td><td>25</td><td>34</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Ten percent of the posts are for former soldiers. There is no quota by state. But you enter your home state in the form, and it cannot be changed later, so your domicile certificate must show the same state.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">First the Body, Then the Computer</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Measure</th><th>General</th><th>Some regions</th><th>ST</th></tr>
+<tr><td>Height</td><td>170 cm</td><td>165 cm</td><td>162.5 cm</td></tr>
+<tr><td>Chest</td><td>80 cm</td><td>78 cm</td><td>76 cm</td></tr>
+<tr><td>Chest, breath in</td><td>85 cm</td><td>83 cm</td><td>81 cm</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The run is <strong>5 kilometres in 24 minutes</strong>. Men from Ladakh run 1.6 kilometres in 7 minutes.</p>
+
+<p style="font-size:20px;line-height:1.9;">On a 400 metre track 5 kilometres are twelve and a half rounds. So each round may take 1 minute and 55 seconds. Test yourself today: if four rounds take you longer than 7 minutes 40 seconds, start training now.</p>
+
+<p style="font-size:20px;line-height:1.9;">Then come the first document check, a computer test, the trade test, the full document check and the medical test.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Test</th><th>What you need</th></tr>
+<tr><td>Computer test, 100 marks</td><td>General and EWS 35, others 33</td></tr>
+<tr><td>Trade test</td><td>Pass only, no marks for the list</td></tr>
+<tr><td>Medical</td><td>Fit; a review is possible in some cases</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Because the trade test gives no marks, the computer test makes the difference between two people who are both fit. We found no list of its subjects.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Think About the Way First</h2>
+
+<p style="font-size:20px;line-height:1.9;">The body tests are planned in <strong>Jorhat or Diphu, both in Assam</strong>. No day is confirmed yet. From Rajasthan or Kerala the train takes days, so plan money and leave for it. Do not book before the date is on the official website.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Fee and Form</h2>
+
+<p style="font-size:20px;line-height:1.9;">General, OBC and EWS pay Rs. 100. SC, ST and former soldiers pay nothing. The money does not come back.</p>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open the online application of the Assam Rifles with the link below.</li>
+<li>Choose the trade that fits your certificate word by word.</li>
+<li>Enter name and birth date as on the 10th certificate, and your home state.</li>
+<li>Pay online, or at an SBI branch. If you pay at the bank, upload the receipt and take the original to the rally.</li>
+<li>Submit by 18 January 2027 and print the form.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">Did you already apply before 14 December? We found no rule that asks you to do it again. Look at the notice before you send a second form.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Form</td><td><a href="https://assamrifles.mha.gov.in/onlineapp/Default.aspx" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Notification</td><td><a href="https://www.assamrifles.gov.in/ar-recruitment-pdf-viewer/9464" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Website</td><td><a href="https://www.assamrifles.gov.in/" target="_blank" rel="nofollow noopener">assamrifles.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">ITI holders find more open forms in our <a href="/pages/new-jobs.html">list of new jobs</a>.</p>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 30 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+
+`;
 JOB_CONTENT["rrb-group-d-cen-10-2026-level-1"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-30">Published: 30 December 2026</time>

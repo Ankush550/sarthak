@@ -1,4 +1,122 @@
 const RESULT_CONTENT = {};
+RESULT_CONTENT["rrb-alp-cbt-1-result-cen-01-2026"] = `
+<div class="article-meta">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-30">Published: 30 December 2026</time>
+</div>
+
+<p>The railways have started to publish the <strong>CBT 1 result for Assistant Loco Pilot, CEN 01/2026</strong>. It is reported since 29 December 2026. The exam was on 3, 4 and 5 November, for 11,127 posts.</p>
+
+<p>The lists come region by region. On the evening of 29 December the lists of <strong>Ajmer and Bilaspur</strong> were found; the other regions were still missing.</p>
+
+<p><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<p>The rules of the exam on this page are different: we read them in the official notification CEN 01/2026.</p>
+
+<h2>How to Read the List</h2>
+
+<ol>
+<li>Open the website of <strong>your own</strong> RRB, the one you chose in the form.</li>
+<li>Open the PDF for CEN 01/2026, ALP, CBT 1.</li>
+<li>Search for your roll number of 14 digits with Ctrl+F, or with the search of the PDF app on your phone.</li>
+</ol>
+
+<p>The numbers run from small to large, not by marks. A place at the top does not mean a good rank.</p>
+
+<p>The score card opens with registration number and date of birth. The portals expected it from 30 December, for 15 days. Save it as a PDF, because it goes away again.</p>
+
+<h2>Cut-Off of RRB Ajmer</h2>
+
+<table class="detail-table">
+<tr><th>Category</th><th>Cut-off, normalised</th></tr>
+<tr><td>UR</td><td>73.18</td></tr>
+<tr><td>OBC</td><td>60.44</td></tr>
+<tr><td>SC</td><td>56.57</td></tr>
+<tr><td>ST</td><td>53.04</td></tr>
+<tr><td>EWS</td><td>40.06</td></tr>
+<tr><td>Former soldiers</td><td>30.23</td></tr>
+</table>
+
+<p>The paper has 75 marks. These numbers are for Ajmer only and are rounded. Your region has its own cut-off, and it can be far away from this one.</p>
+
+<h2>How Many Are Called in Your Region?</h2>
+
+<p>The notification has a fixed rule: each RRB calls <strong>15 times its number of posts</strong> for CBT 2. We did the sum for all 21 regions:</p>
+
+<table class="detail-table">
+<tr><th>Region</th><th>Posts</th><th>15 times</th></tr>
+<tr><td>Secunderabad</td><td>1,420</td><td>21,300</td></tr>
+<tr><td>Ranchi</td><td>1,300</td><td>19,500</td></tr>
+<tr><td>Mumbai</td><td>1,193</td><td>17,895</td></tr>
+<tr><td>Kolkata</td><td>841</td><td>12,615</td></tr>
+<tr><td>Bhubaneswar</td><td>801</td><td>12,015</td></tr>
+<tr><td>Ajmer</td><td>718</td><td>10,770</td></tr>
+<tr><td>Guwahati</td><td>676</td><td>10,140</td></tr>
+<tr><td>Prayagraj</td><td>610</td><td>9,150</td></tr>
+<tr><td>Siliguri</td><td>600</td><td>9,000</td></tr>
+<tr><td>Malda</td><td>559</td><td>8,385</td></tr>
+<tr><td>Bilaspur</td><td>522</td><td>7,830</td></tr>
+<tr><td>Bhopal</td><td>453</td><td>6,795</td></tr>
+<tr><td>Jammu</td><td>400</td><td>6,000</td></tr>
+<tr><td>Bengaluru</td><td>200</td><td>3,000</td></tr>
+<tr><td>Chandigarh</td><td>187</td><td>2,805</td></tr>
+<tr><td>Chennai</td><td>186</td><td>2,790</td></tr>
+<tr><td>Ahmedabad</td><td>147</td><td>2,205</td></tr>
+<tr><td>Gorakhpur</td><td>105</td><td>1,575</td></tr>
+<tr><td>Patna</td><td>103</td><td>1,545</td></tr>
+<tr><td>Thiruvananthapuram</td><td>64</td><td>960</td></tr>
+<tr><td>Muzaffarpur</td><td>42</td><td>630</td></tr>
+</table>
+
+<p>Everybody with the same marks as the last person is called too, so the real number can be a little higher. If a region finds too few people with the minimum marks, it is lower.</p>
+
+<h2>Passed the Minimum, but Not on the List?</h2>
+
+<p>The minimum is 40 percent for UR and EWS, 30 percent for OBC and SC, 25 percent for ST. Of 75 marks that is 30, 22.5 and 18.75. It only makes you eligible. The list is filled from the top, and it stops at 15 times the posts.</p>
+
+<p>One third of a mark was cut for each wrong answer. Then the marks were normalised, because there were several shifts. So your score card can show a number that differs from your own sum.</p>
+
+<h2>Next: CBT 2, Planned for 2 and 3 February 2027</h2>
+
+<p>These dates are not final. The slip with the city usually comes about ten days before.</p>
+
+<table class="detail-table">
+<tr><th>Part</th><th>Questions</th><th>Time</th><th>Use</th></tr>
+<tr><td>A</td><td>100</td><td>90 minutes</td><td>Counts for the merit</td></tr>
+<tr><td>B, your trade</td><td>75</td><td>60 minutes</td><td>Pass with 35%</td></tr>
+</table>
+
+<p>The marks of CBT 1 do not count any more. Everybody on the list starts again at zero. From 30 December to 2 February you have five weeks:</p>
+
+<table class="detail-table">
+<tr><th>Week</th><th>Plan</th></tr>
+<tr><td>1</td><td>Read the trade syllabus of Part B, mark what you never learned</td></tr>
+<tr><td>2 and 3</td><td>Basic Science and Engineering, one topic a day; maths every morning</td></tr>
+<tr><td>4</td><td>Full papers with a clock: 90 minutes, then 60 minutes</td></tr>
+<tr><td>5</td><td>Only your own mistakes, and sleep</td></tr>
+</table>
+
+<p>Many people forget Part B, because it gives no marks. But whoever has less than 35 percent there is out, even with a great Part A.</p>
+
+<h2>Check Your Eyes Before You Pay for Coaching</h2>
+
+<p>A loco pilot needs the medical standard <strong>A-1</strong>: distant vision 6/6 in each eye <strong>without glasses</strong>, and tests for colours and night vision. The notification also says that people who had LASIK or another operation to correct the eyes are not fit. An eye test costs little. Do it this week.</p>
+
+<h2>After CBT 2</h2>
+
+<p>Then follows the aptitude test on computer (CBAT), with a minimum T-score of 42 in every single test. The final list is made from Part A and CBAT, half and half. Documents and the medical test come last.</p>
+
+<h2>Official Links</h2>
+
+<table class="detail-table">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Results of all regions</td><td><a href="https://rrb.indianrailways.gov.in/" target="_blank" rel="nofollow noopener">rrb.indianrailways.gov.in</a></td></tr>
+<tr><td>RRB Ajmer</td><td><a href="https://rrbajmer.gov.in/" target="_blank" rel="nofollow noopener">rrbajmer.gov.in</a></td></tr>
+<tr><td>Notification CEN 01/2026</td><td><a href="https://www.rrbcdg.gov.in/uploads/2026/01-ALP/012026ALP-CEN.pdf" target="_blank" rel="nofollow noopener">PDF</a></td></tr>
+</table>
+
+<p><small>Written on 30 December 2026 with details from a job portal, because the official notice did not open for us. The official website is final.</small></p>
+
+`;
 RESULT_CONTENT["rrb-je-cbt-1-result-cen-04-2026"] = `
 <div class="article-meta">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-29">Published: 29 December 2026</time>
@@ -373,6 +491,7 @@ RESULT_CONTENT["results-december-2026"] = `
 <h2>Railways</h2>
 <table class="detail-table">
 <tr><th>Exam</th><th>What is out</th></tr>
+<tr><td><a href="/result/rrb-alp-cbt-1-result-cen-01-2026.html">Assistant Loco Pilot, CEN 01/2026</a></td><td>CBT 1 result since 29 December, region by region. CBT 2 planned for 2 and 3 February</td></tr>
 <tr><td><a href="/result/rrb-ntpc-graduate-result-cen-06-2025.html">NTPC Graduate, CEN 06/2025</a></td><td>Lists for document verification, region by region, since 18 December</td></tr>
 <tr><td><a href="/result/rrb-je-cbt-1-result-cen-04-2026.html">Junior Engineer, CEN 04/2026</a></td><td>CBT 1 lists, region by region, since 21 December. Score card until 5 January. CBT 2 planned for 19 January</td></tr>
 <tr><td><a href="https://rrb.indianrailways.gov.in/" target="_blank" rel="nofollow noopener">Technician Grade I, CEN 02/2026</a></td><td>Result of the test of 9 October. Lists are reported for Ajmer, Bengaluru, Ranchi, Siliguri and Thiruvananthapuram. Next: documents and medical test. Score card until 11 January</td></tr>
