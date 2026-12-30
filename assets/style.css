@@ -377,9 +377,10 @@ a[href*="whatsapp.com/"]::before,a[href*="wa.me/"]::before{background-image:url(
 .push-btn{gap:10px;margin-top:10px}.hero-so .push-btn{margin-top:0}
 .so.bell{cursor:pointer;font-family:inherit;color:var(--green)}.so.bell::before{display:none}
 @media(max-width:480px){.push-btn{width:100%}.follow .push-btn{grid-column:1/-1}}
-.books{border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin-top:32px}
-.books h2{font-size:27px;margin:0 0 6px}
-.books a{display:block;padding:11px 0 8px;font-weight:600;color:var(--link);border-top:1px solid var(--line)}
-.books a small{display:block;font-weight:400;color:var(--grey)}
+.books{background:#fff4d9;border:2px solid var(--sand);border-radius:16px;padding:20px 22px;margin-top:32px}
+.books h2{font-size:27px;margin:0 0 4px}
+.books a{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fff;border:1px solid #e5c987;border-radius:12px;padding:12px 14px;margin-bottom:10px;font-weight:600;color:var(--ink);text-decoration:none}
+.books a:hover,.books a:focus-visible{border-color:var(--ink)}
+.books a small{flex:none;background:var(--sand);color:var(--ink);font-size:15px;font-weight:600;border-radius:99px;padding:6px 12px}
 .books-ad{font-size:16px;color:var(--grey);margin:0 0 12px}
-.books a+.books-ad{border-top:1px solid var(--line);padding-top:12px;margin:0}
+.books a+.books-ad{margin:4px 0 0}
