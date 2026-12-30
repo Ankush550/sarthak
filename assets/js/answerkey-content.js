@@ -1,4 +1,82 @@
 const ANSWER_KEY_CONTENT = {};
+ANSWER_KEY_CONTENT["jtet-2026-answer-key"] = `
+<div class="article-meta">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-30">Published: 30 December 2026</time>
+</div>
+
+<p>Did you write the Jharkhand teacher test on 1 November? The Jharkhand Academic Council (JAC) put up the <strong>provisional answer key of JTET 2026</strong> on 24 December, for Paper 1 and Paper 2. The time for objections is reported as <strong>30 December 2026 to 11 January 2027</strong>. That gives you almost two weeks, so there is no need to hurry, but there is a need to prepare.</p>
+
+<p><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a newspaper and job portals, in our own words. Match dates and fee with the official notice before you act.</p>
+
+<h2>How Sure Are the Dates?</h2>
+
+<p>A newspaper and one information website both name 30 December to 11 January, and say that nothing is accepted later. One job portal calls the same dates "expected". So look at the website of JAC first. If the objection link is not there yet, use the days to collect your proof.</p>
+
+<h2>Pick the Key of Your Set</h2>
+
+<p>The question booklets came in four sets: <strong>S, T, U and V</strong>. The same question can have another number in another set. Paper 1 is for classes 1 to 5, Paper 2 for classes 6 to 8. If you wrote both, you need two keys.</p>
+
+<p>The regional language was printed in a second booklet, and its key is separate.</p>
+
+<h2>Which Question Belongs to Which Subject</h2>
+
+<p>One information website gives this plan. It helps you to see where you lost marks. Compare it with your own booklet.</p>
+
+<table class="detail-table">
+<tr><th>Paper 1</th><th>Paper 2</th></tr>
+<tr><td>1 to 30: child development</td><td>1 to 30: child development</td></tr>
+<tr><td>31 to 60: mathematics</td><td>31 to 80: maths and science, or social studies</td></tr>
+<tr><td>61 to 90: environment</td><td>81 to 90: computer</td></tr>
+<tr><td>91 to 150: Language I</td><td>91 to 150: Language I</td></tr>
+<tr><td>151 to 180: regional language</td><td>151 to 180: regional language</td></tr>
+</table>
+
+<p>The numbers go up to 180, but the paper is reported to have 150 marks, because you did not have to answer every printed question. Count only the questions you had to attempt.</p>
+
+<h2>Counting Is Simple Here</h2>
+
+<p>One right answer gives one mark, and nothing is cut for a wrong one. So your score is just the number of right answers. An example for Paper 1:</p>
+
+<table class="detail-table">
+<tr><th>Part</th><th>Right answers</th></tr>
+<tr><td>Child development</td><td>21</td></tr>
+<tr><td>Mathematics</td><td>18</td></tr>
+<tr><td>Environment</td><td>20</td></tr>
+<tr><td>Language I</td><td>19</td></tr>
+<tr><td>Regional language</td><td>17</td></tr>
+<tr><td><strong>Total</strong></td><td><strong>95 of 150</strong></td></tr>
+</table>
+
+<p>Without your answer sheet you are only guessing what you marked. The scanned OMR sheets are reported to be online since 14 November, so save yours first.</p>
+
+<h2>A Plan for the Two Weeks</h2>
+
+<ol>
+<li><strong>Until 1 January:</strong> save the key and your OMR sheet, and write down every question where you do not agree.</li>
+<li><strong>2 to 5 January:</strong> look for each answer in a school textbook, best from NCERT or SCERT. Take a photo of the page and of the cover.</li>
+<li><strong>6 to 8 January:</strong> log in with your JTET login ID and password and send your objections. Letters and emails are reported to be refused.</li>
+<li><strong>9 to 11 January:</strong> keep these days free for a slow website.</li>
+</ol>
+
+<p>Lost your password? Ask for a new one today, not on the last evening. We found no fee in any report. If the form asks for one, you will see it before you send.</p>
+
+<h2>Should You Object at All?</h2>
+
+<p>Yes, if a textbook clearly shows another answer. As there is no minus marking, one corrected question brings you exactly one mark. That matters most when you stand one or two marks below the pass mark of your category.</p>
+
+<h2>What Happens Next</h2>
+
+<p>Subject experts read the objections, then JAC makes the final key and the result. The newspaper expects the result in the last week of January 2027, but JAC has not confirmed a day. JTET is an eligibility test: passing it lets you apply for teacher posts, it does not give you a post.</p>
+
+<h2>Official Links</h2>
+<table class="detail-table">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Notices and key</td><td><a href="https://jac.jharkhand.gov.in/" target="_blank" rel="nofollow noopener">jac.jharkhand.gov.in</a></td></tr>
+<tr><td>Your JTET login</td><td><a href="https://jactetonline.com/" target="_blank" rel="nofollow noopener">jactetonline.com</a></td></tr>
+</table>
+
+<p><small>Written on 30 December 2026 with details from a newspaper and job portals, because the official notice did not open for us. The official website is final.</small></p>
+`;
 ANSWER_KEY_CONTENT["wbpsc-clerkship-part-1-answer-key-2026"] = `
 <div class="article-meta">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-30">Published: 30 December 2026</time>
@@ -255,7 +333,7 @@ ANSWER_KEY_CONTENT["answer-keys-december-2026"] = `
 <tr><td><a href="/answer-key/wbpsc-clerkship-part-1-answer-key-2026.html">WBPSC Clerkship Part I</a></td><td>1 January</td><td>Rs. 100, as reported</td></tr>
 <tr><td><a href="/answer-key/up-tgt-2026-answer-key.html">UP TGT 2026, Advt 07/2026</a></td><td>1 January, 11:59 PM</td><td>Rs. 100</td></tr>
 <tr><td><a href="/answer-key/cgssb-assistant-teacher-lsat26-answer-key.html">CGSSB Assistant Teacher (LSAT26)</a></td><td>4 January, 3 PM</td><td>Rs. 50</td></tr>
-<tr><td><a href="https://jac.jharkhand.gov.in/jac/" target="_blank" rel="nofollow noopener">JTET 2026, Jharkhand</a></td><td>Expected 30 December to 11 January, not confirmed</td><td>Not announced</td></tr>
+<tr><td><a href="/answer-key/jtet-2026-answer-key.html">JTET 2026, Jharkhand</a></td><td>11 January, as reported</td><td>Not reported</td></tr>
 </table>
 <p><strong>Closed on 29 December:</strong> <a href="/answer-key/ugc-net-december-2026-answer-key.html">UGC NET December 2026</a> and <a href="/answer-key/supreme-court-junior-court-attendant-answer-key-2026.html">Supreme Court Junior Court Attendant</a>. Our pages show how to count your marks.</p>
 <h2>Keys You Can Only Look At</h2>

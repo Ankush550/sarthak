@@ -1,5 +1,23 @@
 const ANSWER_KEYS_DATA = [
   {
+    "id": "jtet-2026-answer-key",
+    "title": "JTET 2026 Answer Key – Objections Until 11 January",
+    "organization": "Jharkhand Academic Council (JAC), Ranchi",
+    "image": "JTET-Answer-Key-2026.jpg",
+    "examName": "Jharkhand Teacher Eligibility Test (JTET) 2026, Paper 1 and Paper 2",
+    "examDate": "1 November 2026",
+    "releaseDateDisplay": "24 December 2026",
+    "objectionDeadline": "11 January 2027",
+    "objectionFee": "Not reported",
+    "answerKeyLink": "https://jac.jharkhand.gov.in/",
+    "status": "released",
+    "category": "Answer Key",
+    "officialWebsite": "https://jac.jharkhand.gov.in/",
+    "datePosted": "2026-12-30",
+    "isNew": true,
+    "description": "The provisional JTET 2026 key is out for sets S, T, U and V. Count your marks, collect proof and object from 30 December 2026 to 11 January 2027."
+  },
+  {
     "id": "wbpsc-clerkship-part-1-answer-key-2026",
     "title": "WBPSC Clerkship Answer Key 2026 – Objections Until 1 January",
     "organization": "Public Service Commission, West Bengal (WBPSC)",

@@ -591,6 +591,7 @@ RESULT_CONTENT["results-december-2026"] = `
 <tr><td><a href="https://rpsc.rajasthan.gov.in/" target="_blank" rel="nofollow noopener">RPSC RAS prelims</a></td><td>Result of 21 December. 12,744 people can write the mains</td><td>Mains, no date yet</td></tr>
 <tr><td><a href="https://rssb.rajasthan.gov.in/" target="_blank" rel="nofollow noopener">RSSB Lab Assistant (Geography)</a></td><td>Final result of 18 December</td><td>Appointment by the department</td></tr>
 <tr><td><a href="https://rpsc.rajasthan.gov.in/news" target="_blank" rel="nofollow noopener">RPSC Assistant Professor, A.B.S.T.</a></td><td>Final lists of 24 December. 26 in the main list, 19 in the reserve list. Cut-off UR 135.49</td><td>Appointment; a High Court case is still open</td></tr>
+<tr><td><a href="https://rpsc.rajasthan.gov.in/" target="_blank" rel="nofollow noopener">RPSC Assistant Professor, Music (Vocal)</a></td><td>Result reported on 29 December</td><td>Look for your roll number in the PDF</td></tr>
 <tr><td><a href="https://hcraj.nic.in/" target="_blank" rel="nofollow noopener">High Court Stenographer</a></td><td>Final result of 18 December. 149 selected</td><td>Appointment</td></tr>
 </table>
 <h2>Railways</h2>
@@ -611,6 +612,8 @@ RESULT_CONTENT["results-december-2026"] = `
 <tr><td><a href="https://ssc.gov.in/" target="_blank" rel="nofollow noopener">Delhi Police Constable (Executive)</a></td><td>Final result of 23 December</td></tr>
 <tr><td><a href="/result/upsc-cds-1-2026-ota-final-result.html">UPSC CDS I 2026, OTA Chennai</a></td><td>Final result of 29 December: 334 men and 26 women</td></tr>
 <tr><td><a href="https://drdo.res.in/ceptam_noticeboard/drentrystatus/" target="_blank" rel="nofollow noopener">DRDO CEPTAM-11 Technician-A</a></td><td>Final status by post code since 29 December, only with your login. No common list</td></tr>
+<tr><td><a href="https://rectt.bsf.gov.in/" target="_blank" rel="nofollow noopener">BSF ASI (Stenographer)</a></td><td>Computer test result, reported on 29 December</td></tr>
+<tr><td><a href="https://dsssb.delhi.gov.in/" target="_blank" rel="nofollow noopener">DSSSB Assistant Superintendent, Delhi</a></td><td>Physical test (PET) result, reported on 29 December</td></tr>
 <tr><td><a href="https://upsc.gov.in/" target="_blank" rel="nofollow noopener">UPSC Engineering Services (ESE)</a></td><td>Final result of 23 December</td></tr>
 <tr><td><a href="https://canarabank.bank.in/" target="_blank" rel="nofollow noopener">Canara Bank Apprentice</a></td><td>Result of 22 December</td></tr>
 </table>
@@ -623,6 +626,8 @@ RESULT_CONTENT["results-december-2026"] = `
 <tr><td><a href="https://upcisb.upsdc.gov.in/Home/ResultDetails" target="_blank" rel="nofollow noopener">UP Cooperative Bank Assistant/Cashier, and Junior Engineer</a></td><td>Final result of 28 December: 66 and 7 selected. UR cut-off 153.25 and 142.75 of 200</td></tr>
 <tr><td><a href="https://esb.mp.gov.in/" target="_blank" rel="nofollow noopener">MP ESB Subedar (Steno) and ASI</a></td><td>First phase result of 28 December</td></tr>
 <tr><td><a href="https://cetonline.karnataka.gov.in/kea/" target="_blank" rel="nofollow noopener">KEA SDA, Karnataka</a></td><td>Final score list of 29 December with the marks of Paper 1 and Paper 2. It names no cut-off</td></tr>
+<tr><td><a href="https://www.mahapolice.gov.in/" target="_blank" rel="nofollow noopener">Mumbai Police Constable</a></td><td>Provisional selection list, reported on 30 December</td></tr>
+<tr><td><a href="https://www.opsc.gov.in/" target="_blank" rel="nofollow noopener">Odisha Assistant Horticulture Officer (OPSC)</a></td><td>Result reported on 29 December</td></tr>
 <tr><td><a href="https://rites.com/" target="_blank" rel="nofollow noopener">RITES Apprentice</a></td><td>Merit list of 28 December</td></tr>
 <tr><td><a href="https://www.secl-cil.in/" target="_blank" rel="nofollow noopener">SECL Mining Sirdar</a></td><td>Result of 22 December</td></tr>
 <tr><td><a href="/result/ongc-apprentice-result-2026.html">ONGC Apprentice</a></td><td>Lists of five centres</td></tr>
