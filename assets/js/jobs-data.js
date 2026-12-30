@@ -1415,6 +1415,10 @@ const JOBS_DATA = [
     "addressLocality": "Gurugram",
     "postalCode": "122015",
     "salary": "Pay scale Rs. 24,000 to 82,000 (Senior), Rs. 22,000 to 76,000 (Junior)",
+    "places": [
+      { "addressLocality": "Gurugram", "addressRegion": "Haryana", "streetAddress": "76-C, Sector 18, Institutional Area", "postalCode": "122015" },
+      { "addressLocality": "New Delhi", "addressRegion": "Delhi" }
+    ],
     "location": "New Delhi and Gurugram",
     "qualification": "Degree or PG degree with Hindi and English, and 2 or 3 years of translation work",
     "ageLimit": "Up to 30 Years on 1 December 2026",

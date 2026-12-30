@@ -214,6 +214,15 @@ function applySEO(cfg) {
 // ============================================================
 // JobPosting schema builder (enterprise-grade, Google Jobs ready)
 // ============================================================
+// "Assam, Tripura and UP" -> ['Assam', 'Tripura', 'Uttar Pradesh']. Empty when any part is not a state.
+var _STATES = ['Andhra Pradesh','Arunachal Pradesh','Assam','Bihar','Chhattisgarh','Goa','Gujarat','Haryana','Himachal Pradesh','Jharkhand','Karnataka','Kerala','Madhya Pradesh','Maharashtra','Manipur','Meghalaya','Mizoram','Nagaland','Odisha','Punjab','Rajasthan','Sikkim','Tamil Nadu','Telangana','Tripura','Uttar Pradesh','Uttarakhand','West Bengal','Andaman and Nicobar Islands','Chandigarh','Dadra and Nagar Haveli and Daman and Diu','Delhi','Jammu and Kashmir','Ladakh','Lakshadweep','Puducherry'];
+var _STATE_SHORT = { UP: 'Uttar Pradesh', MP: 'Madhya Pradesh', AP: 'Andhra Pradesh', 'J&K': 'Jammu and Kashmir' };
+function _statesIn(location) {
+  var text = String(location || '').replace(/Jammu and Kashmir/g, 'J&K');
+  var list = text.split(/\s*,\s*(?:and\s+)?|\s+and\s+/).filter(Boolean).map(function (p) { return _STATE_SHORT[p] || p; });
+  return list.length && list.every(function (p) { return _STATES.indexOf(p) > -1; }) ? list : [];
+}
+
 function _buildJobPostingSchema(job, url) {
   var validEmpTypes = ['FULL_TIME','PART_TIME','CONTRACTOR','TEMPORARY','INTERN','VOLUNTEER','PER_DIEM','OTHER'];
   var empType = validEmpTypes.includes(job.employmentType) ? job.employmentType : 'FULL_TIME';
@@ -232,6 +241,12 @@ function _buildJobPostingSchema(job, url) {
   if (job.streetAddress) address.streetAddress = job.streetAddress;
   if (job.postalCode) address.postalCode = String(job.postalCode);
 
+  // Jobs in several places: Google wants one Place for each, every one with its own state.
+  // "places" in jobs-data.js names them; a plain list of states in "location" is split by itself.
+  var place = function (a) { return { "@type": "Place", "address": Object.assign({ "@type": "PostalAddress", "addressCountry": "IN" }, a) }; };
+  var states = job.addressRegion || job.addressLocality ? [] : _statesIn(job.location);
+  var places = (job.places || states.map(function (r) { return { addressRegion: r }; })).map(place);
+
   var schema = {
     "@context": "https://schema.org/",
     "@type": "JobPosting",
@@ -246,10 +261,7 @@ function _buildJobPostingSchema(job, url) {
       "name": job.organization,
       "sameAs": job.officialWebsite || job.orgWebsite || job.officialNotification
     },
-    "jobLocation": {
-      "@type": "Place",
-      "address": address
-    },
+    "jobLocation": places.length ? (places.length > 1 ? places : places[0]) : { "@type": "Place", "address": address },
     "applicantLocationRequirements": { "@type": "Country", "name": "India" },
     "directApply": false
   };
