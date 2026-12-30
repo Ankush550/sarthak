@@ -1,5 +1,406 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
+JOB_CONTENT["rrb-group-d-level-1-cen-10-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-30">Published: 30 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">The railway wants about <strong>35,600 people</strong> for its Level 1 posts, which most of us still call Group D. A 10th pass can apply. The form is planned to open on <strong>5 January 2027</strong> and to close on <strong>3 February 2027</strong> at 11:59 PM.</p>
+
+<p style="font-size:20px;line-height:1.9;">So far only a short notice is reported, dated 28 December 2026. The full notice, <strong>CEN 10/2026</strong>, is expected around 4 January. That makes this week useful: nobody can apply yet, but you can put your papers in order.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from job portals, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What Is Known and What Is Still Open</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Point</th><th>Status today</th></tr>
+<tr><td>Number of posts</td><td>About 35,600, reported by all portals we read</td></tr>
+<tr><td>Form dates</td><td>5 January to 3 February 2027, called tentative</td></tr>
+<tr><td>Basic pay</td><td>Rs. 18,000 a month, Level 1</td></tr>
+<tr><td>Date for counting age</td><td>1 January 2027</td></tr>
+<tr><td>Age limit</td><td>18 to 33 years, reported by portals</td></tr>
+<tr><td>Fee</td><td>Not announced; see below</td></tr>
+<tr><td>Exam pattern</td><td>Not announced</td></tr>
+<tr><td>Exam date</td><td>April 2027 is only an estimate</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">If a website or a coaching centre shows you a final syllabus or a final fee today, it is using the last recruitment.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Which Work Are the Posts For?</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Posts</th></tr>
+<tr><td>Track Maintainer</td><td>14,000</td></tr>
+<tr><td>Pointsman</td><td>12,000</td></tr>
+<tr><td>Assistant, Signal and Telecom</td><td>3,000</td></tr>
+<tr><td>Assistant, Carriage and Wagon</td><td>1,300</td></tr>
+<tr><td>Assistant, Workshop</td><td>1,300</td></tr>
+<tr><td>Five Assistant posts with 500 each: P-Way, TRD, TL and AC, Loco Shed Diesel, Loco Shed Electrical</td><td>2,500</td></tr>
+<tr><td>Assistant Operations and Assistant Bridge, 400 each</td><td>800</td></tr>
+<tr><td>Assistant Track Machine</td><td>300</td></tr>
+<tr><td>General Assistant</td><td>300</td></tr>
+<tr><td>Office Assistant, Accounts</td><td>100</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Look at the first two rows. Track Maintainer and Pointsman are 26,000 posts, or 73 out of every 100. A Track Maintainer looks after the line in the open, in heat and in rain. A Pointsman works in shifts at a station or yard and helps to move trains safely. Office work is only a very small part of this recruitment. Ask yourself honestly if you want outdoor work before you give it a year of study.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Where Are the Posts? Four Zones for the South</h2>
+
+<p style="font-size:20px;line-height:1.9;">In the past rounds a candidate chose one railway, and the rank counted only there. If this stays, the choice of the zone matters as much as your marks. These are the approved numbers, as reported:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Railway zone</th><th>Posts</th></tr>
+<tr><td>Western</td><td>4,258</td></tr>
+<tr><td>Northern</td><td>4,065</td></tr>
+<tr><td>Central</td><td>3,270</td></tr>
+<tr><td>Southern</td><td>3,040</td></tr>
+<tr><td>South Eastern</td><td>2,721</td></tr>
+<tr><td>Eastern</td><td>2,258</td></tr>
+<tr><td>North Central</td><td>1,931</td></tr>
+<tr><td>Northeast Frontier</td><td>1,772</td></tr>
+<tr><td>West Central</td><td>1,712</td></tr>
+<tr><td>East Central</td><td>1,644</td></tr>
+<tr><td>North Eastern</td><td>1,584</td></tr>
+<tr><td>South Western</td><td>1,419</td></tr>
+<tr><td>North Western</td><td>1,354</td></tr>
+<tr><td>South Coast</td><td>1,258</td></tr>
+<tr><td>South East Central</td><td>1,208</td></tr>
+<tr><td>South Central</td><td>1,031</td></tr>
+<tr><td>East Coast</td><td>676</td></tr>
+<tr><td>Factories and other units together</td><td>399</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">For readers in Tamil Nadu, Kerala, Karnataka, Andhra Pradesh and Telangana: Southern, South Western, South Coast and South Central have <strong>6,748 posts</strong> together. That is almost one post in five.</p>
+
+<p style="font-size:20px;line-height:1.9;">A big number does not make a zone easy. More people also apply there. Compare the posts of your own category with the cut-off of the last round in the same zone, when the full notice is out.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Who Can Apply</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>10th pass, or an ITI certificate, or the National Apprenticeship Certificate, as portals report</li>
+<li>18 to 33 years on 1 January 2027</li>
+<li>Portals name three more years for OBC (non-creamy layer) and five more for SC and ST</li>
+<li>You must also be fit in the medical test. Eyesight rules differ by post</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">A quick check of your age: with 33 as the upper limit on 1 January 2027, a general candidate must be born on 2 January 1993 or later, if the railway counts as in earlier notices. For somebody near this line, only the dates printed in the full notice count.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Fee: Expect It, but Do Not Pay Anyone Yet</h2>
+
+<p style="font-size:20px;line-height:1.9;">Portals expect the amounts of the last round: Rs. 500 for general and OBC candidates, with Rs. 400 returned after you sit the computer test, and Rs. 250 for SC, ST, women, ex-servicemen and some other groups, returned in full. The railway has not confirmed this for CEN 10/2026. There is no form today, so there is also no fee today.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How the Selection Will Probably Go</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Computer test</li>
+<li>Physical test</li>
+<li>Check of your documents</li>
+<li>Medical test</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">In the pattern that portals show, the computer test has 100 questions in 90 minutes: reasoning 30, science 25, mathematics 25 and general awareness 20. One third of a mark is cut for a wrong answer. In the physical test, men carry 35 kg over 100 metres in 2 minutes and run 1,000 metres in 4 minutes 15 seconds. Women carry a lighter load and run 1,000 metres in 5 minutes 40 seconds. Treat all this as a guide until the full notice is out.</p>
+
+<p style="font-size:20px;line-height:1.9;">What does the run mean? 1,000 metres in 4 minutes 15 seconds is a speed of about 14 km an hour. Most people cannot do that without practice. Begin now with slow runs of 15 minutes, three days a week, and leave the weight for later.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Your Plan Until 5 January</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Day</th><th>Do this</th></tr>
+<tr><td>Today</td><td>Compare name, father's name and date of birth on the 10th certificate and on Aadhaar. A different spelling makes trouble later</td></tr>
+<tr><td>By 2 January</td><td>See if your mobile number is linked with Aadhaar. Correct it at a centre if not</td></tr>
+<tr><td>By 4 January</td><td>Take a new photo with a light background. Look at the date of your caste or EWS certificate</td></tr>
+<tr><td>4 January</td><td>Read the full notice on the RRB website: age, fee, medical standard, zones</td></tr>
+<tr><td>From 5 January</td><td>Fill in the form in the first two weeks, not on the last evening</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Questions People Ask</h2>
+
+<p style="font-size:20px;line-height:1.9;"><strong>I passed only the 10th and have no ITI. Can I apply?</strong> Yes, as portals report it, 10th pass alone is enough. Read the final line on qualification in the full notice.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>I am waiting for my 10th result. Can I apply?</strong> In railway forms you normally need the result by the last day of the form. Plan with that unless the full notice says something else.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Is this the same as RRB NTPC?</strong> No. NTPC is for clerks, ticket staff and station posts and needs 12th or a degree. You can sit both exams.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Can I fill in more than one form?</strong> Do not try it. In earlier rounds a second form led to rejection of all forms.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Form (from 5 January)</td><td><a href="https://www.rrbapply.gov.in" target="_blank" rel="nofollow noopener">rrbapply.gov.in</a></td></tr>
+<tr><td>Notices of the RRBs</td><td><a href="https://rrb.indianrailways.gov.in/" target="_blank" rel="nofollow noopener">rrb.indianrailways.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 30 December 2026 with details from job portals, because the official notice did not open for us. The official notice is final.</em></p>
+
+`;
+JOB_CONTENT["upsrtc-contract-conductor-2026-12"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-30">Published: 30 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Rs. 2.16 for each kilometre.</strong> That is the pay of a new contract conductor in the buses of Uttar Pradesh Roadways. The corporation, UPSRTC, is looking for <strong>4,087 conductors</strong> in 18 regions. You need the 12th and a CCC certificate.</p>
+
+<p style="font-size:20px;line-height:1.9;">The form is online since 25 December 2026. It closes on <strong>8 January 2027 at 5:00 PM</strong>, so there are only a few days left.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from job portals, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Calculate Your Month Before You Apply</h2>
+
+<p style="font-size:20px;line-height:1.9;">There is no fixed salary in the details we found. A day without a bus is a day without money. Our own example shows what the rate means. The kilometres are our guess, not a promise of UPSRTC:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Kilometres a day</th><th>One day</th><th>25 days</th></tr>
+<tr><td>150</td><td>Rs. 324</td><td>Rs. 8,100</td></tr>
+<tr><td>200</td><td>Rs. 432</td><td>Rs. 10,800</td></tr>
+<tr><td>250</td><td>Rs. 540</td><td>Rs. 13,500</td></tr>
+<tr><td>300</td><td>Rs. 648</td><td>Rs. 16,200</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Long routes bring more kilometres, but also nights away from home. Short village routes stop often and earn less. Before you pay the fee, go to the bus depot near you and ask two contract conductors how many kilometres they had last month, and what was cut from the money. Ten minutes there tell you more than any website.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Posts in the 18 Regions</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Region</th><th>Posts</th></tr>
+<tr><td>Ghaziabad</td><td>654</td></tr>
+<tr><td>Varanasi</td><td>424</td></tr>
+<tr><td>Meerut</td><td>405</td></tr>
+<tr><td>Saharanpur</td><td>355</td></tr>
+<tr><td>Gorakhpur</td><td>340</td></tr>
+<tr><td>Moradabad</td><td>305</td></tr>
+<tr><td>Ayodhya</td><td>251</td></tr>
+<tr><td>Devipatan</td><td>250</td></tr>
+<tr><td>Hardoi</td><td>222</td></tr>
+<tr><td>Aligarh</td><td>202</td></tr>
+<tr><td>Kanpur</td><td>161</td></tr>
+<tr><td>Etawah</td><td>123</td></tr>
+<tr><td>Bareilly</td><td>115</td></tr>
+<tr><td>Azamgarh</td><td>107</td></tr>
+<tr><td>Agra</td><td>67</td></tr>
+<tr><td>Jhansi</td><td>62</td></tr>
+<tr><td>Chitrakoot Dham (Banda)</td><td>27</td></tr>
+<tr><td>Noida</td><td>17</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Ghaziabad alone has 16 of every 100 posts. Noida, next door, has only 17 posts. If you live between the two, the difference is clear. But think of rent as well: with pay by the kilometre, a room in Ghaziabad can take a large part of your money, while a depot near home costs you nothing.</p>
+
+<p style="font-size:20px;line-height:1.9;">We do not print the posts by category here. Two portals give slightly different numbers for some groups. In both, about 1,635 posts are open to all, 1,103 are for OBC and 858 for SC. Look at the table of your region in the notice.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Who Can Apply</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>12th pass</li>
+<li>CCC, the computer course certificate, from an institute that the government accepts</li>
+<li>18 to 40 years; more for SC, ST and OBC under the rules of Uttar Pradesh</li>
+<li>Registered on the Sewayojan portal, the job portal of the state</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;"><strong>CCC needed or only good to have?</strong> Here our sources do not agree. One lists it as a must. The other calls it a must in one place and "desirable" in another. If you have no CCC, read this line in the official notice before you pay.</p>
+
+<p style="font-size:20px;line-height:1.9;">Certificates of NCC B, NSS or Bharat Scouts and Guides may give you a preference, as one portal reports. Keep them ready.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Fee</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>Fee</th></tr>
+<tr><td>General and OBC</td><td>Rs. 200</td></tr>
+<tr><td>SC and ST</td><td>Rs. 100</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">How the Choice Is Made</h2>
+
+<p style="font-size:20px;line-height:1.9;">No written exam and no interview are reported. The forms and certificates are checked, a list is made, and then the contract follows. How the marks are counted for this list is not explained in our sources. So enter your 12th marks exactly as they stand on the marksheet.</p>
+
+<p style="font-size:20px;line-height:1.9;">A conductor handles cash and is responsible for each ticket. Many transport corporations ask for a security deposit when the contract starts. We found nothing about an amount here. Ask for it in writing before you sign.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">A Court Case Is Open</h2>
+
+<p style="font-size:20px;line-height:1.9;">The recruitment depends on a case in the Allahabad High Court: Writ A No. 16112 of 2026. This means that the court can still change or stop the result. You can apply as normal, but do not leave another job only because your name is on a first list.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Register on the Sewayojan portal first, or find your old registration number. Without it you may get stuck in the middle of the form.</li>
+<li>Scan the 12th marksheet, the CCC certificate, the caste certificate if you use one, photo and signature.</li>
+<li>Open the recruitment page of the Sugam Yatra portal with the link below.</li>
+<li>Choose your region. Read the choice twice.</li>
+<li>Fill in the form, upload the papers and pay the fee.</li>
+<li>Save the receipt and print the form before 5:00 PM on 8 January.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">Try to finish by 6 January. On the last afternoon many people pay at the same time, and a payment that hangs can cost you the form.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Questions People Ask</h2>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Is this a permanent government job?</strong> No. It is a contract with the corporation and paid by the kilometre. Do not count on being made permanent later.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Can women apply?</strong> We found no rule against it. For reserved posts and nearby depots for women, check the notice.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Can I apply from another state?</strong> Our sources do not say it clearly. The Sewayojan registration is made for job seekers in Uttar Pradesh, and caste benefits normally need a certificate of the state.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Somebody offers me the post for money. Is it real?</strong> No. The fee is Rs. 200 or Rs. 100 and it is paid online. Nobody can sell you a place on the list.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Online form</td><td><a href="https://erp.sugamyatra.up.in/recruitment" target="_blank" rel="nofollow noopener">erp.sugamyatra.up.in</a></td></tr>
+<tr><td>UPSRTC news page with the notice</td><td><a href="https://upsrtc.up.gov.in/en/news?Newslistslug=en-whats-new" target="_blank" rel="nofollow noopener">upsrtc.up.gov.in</a></td></tr>
+<tr><td>Sewayojan registration</td><td><a href="https://sewayojan.up.nic.in/" target="_blank" rel="nofollow noopener">sewayojan.up.nic.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 30 December 2026 with details from job portals, because the official notice did not open for us. The official notice is final.</em></p>
+
+`;
+JOB_CONTENT["oicl-administrative-officer-2026-12"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-30">Published: 30 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Oriental Insurance, a government company, wants <strong>596 Administrative Officers</strong>. For 200 of these posts a degree in any subject is enough. The other 396 are for people with a special degree, for example in engineering, law, medicine or data.</p>
+
+<p style="font-size:20px;line-height:1.9;">The form closes on <strong>12 January 2027</strong>. The first exam is planned for <strong>25 January</strong>. Between the two there are only 13 days, so the time to study is now and not after the form.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from job portals, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Generalist or Specialist?</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Stream</th><th>Posts</th></tr>
+<tr><td>Generalist, any degree</td><td>200</td></tr>
+<tr><td>Insurance</td><td>100</td></tr>
+<tr><td>Automobile Engineer</td><td>85</td></tr>
+<tr><td>Legal</td><td>55</td></tr>
+<tr><td>Medical</td><td>30</td></tr>
+<tr><td>Data Analyst</td><td>30</td></tr>
+<tr><td>IT</td><td>22</td></tr>
+<tr><td>Actuarial</td><td>15</td></tr>
+<tr><td>Risk Management and Fraud Investigation</td><td>15</td></tr>
+<tr><td>Accounts</td><td>10</td></tr>
+<tr><td>Agriculture</td><td>10</td></tr>
+<tr><td>Risk Assessment Engineer</td><td>10</td></tr>
+<tr><td>Forensic Science</td><td>7</td></tr>
+<tr><td>Marine and Aviation Engineer</td><td>7</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Do you have a degree in automobile or mechatronics engineering? Then look at the third row: 85 seats, and only engineers of your own branch may compete for them. A generalist competes with graduates of every subject for 200 seats. The specialist paper has 40 questions from your field, so you also need your old college books.</p>
+
+<p style="font-size:20px;line-height:1.9;">By category the 596 posts are: open to all 239, OBC 165, SC 90, EWS 59 and ST 43. Of them, 28 are kept for persons with disability.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Who Can Apply</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Degree with at least 60%; SC and ST 55%</li>
+<li>The result must be out by <strong>30 November 2026</strong></li>
+<li>21 to 30 years on 30 November 2026, which means born from 1 December 1996 to 30 November 2005</li>
+<li>More years: SC and ST 5, OBC (non-creamy layer) 3, persons with disability 10</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">The 60% are strict. 59.99% is not rounded up. If your university gives a CGPA, find its official formula first and keep the page or the letter that shows it.</p>
+
+<p style="font-size:20px;line-height:1.9;">Some specialist degrees, as reported:</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Legal:</strong> degree in law</li>
+<li><strong>IT:</strong> B.E. or B.Tech in IT or computer science, or MCA</li>
+<li><strong>Accounts:</strong> CA or CMA</li>
+<li><strong>Medical:</strong> MBBS, BDS, BAMS or higher, with registration</li>
+<li><strong>Data:</strong> B.Tech or B.Sc. in data science or data analytics, or B.Sc. in statistics</li>
+<li><strong>Insurance:</strong> an insurance qualification such as AIII or an MBA in insurance, and two years in a general insurance company</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Fee</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>Fee</th></tr>
+<tr><td>General, OBC, EWS</td><td>Rs. 1,000</td></tr>
+<tr><td>SC, ST, persons with disability</td><td>Rs. 250</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The fee must be paid by 12 January as well. It is not returned.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Exams</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Prelims</th><th>Questions</th><th>Time</th></tr>
+<tr><td>English</td><td>30</td><td>20 minutes</td></tr>
+<tr><td>Reasoning</td><td>35</td><td>20 minutes</td></tr>
+<tr><td>Mathematics</td><td>35</td><td>20 minutes</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Each part has its own clock. You cannot give the minutes you save in English to mathematics. The prelims only open the door, their marks do not count later. About 20 candidates for each post go on to the main exam, planned for <strong>7 March 2027</strong>.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Main exam, 200 marks</th><th>Generalist</th><th>Specialist</th></tr>
+<tr><td>Reasoning</td><td>50</td><td>40</td></tr>
+<tr><td>English</td><td>50</td><td>40</td></tr>
+<tr><td>General awareness</td><td>50</td><td>40</td></tr>
+<tr><td>Mathematics</td><td>50</td><td>40</td></tr>
+<tr><td>Your own subject</td><td>None</td><td>40</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">In both exams a wrong answer costs one quarter of the marks of the question. There is also a typed English paper of 30 marks and 30 minutes, with an essay and a precis. You have to pass it, but it gives no rank.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How Much Can the Interview Change?</h2>
+
+<p style="font-size:20px;line-height:1.9;">The final list counts the main exam (200 marks) and the interview (50 marks), a share of 80 to 20. An example with two invented candidates:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th></th><th>Main exam</th><th>Interview</th><th>Total</th></tr>
+<tr><td>Asha</td><td>130</td><td>30</td><td>160</td></tr>
+<tr><td>Ravi</td><td>122</td><td>40</td><td>162</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Ravi was 8 marks behind and is still first. So a good interview can repair a small gap. It cannot repair a big one: nobody gets 30 marks more than others there. Put your time into the main exam first.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Pay and the Four-Year Bond</h2>
+
+<p style="font-size:20px;line-height:1.9;">The basic pay is reported as <strong>Rs. 82,485</strong> a month, in a scale up to Rs. 1,56,745. In a big city this makes about Rs. 1,17,000 before cuts. One portal still shows the older basic pay of Rs. 50,925, so look at the pay line in the notice.</p>
+
+<p style="font-size:20px;line-height:1.9;">Think about the other side too. You sign a bond for at least <strong>four years</strong>, with one year of probation in it. You can be sent anywhere in India. In the probation year most officers must also pass the Licentiate exam of the Insurance Institute of India.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">13 Days Between Form and First Exam</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Days</th><th>What to do</th></tr>
+<tr><td>Until 5 January</td><td>Send the form. Then practise only speed: 20-minute sets</td></tr>
+<tr><td>6 to 12 January</td><td>One full prelims test each day, and one hour on the mistakes</td></tr>
+<tr><td>13 to 20 January</td><td>Work on the weakest of the three parts</td></tr>
+<tr><td>21 to 24 January</td><td>Print the call letter, light revision, sleep</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open the IBPS form page with the link below.</li>
+<li>Register with your own mobile number and email.</li>
+<li>Choose Generalist or one specialist stream. Read in the notice if a second form is allowed before you pay twice.</li>
+<li>Enter marks and dates exactly as on the certificates.</li>
+<li>Upload photo, signature and the other files that the form asks for.</li>
+<li>Pay, then save the form and the receipt.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Questions People Ask</h2>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Can final-year students apply?</strong> No, if the result was not out by 30 November 2026.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Do I need to know insurance as a Generalist?</strong> Not for the prelims. General awareness in the main exam often has questions on banks and insurance.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Is 25 January fixed?</strong> No, the date is tentative. It is a Monday and the day before Republic Day, so check the website before you book a train.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Online form (IBPS)</td><td><a href="https://ibpsreg.ibps.in/oiclaoapr26/" target="_blank" rel="nofollow noopener">ibpsreg.ibps.in</a></td></tr>
+<tr><td>Careers page with the notice</td><td><a href="https://orientalinsurance.org.in/careers" target="_blank" rel="nofollow noopener">orientalinsurance.org.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 30 December 2026 with details from job portals, because the official notice did not open for us. The official notice is final.</em></p>
+
+`;
 JOB_CONTENT["cgssb-constable-jail-guard-excise-5659-2027"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-29">Published: 29 December 2026</time>

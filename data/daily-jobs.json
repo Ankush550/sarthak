@@ -19,7 +19,8 @@
   "fits": [
    "10",
    "iti"
-  ]
+  ],
+  "page": "/jobs/rrb-group-d-level-1-cen-10-2026.html"
  },
  {
   "id": "upsrtc-contract-conductor-2026-12",
@@ -39,7 +40,8 @@
   "link": "https://upsrtc.up.gov.in/en/news?Newslistslug=en-whats-new",
   "fits": [
    "12"
-  ]
+  ],
+  "page": "/jobs/upsrtc-contract-conductor-2026-12.html"
  },
  {
   "id": "esic-insurance-medical-officer-871-2026-12",
@@ -401,12 +403,12 @@
   "title": "Oriental Insurance (OICL) Administrative Officer: Generalist (200), Specialist (396)",
   "org": "The Oriental Insurance Company Limited",
   "posts": 596,
-  "need": "Generalist: degree in any subject; Specialist: degree in the subject of the post. The marks you need are in the detailed notice",
+  "need": "Generalist: any degree with 60% (SC, ST 55%); Specialist: degree in the subject of the post",
   "level": "Graduate",
   "state": "All India",
   "last": "2027-01-12",
-  "apply": "Online through the careers page of orientalinsurance.org.in from 29 December 2026 to 12 January 2027",
-  "note": "The detailed notice was due on the evening of 29 December. Age, fee and the subjects of the specialist posts must be read there. We could not open the official notice ourselves. These details are as reported by a job portal, so match them with the notice before you apply.",
+  "apply": "Online on ibpsreg.ibps.in/oiclaoapr26 until 12 January 2027",
+  "note": "First exam planned for 25 January, main exam for 7 March 2027. Bond of 4 years. We could not open the official notice ourselves. These details are as reported by a job portal, so match them with the notice before you apply.",
   "link": "https://orientalinsurance.org.in/careers",
   "fits": [
    "ba",
@@ -414,7 +416,11 @@
    "bsc",
    "bca",
    "be"
-  ]
+  ],
+  "page": "/jobs/oicl-administrative-officer-2026-12.html",
+  "age": "21 to 30 years on 30 November 2026; more for reserved groups",
+  "pay": "Rs 82,485 basic a month, as reported",
+  "fee": "Rs 1,000; SC, ST and PwBD Rs 250"
  },
  {
   "id": "jnpa-hr-executive-hindi-typist-2026-12",

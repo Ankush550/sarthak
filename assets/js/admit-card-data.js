@@ -1,5 +1,24 @@
 const ADMIT_CARDS_DATA = [
   {
+    "id": "tg-tet-hall-ticket-january-2027",
+    "title": "TG TET Hall Ticket January 2027 – Exam From 3 to 15 January",
+    "organization": "Department of School Education, Telangana",
+    "image": "TG-TET-Hall-Ticket-2027.jpg",
+    "postName": "Telangana Teacher Eligibility Test, Paper I and Paper II",
+    "postType": "Admit Card",
+    "releaseDate": "2026-12-28",
+    "releaseDateDisplay": "From 28 December 2026",
+    "examDate": "3 to 15 January 2027",
+    "admitCardLink": "https://tgtet.aptonline.in/UI/HallTicket/Generate_HallTicket.aspx",
+    "status": "Released",
+    "category": "Admit Card",
+    "officialWebsite": "https://schooledu.telangana.gov.in",
+    "notificationPdf": "https://tgtet.aptonline.in/Documents/TGTET-Janury-2027-Information%20Bulletin.pdf",
+    "datePosted": "2026-12-30",
+    "isNew": true,
+    "description": "Hall tickets for TG TET January 2027 are open from 28 December. Shifts, pass marks for each group, and what to do if your hall ticket does not download."
+  },
+  {
     "id": "rrb-ntpc-undergraduate-cbt-1-admit-card-2027",
     "title": "RRB NTPC Undergraduate Admit Card 2027 – CBT 1 From 2 January",
     "organization": "Railway Recruitment Boards (RRB)",
@@ -122,7 +141,7 @@ const ADMIT_CARDS_DATA = [
     "title": "Admit Cards Out: UPSC, J&K Bank PO, CG Power, AP DSC, HPRCA and More",
     "organization": "Many boards, in one list",
     "image": "Admit-Cards-January-2027.jpg",
-    "postName": "18 exams",
+    "postName": "19 exams",
     "postType": "Admit Card",
     "releaseDate": "2026-12-28",
     "releaseDateDisplay": "December 2026",
