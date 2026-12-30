@@ -1,4 +1,91 @@
 const ADMIT_CARD_CONTENT = {};
+ADMIT_CARD_CONTENT["kea-fda-sda-kannada-test-hall-ticket-2027"] = `
+<div class="article-meta">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-30">Published: 30 December 2026</time>
+</div>
+
+<p>The hall ticket for the <strong>Kannada language test of the KEA FDA and SDA recruitment</strong> is out since 29 December 2026. The test is on <strong>Saturday, 2 January 2027, from 3:00 PM to 5:00 PM</strong>. It is not the main exam, but without passing it your marks in the main exam may not help you.</p>
+
+<p><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2>Two Tests, Two Hall Tickets</h2>
+
+<p>Many people mix them up. The ticket that you can download now is only for the language test. The main papers get their own ticket later.</p>
+
+<table class="detail-table">
+<tr><th>Paper</th><th>Date</th><th>Hall ticket</th></tr>
+<tr><td>Kannada language test</td><td>2 January, 3 to 5 PM</td><td>Out</td></tr>
+<tr><td>First Division Assistant (FDA)</td><td>8 and 9 January</td><td>Separate, later</td></tr>
+<tr><td>Second Division Assistant (SDA)</td><td>16 and 17 January</td><td>Separate, later</td></tr>
+</table>
+
+<p>The dates of the FDA and SDA papers come from one portal only. Look at the KEA website again after the language test before you book a train.</p>
+
+<h2>How Many Marks Do You Need?</h2>
+
+<table class="detail-table">
+<tr><th>Point</th><th>Kannada test</th></tr>
+<tr><td>Maximum</td><td>150 marks</td></tr>
+<tr><td>To pass</td><td>50 marks</td></tr>
+<tr><td>Time</td><td>2 hours</td></tr>
+<tr><td>Counts for the merit list?</td><td>No</td></tr>
+</table>
+
+<p>One third is enough. Somebody with 52 marks and somebody with 140 marks leave the room with the same result: passed. Somebody with 49 is out of the race, however good the main paper would be.</p>
+
+<p>So the plan for this day is different from other exams. Do not fight with the hardest question. Collect safe marks first, look after about one hour whether you have clearly more than 50, and use the rest of the time to check your answers.</p>
+
+<h2>Do You Have to Write It at All?</h2>
+
+<p>These groups may be free from the test, as reported, if the recruitment rules accept their proof:</p>
+
+<ul>
+<li>You had Kannada as first or second language in SSLC, or in an equal or higher exam</li>
+<li>You studied in Kannada medium</li>
+<li>You already passed a compulsory Kannada test of a recognised selection authority</li>
+</ul>
+
+<p>Do not decide this on your own. If a hall ticket for 2 January is waiting in your login, KEA expects you there. Going to the centre costs you an afternoon. Staying at home by mistake can cost you the whole recruitment.</p>
+
+<h2>How to Download</h2>
+
+<ol>
+<li>Open the candidate login of KEA with the button above.</li>
+<li>Choose the exam from the list.</li>
+<li>Enter your application number or enrolment ID.</li>
+<li>Type the <strong>first six letters of your name</strong>, as in the application.</li>
+<li>Fill in the code from the picture and submit.</li>
+<li>Print the ticket. Without a printed copy you are not let in.</li>
+</ol>
+
+<h3>If the name is not accepted</h3>
+
+<p>Look at the PDF of your application and copy the first letters from there. If your form starts with an initial or with your father's name, then these are the letters that the page wants.</p>
+
+<h2>Check These Points on Paper</h2>
+
+<ul>
+<li>Name, photo and enrolment number</li>
+<li>Exam name: it should say Kannada language test</li>
+<li>Address of the centre and the reporting time</li>
+<li>Rules on clothes and on things you may carry</li>
+</ul>
+
+<p>The portals give neither a reporting time nor a list of clothes. Only your ticket has them, so read the small print the evening before.</p>
+
+<h2>Your Two Weeks in January</h2>
+
+<p>If you applied for both posts, you have three rounds: 2 January, then 8 and 9, then 16 and 17. After the language test you have five free days before FDA. Do not use them for more Kannada, because those marks are not added. Go back to general knowledge and the other main subjects the same evening. One portal gives 5,431 posts for FDA and SDA together.</p>
+
+<h2>Official Links</h2>
+<table class="detail-table">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Hall ticket</td><td><a href="https://www.cetonline.karnataka.gov.in/KEA_EXAM_PORTAL/Forms/Candidates/Login" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>KEA website</td><td><a href="https://cetonline.karnataka.gov.in/kea/" target="_blank" rel="nofollow noopener">cetonline.karnataka.gov.in</a></td></tr>
+</table>
+
+<p><small>Written on 30 December 2026 with details from a job portal, because the official notice did not open for us. The official website is final.</small></p>
+`;
 ADMIT_CARD_CONTENT["haryana-police-constable-pst-admit-card-2027"] = `
 <div class="article-meta">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-30">Published: 30 December 2026</time>
@@ -793,6 +880,7 @@ ADMIT_CARD_CONTENT["admit-cards-out-january-2027"] = `
 <tr><td><a href="/admit-card/rvunl-junior-assistant-admit-card-january-2027.html">RVUNL Junior Assistant, Rajasthan, 765 posts</a></td><td>1 January</td></tr>
 <tr><td><a href="/admit-card/haryana-police-constable-pst-admit-card-2027.html">Haryana Police Constable, men: physical screening</a></td><td>1 to 7 January, by registration number</td></tr>
 <tr><td><a href="/admit-card/rrb-ntpc-undergraduate-cbt-1-admit-card-2027.html">RRB NTPC Undergraduate, CEN 07/2026</a></td><td>2 to 11 January; card 4 days before</td></tr>
+<tr><td><a href="/admit-card/kea-fda-sda-kannada-test-hall-ticket-2027.html">KEA FDA and SDA, Karnataka: Kannada test</a></td><td>2 January, 3 PM to 5 PM</td></tr>
 <tr><td><a href="/admit-card/cgssb-forest-guard-admit-card-2026.html">CGSSB Forest Guard</a></td><td>3 January</td></tr>
 <tr><td><a href="/admit-card/tg-tet-hall-ticket-january-2027.html">TG TET, Telangana</a></td><td>3 to 7 January</td></tr>
 <tr><td><a href="https://exams.nta.nic.in/acccee/" target="_blank" rel="nofollow noopener">Army Cadet College entrance (NTA)</a></td><td>4 January, 12 noon to 3 PM</td></tr>

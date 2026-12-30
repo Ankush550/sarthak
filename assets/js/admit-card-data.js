@@ -1,5 +1,23 @@
 const ADMIT_CARDS_DATA = [
   {
+    "id": "kea-fda-sda-kannada-test-hall-ticket-2027",
+    "title": "KEA FDA SDA Hall Ticket – Kannada Test on 2 January 2027",
+    "organization": "Karnataka Examinations Authority (KEA)",
+    "image": "KEA-FDA-SDA-Hall-Ticket-2027.jpg",
+    "postName": "First and Second Division Assistant, Kannada language test",
+    "postType": "Admit Card",
+    "releaseDate": "2026-12-30",
+    "releaseDateDisplay": "29 December 2026",
+    "examDate": "2 January 2027, 3:00 PM to 5:00 PM",
+    "admitCardLink": "https://www.cetonline.karnataka.gov.in/KEA_EXAM_PORTAL/Forms/Candidates/Login",
+    "status": "Released",
+    "category": "Admit Card",
+    "officialWebsite": "https://cetonline.karnataka.gov.in/kea/",
+    "datePosted": "2026-12-30",
+    "isNew": true,
+    "description": "The hall ticket for the KEA Kannada language test on 2 January 2027 is out. 50 of 150 marks are enough, but without them the main exam may not count."
+  },
+  {
     "id": "haryana-police-constable-pst-admit-card-2027",
     "title": "Haryana Police Constable PST Admit Card 2027 – 1 to 7 January",
     "organization": "Haryana Staff Selection Commission (HSSC)",
@@ -179,7 +197,7 @@ const ADMIT_CARDS_DATA = [
     "title": "Admit Cards Out: UPSC, J&K Bank PO, CG Power, AP DSC, HPRCA and More",
     "organization": "Many boards, in one list",
     "image": "Admit-Cards-January-2027.jpg",
-    "postName": "20 exams",
+    "postName": "21 exams",
     "postType": "Admit Card",
     "releaseDate": "2026-12-28",
     "releaseDateDisplay": "December 2026",

@@ -1,4 +1,85 @@
 const ANSWER_KEY_CONTENT = {};
+ANSWER_KEY_CONTENT["wbpsc-clerkship-part-1-answer-key-2026"] = `
+<div class="article-meta">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-30">Published: 30 December 2026</time>
+</div>
+
+<p>The Public Service Commission of West Bengal has published the <strong>provisional answer key of Clerkship Part I</strong>. The exam was on 26 and 27 December 2026, the key followed on 29 December. Objections are open from <strong>30 December 2026 to 1 January 2027</strong>, so you have three days, and one of them is New Year's Day.</p>
+
+<p><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2>First Find the Right Key</h2>
+
+<p>There are three PDFs, one for each session, and each has the answers for twelve booklet sets. The wrong column gives you a wrong score, and you would not notice it.</p>
+
+<table class="detail-table">
+<tr><th>PDF</th><th>Exam day</th></tr>
+<tr><td>Session I</td><td>26 December</td></tr>
+<tr><td>Session II</td><td>26 December</td></tr>
+<tr><td>Session III</td><td>27 December</td></tr>
+</table>
+
+<ol>
+<li>Open psc.wb.gov.in with the button above.</li>
+<li>Look under "What's New" or "Answer Key" for the Clerkship Examination 2024, Part I. The year in the name is the year of the advertisement (12/2024), not of the exam.</li>
+<li>Open the PDF of your session.</li>
+<li>Find the column of your booklet set. It is printed on your question booklet.</li>
+</ol>
+
+<h2>Count Your Marks</h2>
+
+<p>The paper had 100 questions for 100 marks in 90 minutes. One portal gives this rule: plus 1 for a right answer, minus 0.25 for a wrong one, nothing for a blank. Check it with your question booklet.</p>
+
+<table class="detail-table">
+<tr><th>Right</th><th>Wrong</th><th>Blank</th><th>Your score</th></tr>
+<tr><td>80</td><td>20</td><td>0</td><td>75</td></tr>
+<tr><td>70</td><td>20</td><td>10</td><td>65</td></tr>
+<tr><td>60</td><td>12</td><td>28</td><td>57</td></tr>
+</table>
+
+<p>The way to count: right answers minus one quarter of the wrong ones. With 70 right and 20 wrong that is 70 minus 5.</p>
+
+<h2>Is an Objection Worth It?</h2>
+
+<p>One portal names a fee of <strong>Rs. 100 for each objection</strong>; another says only that a fee applies. So three questions would cost about Rs. 300. An accepted objection usually helps everybody who wrote the same paper, not only you. Somebody close to the cut-off gains the most from it.</p>
+
+<p>Think about it like this. If a question is corrected from "wrong" to "right" for you, you gain 1.25 marks: the 0.25 comes back and 1 is added. With about 5 lakh people in this exam, many of them share nearly the same score, so 1.25 marks can move you far.</p>
+
+<h2>How to Object</h2>
+
+<ol>
+<li>Write a small list: session, booklet set, question number, answer in the key, your answer.</li>
+<li>Look for proof in a school book or another standard book. Take a clear photo of the page and of the cover.</li>
+<li>Open the objection link on the website of the Commission. One portal says that you need a login.</li>
+<li>Choose the question, enter the right option and upload your proof.</li>
+<li>Pay, submit and save the receipt.</li>
+</ol>
+
+<p>Neither portal gives an hour for the end on 1 January. Do it on 31 December, when you can still ask somebody if the payment fails.</p>
+
+<h3>Good reasons and weak reasons</h3>
+
+<table class="detail-table">
+<tr><th>Good</th><th>Weak</th></tr>
+<tr><td>Two options are both correct</td><td>"My coaching teacher says so"</td></tr>
+<tr><td>The key names a wrong year or a wrong sum</td><td>A page from an unknown website</td></tr>
+<tr><td>The question has a printing mistake that changes its meaning</td><td>"The question was too hard"</td></tr>
+</table>
+
+<h2>What Comes After Part I</h2>
+
+<p>The result of Part I is expected in January 2027. That is what a portal expects, not a date from the Commission. Those who pass write <strong>Part II</strong>, a paper with written answers. Later there is a test in computer work and typing, which you only have to pass. The final list is reported to be made from the marks of Part I and Part II together.</p>
+
+<p>That means two things. Every mark of Part I stays with you until the end. And if your score looks good, start now with letter writing, summaries and translation, and type for 20 minutes a day, instead of waiting for the list.</p>
+
+<h2>Official Link</h2>
+<table class="detail-table">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Key, objections and notices</td><td><a href="https://psc.wb.gov.in/" target="_blank" rel="nofollow noopener">psc.wb.gov.in</a></td></tr>
+</table>
+
+<p><small>Written on 30 December 2026 with details from a job portal, because the official notice did not open for us. The official website is final.</small></p>
+`;
 ANSWER_KEY_CONTENT["up-tgt-2026-answer-key"] = `
 <div class="article-meta">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-28">Published: 28 December 2026</time>
@@ -170,6 +251,8 @@ ANSWER_KEY_CONTENT["answer-keys-december-2026"] = `
 <tr><th>Exam</th><th>Until</th><th>Fee for one question</th></tr>
 <tr><td><a href="/answer-key/htet-2026-answer-key.html">HTET 2026</a></td><td>30 December, 5 PM</td><td>Rs. 1,000</td></tr>
 <tr><td><a href="https://msuniversity.ac.in/" target="_blank" rel="nofollow noopener">MSU Saharanpur Assistant Professor</a></td><td>31 December, 12 noon</td><td>None mentioned</td></tr>
+<tr><td><a href="https://cisfrectt.cisf.gov.in/login.php" target="_blank" rel="nofollow noopener">CISF ASI Paramedical, 24 posts</a></td><td>1 January, 11:59 AM</td><td>None mentioned</td></tr>
+<tr><td><a href="/answer-key/wbpsc-clerkship-part-1-answer-key-2026.html">WBPSC Clerkship Part I</a></td><td>1 January</td><td>Rs. 100, as reported</td></tr>
 <tr><td><a href="/answer-key/up-tgt-2026-answer-key.html">UP TGT 2026, Advt 07/2026</a></td><td>1 January, 11:59 PM</td><td>Rs. 100</td></tr>
 <tr><td><a href="/answer-key/cgssb-assistant-teacher-lsat26-answer-key.html">CGSSB Assistant Teacher (LSAT26)</a></td><td>4 January, 3 PM</td><td>Rs. 50</td></tr>
 <tr><td><a href="https://jac.jharkhand.gov.in/jac/" target="_blank" rel="nofollow noopener">JTET 2026, Jharkhand</a></td><td>Expected 30 December to 11 January, not confirmed</td><td>Not announced</td></tr>

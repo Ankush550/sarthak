@@ -1,5 +1,23 @@
 const ANSWER_KEYS_DATA = [
   {
+    "id": "wbpsc-clerkship-part-1-answer-key-2026",
+    "title": "WBPSC Clerkship Answer Key 2026 – Objections Until 1 January",
+    "organization": "Public Service Commission, West Bengal (WBPSC)",
+    "image": "WBPSC-Clerkship-Answer-Key-2026.jpg",
+    "examName": "Clerkship Examination 2024, Part I, Advertisement 12/2024",
+    "examDate": "26 and 27 December 2026",
+    "releaseDateDisplay": "29 December 2026",
+    "objectionDeadline": "1 January 2027",
+    "objectionFee": "Rs. 100 per objection, as reported by one portal",
+    "answerKeyLink": "https://psc.wb.gov.in/",
+    "status": "released",
+    "category": "Answer Key",
+    "officialWebsite": "https://psc.wb.gov.in/",
+    "datePosted": "2026-12-30",
+    "isNew": true,
+    "description": "The provisional key of WBPSC Clerkship Part I is out for three sessions. Find your booklet set, count your marks and object until 1 January 2027."
+  },
+  {
     "id": "up-tgt-2026-answer-key",
     "title": "UP TGT 2026 Answer Key – Objections Until 1 January",
     "organization": "Uttar Pradesh Education Service Selection Commission (UPESSC)",

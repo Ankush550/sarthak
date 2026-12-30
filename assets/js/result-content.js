@@ -1,4 +1,109 @@
 const RESULT_CONTENT = {};
+RESULT_CONTENT["upsc-cds-1-2026-ota-final-result"] = `
+<div class="article-meta">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-30">Published: 30 December 2026</time>
+</div>
+
+<p>UPSC has published the last list of the <strong>Combined Defence Services Examination (I) 2026</strong>: <strong>360 people</strong> are recommended for the Officers Training Academy (OTA) in Chennai, 334 men and 26 women. The notice is dated 29 December 2026. We read it in full.</p>
+
+<p>Being on the list is a big step, but not yet the joining letter. This page explains what the list means, what is still open, and when you can see your marks.</p>
+
+<h2>Result in Numbers</h2>
+
+<table class="detail-table">
+<tr><th>Course</th><th>Recommended</th><th>Vacancies</th></tr>
+<tr><td>125th SSC (Men), Non-Technical</td><td>334</td><td>275</td></tr>
+<tr><td>125th SSC Women, Non-Technical</td><td>26</td><td>18</td></tr>
+<tr><td>Together</td><td>360</td><td>293</td></tr>
+</table>
+
+<p>Both courses start in <strong>April 2027</strong> in Chennai. SSC here means Short Service Commission, not the Staff Selection Commission.</p>
+
+<h2>Why Are There More Names Than Seats?</h2>
+
+<p>The men's list has 59 names more than vacancies, the women's list 8 more. The notice gives one reason for the men: their list also contains some candidates who were recommended earlier from the same exam for one of these academies:</p>
+
+<ul>
+<li>Indian Military Academy, Dehradun</li>
+<li>Indian Naval Academy, Ezhimala</li>
+<li>Air Force Academy, Hyderabad (pre-flying training)</li>
+</ul>
+
+<p>Somebody who goes to Dehradun does not need the seat in Chennai. Others may drop out in the medical test, because the results of the medical examination were <strong>not</strong> looked at when the list was made.</p>
+
+<p><strong>Example:</strong> a man with merit number 290 stands 15 places behind the 275th seat. If 15 people above him join another academy or are found unfit, his turn can come. So a number above 275 is no reason to give up, and a number below 275 is no promise.</p>
+
+<h2>Three Things That Are Still Open</h2>
+
+<table class="detail-table">
+<tr><th>Point</th><th>Who decides</th></tr>
+<tr><td>Medical fitness</td><td>Medical examination; not part of the merit list</td></tr>
+<tr><td>Date of birth</td><td>Army Headquarters checks your proof</td></tr>
+<tr><td>Degree or other education</td><td>Army Headquarters checks your proof</td></tr>
+</table>
+
+<p>Until all three are clear, your candidature is provisional. The notice says this for everybody on the list, not only for some.</p>
+
+<h2>Find Your Roll Number</h2>
+
+<ol>
+<li>Open the result PDF with the button above.</li>
+<li>There are two lists. Men stand first, numbers 1 to 334. Women have their own list, 1 to 26.</li>
+<li>Search for your roll number and not for your name, because many names appear in similar form.</li>
+<li>Compare the name next to it, then write down your merit number.</li>
+<li>Save the file. You will need the merit number when you call the Army office.</li>
+</ol>
+
+<h2>When Can You See Your Marks?</h2>
+
+<p>UPSC puts the marks on its website <strong>within 15 days</strong> of the result. Counted from 29 December, that is by 13 January 2027. They stay there for <strong>30 days</strong> only. Download them in the first week and keep the PDF.</p>
+
+<p>This holds for people who are not on the list as well. While downloading the marks, they can also choose whether their score may be disclosed under the scheme for candidates who were not recommended. Read the text on the screen before you click, because it is about sharing your data.</p>
+
+<h2>Selected? Use January Well</h2>
+
+<ul>
+<li>Lay out your 10th certificate and compare the date of birth with your application. One wrong digit takes weeks to correct.</li>
+<li>Get the final degree and all mark sheets from the university now, if you have only a provisional paper.</li>
+<li>Keep running and stay careful with injuries. April is only about three months away.</li>
+<li>Do not change your mobile number or email address.</li>
+</ul>
+
+<p>The notice does not name a date for joining letters, so do not trust anybody who sells you one.</p>
+
+<h2>Not on the List?</h2>
+
+<p>Wait for the marks first. They show whether the written part or the interview of the Services Selection Board cost you the place. Those need very different work: the written part is won with maths and general knowledge, the interview with practice in speaking, group tasks and knowing your own form by heart.</p>
+
+<h2>Whom to Call</h2>
+
+<table class="detail-table">
+<tr><th>Question about</th><th>Contact</th></tr>
+<tr><td>UPSC result, marks</td><td>011-24041001 or 011-40303444, every day, 9 AM to 8 PM</td></tr>
+<tr><td>OTA or IMA</td><td>011-26175473</td></tr>
+<tr><td>Naval Academy</td><td>011-23010097</td></tr>
+<tr><td>Air Force Academy</td><td>011-23010231, extension 7645, 7646 or 7610</td></tr>
+<tr><td>In person</td><td>Facilitation Counter, UPSC campus, working days, 10 AM to 5 PM</td></tr>
+</table>
+
+<h2>Common Questions</h2>
+
+<p><strong>Is this the same as the CDS I result of November?</strong> No. That list was for the academies in Dehradun, Ezhimala and Hyderabad. This one is for OTA Chennai.</p>
+
+<p><strong>Does the list show marks?</strong> No. It shows the order, the roll number and the name.</p>
+
+<p><strong>Will there be a second list?</strong> The notice does not mention one.</p>
+
+<h2>Official Links</h2>
+<table class="detail-table">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Final result</td><td><a href="https://www.upsc.gov.in/uploads/2026/12/CDS_I_2026_OTA_FR_Eng_29122026.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>UPSC website</td><td><a href="https://www.upsc.gov.in/" target="_blank" rel="nofollow noopener">upsc.gov.in</a></td></tr>
+<tr><td>Indian Army</td><td><a href="https://www.joinindianarmy.nic.in" target="_blank" rel="nofollow noopener">joinindianarmy.nic.in</a></td></tr>
+</table>
+
+<p><small>Written on 30 December 2026 from the result notice of UPSC dated 29 December 2026. The official website is final.</small></p>
+`;
 RESULT_CONTENT["rrb-alp-cbt-1-result-cen-01-2026"] = `
 <div class="article-meta">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-30">Published: 30 December 2026</time>
@@ -504,6 +609,8 @@ RESULT_CONTENT["results-december-2026"] = `
 <tr><td><a href="/result/ssc-stenographer-result-2026.html">SSC Stenographer Grade C and D</a></td><td>Result of 23 December. Skill test planned for the last week of January</td></tr>
 <tr><td><a href="https://sbi.bank.in/webfiles/uploads/files_2627/12/SBIPO-RESULT-2026-27-15-COL-FORMAT.pdf" target="_blank" rel="nofollow noopener">SBI Probationary Officer</a></td><td>Final result of 29 December: roll numbers of the people provisionally selected. No marks and no cut-off with this list</td></tr>
 <tr><td><a href="https://ssc.gov.in/" target="_blank" rel="nofollow noopener">Delhi Police Constable (Executive)</a></td><td>Final result of 23 December</td></tr>
+<tr><td><a href="/result/upsc-cds-1-2026-ota-final-result.html">UPSC CDS I 2026, OTA Chennai</a></td><td>Final result of 29 December: 334 men and 26 women</td></tr>
+<tr><td><a href="https://drdo.res.in/ceptam_noticeboard/drentrystatus/" target="_blank" rel="nofollow noopener">DRDO CEPTAM-11 Technician-A</a></td><td>Final status by post code since 29 December, only with your login. No common list</td></tr>
 <tr><td><a href="https://upsc.gov.in/" target="_blank" rel="nofollow noopener">UPSC Engineering Services (ESE)</a></td><td>Final result of 23 December</td></tr>
 <tr><td><a href="https://canarabank.bank.in/" target="_blank" rel="nofollow noopener">Canara Bank Apprentice</a></td><td>Result of 22 December</td></tr>
 </table>

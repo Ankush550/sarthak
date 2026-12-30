@@ -1,5 +1,23 @@
 const RESULTS_DATA = [
   {
+    "id": "upsc-cds-1-2026-ota-final-result",
+    "title": "UPSC CDS I 2026 OTA Final Result: 360 Recommended for Chennai",
+    "organization": "Union Public Service Commission (UPSC)",
+    "image": "UPSC-CDS-1-OTA-Result-2026.jpg",
+    "postName": "Officers Training Academy, 125th SSC courses",
+    "totalPosts": "293 vacancies, 360 recommended",
+    "resultDate": "29 December 2026",
+    "publishedDate": "2026-12-30",
+    "resultLink": "https://www.upsc.gov.in/uploads/2026/12/CDS_I_2026_OTA_FR_Eng_29122026.pdf",
+    "nextStage": "Medical and document check; course from April 2027",
+    "status": "Released",
+    "category": "Result",
+    "officialWebsite": "https://www.upsc.gov.in/",
+    "datePosted": "2026-12-30",
+    "isNew": true,
+    "description": "UPSC recommends 334 men and 26 women for OTA Chennai from CDS I 2026. What a merit number above the vacancies means, and when the marks come."
+  },
+  {
     "id": "rrb-alp-cbt-1-result-cen-01-2026",
     "title": "RRB ALP CBT 1 Result 2026 (CEN 01/2026): Cut-Off, Score Card and CBT 2",
     "organization": "Railway Recruitment Boards (RRB)",
