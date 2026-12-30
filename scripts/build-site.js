@@ -96,9 +96,10 @@ function shareBox(t, x, url) {
 const BOOKS = JSON.parse(read('data/affiliate-books.json')), BOOK_TAG = process.env.AFFILIATE_TAG || BOOKS.tag;
 function booksBox(t, x, status) {
   if (t !== 'job' || !BOOK_TAG || status === 'expired') return '';
-  const exam = BOOKS.jobs[x.id], list = exam || (BOOKS.interviewJobs.includes(x.id) ? BOOKS.interview : BOOKS.general);
+  const exam = BOOKS.jobs[x.id], run = BOOKS.runningJobs.includes(x.id);
+  const base = exam || (BOOKS.interviewJobs.includes(x.id) ? BOOKS.interview : BOOKS.general), list = run ? [...base.slice(0, 2), BOOKS.running] : base.slice(0, 3);
   const url = b => `https://www.amazon.in/s?k=${encodeURIComponent(b.search)}&tag=${encodeURIComponent(BOOK_TAG)}`;
-  return `<div class="books"><h2>${exam ? 'Books for this exam' : 'Useful for job seekers'}</h2><p class="books-ad">Affiliate links</p>${list.map(b => `<a href="${esc(url(b))}" target="_blank" rel="sponsored nofollow noopener">${esc(b.text)}<small>See on Amazon</small></a>`).join('')}<p class="books-ad">${exam ? 'No book is needed to apply. Check the syllabus in the official notification before you buy.' : 'You do not need to buy anything to apply for this job.'}</p></div>\n`;
+  return `<div class="books"><h2>${exam ? (run ? 'Useful for this exam' : 'Books for this exam') : 'Useful for job seekers'}</h2><p class="books-ad">Affiliate links</p>${list.map(b => `<a href="${esc(url(b))}" target="_blank" rel="sponsored nofollow noopener">${esc(b.text)}<small>See on Amazon</small></a>`).join('')}<p class="books-ad">${exam ? 'You do not need to buy anything to apply. Check the syllabus in the official notification before you buy a book.' : 'You do not need to buy anything to apply for this job.'}</p></div>\n`;
 }
 
 const pages = [];                 // for sitemap and feed

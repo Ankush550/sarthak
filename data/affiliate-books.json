@@ -1,13 +1,34 @@
 {
-  "about": "Box with Amazon links on all open job pages. It shows only when tag is filled in, and never on closed jobs. Links open an Amazon.in search, so no single book, price or rating is claimed. text = words on the page, search = what Amazon looks for. \"jobs\" is only for jobs whose page confirms a written or computer exam: not for walk-ins, interviews or lists made by marks. Every other open job gets \"interview\" (if its id is in interviewJobs) or \"general\", under the heading \"Useful for job seekers\".",
+  "about": "Box with Amazon links on all open job pages. It shows only when tag is filled in, and never on closed jobs. Links open an Amazon.in search, so no single book, price or rating is claimed. text = words on the page, search = what Amazon looks for. \"jobs\" is only for jobs whose page confirms a written or computer exam: not for walk-ins, interviews or lists made by marks. Every other open job gets \"interview\" (if its id is in interviewJobs) or \"general\", under the heading \"Useful for job seekers\". Jobs in runningJobs (the page confirms a run) also show running shoes. At most 3 items in a box.",
   "tag": "sarthakyojana-21",
   "general": [
     {"text": "Folder for certificates", "search": "document file folder for certificates A4"},
     {"text": "General knowledge books", "search": "general knowledge book competitive exams"}
   ],
+  "running": {"text": "Running shoes for the physical test", "search": "running shoes"},
+  "runningJobs": [
+    "assam-rifles-technical-tradesman-354-2027",
+    "crpf-paramedical-staff-recruitment-2027",
+    "hprca-fireman-sub-fire-officer-2026",
+    "jkssb-constable-armed-sdrf-16-2026",
+    "jkssb-constable-executive-police-15-2026",
+    "jkssb-constable-telecommunication-photographer-17-2026",
+    "jkssb-sub-inspector-14-2026",
+    "kerala-beat-forest-officer-2026",
+    "kerala-fire-rescue-officer-driver-2026",
+    "kerala-police-constable-trainee-227-2026",
+    "kerala-psc-woman-police-constable-242-2026",
+    "kptcl-junior-powerman-station-attendant-2027",
+    "rrb-group-d-cen-10-2026-level-1",
+    "sainik-school-chittorgarh-matron-pti-2027",
+    "uksssc-patwari-vdo-supervisor-87-2026",
+    "up-police-constable-18-2026",
+    "up-police-sub-inspector-25-2026"
+  ],
   "interview": [
     {"text": "Folder for certificates", "search": "document file folder for certificates A4"},
-    {"text": "Interview preparation books", "search": "job interview preparation book"}
+    {"text": "Interview preparation books", "search": "job interview preparation book"},
+    {"text": "Formal clothes for the interview", "search": "formal shirt trousers office wear"}
   ],
   "interviewJobs": [
     "iit-kharagpur-junior-executive-78-2027",
