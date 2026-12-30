@@ -1,4 +1,129 @@
 const ADMIT_CARD_CONTENT = {};
+ADMIT_CARD_CONTENT["wbsetcl-je-linesman-admit-card-2027"] = `
+<div class="article-meta">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-30">Published: 30 December 2026</time>
+</div>
+
+<p>The admit card for the <strong>computer based test of WBSETCL on 13 and 14 January 2027</strong> is out. The West Bengal State Electricity Transmission Company has 202 posts, 100 of them for Junior Engineers (Electrical).</p>
+
+<p>We read the official employment notice REC/2026/04 for this page: the paper, the pass marks and the rules at the gate. The two exam days and the release of the card on 29 December are reported by job portals, so check the day on your own card.</p>
+
+<h2>How to Download</h2>
+
+<ol>
+<li>Open the login page with the button above, or go to the Career page of WBSETCL and click the admit card link there.</li>
+<li>Enter the user ID and the password that you got when you registered in November or December.</li>
+<li>Open the admit card and read day, session, reporting time and centre.</li>
+<li>Print it. The company does not send cards by post and takes no blame if you do not download yours.</li>
+</ol>
+
+<p>The test runs in several sessions, so a friend with the same post can have another time than you. A change of the centre is not possible, whatever the reason.</p>
+
+<h2>The Paper for Engineers, Surveyor and Linesman</h2>
+
+<table class="detail-table">
+<tr><th>Part</th><th>Questions and marks</th><th>You need at least</th></tr>
+<tr><td>A: your trade or branch</td><td>50</td><td>20</td></tr>
+<tr><td>B: Bengali or Nepali</td><td>10</td><td>4</td></tr>
+<tr><td>C: General English</td><td>10</td><td>no own limit</td></tr>
+<tr><td>D: General aptitude</td><td>15</td><td>no own limit</td></tr>
+<tr><td>Total in 90 minutes</td><td>85</td><td>see below</td></tr>
+</table>
+
+<p>This holds for Junior Engineer, Special Technical Assistant, Junior Surveyor and Linesman. The questions are in English, only part B is in Bengali or Nepali.</p>
+
+<h2>The Paper for Office Executive</h2>
+
+<table class="detail-table">
+<tr><th>Part</th><th>Questions and marks</th><th>You need at least</th></tr>
+<tr><td>A: Bengali or Nepali</td><td>10</td><td>4</td></tr>
+<tr><td>B: General English</td><td>10</td><td>no own limit</td></tr>
+<tr><td>C: Arithmetic</td><td>20</td><td>no own limit</td></tr>
+<tr><td>D: Reasoning</td><td>15</td><td>no own limit</td></tr>
+<tr><td>E: General knowledge</td><td>10</td><td>no own limit</td></tr>
+<tr><td>F: MS Office</td><td>20</td><td>8</td></tr>
+<tr><td>Total in 90 minutes</td><td>85</td><td>see below</td></tr>
+</table>
+
+<p>The MS Office part is the one that surprises people. Eight right answers are a must, even if you are brilliant in arithmetic. Practise Word, Excel and PowerPoint menus on a real computer.</p>
+
+<h2>Two Hurdles, Not One</h2>
+
+<p>First you must reach the limit of the single parts, which is the same for everybody. Then your total must reach the limit of your group:</p>
+
+<table class="detail-table">
+<tr><th>Group</th><th>Total needed</th><th>Marks of 85</th></tr>
+<tr><td>General, EWS</td><td>40%</td><td>34</td></tr>
+<tr><td>OBC, SC</td><td>35%</td><td>29.75</td></tr>
+<tr><td>ST, persons with disability</td><td>30%</td><td>25.5</td></tr>
+</table>
+
+<p>The last column is our own sum. The notice gives the percent only and does not say from which number it is taken; we used the full 85 marks.</p>
+
+<h2>What a Wrong Answer Does</h2>
+
+<p>Each wrong answer costs 0.33 marks. Here is a Junior Engineer who answers 73 questions and leaves 12 empty:</p>
+
+<table class="detail-table">
+<tr><th>Part</th><th>Right</th><th>Wrong</th><th>Marks</th></tr>
+<tr><td>A</td><td>30</td><td>15</td><td>25.05</td></tr>
+<tr><td>B</td><td>6</td><td>2</td><td>5.34</td></tr>
+<tr><td>C</td><td>6</td><td>2</td><td>5.34</td></tr>
+<tr><td>D</td><td>8</td><td>4</td><td>6.68</td></tr>
+<tr><td>Total</td><td>50</td><td>23</td><td>42.41</td></tr>
+</table>
+
+<p>That is 42.41 of 85, a little under 50 percent, with both limits passed. But look at part A alone: with 24 right and 15 wrong answers only 19.05 marks are left, and the candidate is out, although 24 sounds safe. So first collect the sure answers in part A.</p>
+
+<p>You have about 63 seconds for each question. Bengali and English need less, which gives you time for the technical sums.</p>
+
+<h2>Take With You</h2>
+
+<ul>
+<li>The printed admit card</li>
+<li>One <strong>original</strong> photo ID: voter card, PAN card, driving licence, Aadhaar or passport</li>
+<li>Candidates with a scribe: the medical certificate (Annexure I), the form about the scribe (Annexure II) and the proof of the education of the scribe</li>
+</ul>
+
+<p>A phone, scanner, pager or other gadget inside the centre ends your exam on the spot. Your face, iris and fingerprint are recorded at the test and compared again until you join. Henna or a cut on the finger can make this slow, so be there early.</p>
+
+<h2>After the Test</h2>
+
+<ol>
+<li><strong>Answer key:</strong> planned 3 to 5 days after the test, with a way to object. For a test that ends on 14 January that means about 17 to 19 January.</li>
+<li><strong>Interview in Kolkata:</strong> 15 marks. Three people are called for each seat of a group. Test and interview together make 100 marks.</li>
+<li><strong>Papers:</strong> bring the originals to the interview, also the domicile certificate of West Bengal. If you were in your last year when you applied, you need your result by then.</li>
+<li><strong>Medical test</strong> and check by the police.</li>
+</ol>
+
+<p>If the marks are equal, the higher score in part A wins, then part B and so on. Only after that the older candidate comes first.</p>
+
+<h2>Posts, Pay and Bond</h2>
+
+<table class="detail-table">
+<tr><th>Post</th><th>Seats</th><th>Basic pay</th></tr>
+<tr><td>Junior Engineer (Electrical) II</td><td>100</td><td>Rs. 36,800 to 1,06,700</td></tr>
+<tr><td>Special Technical Assistant</td><td>40</td><td>Rs. 36,800 to 1,06,700</td></tr>
+<tr><td>Linesman</td><td>40</td><td>Rs. 23,400 to 68,900</td></tr>
+<tr><td>Office Executive</td><td>20</td><td>Rs. 29,000 to 84,500</td></tr>
+<tr><td>Junior Surveyor</td><td>2</td><td>Rs. 36,800 to 1,06,700</td></tr>
+</table>
+
+<p>Everybody signs a bond of Rs. 1,00,000. For the first four kinds of posts it means at least four years of service, probation included. A Linesman first has three months of training and one more written exam, and signs when he is taken over.</p>
+
+<h2>Official Links</h2>
+
+<table class="detail-table">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Admit card</td><td><a href="https://cdn.digialm.com/EForms/configuredHtml/33192/102617/6NAPMxbM4AHVLXvEDl/login.html" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Career page</td><td><a href="https://www.wbsetcl.in/career.php" target="_blank" rel="nofollow noopener">wbsetcl.in</a></td></tr>
+<tr><td>Notice REC/2026/04</td><td><a href="https://www.wbsetcl.in/career/REC_2026_04_Empl._Notification_2026_11_23.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+</table>
+
+<p>Login does not work? <a href="/guide/admit-card-nahi-khul-raha.html">Try these steps</a> first. The notice names no phone number, only the grievance form inside the application portal.</p>
+
+<p><small>Source: employment notice REC/2026/04 of WBSETCL, read on 30 December 2026. Exam days, date of the card and login link as reported by job portals. The official website is final.</small></p>
+`;
 ADMIT_CARD_CONTENT["kea-fda-sda-kannada-test-hall-ticket-2027"] = `
 <div class="article-meta">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-30">Published: 30 December 2026</time>
@@ -886,7 +1011,8 @@ ADMIT_CARD_CONTENT["admit-cards-out-january-2027"] = `
 <tr><td><a href="https://exams.nta.nic.in/acccee/" target="_blank" rel="nofollow noopener">Army Cadet College entrance (NTA)</a></td><td>4 January, 12 noon to 3 PM</td></tr>
 <tr><td><a href="https://rectt.bsf.gov.in/" target="_blank" rel="nofollow noopener">BSF Air Wing, documents and medical</a></td><td>From 8 January, Gurugram</td></tr>
 <tr><td><a href="/admit-card/upsc-principal-vice-principal-admit-card-2026.html">UPSC Principal and Vice Principal, 828 posts</a></td><td>9 January, 9:30 AM</td></tr>
-<tr><td><a href="https://www.wbsetcl.in/" target="_blank" rel="nofollow noopener">WBSETCL, West Bengal: JE, Linesman and more, 202 posts</a></td><td>13 and 14 January</td></tr>
+<tr><td><a href="https://iforms.mponline.gov.in/" target="_blank" rel="nofollow noopener">NHM Madhya Pradesh Staff Nurse, 301 contract posts</a></td><td>13 January</td></tr>
+<tr><td><a href="/admit-card/wbsetcl-je-linesman-admit-card-2027.html">WBSETCL, West Bengal: JE, Linesman and more, 202 posts</a></td><td>13 and 14 January</td></tr>
 </table>
 <p><strong>Postponed:</strong> the JKSSB exams for <a href="/admit-card/jkssb-constable-photographer-admit-card-2026.html">Constable (Photographer) and Constable (Telecommunication)</a> of 30 and 31 December. New dates are not announced.</p>
 <h2>Out, but We Know No Date</h2>

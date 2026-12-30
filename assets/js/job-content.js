@@ -1,5 +1,260 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
+JOB_CONTENT["dsssb-nursing-officer-various-posts-07-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-30">Published: 30 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Delhi wants <strong>1,994 people in 25 different posts</strong>, and two of three seats are for nurses: 1,355 Nursing Officers for the hospitals of the Delhi government. The Delhi Subordinate Services Selection Board (DSSSB) published Advertisement 07/2026 on 30 December 2026.</p>
+
+<p style="font-size:20px;line-height:1.9;">The form is <strong>not open yet</strong>. It starts on 7 January 2027 at 12 noon and ends on <strong>5 February 2027 at 11:59 PM</strong>.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Find Your Post by Your Education</h2>
+
+<p style="font-size:20px;line-height:1.9;">We sorted the bigger posts by what you have passed. Read your line first and forget the rest.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>You have</th><th>Post (code)</th><th>Seats</th></tr>
+<tr><td>B.Sc Nursing, or GNM and 1 year in a hospital with 50 beds</td><td>Nursing Officer (70/26)</td><td>1,355</td></tr>
+<tr><td>Master's in Statistics, or in Economics, Maths or Commerce with Statistics as a subject</td><td>Statistical Assistant (69/26)</td><td>140</td></tr>
+<tr><td>Degree, library diploma or degree, and 2 years of work or a computer course</td><td>Librarian (51/26)</td><td>96</td></tr>
+<tr><td>12th with 45% and 2-year nursery teacher training</td><td>Assistant Teacher, Nursery (48/26)</td><td>93</td></tr>
+<tr><td>10th with Science, ITI Electrician, 1 year of work</td><td>Sub Station Attendant II (72/26)</td><td>87</td></tr>
+<tr><td>Diploma, master's or degree in drawing or fine art</td><td>Drawing Teacher (52/26)</td><td>63</td></tr>
+<tr><td>Electrical diploma and 1 year, or ITI and 2 years</td><td>Assistant Electric Fitter (58/26)</td><td>47</td></tr>
+<tr><td>Any degree, MS Office, English typing at 35 words a minute</td><td>Assistant Grade III (59/26)</td><td>33</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The other 17 posts have 80 seats together. Among them are Music Teacher (23), Food Safety Officer (13), Labour Welfare Superintendent (10), Computer Science teacher (7), Patwari of the Delhi Jal Board (4) and Forest Ranger (3).</p>
+
+<h2 style="font-size:36px;margin-top:40px;">For Nurses</h2>
+
+<p style="font-size:20px;line-height:1.9;">The reported pay is Level 7, which starts at a basic of <strong>Rs. 44,900 a month</strong>. The upper age is 30 years. You need the registration as nurse and midwife with the Delhi Nursing Council when you are appointed. If you are registered in another state, ask the council now how long a transfer takes.</p>
+
+<p style="font-size:20px;line-height:1.9;">With GNM, the year in a hospital must be complete on 5 February 2027. Ask your hospital for a letter that names the number of beds, because a letter without it proves only half of the rule.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age</h2>
+
+<p style="font-size:20px;line-height:1.9;">Age is counted on 5 February 2027. Many posts end at 27 years, others at 30, and Music Teacher at 32. SC and ST get 5 years more, OBC of Delhi 3, persons with disability 10 or more. OBC candidates from other states count as unreserved here, so they get neither the seats nor the extra years.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">One Paper for Most Posts</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Part</th><th>Questions</th><th>Marks</th></tr>
+<tr><td>General: awareness, reasoning, arithmetic, Hindi, English</td><td>100</td><td>100</td></tr>
+<tr><td>Your subject</td><td>100</td><td>100</td></tr>
+<tr><td>Total in 2 hours</td><td>200</td><td>200</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">A wrong answer costs a quarter of a mark. To pass you need 40% as General or EWS, 35% as OBC of Delhi and 30% as SC, ST or PwBD. An example for a nurse in the General group: 120 right and 60 wrong answers give 120 minus 15, so 105 marks. The pass mark is 80. Passing is not the same as being selected, since the list goes by rank.</p>
+
+<p style="font-size:20px;line-height:1.9;">Assistant Grade III has no subject part and takes a typing test. Section Officer, Food Safety Officer, Labour Welfare Superintendent, Junior Engineer (Horticulture) and Public Relation Officer are reported with a second exam. No exam date is out.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Fee</h2>
+
+<p style="font-size:20px;line-height:1.9;">Rs. 100 for men of the General, OBC and EWS groups. Women, SC, ST, persons with disability and ex-servicemen pay nothing. The money goes only through SBI e-Pay and does not come back.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What to Do Before 7 January</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Write down the code of your post. Every code needs its own form.</li>
+<li>Get your certificates in order. Everything must be passed by 5 February 2027.</li>
+<li>Check that your category certificate is one that Delhi accepts.</li>
+<li>Create your login on the DSSSB form website if you have none. If you have one, use it again.</li>
+<li>On 7 January after 12 noon, choose the code, fill in the form, add photo and signature, and pay.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">Look twice at the category. After you send the form, it cannot be changed. Forms by post or email are thrown away.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Notice 07/2026</td><td><a href="https://dsssb.delhi.gov.in/dsssb/vacancy-noticeadvertisement-no-072026-0" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Form, from 7 January</td><td><a href="https://dsssbonline.nic.in/" target="_blank" rel="nofollow noopener">dsssbonline.nic.in</a></td></tr>
+<tr><td>Website of the Board</td><td><a href="https://dsssb.delhi.gov.in/" target="_blank" rel="nofollow noopener">dsssb.delhi.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 30 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+JOB_CONTENT["ukpsc-assistant-engineer-junior-engineer-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-30">Published: 30 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Uttarakhand has opened two forms for engineers on the same day: <strong>198 Assistant Engineers and 289 Junior Engineers</strong>, together 487 posts. The Uttarakhand Public Service Commission (UKPSC) published both notices on 30 December 2026.</p>
+
+<p style="font-size:20px;line-height:1.9;">There are less than three weeks. Form and fee end on <strong>19 January 2027 at 11:59 PM</strong>.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Two Exams, Side by Side</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Point</th><th>Assistant Engineer</th><th>Junior Engineer</th></tr>
+<tr><td>Posts</td><td>198</td><td>289</td></tr>
+<tr><td>Education</td><td>Degree in engineering</td><td>Diploma in engineering</td></tr>
+<tr><td>Age on 1 July 2026</td><td>21 to 42</td><td>18 or 21 to 42, by post</td></tr>
+<tr><td>Selection</td><td>Written exam and interview</td><td>Written exam and check of papers</td></tr>
+<tr><td>Pay level</td><td>10: from Rs. 56,100</td><td>7: from Rs. 44,900, for several posts</td></tr>
+<tr><td>Advertisement</td><td>A-2/E-4/A.E./2025-26</td><td>A-1/JE/E-4/2025-26</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The names of the exams still say 2026: Combined State Engineering Services Examination and Combined State Junior Engineer Service Examination. Both are the new notices, not old ones.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Check These Three Lines in the Notice</h2>
+
+<p style="font-size:20px;line-height:1.9;">The posts belong to many departments, and each one has its own rules. Before you pay, look at the line of your department for:</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Your branch.</strong> Civil, electrical, mechanical, agriculture and IT are named for the Assistant Engineer. A post for civil engineers does not take a mechanical degree.</li>
+<li><strong>Marks and Hindi.</strong> Some departments ask for a minimum percentage or for knowledge of Hindi.</li>
+<li><strong>Work experience.</strong> Some Junior Engineer posts want at least two years of work after the diploma. If you have just finished, choose the others.</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Is Your Date of Birth Right?</h2>
+
+<p style="font-size:20px;line-height:1.9;">The day that counts is 1 July 2026. For a post that starts at 21 you must be born on 1 July 2005 or earlier. For a Junior Engineer post that starts at 18 it is 1 July 2008 or earlier. More years at the upper end are given only to the reserved groups of Uttarakhand.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Living Outside Uttarakhand</h2>
+
+<p style="font-size:20px;line-height:1.9;">Reservation, lower fee and extra years are for people with a domicile of Uttarakhand and a valid certificate. If you are SC or OBC from another state, plan as unreserved: full fee and no extra years. Some posts can have further conditions, so read the part on eligibility before you pay.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Fee</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>You pay</th></tr>
+<tr><td>Unreserved, OBC of Uttarakhand</td><td>Rs. 316.36</td></tr>
+<tr><td>SC, ST, EWS of Uttarakhand</td><td>Rs. 166.36</td></tr>
+<tr><td>Persons with disability</td><td>Rs. 166.36</td></tr>
+<tr><td>Orphans from state homes</td><td>Nothing</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Rs. 16.36 of it is the charge for the payment. Both exams have their own form. A person who fits both and is unreserved pays 2 x Rs. 316.36, so Rs. 632.72. Those who reach the interview for Assistant Engineer pay a smaller fee once more, Rs. 150 or Rs. 60.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Dates to Write Down</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Day</th><th>What</th></tr>
+<tr><td>30 December 2026</td><td>Both notices</td></tr>
+<tr><td>19 January 2027</td><td>Last day for form and fee</td></tr>
+<tr><td>24 January to 2 February</td><td>Correct mistakes in the form</td></tr>
+<tr><td>Not announced</td><td>Written exam</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The correction days do not help those who did not pay. Without the fee there is no form that could be corrected.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open the recruitment page of UKPSC with the link below and download the full notice of your exam.</li>
+<li>Start the form from that page. We saw another web address for the form on a portal, so do not type one from memory.</li>
+<li>Register with your own mobile number and email.</li>
+<li>Choose the posts of your branch, fill in the category and upload the papers.</li>
+<li>Pay by card, UPI or net banking, and save the receipt as a PDF.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Start to Study Now?</h2>
+
+<p style="font-size:20px;line-height:1.9;">Yes, but only with your branch. Our source gives no list of papers and no marks, and we do not guess them. The syllabus stands at the end of the full notice. Your own engineering subjects are the safe part to begin with, and old papers of UKPSC show the level.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Notices and form</td><td><a href="https://psc.uk.gov.in/candidate-corner/recruitment" target="_blank" rel="nofollow noopener">Recruitment page</a></td></tr>
+<tr><td>Official website</td><td><a href="https://psc.uk.gov.in/" target="_blank" rel="nofollow noopener">psc.uk.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 30 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+JOB_CONTENT["shamli-anganwadi-worker-helper-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-30">Published: 30 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Women in Shamli district, Uttar Pradesh, can apply for <strong>176 places in Anganwadi centres</strong>: 26 workers (Karyakatri) and 150 helpers (Sahayika). There is no exam and no interview. The marks from school and college decide.</p>
+
+<p style="font-size:20px;line-height:1.9;">Time is short. The online form closes on <strong>5 January 2027 at midnight</strong>. It has been open since 16 December, so finish it by the 4th and do not wait for the last evening.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Can I Apply? Four Questions</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li><strong>Are you a woman?</strong> Men cannot apply.</li>
+<li><strong>Do you live in the same Gram Sabha as the centre?</strong> You must be a permanent resident of the village area where the place is free. A centre in the next village is not for you.</li>
+<li><strong>Have you passed Intermediate (12th)?</strong> It is asked for both posts, also for the helper.</li>
+<li><strong>Were you between 18 and 35 years old on 1 July 2026?</strong> For the lower limit, your birthday must be 1 July 2008 or earlier.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">Four times yes, and you can go on. With one no, save yourself the work.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Places</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>Worker</th><th>Helper</th></tr>
+<tr><td>Unreserved</td><td>12</td><td>77</td></tr>
+<tr><td>OBC</td><td>7</td><td>45</td></tr>
+<tr><td>SC</td><td>7</td><td>28</td></tr>
+<tr><td>Total</td><td>26</td><td>150</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">No places are kept for ST or EWS. The centres are in Kairana, Kandhla, Shamli, Thanabhawan and Oon and in the villages around them. The list with the name of each centre is in the official notice. Look for your Gram Sabha there before you open the form.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How the Merit List Works</h2>
+
+<p style="font-size:20px;line-height:1.9;">Marks from 12th up to a master's degree are used. We could not see how many points each exam gives. Two things follow all the same:</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>If you have a degree, fill it in. A graduate who writes only her 12th gives points away.</li>
+<li>Type your marks exactly as on the mark sheet. The list is made only from what stands in the form.</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Papers to Get First</h2>
+
+<p style="font-size:20px;line-height:1.9;">Most forms fail because of a certificate that is missing or old. These must be online certificates of the tehsil with a digital signature:</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Residence certificate</li>
+<li>Caste certificate, if you use a reserved place</li>
+<li>Income certificate that is still valid on 5 January</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">The limit for a family below the poverty line is <strong>Rs. 46,080 a year in a village</strong> and Rs. 56,460 in a town. Example: a family with Rs. 3,800 a month has Rs. 45,600 a year and is below the village limit. With Rs. 3,900 a month it is Rs. 46,800 and above it.</p>
+
+<p style="font-size:20px;line-height:1.9;">A widow needs the death certificate of her husband and a copy of the family register. A divorced or separated woman needs the order of a court; a paper from the village is not enough. Keep the High School mark sheet ready as proof of your date of birth.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Pay and Kind of Work</h2>
+
+<p style="font-size:20px;line-height:1.9;">This is not a regular government job. You get an honorarium, the place is temporary, and the service rules for state employees do not count. Our source names no amount. Ask the women who work at your centre now, they know what arrives each month.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open the portal of the state with the link below. It is the only way; paper forms are not taken.</li>
+<li>Choose the district Shamli, then the project, the Gram Sabha and the post.</li>
+<li>Fill in your name as on the High School certificate.</li>
+<li>Upload clear copies of the papers. We found no fee, so do not pay anybody for a "sure" place.</li>
+<li>Save the number of your form and print the last page.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">You Live in Barabanki?</h2>
+
+<p style="font-size:20px;line-height:1.9;">That district also takes helpers until 5 January 2027, 439 of them. The rules differ a little, so we keep it as a <a href="/pages/new-jobs.html#barabanki-anganwadi-sahayika-1856-2026">separate line in our job list</a>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Notice of Shamli</td><td><a href="https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1798614268.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Form</td><td><a href="https://upanganwadibharti.in/" target="_blank" rel="nofollow noopener">upanganwadibharti.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 30 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
 JOB_CONTENT["krfb-kerala-site-supervisor-project-engineer-2027"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-30">Published: 30 December 2026</time>

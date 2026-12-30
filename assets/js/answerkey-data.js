@@ -83,19 +83,19 @@ const ANSWER_KEYS_DATA = [
     "releaseDateDisplay": "December 2026",
     "category": "Answer Key",
     "status": "released",
-    "description": "All objection dates in one table: UP TGT, CGSSB Assistant Teacher, HTET, UGC NET, MSU and JTET, and the keys of UGVCL, UPSSSC, SSC JHT and RAS.",
+    "description": "All objection dates in one table: UP TGT, CGSSB Assistant Teacher, WBPSC, MSU and JTET, and the keys of UGVCL, UPSSSC, SSC JHT and RAS.",
     "datePosted": "2026-12-28",
     "isNew": true,
   },
   {
     "id": "htet-2026-answer-key",
-    "title": "HTET 2026 Answer Key – Objections Until 30 December, 5 PM",
+    "title": "HTET 2026 Answer Key – Count Your Marks, Objections Closed",
     "organization": "Board of School Education Haryana (BSEH)",
     "image": "HTET-Answer-Key-2026.jpg",
     "examName": "Haryana Teacher Eligibility Test 2026 (PRT, TGT, PGT)",
     "examDate": "26 and 27 December 2026",
     "releaseDateDisplay": "December 2026",
-    "objectionDeadline": "30 December 2026, 5:00 PM",
+    "objectionDeadline": "Closed on 30 December 2026, 5:00 PM",
     "objectionFee": "Rs. 1,000 per question",
     "datePosted": "2026-12-28",
     "category": "Answer Key",
@@ -103,7 +103,7 @@ const ANSWER_KEYS_DATA = [
     "officialWebsite": "https://bseh.org.in",
     "status": "released",
     "isNew": true,
-    "description": "The draft answer key of HTET 2026 is out for PRT, TGT and PGT. Objections are open online until 30 December 2026, 5 PM, for Rs. 1,000 per question."
+    "description": "The draft answer key of HTET 2026 is out for PRT, TGT and PGT. Objections closed on 30 December 2026. See how to count your marks and what comes next."
   },
   {
     "id": "ugc-net-december-2026-answer-key",

@@ -327,7 +327,6 @@ ANSWER_KEY_CONTENT["answer-keys-december-2026"] = `
 <h2>Objections: Nearest Date First</h2>
 <table class="detail-table">
 <tr><th>Exam</th><th>Until</th><th>Fee for one question</th></tr>
-<tr><td><a href="/answer-key/htet-2026-answer-key.html">HTET 2026</a></td><td>30 December, 5 PM</td><td>Rs. 1,000</td></tr>
 <tr><td><a href="https://msuniversity.ac.in/" target="_blank" rel="nofollow noopener">MSU Saharanpur Assistant Professor</a></td><td>31 December, 12 noon</td><td>None mentioned</td></tr>
 <tr><td><a href="https://cisfrectt.cisf.gov.in/login.php" target="_blank" rel="nofollow noopener">CISF ASI Paramedical, 24 posts</a></td><td>1 January, 11:59 AM</td><td>None mentioned</td></tr>
 <tr><td><a href="/answer-key/wbpsc-clerkship-part-1-answer-key-2026.html">WBPSC Clerkship Part I</a></td><td>1 January</td><td>Rs. 100, as reported</td></tr>
@@ -336,6 +335,7 @@ ANSWER_KEY_CONTENT["answer-keys-december-2026"] = `
 <tr><td><a href="/answer-key/jtet-2026-answer-key.html">JTET 2026, Jharkhand</a></td><td>11 January, as reported</td><td>Not reported</td></tr>
 </table>
 <p><strong>Closed on 29 December:</strong> <a href="/answer-key/ugc-net-december-2026-answer-key.html">UGC NET December 2026</a> and <a href="/answer-key/supreme-court-junior-court-attendant-answer-key-2026.html">Supreme Court Junior Court Attendant</a>. Our pages show how to count your marks.</p>
+<p><strong>Closed on 30 December, 5 PM:</strong> <a href="/answer-key/htet-2026-answer-key.html">HTET 2026, Haryana</a>. The result comes next, then the final key.</p>
 <h2>Keys You Can Only Look At</h2>
 <p>For these keys we found no objection date:</p>
 <ul>
@@ -366,7 +366,7 @@ ANSWER_KEY_CONTENT["htet-2026-answer-key"] = `
 </div>
 
 <p>The Board of School Education Haryana has put up the <strong>draft answer key of HTET 2026</strong> for all levels: PRT, TGT and PGT. The exam was held on 26 and 27 December 2026.</p>
-<p>If you think an answer is wrong, you have very little time. Objections are open only <strong>until 30 December 2026, 5:00 PM</strong>, and each question costs <strong>Rs. 1,000</strong>. So check carefully before you pay.</p>
+<p>The time for objections <strong>ended on 30 December 2026 at 5:00 PM</strong>. You can still use the key to count your marks. The part about objections stays here for those who sent one and wait for their Rs. 1,000.</p>
 <h2>Key Facts</h2>
 <table class="detail-table">
 <tr><th>Point</th><th>Detail</th></tr>
@@ -387,8 +387,8 @@ ANSWER_KEY_CONTENT["htet-2026-answer-key"] = `
 <li>Count again from the start. If the two totals differ, one line has slipped.</li>
 </ol>
 <p>The page speaks of an <strong>updated</strong> draft key. If you downloaded the PDF earlier, download it again and compare the questions you are unsure about.</p>
-<h2>Is an Objection Worth Rs. 1,000?</h2>
-<p>The fee is not returned, with one exception: if the Board finds a mistake in the key for that question, the money for it comes back within three months after the result. Ask yourself these questions for each doubt:</p>
+<h2>Was an Objection Worth Rs. 1,000?</h2>
+<p>The fee is not returned, with one exception: if the Board finds a mistake in the key for that question, the money for it comes back within three months after the result. These were the questions to ask for each doubt:</p>
 <table class="detail-table">
 <tr><th>Your situation</th><th>What makes sense</th></tr>
 <tr><td>A school textbook or an official document clearly shows another answer</td><td>A strong case</td></tr>
@@ -405,9 +405,8 @@ ANSWER_KEY_CONTENT["htet-2026-answer-key"] = `
 <tr><td>2</td><td>Rs. 2,000</td><td>Rs. 1,000 back</td><td>Rs. 1,000</td></tr>
 <tr><td>4</td><td>Rs. 4,000</td><td>Rs. 1,000 back</td><td>Rs. 3,000</td></tr>
 </table>
-<p>Choose your one or two best questions instead of sending many.</p>
-<h2>How to File an Objection</h2>
-<p>Have these things on your desk before you open the form:</p>
+<h2>How the Objection Form Worked</h2>
+<p>The form is closed now. These were the things it asked for. Keep your copies until the money is back:</p>
 <ul>
 <li>Roll number and your father's name</li>
 <li>Whether you wrote the OMR exam (on paper) or the computer based test, because the form asks for it</li>
@@ -415,6 +414,7 @@ ANSWER_KEY_CONTENT["htet-2026-answer-key"] = `
 <li>Bank account details, which are needed for a refund</li>
 <li>Your proof as one PDF of not more than 4 MB. It is optional, but an objection without proof is weak.</li>
 </ul>
+<p>The steps on the portal were:</p>
 <ol>
 <li>Go to the <a href="https://bsehexamreview.com/" target="_blank" rel="nofollow noopener">objection portal</a>, which is linked from the page of the Board.</li>
 <li>Choose the type of your exam and fill in your details.</li>
@@ -436,7 +436,7 @@ ANSWER_KEY_CONTENT["htet-2026-answer-key"] = `
 <ul>
 <li>Choosing the wrong set. Then your proof does not match the question.</li>
 <li>Sending the objection by email, fax or letter. The Board does not accept them.</li>
-<li>Starting at 4:45 PM on 30 December. A failed payment cannot be repaired after 5:00 PM.</li>
+<li>Starting at 4:45 PM on the last day. A failed payment cannot be repaired after 5:00 PM.</li>
 <li>Typing the bank details wrongly. A refund cannot reach you.</li>
 </ul>
 <h2>Do Not Mix Up These Exams</h2>
@@ -458,11 +458,11 @@ ANSWER_KEY_CONTENT["htet-2026-answer-key"] = `
 </table>
 <h2>FAQs</h2>
 <h3>1. What is the last date for HTET 2026 objections?</h3>
-<p>30 December 2026, 5:00 PM.</p>
+<p>It was 30 December 2026, 5:00 PM. The window is closed.</p>
 <h3>2. Do I get the Rs. 1,000 back?</h3>
 <p>Only if the Board finds a mistake in the key for that question.</p>
 <h3>3. Can I object without paying?</h3>
-<p>No. The fee is needed for every question.</p>
+<p>No. The fee was needed for every question, and no new objection is possible now.</p>
 <p><small>Source: answer key page and objection portal of the Board of School Education Haryana, read on 28 December 2026. The separate PDF notice of the Board could not be read by us. The official website is final.</small></p>
 `;
 ANSWER_KEY_CONTENT["jkssb-si-telecommunication-answer-key-2026"] = `
