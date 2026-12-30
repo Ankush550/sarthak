@@ -1,5 +1,25 @@
 [
  {
+  "id": "wbprb-efr-rifleman-37-2026",
+  "added": "2026-12-30",
+  "title": "West Bengal Police: Rifleman, Eastern Frontier Rifles",
+  "org": "West Bengal Police Recruitment Board",
+  "posts": 985,
+  "need": "10th pass (Madhyamik); only men of the Gorkha and Jharua (Mech, Kachari, Rabha) communities",
+  "level": "10th",
+  "state": "West Bengal",
+  "opens": "2027-01-10",
+  "last": "2027-01-31",
+  "age": "18 to 35 years on 1 January 2026; SC/ST of West Bengal +5, OBC +3",
+  "apply": "Online on prb.wb.gov.in from 10 January 2027 to 31 January 2027, 11:59 PM",
+  "note": "Bengali is needed, except for residents of the hills of Darjeeling and Kalimpong. OBC certificates must be from 1 April 2026 or later. Fee and pay are not told yet. We could not open the official notice ourselves. These details are as reported by a job portal, so match them with the notice before you apply.",
+  "link": "https://prb.wb.gov.in/uploads/recruitment/179863425656807.pdf",
+  "fits": [
+   "10"
+  ],
+  "page": "/jobs/west-bengal-police-efr-rifleman-2027.html"
+ },
+ {
   "id": "dsssb-07-2026-nursing-officer-various",
   "added": "2026-12-30",
   "title": "DSSSB Nursing Officer, Statistical Assistant, Librarian and 22 more posts",
@@ -685,20 +705,26 @@
   "title": "Oriental Insurance (OICL) Administrative Officer: Generalist (200), Specialist (396)",
   "org": "The Oriental Insurance Company Limited",
   "posts": 596,
-  "need": "Generalist: degree in any subject; Specialist: degree in the subject of the post. The marks you need are in the detailed notice",
+  "need": "Generalist: degree in any subject with 60% (SC/ST 55%); Specialist: degree in the field of the post",
   "level": "Graduate",
   "state": "All India",
   "last": "2027-01-12",
   "apply": "Online through the careers page of orientalinsurance.org.in from 29 December 2026 to 12 January 2027",
-  "note": "The detailed notice was due on the evening of 29 December. Age, fee and the subjects of the specialist posts must be read there. We could not open the official notice ourselves. These details are as reported by a job portal, so match them with the notice before you apply.",
+  "note": "One stream only. First exam planned for 25 January, mains for 7 March 2027. You promise to stay 4 years. We could not open the official notice ourselves. These details are as reported by a job portal, so match them with the notice before you apply.",
   "link": "https://orientalinsurance.org.in/careers",
   "fits": [
    "ba",
    "bcom",
    "bsc",
    "bca",
-   "be"
-  ]
+   "be",
+   "law",
+   "med"
+  ],
+  "age": "21 to 30 years on 30 November 2026; more for reserved groups",
+  "pay": "Basic pay Rs 82,485, about Rs 1,17,000 a month in all in a metro city",
+  "fee": "Rs 1,000; SC, ST and PwBD Rs 250",
+  "page": "/jobs/oicl-administrative-officer-2026-27.html"
  },
  {
   "id": "jnpa-hr-executive-hindi-typist-2026-12",

@@ -297,6 +297,10 @@
     "sebi-grade-a-assistant-manager-2026": [
       {"text": "SEBI Grade A exam books", "search": "SEBI Grade A exam book"},
       {"text": "Reasoning for competitive exams", "search": "reasoning book competitive exams"}
+    ],
+    "oicl-administrative-officer-2026-27": [
+      {"text": "Insurance officer (AO) exam books", "search": "OICL AO exam book"},
+      {"text": "Insurance awareness", "search": "insurance awareness book competitive exams"}
     ]
   }
 }

@@ -1,5 +1,183 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
+JOB_CONTENT["oicl-administrative-officer-2026-27"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-30">Published: 30 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Oriental Insurance, a general insurance company of the central government, wants <strong>596 Administrative Officers (Scale I)</strong>. 200 are Generalists, and for them a degree in any subject is enough. The other 396 are Specialists in 13 fields, from law to automobile engineering.</p>
+
+<p style="font-size:20px;line-height:1.9;">You can register until <strong>12 January 2027</strong>. The first exam is planned for 25 January, only 13 days later. So the preparation has to start together with the form.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Choose One Stream: The Numbers</h2>
+
+<p style="font-size:20px;line-height:1.9;">You may apply for one stream only. If you send two forms, the last complete one counts. This table shows how many posts each stream has, and how many of them are unreserved (UR):</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Stream</th><th>Posts</th><th>UR</th></tr>
+<tr><td>Generalist</td><td>200</td><td>78</td></tr>
+<tr><td>Insurance Specialist</td><td>100</td><td>40</td></tr>
+<tr><td>Automobile Engineer</td><td>85</td><td>34</td></tr>
+<tr><td>Legal</td><td>55</td><td>21</td></tr>
+<tr><td>Medical</td><td>30</td><td>12</td></tr>
+<tr><td>Data Analyst</td><td>30</td><td>11</td></tr>
+<tr><td>IT</td><td>22</td><td>9</td></tr>
+<tr><td>Actuarial</td><td>15</td><td>6</td></tr>
+<tr><td>Risk Management and Fraud Investigation</td><td>15</td><td>7</td></tr>
+<tr><td>Accounts</td><td>10</td><td>3</td></tr>
+<tr><td>Agriculture</td><td>10</td><td>4</td></tr>
+<tr><td>Risk Assessment Engineer</td><td>10</td><td>4</td></tr>
+<tr><td>Forensic Science</td><td>7</td><td>4</td></tr>
+<tr><td>Marine and Aviation Engineer</td><td>7</td><td>6</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Which Degree Opens Which Stream</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Automobile:</strong> B.E. or B.Tech in Automobile or Mechatronics. Mechanical is not named here</li>
+<li><strong>Risk Assessment:</strong> B.E. or B.Tech in Electrical, Mechanical, Chemical, Civil or AI</li>
+<li><strong>Marine and Aviation:</strong> Marine, Mechanical or Aeronautical Engineering</li>
+<li><strong>IT:</strong> B.E. or B.Tech in IT or Computer Science, or MCA</li>
+<li><strong>Data Analyst:</strong> B.Tech or B.Sc in data science or data analytics, or B.Sc Statistics</li>
+<li><strong>Legal:</strong> degree in law</li>
+<li><strong>Medical:</strong> MBBS, BDS or BAMS with council registration</li>
+<li><strong>Accounts:</strong> CA or CMA, and a degree</li>
+<li><strong>Agriculture:</strong> B.Sc Agriculture or B.Tech Agricultural Engineering</li>
+<li><strong>Insurance Specialist:</strong> an insurance qualification (AIII, FIII, ACII or an MBA in Insurance) and 2 years in a general insurance company</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">The Actuarial, Forensic and Risk Management streams have longer conditions. Read them in the notice.</p>
+
+<p style="font-size:20px;line-height:1.9;">Everybody needs <strong>60% in the degree, SC and ST 55%</strong>, and a result declared by 30 November 2026. 59.9% is not rounded up to 60%.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age and Fee</h2>
+
+<p style="font-size:20px;line-height:1.9;">You must be 21 to 30 years old on 30 November 2026. SC and ST get 5 more years, OBC (non-creamy layer) 3 and persons with disability 10.</p>
+
+<p style="font-size:20px;line-height:1.9;">The fee is reported as <strong>Rs. 1,000</strong>, and Rs. 250 for SC, ST and persons with disability, GST included. It has to be paid by 12 January.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Three Stages</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Stage</th><th>What happens</th></tr>
+<tr><td>Prelims, planned 25 January</td><td>100 questions, 60 minutes: English 30, Reasoning 35, Maths 35. Each part has its own 20 minutes</td></tr>
+<tr><td>Mains, planned 7 March</td><td>200 marks in 150 minutes, and a 30-mark English writing test that you only have to pass</td></tr>
+<tr><td>Interview</td><td>50 marks</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">One fourth of a mark is cut for a wrong answer in the prelims. The prelims only open the door; their marks are not counted later. In the mains, Specialists also get 40 questions from their own subject.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>How the final list works:</strong> the mains count 80% and the interview 20%. Example: 140 of 200 in the mains gives 56, and 35 of 50 in the interview gives 14. Your total is 70 of 100.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Pay, and the Bond Behind It</h2>
+
+<p style="font-size:20px;line-height:1.9;">The basic pay is reported as Rs. 82,485 a month, or about Rs. 1,17,000 with allowances in a metro city. But you promise to stay at least <strong>4 years</strong>, and two people who are not your blood relatives must sign as sureties. Somebody who leaves early has to pay up to one year of gross salary.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open the Careers page of the company and look for the Administrative Officer notice of 29 December 2026.</li>
+<li>Read the row of your stream before you register.</li>
+<li>Fill in your marks with two decimals, exactly as on the mark sheet.</li>
+<li>Upload the papers, pay, and save the form as a PDF. Printing is possible until 27 January.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Notice and form</td><td><a href="https://orientalinsurance.org.in/careers" target="_blank" rel="nofollow noopener">Careers page</a></td></tr>
+<tr><td>Official website</td><td><a href="https://orientalinsurance.org.in/" target="_blank" rel="nofollow noopener">orientalinsurance.org.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 30 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+JOB_CONTENT["west-bengal-police-efr-rifleman-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-30">Published: 30 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">The West Bengal Police Recruitment Board has announced <strong>985 posts of Rifleman in the Eastern Frontier Rifles (EFR)</strong>. This is an armed force of the state police, and this recruitment is not open to everybody: it is for men of the <strong>Gorkha and Jharua communities</strong> who have passed class 10.</p>
+
+<p style="font-size:20px;line-height:1.9;">The notice is dated 30 December 2026. The form is not open yet. It starts on <strong>10 January 2027</strong> and closes on <strong>31 January 2027 at 11:59 PM</strong>, so you have ten days to get your papers ready.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Can You Apply? Four Questions</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Are you a man of Indian nationality from the Gorkha or the Jharua community? Jharua means Mech, Kachari and Rabha here.</li>
+<li>Have you passed Madhyamik or an equal class 10 exam before the day on which you send the form?</li>
+<li>Were you 18 to 35 years old on <strong>1 January 2026</strong>?</li>
+<li>Can you speak, read and write Bengali? People who live permanently in the hill sub-divisions of Darjeeling and Kalimpong do not need this.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">Four times yes means that you can apply.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Age Date Is a Trap</h2>
+
+<p style="font-size:20px;line-height:1.9;">The age is counted on 1 January 2026, a full year before the form opens. Three examples:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Born</th><th>Age on 1 January 2026</th><th>Result</th></tr>
+<tr><td>June 1991</td><td>34</td><td>Can apply</td></tr>
+<tr><td>June 1990</td><td>35 and a half</td><td>Too old, unless a relaxation helps</td></tr>
+<tr><td>March 2008</td><td>17</td><td>Too young, although he is 18 today</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">SC and ST of West Bengal get 5 more years, OBC of West Bengal 3 years. Ex-servicemen can take off their years of service, up to the age of 45. People from other states do not get the relaxation for SC, ST and OBC.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Your OBC or EWS Certificate May Be Too Old</h2>
+
+<p style="font-size:20px;line-height:1.9;">Go to the office that issues certificates now and not on 25 January:</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>OBC:</strong> only a certificate issued on or after <strong>1 April 2026</strong> counts. The older "OBC-A" and "OBC-B" papers are not valid any more.</li>
+<li><strong>EWS:</strong> the income and asset certificate has to be for the year 2026-27.</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">Certificates are uploaded with the form. The category that you choose there cannot be changed later. If your new OBC certificate will not come in time, ask the board what to do before you choose.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What Gives You Something Extra</h2>
+
+<p style="font-size:20px;line-height:1.9;">These are wished for, but nobody is rejected without them: an NCC A, B or C certificate, basic computer knowledge, and a driving licence for light or heavy vehicles.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What Is Not Known Yet</h2>
+
+<p style="font-size:20px;line-height:1.9;">We found no height, chest or running standards, no pay, no fee, no exam date and no split of the 985 posts by category. These points should come in a longer paper, the <strong>"Information to Applicants"</strong>. Some websites already print a fee from earlier recruitments. Do not plan with it. The board also asks you to read its notice 2026/33 of 21 December 2026.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Ten Days Until the Form: What to Do</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Days</th><th>Do this</th></tr>
+<tr><td>31 December to 3 January</td><td>Find the Madhyamik admit card and mark sheet. Compare the spelling of your name and your date of birth with your Aadhaar card</td></tr>
+<tr><td>4 to 7 January</td><td>Apply for a new OBC or EWS certificate, if you need one</td></tr>
+<tr><td>8 and 9 January</td><td>Scan the papers, a new photo and your signature</td></tr>
+<tr><td>From 10 January</td><td>Read the "Information to Applicants" first, then fill in the form</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open the recruitment page of the board on or after 10 January.</li>
+<li>Choose "Rifleman in EFR Battalions". There is also a page of the same name from 2024, so check the year.</li>
+<li>Fill in the form, choose the category with care and upload the certificates.</li>
+<li>Save the final form and its number. There is no form on paper.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Notice WBPRB/NOTICE-2026/37</td><td><a href="https://prb.wb.gov.in/uploads/recruitment/179863425656807.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Form, from 10 January</td><td><a href="https://prb.wb.gov.in/recruitments" target="_blank" rel="nofollow noopener">Recruitment page</a></td></tr>
+<tr><td>Official website</td><td><a href="https://prb.wb.gov.in/" target="_blank" rel="nofollow noopener">prb.wb.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 30 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
 JOB_CONTENT["dsssb-nursing-officer-various-posts-07-2026"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-30">Published: 30 December 2026</time>

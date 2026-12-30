@@ -336,6 +336,7 @@ ANSWER_KEY_CONTENT["answer-keys-december-2026"] = `
 </table>
 <p><strong>Closed on 29 December:</strong> <a href="/answer-key/ugc-net-december-2026-answer-key.html">UGC NET December 2026</a> and <a href="/answer-key/supreme-court-junior-court-attendant-answer-key-2026.html">Supreme Court Junior Court Attendant</a>. Our pages show how to count your marks.</p>
 <p><strong>Closed on 30 December, 5 PM:</strong> <a href="/answer-key/htet-2026-answer-key.html">HTET 2026, Haryana</a>. The result comes next, then the final key.</p>
+<p><strong>Rajasthan, closed on 28 December:</strong> <a href="https://rssb.rajasthan.gov.in/answerkeys" target="_blank" rel="nofollow noopener">RSSB CET Senior Secondary (12th level)</a>, exam of 1 to 3 December. Online objections ended on 25 December, offline ones on 28 December. The final key is still to come. The board is reported to aim for the result by the end of January.</p>
 <h2>Keys You Can Only Look At</h2>
 <p>For these keys we found no objection date:</p>
 <ul>
