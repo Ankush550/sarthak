@@ -1,5 +1,104 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
+JOB_CONTENT["ossc-junior-executive-assistant-128-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-31">Published: 31 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Graduates who know Odia and type fast in English have a new chance in the state secretariat. The Odisha Staff Selection Commission wants <strong>128 Junior Executive Assistants</strong>: 126 for the Home Department and 2 for the Gopabandhu Academy of Administration.</p>
+
+<p style="font-size:20px;line-height:1.9;">Registration is open from <strong>18 January to 17 February 2027</strong>. There is still time now, and the best use of it is typing practice.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Three Last Dates, Not One</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Step</th><th>Until</th></tr>
+<tr><td>Register</td><td>17 February 2027</td></tr>
+<tr><td>Submit the form</td><td>20 February 2027</td></tr>
+<tr><td>Correct it, only once</td><td>23 February 2027</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The portals name these dates in different ways, and some give 17 February for everything. Treat 17 February as the end. Then no version can hurt you.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Posts in the Home Department</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>Posts</th><th>For women</th></tr>
+<tr><td>Unreserved</td><td>50</td><td>17</td></tr>
+<tr><td>SEBC</td><td>11</td><td>4</td></tr>
+<tr><td>SC</td><td>16</td><td>5</td></tr>
+<tr><td>ST</td><td>49</td><td>16</td></tr>
+<tr><td>Total</td><td>126</td><td>42</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Five places are marked for persons with disability, four for ex-servicemen and one for a sports person. Both posts at the academy are unreserved. You can be appointed to only one of the two offices, so you give your order of choice in the form.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Who Can Apply</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>A degree in any subject</li>
+<li>English typing at 40 words a minute, which you confirm yourself in the form</li>
+<li>21 to 42 years on 1 January 2026, so born between 2 January 1984 and 1 January 2005</li>
+<li>Up to 5 years more for SC, ST, SEBC and women, 10 years more for persons with disability</li>
+<li>You read, write and speak Odia, and you have a proof: Odia as a subject in Class 7 or above, or the 10th in Odia medium, or the Odia test of the school department</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">The Exam Rewards Your Hands</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Test</th><th>Marks</th><th>Time</th><th>Counts for merit?</th></tr>
+<tr><td>Language: English 50, Odia 50</td><td>100</td><td>60 min</td><td>No</td></tr>
+<tr><td>English typing, 400 words</td><td>50</td><td>10 min</td><td>Yes</td></tr>
+<tr><td>Excel 25, PowerPoint 25, internet and email 20</td><td>70</td><td>60 min</td><td>Yes</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">In the language test a wrong answer costs a quarter of the mark. It is still the door: about ten people for each post go on to the typing test.</p>
+
+<p style="font-size:20px;line-height:1.9;">There is no general knowledge and no maths in this plan. This is rare for a graduate post. Old question books for clerk exams will not help you much here.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How the Typing Marks Work</h2>
+
+<p style="font-size:20px;line-height:1.9;">Eight correct words give one mark. 400 words in ten minutes are exactly 40 words a minute, and they make the full 50 marks. The pass mark is 20, which is 160 correct words. But you are also expected to type the whole passage, so a slow and perfect half page is a risk.</p>
+
+<p style="font-size:20px;line-height:1.9;">The merit list adds typing and computer. Compare two people:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Person</th><th>Typing</th><th>Computer</th><th>Total</th></tr>
+<tr><td>Very fast, weak in Excel</td><td>48</td><td>36</td><td>84</td></tr>
+<tr><td>Average, good in Excel</td><td>36</td><td>56</td><td>92</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The second one is ahead. Once you reach 40 words a minute, move your hours to Excel and PowerPoint. They are worth 50 marks together, the same as the whole typing test.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Pay and Fee</h2>
+
+<p style="font-size:20px;line-height:1.9;">The posts are in Level 7, Cell 1 of the Odisha pay rules. We found no amount in rupees and do not want to guess one. The fee is Rs. 500. SC, ST and persons with disability pay nothing. The others get the money back if they appear in the first test, so type your bank details with care.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Go to ossc.gov.in on or after 18 January 2027 and register.</li>
+<li>Fill in one form only. If you send two, both are rejected.</li>
+<li>Pay online through the state treasury page.</li>
+<li>Submit it, print it and keep it. No paper goes to the office by post.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">SEBC applicants should look at their certificate today: it has to be from 19 January 2024 or later. If yours is older, ask for a new one now. If you already work for the government, upload the no-objection letter with the form.</p>
+
+<p style="font-size:20px;line-height:1.9;">The dates of the tests are not announced. Do you also have a diploma in civil engineering? Then see the <a href="/jobs/ossc-junior-engineer-architectural-assistant-2027.html">294 Junior Engineer posts</a> of the same commission.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Form, from 18 January</td><td><a href="https://www.ossc.gov.in" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Official website</td><td><a href="https://www.ossc.gov.in" target="_blank" rel="nofollow noopener">ossc.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 31 December 2026 with details from job portals, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+
 JOB_CONTENT["nabfid-analyst-senior-analyst-2027"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-31">Published: 31 December 2026</time>

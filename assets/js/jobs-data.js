@@ -1,6 +1,41 @@
 // Auto structure: one object per job. Newest first.
 const JOBS_DATA = [
   {
+    "id": "ossc-junior-executive-assistant-128-2027",
+    "shortName": "Odisha Junior Executive Assistant",
+    "needShort": "Any degree, typing, Odia",
+    "title": "OSSC Junior Executive Assistant 2027 – 128 Posts",
+    "organization": "Odisha Staff Selection Commission (OSSC)",
+    "image": "OSSC-Junior-Executive-Assistant-2027.jpg",
+    "totalPosts": 128,
+    "lastDate": "2027-02-17",
+    "lastDateDisplay": "17 February 2027",
+    "validThrough": "2027-02-17T23:59:00+05:30",
+    "employmentType": "FULL_TIME",
+    "location": "Odisha",
+    "addressRegion": "Odisha",
+    "qualification": "Degree in any subject, English typing 40 words a minute, and Odia",
+    "ageLimit": "21 to 42 Years on 1 January 2026",
+    "fee": "Rs. 500, returned if you appear | SC/ST/PwD: Nil",
+    "description": "OSSC has 128 Junior Executive Assistant posts for graduates who know Odia. No maths or GK: typing and computer decide. Form from 18 January to 17 February 2027.",
+    "category": "State Government Jobs",
+    "advertisementNo": "4718/OSSC",
+    "applicationStartDate": "2027-01-18",
+    "applyLink": "https://www.ossc.gov.in",
+    "officialWebsite": "https://www.ossc.gov.in",
+    "fits": [
+      "ba",
+      "bcom",
+      "bsc",
+      "bca",
+      "be"
+    ],
+    "addressCountry": "IN",
+    "status": "open",
+    "isNew": true,
+    "datePosted": "2026-12-31"
+  },
+  {
     "id": "nabfid-analyst-senior-analyst-2027",
     "shortName": "NaBFID Analyst",
     "needShort": "CA, MBA, MCA, B.Tech or LLB",

@@ -1,4 +1,177 @@
 const ADMIT_CARD_CONTENT = {};
+ADMIT_CARD_CONTENT["allahabad-high-court-private-secretary-stage-2-admit-card-2027"] = `
+<div class="article-meta">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-31">Published: 31 December 2026</time>
+</div>
+
+<p>The Allahabad High Court has opened the admit card for the shorthand test of its <strong>Private Secretary Grade-I</strong> selection. The test, called Stage-II, is on <strong>Sunday, 3 January 2027</strong>. The card came out on 31 December, so you have only three days to download it and travel.</p>
+
+<p><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2>The Test in Short</h2>
+
+<table class="detail-table">
+<tr><th>Point</th><th>Detail</th></tr>
+<tr><td>Who writes it</td><td>People who passed Stage-I of 17 November 2026 (result of 22 December)</td></tr>
+<tr><td>Posts</td><td>234, raised from 195</td></tr>
+<tr><td>Dictation</td><td>English, about 500 words in 5 minutes</td></tr>
+<tr><td>Typing it out</td><td>On a computer, 30 minutes</td></tr>
+<tr><td>Marks</td><td>200; you need at least 160</td></tr>
+<tr><td>Cities</td><td>Prayagraj, Lucknow, Kanpur, Varanasi, Noida</td></tr>
+</table>
+
+<p>Your shift and the time to report are not the same thing as the exam date. We found no common time for all. Read both on your own card.</p>
+
+<h2>What 160 of 200 Asks From You</h2>
+
+<p>160 marks are 80%. That is a high wall for a skill test, and it leaves little room for gaps in your notes. The clock, on the other hand, is kind:</p>
+
+<table class="detail-table">
+<tr><th>Your typing speed</th><th>Time for 500 words</th><th>Left for checking</th></tr>
+<tr><td>25 words a minute</td><td>20 minutes</td><td>10 minutes</td></tr>
+<tr><td>30 words a minute</td><td>About 17 minutes</td><td>About 13 minutes</td></tr>
+<tr><td>40 words a minute</td><td>12 and a half minutes</td><td>17 and a half minutes</td></tr>
+</table>
+
+<p>So do not rush the typing. Even at 25 words a minute you finish with ten minutes in hand. The hard part is the dictation at 100 words a minute. If you miss a word, leave a small gap in your notes and stay with the speaker. A lost word is one mistake. A lost line is ten.</p>
+
+<h2>Two Days of Practice</h2>
+
+<ul>
+<li><strong>1 January:</strong> three passages of five minutes at 100 words a minute. Type out each one on a computer and count your mistakes.</li>
+<li><strong>2 January:</strong> one passage in the morning, then travel. Go through the outlines for court words that you often mix up.</li>
+<li><strong>Before the test:</strong> do not try a new shorthand style or a new pen.</li>
+</ul>
+
+<h2>Download the Card</h2>
+
+<ol>
+<li>Open the login page with the button above, or go to allahabadhighcourt.in and look in the recruitment part for the notice of 31 December 2026.</li>
+<li>Log in with the user ID or application number and the password from your form.</li>
+<li>Compare name, photo and signature with your ID.</li>
+<li>Note the shift, the reporting time and the full address of the centre.</li>
+<li>Print it and keep the PDF on your phone too.</li>
+</ol>
+
+<p>The paper of 24 December was only the city slip. It does not let you in. If the login fails, use the steps in our guide <a href="/guide/admit-card-nahi-khul-raha.html">when the admit card does not open</a>.</p>
+
+<h2>Carry These</h2>
+
+<ul>
+<li>Printed Stage-II admit card</li>
+<li>One original photo ID: Aadhaar, voter ID, PAN, passport or driving licence</li>
+<li>Every other paper that your card names</li>
+</ul>
+
+<p>Whether you may bring your own notebook or pencil for the shorthand is printed in the instructions of the card. Check this point tonight and not at the gate.</p>
+
+<h2>Where Stage-II Stands in the Selection</h2>
+
+<table class="detail-table">
+<tr><th>Stage</th><th>Marks</th></tr>
+<tr><td>Stage-I: general studies 200, computer 100, translation 100</td><td>400</td></tr>
+<tr><td>Stage-II: shorthand</td><td>200</td></tr>
+<tr><td>Stage-III: interview</td><td>75</td></tr>
+<tr><td>Total</td><td>675</td></tr>
+</table>
+
+<p>The shorthand test is about 30% of all marks, and nobody reaches the interview without passing it. The posts are reported as 95 unreserved, 63 OBC, 49 SC, 23 EWS and 4 ST. No date for the result or the interview is known yet.</p>
+
+<h2>Official Links</h2>
+<table class="detail-table">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Admit card login</td><td><a href="https://cdn.digialm.com//EForms/configuredHtml/970/103300/0y8mziEd1Eo3Ftg5pK/login.html" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Notice of 31 December</td><td><a href="https://www.allahabadhighcourt.in/event/event_28046_31-12-2026.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>High Court website</td><td><a href="https://www.allahabadhighcourt.in/" target="_blank" rel="nofollow noopener">allahabadhighcourt.in</a></td></tr>
+</table>
+
+<p><small>Written on 31 December 2026 with details from a job portal, because the official notice did not open for us. The official website is final.</small></p>
+`;
+
+ADMIT_CARD_CONTENT["gpssb-mukhya-sevika-call-letter-2027"] = `
+<div class="article-meta">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-31">Published: 31 December 2026</time>
+</div>
+
+<p>Gujarat holds the computer exam for <strong>169 Mukhya Sevika (Class 3)</strong> posts on <strong>3 and 4 January 2027</strong>. The call letter has been open since 21 December. On 31 December the board, GPSSB, also put out the list of all 51 exam centres with map links, and the rules for the exam day.</p>
+
+<p><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2>Four Shifts, One of Them Is Yours</h2>
+
+<table class="detail-table">
+<tr><th>Shift</th><th>Exam</th><th>Download closes</th></tr>
+<tr><td>Sunday, 3 January, first</td><td>9 AM to 12 noon</td><td>8:45 AM</td></tr>
+<tr><td>Sunday, 3 January, second</td><td>3 PM to 6 PM</td><td>2:45 PM</td></tr>
+<tr><td>Monday, 4 January, first</td><td>9 AM to 12 noon</td><td>8:45 AM</td></tr>
+<tr><td>Monday, 4 January, second</td><td>3 PM to 6 PM</td><td>2:45 PM</td></tr>
+</table>
+
+<p>Do not mix up the third column with the time to arrive. 8:45 AM is only the moment when the website stops giving out call letters. The gate has its own closing time. It is printed on your letter, and after it nobody is let in.</p>
+
+<h2>Where the 200 Marks Are</h2>
+
+<table class="detail-table">
+<tr><th>Part</th><th>Marks</th></tr>
+<tr><td>Subject of the required qualification</td><td>100</td></tr>
+<tr><td>General knowledge</td><td>35</td></tr>
+<tr><td>Maths, reasoning, data</td><td>25</td></tr>
+<tr><td>Gujarati grammar</td><td>20</td></tr>
+<tr><td>English grammar</td><td>20</td></tr>
+</table>
+
+<p>The paper takes three hours, and a wrong answer costs 0.25. All parts are in Gujarati, except the English one. Half of all marks sit in your own subject. If you have only one day left, spend it there: 10 marks more in the subject part are easier for most people than 10 marks more in general knowledge, where the field is endless.</p>
+
+<h2>When a Guess Is Worth It</h2>
+
+<p>We found no number of questions, so take the plain case of one mark for each question, with four choices:</p>
+
+<ul>
+<li>You know nothing about it: four such guesses bring 1 mark and cost 0.75. That is almost zero, so leave it.</li>
+<li>You can strike out two choices: of four such guesses two are right on average. That makes 2 minus 0.50, so 1.50 marks. Answer it.</li>
+</ul>
+
+<h2>Is an Easy Shift an Advantage?</h2>
+
+<p>Not much. The four shifts get different papers, so the board compares each person with the others of the same shift (equi-percentile method). If your paper was easy, it was easy for everybody around you. More about this is in our guide on <a href="/guide/normalisation-aur-percentile-kya-hai.html">normalisation</a>.</p>
+
+<h2>Get the Call Letter</h2>
+
+<ol>
+<li>Open the login page and choose Advt 05/2026-27, Mukhya Sevika.</li>
+<li>Type your confirmation number, your date of birth and the code from the picture.</li>
+<li>Go to the tab "Admit Card" and download it.</li>
+<li>Find your centre in the centre list and open its map link today.</li>
+</ol>
+
+<h2>Allowed and Not Allowed</h2>
+
+<table class="detail-table">
+<tr><th>Bring</th><th>Leave at home</th></tr>
+<tr><td>Printed call letter</td><td>Phone, earphones, smart glasses</td></tr>
+<tr><td>Original Aadhaar, voter ID, licence, passport or PAN</td><td>Any watch, also a normal one</td></tr>
+<tr><td>Clear plastic pen</td><td>Pencil, eraser, calculator</td></tr>
+<tr><td>Clear water bottle</td><td>Handbag, cap, books, notes, jewellery</td></tr>
+</table>
+
+<p>A photocopy of the ID is not enough. The centre keeps no bags or jewellery for you. There is a biometric check at the centre, so plan time for a queue. If your name is not the same on all papers, bring the original document that explains it. For a writer or extra time you need the approval letter of the board.</p>
+
+<h2>After the Exam</h2>
+
+<p>Next come the document check and the final merit list. We found no dates for them.</p>
+
+<h2>Official Links</h2>
+<table class="detail-table">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Call letter login</td><td><a href="https://cdn.digialm.com//EForms/configuredHtml/33106/96893/login.html" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>List of 51 centres</td><td><a href="https://gpssb.gujarat.gov.in/writereaddata/Portal/EventActivity/94/1577_1_1_GPSSB_Advt_05_2026-27_Mukhya_Sevika_ALL_EXAM_CENTRE_DETAILS.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Rules for the exam day</td><td><a href="https://gpssb.gujarat.gov.in/writereaddata/Portal/EventActivity/94/1576_1_1_GPSSB_Advt_05_2026-27_MS_Common_Instructions.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Website of the board</td><td><a href="https://gpssb.gujarat.gov.in/" target="_blank" rel="nofollow noopener">gpssb.gujarat.gov.in</a></td></tr>
+</table>
+
+<p><small>Written on 31 December 2026 with details from a job portal, because the official notice did not open for us. The official website is final.</small></p>
+`;
+
 ADMIT_CARD_CONTENT["tnpsc-group-4-hall-ticket-2027"] = `
 <div class="article-meta">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-31">Published: 31 December 2026</time>
@@ -1091,6 +1264,8 @@ ADMIT_CARD_CONTENT["admit-cards-out-january-2027"] = `
 <tr><td><a href="/admit-card/rrb-ntpc-undergraduate-cbt-1-admit-card-2027.html">RRB NTPC Undergraduate, CEN 07/2026</a></td><td>2 to 11 January; card 4 days before</td></tr>
 <tr><td><a href="/admit-card/kea-fda-sda-kannada-test-hall-ticket-2027.html">KEA FDA and SDA, Karnataka: Kannada test</a></td><td>2 January, 3 PM to 5 PM</td></tr>
 <tr><td><a href="/admit-card/cgssb-forest-guard-admit-card-2026.html">CGSSB Forest Guard</a></td><td>3 January</td></tr>
+<tr><td><a href="/admit-card/allahabad-high-court-private-secretary-stage-2-admit-card-2027.html">Allahabad High Court Private Secretary: shorthand test</a></td><td>3 January; shift on your card</td></tr>
+<tr><td><a href="/admit-card/gpssb-mukhya-sevika-call-letter-2027.html">GPSSB Mukhya Sevika, Gujarat, 169 posts</a></td><td>3 and 4 January, two shifts a day</td></tr>
 <tr><td><a href="https://apsc.nic.in/" target="_blank" rel="nofollow noopener">APSC Assistant Manager (APGCL), Assam</a></td><td>3 January, 10 AM and 1:30 PM</td></tr>
 <tr><td><a href="/admit-card/tg-tet-hall-ticket-january-2027.html">TG TET, Telangana</a></td><td>3 to 7 January</td></tr>
 <tr><td><a href="https://exams.nta.nic.in/acccee/" target="_blank" rel="nofollow noopener">Army Cadet College entrance (NTA)</a></td><td>4 January, 12 noon to 3 PM</td></tr>
