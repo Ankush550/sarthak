@@ -23,7 +23,9 @@
     "sainik-school-chittorgarh-matron-pti-2027",
     "uksssc-patwari-vdo-supervisor-87-2026",
     "up-police-constable-18-2026",
-    "up-police-sub-inspector-25-2026"
+    "up-police-sub-inspector-25-2026",
+    "hp-assistant-forest-guard-468-2027",
+    "jkssb-warder-288-2027"
   ],
   "interview": [
     {"text": "Folder for certificates", "search": "document file folder for certificates A4"},
@@ -58,11 +60,18 @@
     "indian-navy-ssc-officer-january-2028",
     "rpcau-subject-matter-specialist-kvk-2026",
     "ecil-manager-deputy-manager-advt-13-2026",
-    "sbi-market-research-process-analyst-2026"
+    "sbi-market-research-process-analyst-2026",
+    "mandya-district-court-peon-process-server-2027"
   ],
   "jobs": {
-    "dsssb-nursing-officer-various-posts-07-2026": [{"text":"DSSSB Nursing Officer exam books","search":"DSSSB Nursing Officer exam book"},{"text":"DSSSB general paper practice sets","search":"DSSSB section A practice set book"}],
-    "ukpsc-assistant-engineer-junior-engineer-2027": [{"text":"Junior Engineer exam books","search":"UKPSC JE civil electrical mechanical book"},{"text":"Uttarakhand general knowledge","search":"Uttarakhand general knowledge book"}],
+    "dsssb-nursing-officer-various-posts-07-2026": [
+      {"text": "DSSSB Nursing Officer exam books", "search": "DSSSB Nursing Officer exam book"},
+      {"text": "DSSSB general paper practice sets", "search": "DSSSB section A practice set book"}
+    ],
+    "ukpsc-assistant-engineer-junior-engineer-2027": [
+      {"text": "Junior Engineer exam books", "search": "UKPSC JE civil electrical mechanical book"},
+      {"text": "Uttarakhand general knowledge", "search": "Uttarakhand general knowledge book"}
+    ],
     "rrb-group-d-cen-10-2026-level-1": [
       {"text": "RRB Group D practice sets", "search": "RRB Group D practice set book"},
       {"text": "RRB Group D previous year papers", "search": "RRB Group D previous year solved papers book"},
@@ -301,6 +310,37 @@
     "oicl-administrative-officer-2026-27": [
       {"text": "Insurance officer (AO) exam books", "search": "OICL AO exam book"},
       {"text": "Insurance awareness", "search": "insurance awareness book competitive exams"}
+    ],
+    "ap-district-courts-office-subordinate-process-server-2027": [
+      {"text": "AP court exam books", "search": "AP High Court Office Subordinate exam book"},
+      {"text": "General English practice", "search": "general english competitive exam book"}
+    ],
+    "ap-district-courts-junior-assistant-typist-2027": [
+      {"text": "AP court Junior Assistant books", "search": "AP High Court Junior Assistant exam book"},
+      {"text": "General English practice", "search": "general english competitive exam book"}
+    ],
+    "hp-assistant-forest-guard-468-2027": [
+      {"text": "HP Forest Guard exam books", "search": "HP Forest Guard exam book"},
+      {"text": "Himachal general knowledge", "search": "Himachal Pradesh general knowledge book"}
+    ],
+    "odisha-pharmacy-officer-1108-2027": [
+      {"text": "Pharmacist exam books", "search": "pharmacist recruitment exam book D Pharm"}
+    ],
+    "jkssb-warder-288-2027": [
+      {"text": "JKSSB exam practice sets", "search": "JKSSB practice set book"},
+      {"text": "J&K general knowledge", "search": "Jammu Kashmir general knowledge book"}
+    ],
+    "ladakh-lssssb-graduate-level-300-2027": [
+      {"text": "Ladakh LSSSSB exam books", "search": "LSSSSB Ladakh exam book"},
+      {"text": "Reasoning and maths practice", "search": "reasoning quantitative aptitude book"}
+    ],
+    "karnataka-valmiki-residential-school-teacher-2027": [
+      {"text": "Karnataka teacher exam books", "search": "Karnataka teacher recruitment exam book"},
+      {"text": "Kannada grammar", "search": "Kannada grammar book competitive exam"}
+    ],
+    "ri-bhoi-district-recruitment-114-posts-2027": [
+      {"text": "General English and maths", "search": "general english elementary mathematics competitive exam book"},
+      {"text": "Meghalaya general knowledge", "search": "Meghalaya general knowledge book"}
     ]
   }
 }
