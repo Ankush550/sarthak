@@ -1256,7 +1256,6 @@ ADMIT_CARD_CONTENT["admit-cards-out-january-2027"] = `
 <tr><td><a href="/admit-card/cg-state-power-company-admit-card-2026.html">CG State Power Company, 1,501 posts</a></td><td>28 December to 15 January</td></tr>
 <tr><td><a href="/admit-card/ap-dsc-hall-ticket-2026.html">AP DSC, 2,721 teacher posts</a></td><td>Until 9 January</td></tr>
 <tr><td><a href="https://recruitment.crpf.gov.in/login" target="_blank" rel="nofollow noopener">CRPF Tradesman physical test, 9,183 posts</a></td><td>Until 13 January; day on your card</td></tr>
-<tr><td><a href="/admit-card/isro-ursc-technician-driver-admit-card-2026.html">ISRO URSC Technician-B and Driver</a></td><td>31 December</td></tr>
 <tr><td><a href="/admit-card/jk-bank-po-prelims-admit-card-2026.html">J&amp;K Bank PO, 343 posts</a></td><td>First day was 31 December; next 4 and 5 January</td></tr>
 <tr><td><a href="/admit-card/rvunl-junior-assistant-admit-card-january-2027.html">RVUNL Junior Assistant, Rajasthan, 765 posts</a></td><td>1 January</td></tr>
 <tr><td><a href="/admit-card/haryana-police-constable-pst-admit-card-2027.html">Haryana Police Constable, men: physical screening</a></td><td>1 to 7 January, by registration number</td></tr>
@@ -1266,6 +1265,7 @@ ADMIT_CARD_CONTENT["admit-cards-out-january-2027"] = `
 <tr><td><a href="/admit-card/allahabad-high-court-private-secretary-stage-2-admit-card-2027.html">Allahabad High Court Private Secretary: shorthand test</a></td><td>3 January; shift on your card</td></tr>
 <tr><td><a href="/admit-card/gpssb-mukhya-sevika-call-letter-2027.html">GPSSB Mukhya Sevika, Gujarat, 169 posts</a></td><td>3 and 4 January, two shifts a day</td></tr>
 <tr><td><a href="https://apsc.nic.in/" target="_blank" rel="nofollow noopener">APSC Assistant Manager (APGCL), Assam</a></td><td>3 January, 10 AM and 1:30 PM</td></tr>
+<tr><td><a href="https://opsc.gov.in/candidatecorner/lecturers-in-govt-college-of-physical-education-advt-no-12-of-2026-27-download-admission-certificate-instructions-for-written-examination/" target="_blank" rel="nofollow noopener">OPSC Lecturer, Physical Education, Odisha</a></td><td>3 January, 10 AM; 4 January, 10 AM and 2:30 PM</td></tr>
 <tr><td><a href="/admit-card/tg-tet-hall-ticket-january-2027.html">TG TET, Telangana</a></td><td>3 to 7 January</td></tr>
 <tr><td><a href="https://exams.nta.nic.in/acccee/" target="_blank" rel="nofollow noopener">Army Cadet College entrance (NTA)</a></td><td>4 January, 12 noon to 3 PM</td></tr>
 <tr><td><a href="https://rectt.bsf.gov.in/" target="_blank" rel="nofollow noopener">BSF Air Wing, documents and medical</a></td><td>From 8 January, Gurugram</td></tr>

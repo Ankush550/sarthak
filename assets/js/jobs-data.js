@@ -1,6 +1,88 @@
 // Auto structure: one object per job. Newest first.
 const JOBS_DATA = [
   {
+    "id": "uksssc-iti-instructor-297-posts-2027",
+    "shortName": "Uttarakhand ITI Instructor",
+    "needShort": "ITI, diploma or degree, with experience",
+    "title": "UKSSSC ITI Instructor Recruitment 2027 – 297 Posts",
+    "organization": "Uttarakhand Subordinate Service Selection Commission (UKSSSC)",
+    "image": "UKSSSC-ITI-Instructor-2027.jpg",
+    "totalPosts": 297,
+    "lastDate": "2027-02-11",
+    "lastDateDisplay": "11 February 2027",
+    "validThrough": "2027-02-11T23:59:00+05:30",
+    "employmentType": "FULL_TIME",
+    "salaryMin": 44900,
+    "salaryMax": 142400,
+    "location": "Uttarakhand",
+    "addressRegion": "Uttarakhand",
+    "qualification": "ITI or NAC with 3 years, diploma with 2 years or degree with 1 year of experience in the trade; instructor certificate (NCIC/CITS)",
+    "ageLimit": "21 to 42 Years on 1 July 2026 | SC/ST/OBC of Uttarakhand: +5 | PwD: +10",
+    "fee": "Rs. 300 | SC/ST/EWS/PwD: Rs. 150 | Orphans: Nil",
+    "description": "297 permanent instructor posts in the government ITIs of Uttarakhand, all at Level 7. Posts by trade, the rule for people without CITS, and the exam plan.",
+    "category": "State Government Jobs",
+    "advertisementNo": "89/UKSSSC/2026",
+    "applicationStartDate": "2027-01-12",
+    "applyLink": "https://www.sssc.uk.gov.in",
+    "officialNotification": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261231556416573.pdf",
+    "officialWebsite": "https://www.sssc.uk.gov.in",
+    "fits": [
+      "iti",
+      "dip",
+      "be",
+      "bca",
+      "mba"
+    ],
+    "addressCountry": "IN",
+    "status": "open",
+    "isNew": true,
+    "datePosted": "2026-12-31"
+  },
+  {
+    "id": "uksssc-library-clerk-deputy-librarian-2027",
+    "shortName": "Uttarakhand Library Clerk",
+    "needShort": "Class 12, library and computer course",
+    "title": "UKSSSC Library Clerk, Deputy Librarian 2027 – 20 Posts",
+    "organization": "Uttarakhand Subordinate Service Selection Commission (UKSSSC)",
+    "image": "UKSSSC-Library-Clerk-2027.jpg",
+    "totalPosts": 20,
+    "lastDate": "2027-02-07",
+    "lastDateDisplay": "7 February 2027",
+    "validThrough": "2027-02-07T23:59:00+05:30",
+    "employmentType": "FULL_TIME",
+    "salaryMin": 21700,
+    "salaryMax": 142400,
+    "places": [
+      {
+        "addressLocality": "Haldwani",
+        "addressRegion": "Uttarakhand"
+      },
+      {
+        "addressLocality": "Nainital",
+        "addressRegion": "Uttarakhand"
+      }
+    ],
+    "location": "Haldwani and Nainital, Uttarakhand",
+    "addressRegion": "Uttarakhand",
+    "qualification": "Class 12, 1-year library certificate or B.Lib, 1-year computer diploma; Deputy Librarian: degree and library science degree",
+    "ageLimit": "Library Clerk 18 to 42, Deputy Librarian 21 to 42 Years on 1 July 2026 | SC/ST/OBC of Uttarakhand: +5 | PwD: +10",
+    "fee": "Rs. 300 | SC/ST/EWS/PwD: Rs. 150 | Orphans: Nil",
+    "description": "19 Library Clerks and one Deputy Librarian in Uttarakhand. The three papers you need, who may apply from outside the state, pass marks and the fee.",
+    "category": "State Government Jobs",
+    "advertisementNo": "88/UKSSSC/2026",
+    "applicationStartDate": "2027-01-08",
+    "applyLink": "https://www.sssc.uk.gov.in",
+    "officialNotification": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261231578648772.pdf",
+    "officialWebsite": "https://www.sssc.uk.gov.in",
+    "fits": [
+      "12"
+    ],
+    "addressCountry": "IN",
+    "status": "open",
+    "isNew": true,
+    "datePosted": "2026-12-31"
+  },
+  {
     "id": "ukpsc-review-officer-aro-74-2027",
     "shortName": "UKPSC Review Officer",
     "needShort": "Any degree, Hindi typing",

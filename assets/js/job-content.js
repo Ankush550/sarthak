@@ -1,5 +1,231 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
+JOB_CONTENT["uksssc-iti-instructor-297-posts-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-31">Published: 31 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Do you know a trade well enough to teach it? The government ITIs of Uttarakhand are looking for <strong>297 instructors</strong>, from electrician and fitter to sewing and cosmetology. The posts are permanent, and every one of them starts at Level 7: Rs. 44,900 basic pay a month.</p>
+
+<p style="font-size:20px;line-height:1.9;">The selection commission UKSSSC published advertisement 89 on 31 December 2026. The form opens on <strong>12 January 2027</strong> and closes on <strong>11 February 2027</strong>. The official notice has 44 pages, most of them in Hindi. We read it, and this is what counts.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Which Trades Have the Most Posts</h2>
+
+<p style="font-size:20px;line-height:1.9;">The notice lists 45 separate posts. Most trades appear twice: once for people with a diploma or degree, once for people with an ITI (NTC) or apprenticeship (NAC) certificate. Here they are put together:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Trade</th><th>Diploma or degree</th><th>ITI or NAC</th></tr>
+<tr><td>Electrician</td><td>33</td><td>27</td></tr>
+<tr><td>Fitter</td><td>20</td><td>10</td></tr>
+<tr><td>Electronics Mechanic</td><td>13</td><td>15</td></tr>
+<tr><td>Welder</td><td>17</td><td>3</td></tr>
+<tr><td>Sewing Technology</td><td>18</td><td>2</td></tr>
+<tr><td>Computer Operator (COPA)</td><td>3</td><td>12</td></tr>
+<tr><td>Fashion Design</td><td>6</td><td>4</td></tr>
+<tr><td>Machinist</td><td>10</td><td>0</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Two more posts do not follow this split: <strong>Employability Skill with 27 places</strong> and Drawing with Mathematics with 12. The other 65 places are spread over small trades such as turner (6), ICT system maintenance (7), plumber (4), draughtsman (6), refrigeration (6), auto body painting (6), Hindi stenography (5), cosmetology (5) and surveyor (2).</p>
+
+<p style="font-size:20px;line-height:1.9;">By category there are 140 unreserved places, 86 for SC, 38 for OBC, 26 for EWS and 7 for ST. Inside these numbers, 85 are kept for women of Uttarakhand and 8 for persons with disability. In the small trades the only place is often for SC, so look at the table of your own trade in the notice before you pay.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Your Certificate Decides Your Post</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>You have</th><th>Experience needed</th></tr>
+<tr><td>Degree or B.Voc in the right branch</td><td>1 year in most trades, 2 in cosmetology</td></tr>
+<tr><td>Diploma (3 years in the engineering trades)</td><td>2 years</td></tr>
+<tr><td>NTC or NAC in the trade</td><td>3 years</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The sewing, dress making and cosmetology posts also take a 2-year diploma. For motor vehicle and diesel mechanic you must hold a valid licence for light vehicles too.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Employability Skill is different.</strong> It is open to an MBA, a BBA, any graduate or any diploma holder with 2 years of experience, but only with the short trainer course (ToT) in Employability Skill under DGT. English or communication skill and basic computer must have been part of your studies.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">No Instructor Certificate? Read This First</h2>
+
+<p style="font-size:20px;line-height:1.9;">For nearly all trades the notice also asks for the national craft instructor certificate, called NCIC or CITS. Many skilled people stop reading here. A note on pages 23 and 24 of the notice says more:</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>If no candidate with CITS is available for a trade, people with the technical qualification <strong>may be taken without it</strong>.</li>
+<li>Among degree and diploma holders, those who have CITS are preferred.</li>
+<li>Somebody who is selected without CITS has to finish it within 3 years of joining.</li>
+<li>Somebody without any teacher training has to do such a course within the first year.</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">So the certificate is a strong advantage, and without it your chance depends on who else applies. This note does not cover the Employability Skill and Drawing posts.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age and the Uttarakhand Condition</h2>
+
+<p style="font-size:20px;line-height:1.9;">You must be 21 to 42 years old on <strong>1 July 2026</strong>, which means born from 2 July 1984 to 1 July 2005. SC, ST and OBC candidates of Uttarakhand get 5 years more, persons with disability of the state 10 years more.</p>
+
+<p style="font-size:20px;line-height:1.9;">You also need one of these links with the state: registration in an employment office in Uttarakhand by the last date of the form, a domicile or permanent residence certificate, or Class 10 and Class 12 passed in Uttarakhand. The notice names some exceptions for families of government staff. Without a domicile of the state there is no reservation.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Exam: 70 Marks Are Your Own Trade</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Part</th><th>Marks</th></tr>
+<tr><td>Your trade, by the NCVT syllabus</td><td>70</td></tr>
+<tr><td>General knowledge</td><td>10</td></tr>
+<tr><td>Computer</td><td>10</td></tr>
+<tr><td>General Hindi</td><td>10</td></tr>
+<tr><td>Total, in 2 hours</td><td>100</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">It is one paper on an OMR sheet, planned to start on <strong>30 May 2027</strong>. That date is not final. You need at least 45 marks, SC and ST candidates 35. A wrong answer costs a quarter of its marks, and two answers to one question count as wrong.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>An example:</strong> Meena, a sewing teacher, gets 48 marks right in her trade and 12 in the other parts, 60 together. She also has wrong answers worth 16 marks, and a quarter of that is 4. Her result is 56. If she leaves the whole Hindi, computer and general part empty, she stays at 48 at best, just over the line. The 30 small marks are what lifts you above other people of the same trade.</p>
+
+<p style="font-size:20px;line-height:1.9;">After the exam you may take the question booklet and the third copy of your OMR sheet home. Keep both for the answer key. One objection costs Rs. 50.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Get the Experience Letter Before 12 January</h2>
+
+<p style="font-size:20px;line-height:1.9;">This is the paper that takes the longest. Where experience is asked for you must upload it with the form, and it should follow the format in Annexure 1 of the notice. Your employer has to fill in:</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>name, address and phone number of the workplace</li>
+<li>your post, with the first and the last day of work</li>
+<li>the kind of job: permanent, temporary, daily wage or guest</li>
+<li>your last salary and the work that you did</li>
+<li>a signature that confirms that the details come from the records of the firm</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">A plain "he worked with us" letter leaves half of these lines empty. Print the annexure and take it to every old employer this week.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>From 12 January open sssc.uk.gov.in and register with your Aadhaar number. One Aadhaar works only once.</li>
+<li>Fill in your personal details exactly as on the Class 10 certificate.</li>
+<li>Let the website take a live photo of you, in good light.</li>
+<li>Upload signature, left thumb print, Class 10 certificate, both sides of the Aadhaar card, NCIC or ToT, experience and category certificates.</li>
+<li>Pay online: Rs. 300 for unreserved and OBC, Rs. 150 for SC, ST, EWS and persons with disability, nothing for orphans.</li>
+<li>Save the printout. You do not send any paper to Dehradun now.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">Corrections are possible from 15 to 17 February, but not for name, parents, age and exam centre. If you cancel a form and fill in a new one, you pay again.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Questions People Ask</h2>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Is there an interview?</strong> The notice describes a written exam, then a check of your documents. If you miss the document check, you are out.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Where will I work?</strong> In a government ITI somewhere in the state. The notice does not list the towns.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>I have a civil diploma but no teaching plan.</strong> Then compare the <a href="/jobs/uksssc-draftsman-surveyor-cartographer-86-2026.html">draftsman and surveyor posts</a> of the same commission. That form closes earlier, on 7 January.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Notice 89 of 31 December</td><td><a href="https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261231556416573.pdf" target="_blank" rel="nofollow noopener">Open (PDF, Hindi)</a></td></tr>
+<tr><td>Form, from 12 January</td><td><a href="https://www.sssc.uk.gov.in" target="_blank" rel="nofollow noopener">sssc.uk.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>Source: UKSSSC advertisement 89/2026 of 31 December 2026, read by us on the same day. The number of posts can still change.</em></p>
+`;
+
+JOB_CONTENT["uksssc-library-clerk-deputy-librarian-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-31">Published: 31 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">A library certificate, Class 12 and a one-year computer course: with these three you can apply for a government job with a pay level and pension contribution in Uttarakhand. UKSSSC has <strong>19 posts of Library Clerk</strong> under the Directorate of Higher Education in Haldwani, and <strong>one Deputy Librarian</strong> at the state administration academy in Nainital.</p>
+
+<p style="font-size:20px;line-height:1.9;">Advertisement 88 came out on 31 December 2026. You can fill in the form from <strong>8 January to 7 February 2027</strong>. The details below are from the official notice, which is in Hindi.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Two Jobs Side by Side</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Point</th><th>Library Clerk</th><th>Deputy Librarian</th></tr>
+<tr><td>Posts</td><td>19</td><td>1</td></tr>
+<tr><td>Pay</td><td>Level 3, Rs. 21,700 to 69,100</td><td>Level 7, Rs. 44,900 to 1,42,400</td></tr>
+<tr><td>Age</td><td>18 to 42</td><td>21 to 42</td></tr>
+<tr><td>School or degree</td><td>Class 12</td><td>Degree in any subject</td></tr>
+<tr><td>Library course</td><td>1-year certificate, B.Lib or M.Lib</td><td>Degree in library science</td></tr>
+<tr><td>Computer</td><td>1-year diploma or equal</td><td>1-year diploma in computer operation</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The one Deputy Librarian post is unreserved. For that post a master in library science gets preference. Of the 19 clerk posts, 11 are unreserved, 4 for SC, 3 for OBC and 1 for EWS. There is none for ST. Five clerk posts are kept for women of Uttarakhand, and one for a person with disability of the types PB or LB.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Three Papers, and All Three Are Needed</h2>
+
+<p style="font-size:20px;line-height:1.9;">Many people have two of the three clerk papers and hope that it is enough. It is not. Check yourself:</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Class 12 or equal.</strong> No percentage is asked for.</li>
+<li><strong>A library course.</strong> The certificate must be of one year and from an institution recognised by the central or a state government. A B.Lib or M.Lib from a university does the same job.</li>
+<li><strong>A computer course of one year,</strong> diploma or equal, also from a recognised institution. A three-month or six-month course is too short on paper.</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">You must hold them by <strong>7 February 2027</strong>. A course that ends in summer does not count this time.</p>
+
+<p style="font-size:20px;line-height:1.9;">Experience in a library is not needed. If two people are level, library work and knowledge of library software help, and so do two years in the Territorial Army or an NCC B or C certificate.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">B.Lib Holders: One Post or Both?</h2>
+
+<p style="font-size:20px;line-height:1.9;">Suppose Rohit has a B.Com, a B.Lib and a one-year computer diploma. On paper he fits both posts. The Deputy Librarian earns more than double the starting pay, but there is one chair for the whole state. The clerk list has 11 open places for him. The notice says that posts are given by marks and by the order of preference that you name. So a graduate should look closely at the preference step of the form and should not leave the clerk post out only because it sounds smaller.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age and Link With the State</h2>
+
+<p style="font-size:20px;line-height:1.9;">The age is counted on 1 July 2026. For Library Clerk you must be born from 2 July 1984 to 1 July 2008, for Deputy Librarian not later than 1 July 2005. SC, ST and OBC of Uttarakhand may be 5 years older, persons with disability of the state 10 years, and dependants of freedom fighters of the state 5 years.</p>
+
+<p style="font-size:20px;line-height:1.9;">People from other states often miss the next rule. You need at least one of three things: a live registration in an Uttarakhand employment office by the last date, a permanent residence or domicile certificate, or both board exams passed at schools in Uttarakhand. Children of some government staff and of residents who live outside are also allowed; paragraph 8 of the notice has the exact words.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Exam on 20 June, If the Plan Holds</h2>
+
+<p style="font-size:20px;line-height:1.9;">There is one written paper of 100 marks with four choices for each question. It takes 2 hours and is written with pen on an OMR sheet. The date, <strong>20 June 2027</strong>, is marked as provisional.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>Marks you need at least</th></tr>
+<tr><td>Unreserved, OBC, EWS</td><td>45</td></tr>
+<tr><td>SC, ST</td><td>35</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">A wrong answer takes away a quarter of the marks of that question, an empty one nothing. Do not scratch or use whitener on the sheet, that is punished as well. A wrong roll number or booklet series means that the sheet is not checked at all.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>The syllabus is not in the notice.</strong> The commission will put it on its website later. Until then, begin with what your own library course taught you: classification, cataloguing, reference work and library software. Change the plan when the real syllabus is out, and do not buy a "complete syllabus" from anybody before that.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Fee and Form</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>Fee</th></tr>
+<tr><td>Unreserved, OBC of Uttarakhand</td><td>Rs. 300</td></tr>
+<tr><td>SC, ST of Uttarakhand, EWS</td><td>Rs. 150</td></tr>
+<tr><td>Persons with disability of Uttarakhand</td><td>Rs. 150</td></tr>
+<tr><td>Orphans</td><td>Nil</td></tr>
+</table>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open the website of the commission from 8 January and register. Your Aadhaar number can be used only once, so take your own phone number and email.</li>
+<li>Enter education and category. A category that you do not claim in the form cannot be claimed later.</li>
+<li>The camera takes your photo live. Signature and left thumb print go in as small JPG files: 150 by 100 pixels.</li>
+<li>Add the Class 10 certificate, both sides of the Aadhaar card and your category papers.</li>
+<li>Pay by card, net banking or UPI, then print the form.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">EWS certificates must be issued between 1 April 2026 and 7 February 2027. An older one is not valid here, and a new one from the tehsil can take days.</p>
+
+<p style="font-size:20px;line-height:1.9;">If you find a mistake, wait for the correction window from <strong>10 to 12 February</strong>. It opens only once, and your name, your parents' names, your age and the exam centre stay locked.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Short Answers</h2>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Do I have to live in Haldwani?</strong> The clerk posts belong to the Directorate of Higher Education there. The notice does not say if you can be sent to a college elsewhere.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>I already have a government job.</strong> Tell your employer before you fill in the form. You will need a no-objection certificate at the document check.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>No library course, but a degree?</strong> The <a href="/jobs/uksssc-patwari-vdo-supervisor-87-2026.html">graduate posts of advertisement 87</a> are open to you, but only until 10 January.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Notice 88 of 31 December</td><td><a href="https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261231578648772.pdf" target="_blank" rel="nofollow noopener">Open (PDF, Hindi)</a></td></tr>
+<tr><td>Form, from 8 January</td><td><a href="https://www.sssc.uk.gov.in" target="_blank" rel="nofollow noopener">sssc.uk.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page from UKSSSC advertisement 88/2026. Paper copies are not sent by post: admit card and results come only on the website.</em></p>
+`;
+
 JOB_CONTENT["ukpsc-review-officer-aro-74-2027"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-31">Published: 31 December 2026</time>

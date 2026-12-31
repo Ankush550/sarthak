@@ -346,6 +346,8 @@
       {"text": "General English and maths", "search": "general english elementary mathematics competitive exam book"},
       {"text": "Meghalaya general knowledge", "search": "Meghalaya general knowledge book"}
     ],
-    "nabfid-analyst-senior-analyst-2027": [{"text": "Reasoning and data interpretation", "search": "reasoning data analysis interpretation bank exam book"}, {"text": "Banking and finance knowledge", "search": "professional knowledge banking finance specialist officer book"}]
+    "nabfid-analyst-senior-analyst-2027": [{"text": "Reasoning and data interpretation", "search": "reasoning data analysis interpretation bank exam book"}, {"text": "Banking and finance knowledge", "search": "professional knowledge banking finance specialist officer book"}],
+    "uksssc-iti-instructor-297-posts-2027": [{"text": "ITI instructor exam books", "search": "ITI instructor exam book trade theory"}, {"text": "Uttarakhand general knowledge", "search": "Uttarakhand general knowledge book"}],
+    "uksssc-library-clerk-deputy-librarian-2027": [{"text": "Library science objective questions", "search": "library and information science objective questions book"}, {"text": "Computer basics for exams", "search": "computer awareness book competitive exam"}]
   }
 }
