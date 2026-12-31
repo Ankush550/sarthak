@@ -1,5 +1,24 @@
 const ADMIT_CARDS_DATA = [
   {
+    "id": "tnpsc-group-4-hall-ticket-january-2027",
+    "title": "TNPSC Group 4 Hall Ticket 2027 – Exam on 10 January",
+    "organization": "Tamil Nadu Public Service Commission (TNPSC)",
+    "image": "TNPSC-Group-4-Hall-Ticket-2027.jpg",
+    "postName": "Junior Assistant, Typist, Village Administrative Officer and other Group IV posts",
+    "postType": "Admit Card",
+    "totalPosts": 6574,
+    "releaseDate": "2026-12-30",
+    "releaseDateDisplay": "30 December 2026",
+    "examDate": "10 January 2027, 9:30 AM to 12:30 PM",
+    "admitCardLink": "https://apply.tnpscexams.in/download-hallticket?app_id=UElZMDAwMDAwMQ%3D%3D",
+    "status": "Released",
+    "category": "Admit Card",
+    "officialWebsite": "https://www.tnpsc.gov.in/English/",
+    "datePosted": "2026-12-31",
+    "isNew": true,
+    "description": "The TNPSC Group 4 hall ticket for 10 January 2027 is out. How to download it, why 40 right answers in Tamil decide, and a clock for the three hours."
+  },
+  {
     "id": "wbsetcl-je-linesman-admit-card-2027",
     "title": "WBSETCL Admit Card 2027 – Test on 13 and 14 January",
     "organization": "West Bengal State Electricity Transmission Company Limited (WBSETCL)",

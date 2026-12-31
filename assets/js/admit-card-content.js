@@ -1,4 +1,107 @@
 const ADMIT_CARD_CONTENT = {};
+ADMIT_CARD_CONTENT["tnpsc-group-4-hall-ticket-january-2027"] = `
+<div class="article-meta">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-31">Published: 31 December 2026</time>
+</div>
+
+<p>The hall ticket for <strong>TNPSC Group 4</strong> can be downloaded. The exam, officially the Combined Civil Services Examination-IV, is on <strong>Sunday, 10 January 2027</strong>. It fills posts such as Junior Assistant, Typist and Village Administrative Officer in Tamil Nadu.</p>
+
+<p><strong>Please note:</strong> we could not open the official notice ourselves. On the official application portal we saw the exam date, the download link and the helpline. The time, the number of posts and the paper come from job portals, in our own words. Your own hall ticket is final.</p>
+
+<h2>The Main Facts</h2>
+
+<table class="detail-table">
+<tr><th>What</th><th>Details</th></tr>
+<tr><td>Notification</td><td>11/2026 of 6 October 2026</td></tr>
+<tr><td>Exam day</td><td>10 January 2027</td></tr>
+<tr><td>Time, as reported</td><td>9:30 AM to 12:30 PM</td></tr>
+<tr><td>Hall ticket out, as reported</td><td>30 December 2026</td></tr>
+<tr><td>Posts, as reported</td><td>6,574, a number that can still change</td></tr>
+<tr><td>Way of the exam</td><td>On paper, with an OMR sheet</td></tr>
+</table>
+
+<h2>How to Download</h2>
+
+<ol>
+<li>Open the hall ticket page of TNPSC with the button above.</li>
+<li>Find the line with Notification 11/2026 and the exam date 10/01/2027, and tap the download link.</li>
+<li>Enter what the page asks for. For Group 4, portals name the application number and the date of birth, or the login of your One Time Registration (OTR).</li>
+<li>Save the PDF and print it twice. No card comes by post.</li>
+</ol>
+
+<p>Forgot the login? Use the recovery link of the OTR page today, not on 9 January. The toll-free helpline of the portal is <strong>1800 419 0958</strong>, from 10:00 AM to 5:45 PM.</p>
+
+<h2>Be There by 8:30</h2>
+
+<p>One coaching institute writes that candidates should arrive by 8:30 AM and that the gate closes at 9:00 AM. Another portal says that you must sit in the room 30 minutes before the start. Both lead to the same plan: be at the gate at 8:30 at the latest. If your ticket shows an earlier time, that one counts.</p>
+
+<p>10 January is a Sunday, just before Pongal, so buses follow another timetable and can be full. If the centre is in another town, travel on Saturday. The centre cannot be changed.</p>
+
+<h2>The Paper</h2>
+
+<table class="detail-table">
+<tr><th>Part</th><th>Questions</th><th>Good to know</th></tr>
+<tr><td>A: Tamil eligibility and scoring test</td><td>100</td><td>Reported as 150 marks</td></tr>
+<tr><td>B: General studies</td><td>75</td><td>Counted only if you pass part A</td></tr>
+<tr><td>C: Aptitude and mental ability</td><td>25</td><td>Counted only if you pass part A</td></tr>
+<tr><td>Total in 3 hours</td><td>200</td><td>300 marks</td></tr>
+</table>
+
+<h2>Two Limits, in Right Answers</h2>
+
+<p>Each question has 1.5 marks. That makes the two limits easy to remember:</p>
+
+<ul>
+<li><strong>Tamil:</strong> 60 of 150 marks, which is <strong>40 right answers</strong> of 100. With 39 your general studies and maths are not even looked at.</li>
+<li><strong>All parts together:</strong> 90 of 300 marks, which is <strong>60 right answers</strong> of 200, for every community.</li>
+</ul>
+
+<p>Example: Kavitha has 38 right in Tamil and 80 right in the other two parts. That is 118 right answers, but she is out. Murugan has 70 in Tamil and 45 in the rest, 115 right answers and 172.5 marks. He passes both limits. So the Tamil part is not a formality. It also counts for the rank, which makes it half of your result.</p>
+
+<h2>A Clock for the Three Hours</h2>
+
+<p>You have 180 minutes for 200 questions, 54 seconds for each. One way to divide it:</p>
+
+<table class="detail-table">
+<tr><th>Until</th><th>What</th></tr>
+<tr><td>10:30</td><td>100 Tamil questions, about 36 seconds each</td></tr>
+<tr><td>11:25</td><td>75 general studies questions</td></tr>
+<tr><td>12:10</td><td>25 aptitude questions, nearly two minutes each</td></tr>
+<tr><td>12:30</td><td>Check that every question number matches its bubble</td></tr>
+</table>
+
+<p>Fill in the bubble right after each answer. People who keep all bubbles for the end often run out of time or slip by one line.</p>
+
+<h2>In Your Bag</h2>
+
+<ul>
+<li>The printed hall ticket</li>
+<li>Aadhaar, passport, driving licence, PAN or voter card, and a photocopy of it</li>
+<li>Two black ball pens. Pencil and blue ink are not for the OMR sheet</li>
+<li>One passport photo, if the photo on the ticket is missing or not clear. Show it to the chief invigilator</li>
+</ul>
+
+<p>Leave the phone and the smartwatch at home or with a friend outside.</p>
+
+<h2>Which Posts Are Waiting</h2>
+
+<p>Of the 6,574 posts, about 3,740 are for Junior Assistants, 1,572 for Typists and 291 for Village Administrative Officers. The rest is spread over smaller posts such as Bill Collector and Forest Watcher. There is one written paper for all of them, so you do not choose a post on the exam day.</p>
+
+<h2>The Next Ten Days</h2>
+
+<p>Do two full papers with a clock, on 2 and 6 January, both from 9:30 in the morning. After each one count only the Tamil part first. If you are under 55 right answers there, give Tamil the remaining days. From 8 January on, read nothing new.</p>
+
+<h2>Official Links</h2>
+
+<table class="detail-table">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Hall ticket</td><td><a href="https://apply.tnpscexams.in/download-hallticket?app_id=UElZMDAwMDAwMQ%3D%3D" target="_blank" rel="nofollow noopener">Download page</a></td></tr>
+<tr><td>Notification and dates</td><td><a href="https://apply.tnpscexams.in/notification?app_id=UElZMDAwMDAwMQ%3D%3D" target="_blank" rel="nofollow noopener">TNPSC application portal</a></td></tr>
+<tr><td>Commission</td><td><a href="https://www.tnpsc.gov.in/English/" target="_blank" rel="nofollow noopener">tnpsc.gov.in</a></td></tr>
+</table>
+
+<p><small>Written on 31 December 2026 with details from job portals, because the official notice did not open for us. The official website is final.</small></p>
+`;
 ADMIT_CARD_CONTENT["wbsetcl-je-linesman-admit-card-2027"] = `
 <div class="article-meta">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-30">Published: 30 December 2026</time>
@@ -1011,6 +1114,7 @@ ADMIT_CARD_CONTENT["admit-cards-out-january-2027"] = `
 <tr><td><a href="https://exams.nta.nic.in/acccee/" target="_blank" rel="nofollow noopener">Army Cadet College entrance (NTA)</a></td><td>4 January, 12 noon to 3 PM</td></tr>
 <tr><td><a href="https://rectt.bsf.gov.in/" target="_blank" rel="nofollow noopener">BSF Air Wing, documents and medical</a></td><td>From 8 January, Gurugram</td></tr>
 <tr><td><a href="/admit-card/upsc-principal-vice-principal-admit-card-2026.html">UPSC Principal and Vice Principal, 828 posts</a></td><td>9 January, 9:30 AM</td></tr>
+<tr><td><a href="/admit-card/tnpsc-group-4-hall-ticket-january-2027.html">TNPSC Group 4, Tamil Nadu, 6,574 posts</a></td><td>10 January, 9:30 AM</td></tr>
 <tr><td><a href="https://iforms.mponline.gov.in/" target="_blank" rel="nofollow noopener">NHM Madhya Pradesh Staff Nurse, 301 contract posts</a></td><td>13 January</td></tr>
 <tr><td><a href="/admit-card/wbsetcl-je-linesman-admit-card-2027.html">WBSETCL, West Bengal: JE, Linesman and more, 202 posts</a></td><td>13 and 14 January</td></tr>
 </table>
