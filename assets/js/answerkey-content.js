@@ -350,6 +350,7 @@ ANSWER_KEY_CONTENT["answer-keys-december-2026"] = `
 <ul>
 <li><strong>SSC JHT (Hindi Translator) Paper I:</strong> final key and marks from 28 December to 27 January, with your login at <a href="https://ssc.gov.in/" target="_blank" rel="nofollow noopener">ssc.gov.in</a></li>
 <li><strong>GSSSB, Gujarat:</strong> final keys of 29 December for Agriculture Overseer (Advt 434), Occupational Therapist (438) and Additional Assistant Engineer, Electrical (453). See <a href="https://gsssb.gujarat.gov.in/" target="_blank" rel="nofollow noopener">gsssb.gujarat.gov.in</a></li>
+<li><strong>BSSC Stenographer and Steno Typist, Bihar (Advt 07/25):</strong> revised key of 29 December with your own answers. The link is open <strong>only until 2 January</strong>, with roll number and date of birth. See <a href="https://bssc.bihar.gov.in/NoticeBoard.htm" target="_blank" rel="nofollow noopener">bssc.bihar.gov.in</a></li>
 <li><strong>RPSC RAS prelims:</strong> final key of 22 December. One question was removed. See <a href="https://rpsc.rajasthan.gov.in/" target="_blank" rel="nofollow noopener">rpsc.rajasthan.gov.in</a></li>
 </ul>
 <h2>Before You Pay</h2>

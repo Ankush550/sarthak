@@ -1626,16 +1626,12 @@ JOB_CONTENT["krfb-kerala-site-supervisor-project-engineer-2027"] = `
 `;
 JOB_CONTENT["rrc-ser-act-apprentice-3565-2027"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
-<strong>By Ankush Jain</strong> | <time datetime="2026-12-30">Published: 30 December 2026</time>
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-30">Published: 30 December 2026</time>, updated 31 December 2026
 </div>
 
-<p style="font-size:20px;line-height:1.9;">South Eastern Railway takes <strong>3,565 Act Apprentices</strong> for 2026-27. The form opened today, 30 December 2026, and closes on <strong>29 January 2027 at 11:59 PM</strong>.</p>
+<p style="font-size:20px;line-height:1.9;">South Eastern Railway takes <strong>3,565 Act Apprentices</strong> for 2026-27. The form opened on 30 December 2026 and closes on <strong>29 January 2027 at 11:59 PM</strong>. There is no exam: your 10th percentage decides.</p>
 
-<p style="font-size:20px;line-height:1.9;">So far only a short notice is reported. It gives the number of seats and the dates, but not the age, the fee or the marks. Those stand in the detailed notification on the website of RRC SER.</p>
-
-<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
-
-<p style="font-size:20px;line-height:1.9;">What we could read is the official notice of <strong>last year</strong>, dated 14 November 2025. Wherever this page says "last year", the rule is from there. It shows what to expect, but the new notice can differ.</p>
+<p style="font-size:20px;line-height:1.9;">We have now read the detailed notice of 30 December 2026. Age, fee and seats on this page come from it. For the comparison we also used the notice of the year before.</p>
 
 <h2 style="font-size:36px;margin-top:40px;">Seats: Now and Last Year</h2>
 
@@ -1646,28 +1642,27 @@ JOB_CONTENT["rrc-ser-act-apprentice-3565-2027"] = `
 <tr><td>Adra Division</td><td>675</td><td>238</td></tr>
 <tr><td>Ranchi Division</td><td>309</td><td>80</td></tr>
 <tr><td>Kharagpur Workshop</td><td>360</td><td>360</td></tr>
-<tr><td>Sini Workshop</td><td>107</td><td>107</td></tr>
+<tr><td>Sini Workshops</td><td>107</td><td>107</td></tr>
 <tr><td><strong>Total</strong></td><td><strong>3,565</strong></td><td><strong>1,785</strong></td></tr>
 </table>
 
-<p style="font-size:20px;line-height:1.9;">We added up the 30 small tables of last year for the right column. The seats have doubled, but not everywhere: both workshops stay exactly the same, while Ranchi has almost four times as many. If you were just below the line in a division last year, this is a better year to try again.</p>
+<p style="font-size:20px;line-height:1.9;">We added up the tables of all units for both years. Both workshops stay the same, while Ranchi has almost four times as many seats. The Chakradharpur Division also includes sheds at Tatanagar, Bondamunda and Rourkela, so people from Odisha should look there too.</p>
 
-<h2 style="font-size:36px;margin-top:40px;">Who Could Apply Last Year</h2>
+<h2 style="font-size:36px;margin-top:40px;">Who Can Apply</h2>
 
 <ul style="font-size:18px;line-height:1.8;">
-<li>10th pass with at least <strong>50% in total</strong>; additional subjects were not counted</li>
-<li>ITI certificate in the trade, from NCVT or SCVT</li>
-<li>15 years completed, 24 not completed, on 1 January of the training year</li>
-<li>Upper age: SC and ST 5 years more, OBC 3 years, persons with disabilities 10 years</li>
+<li>10th pass with at least <strong>50% in total</strong>. Additional subjects are not counted</li>
+<li>ITI pass certificate in the trade, from NCVT or SCVT</li>
+<li>On <strong>1 January 2027</strong>: 15 years completed, 24 not yet completed</li>
+<li>Upper age: 5 years more for SC and ST, 3 for OBC, 10 for persons with disabilities. Ex-servicemen have their own rule</li>
+<li>Indian nationals. The notice names no home state or district that you must come from</li>
 </ul>
 
-<p style="font-size:20px;line-height:1.9;">The portal repeats the 10th and ITI rule for this year too, but says openly that it is taken from the last notice. Read the age date in the new one before you count.</p>
+<p style="font-size:20px;line-height:1.9;">The date makes the age easy to check. If you turned 24 on or before 1 January 2027, you are too old for a general seat. An OBC candidate has time until the 27th birthday, an SC or ST candidate until the 29th.</p>
 
-<h2 style="font-size:36px;margin-top:40px;">Your 10th Marks Decide, Not the ITI Marks</h2>
+<h2 style="font-size:36px;margin-top:40px;">Your 10th Marks Decide</h2>
 
-<p style="font-size:20px;line-height:1.9;">Last year there was no exam and no interview. The list was made trade by trade from the <strong>10th percentage alone</strong>, and all subjects were counted. The ITI certificate was needed, but its marks were not in the sum. Other websites write that 10th and ITI marks are added. That is not what the official notice of last year says.</p>
-
-<p style="font-size:20px;line-height:1.9;">An example with two electricians:</p>
+<p style="font-size:20px;line-height:1.9;">The list is made trade by trade from the <strong>10th percentage</strong>, and all subjects are counted. You need the ITI certificate, but the notice does not add ITI marks to the merit. Two electricians show what that means:</p>
 
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
 <tr><th>Person</th><th>10th</th><th>ITI</th><th>Place</th></tr>
@@ -1675,65 +1670,69 @@ JOB_CONTENT["rrc-ser-act-apprentice-3565-2027"] = `
 <tr><td>Sunita</td><td>71%</td><td>90%</td><td>2</td></tr>
 </table>
 
-<p style="font-size:20px;line-height:1.9;">At equal marks the older person came first. If the birthday was the same too, the one who had passed 10th earlier.</p>
+<p style="font-size:20px;line-height:1.9;">At equal marks the older person comes first. If the birthday is the same too, the one who passed 10th earlier.</p>
 
-<p style="font-size:20px;line-height:1.9;">For the document check they called 1.5 times as many people as there were seats. So a call is not yet a seat: with 20 seats 30 people come, and 10 go home.</p>
+<p style="font-size:20px;line-height:1.9;">For the document check the railway calls 1.5 times as many people as there are seats in the trade. With 20 seats 30 people come, and 10 go home. So a call is not yet a seat.</p>
 
-<h2 style="font-size:36px;margin-top:40px;">Which Trades Were Wanted</h2>
+<h2 style="font-size:36px;margin-top:40px;">Where Your Trade Has the Most Seats</h2>
 
-<p style="font-size:20px;line-height:1.9;">The split by trade for this year is not reported yet. Last year these stood out:</p>
+<p style="font-size:20px;line-height:1.9;">The six largest units have 2,226 of the 3,565 seats. "Track" means the units for the railway line, called P.Way in the notice.</p>
 
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
-<tr><th>Place</th><th>Largest trades last year</th></tr>
-<tr><td>Kharagpur Workshop</td><td>Fitter 100, Electrician 80, Welder 70</td></tr>
-<tr><td>Track Machine Workshop, Kharagpur</td><td>Fitter 54, Electronics Mechanic 30</td></tr>
-<tr><td>Sini Engineering Workshop</td><td>Fitter 30, Welder 30, Electrician 20</td></tr>
-<tr><td>Wagon depot, Adra</td><td>Fitter 40, Welder 20</td></tr>
-<tr><td>Wagon depot, Ranchi</td><td>Fitter 20, Welder 10</td></tr>
+<tr><th>Unit</th><th>Seats</th><th>Main trades</th></tr>
+<tr><td>Track, Kharagpur</td><td>551</td><td>Fitter 133, Structural Welder 57</td></tr>
+<tr><td>Track, Chakradharpur</td><td>522</td><td>Fitter 126, Structural Welder 54</td></tr>
+<tr><td>Track, Adra</td><td>462</td><td>Fitter 126, three trades with 42 each</td></tr>
+<tr><td>Kharagpur Workshop</td><td>360</td><td>Fitter 100, Electrician 80, Welder 70</td></tr>
+<tr><td>Track, Ranchi</td><td>210</td><td>Fitter 56, Structural Welder 21</td></tr>
+<tr><td>Wagon Depot, Kharagpur</td><td>121</td><td>Fitter 70, Welder 40</td></tr>
 </table>
 
-<p style="font-size:20px;line-height:1.9;">Carpenters and painters had few seats, mostly in the works offices. You could name three units in order of your wish. The place was then given by merit.</p>
+<p style="font-size:20px;line-height:1.9;">What we read out of this:</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Fitter</strong> is the largest trade in all six units.</li>
+<li><strong>Electrician:</strong> none of the four track units has a seat for you. Put the Kharagpur Workshop on your list, and look at the electric sheds and the electrical units in the PDF.</li>
+<li><strong>Carpenter, Painter, Mason, Surveyor or Gas Cutter:</strong> the track units are your chance. Chakradharpur alone has 36 seats for each of these trades.</li>
+<li><strong>Draughtsman (Civil):</strong> few seats, 19 in the track unit of Kharagpur and 18 in Chakradharpur.</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">You may name <strong>three units</strong> in order of your wish. The place is given by merit, and nobody can claim a certain unit. If your marks are average, do not name three units with few seats in your trade.</p>
 
 <h2 style="font-size:36px;margin-top:40px;">Fee and Stipend</h2>
 
-<p style="font-size:20px;line-height:1.9;">Last year the form cost Rs. 100, paid online. SC, ST, women and persons with disabilities paid nothing. For this year no fee is reported. The stipend was described only as "the prescribed rate", so we give no figure.</p>
+<p style="font-size:20px;line-height:1.9;">The form costs <strong>Rs. 100</strong>, paid online. SC, ST, women and persons with disabilities pay nothing, but they have to upload the certificate for it. The money does not come back. The notice promises a stipend "at the prescribed rate" and names no amount, so we give none either.</p>
 
 <h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
 
 <ol style="font-size:18px;line-height:1.8;">
-<li>Open rrcser.co.in and look for the Act Apprentice notification 2026-27.</li>
-<li>Read the age date, the fee and the seats of your trade there.</li>
-<li>Register with your own mobile number and email.</li>
+<li>Open rrcser.co.in and read the PDF for your trade. Write down three units.</li>
+<li>Register with your own mobile number and email. Answers of the help desk come by email.</li>
 <li>Enter your 10th marks exactly as on the mark sheet, all subjects.</li>
-<li>Choose your trade and your units.</li>
-<li>Upload photo and signature. Last year a form without signature was rejected at once.</li>
-<li>Submit before 11:59 PM on 29 January 2027 and keep a printout for the document check.</li>
+<li>Choose the trade of your ITI certificate and your three units.</li>
+<li>Upload a colour photo, not older than three months, without cap or sunglasses.</li>
+<li>Upload your signature. <strong>A form without signature is rejected at once.</strong></li>
+<li>Pay, submit before 11:59 PM on 29 January 2027 and keep a printout and 3 or 4 copies of the same photo.</li>
 </ol>
 
-<h2 style="font-size:36px;margin-top:40px;">Get These Ready This Week</h2>
+<h2 style="font-size:36px;margin-top:40px;">Medical Rules Many People Miss</h2>
 
-<ul style="font-size:18px;line-height:1.8;">
-<li>10th mark sheet and certificate</li>
-<li>ITI mark sheet and certificate of the trade</li>
-<li>Caste, EWS or disability certificate in the format of the central government</li>
-<li>A colour photo, last year not older than three months, without cap or sunglasses</li>
-<li>For the document check: a medical certificate signed by a government doctor</li>
-</ul>
+<p style="font-size:20px;line-height:1.9;">At the document check you need a medical certificate from a government doctor, at least of the rank of an Assistant Surgeon. The notice asks for a height of 137 cm, a weight of 25.4 kg and a chest that expands by 3.8 cm. Blood pressure must not be above 140 to 85. People who see with one eye can join, but not in 17 trades that are listed in the annexure. If you have a disability, read there first which seats are open to you.</p>
 
-<h2 style="font-size:36px;margin-top:40px;">Is an Apprentice a Railway Employee?</h2>
+<h2 style="font-size:36px;margin-top:40px;">Does It Lead to a Railway Job?</h2>
 
-<p style="font-size:20px;line-height:1.9;">No. It is training with a stipend for a fixed time, not a job. But a completed apprenticeship brings a national certificate, and the railway keeps a part of its Level 1 posts for such people. The <a href="/jobs/rrb-group-d-cen-10-2026-level-1.html">RRB Group D recruitment of 2027</a> also accepts the National Apprenticeship Certificate, as reported from its short notice.</p>
+<p style="font-size:20px;line-height:1.9;">Not by itself. The notice says clearly that the training gives no right to an appointment. But 20% of the vacancies in the lowest level go first to people who finished an Act apprenticeship in the railway and hold the national certificate, if they reach the minimum marks in the written exam. The <a href="/jobs/rrb-group-d-cen-10-2026-level-1.html">RRB Group D recruitment of 2027</a> is the exam for this level.</p>
 
 <h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
 
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
 <tr><th>Purpose</th><th>Link</th></tr>
-<tr><td>Notifications</td><td><a href="https://www.rrcser.co.in/notification.html" target="_blank" rel="nofollow noopener">rrcser.co.in</a></td></tr>
+<tr><td>Notice 2026-27</td><td><a href="https://www.rrcser.co.in/pdf/Notification%20for%20Act%20Apprentices%202026-27%20SER.pdf" target="_blank" rel="nofollow noopener">PDF</a></td></tr>
+<tr><td>Website and form</td><td><a href="https://www.rrcser.co.in/notice.html" target="_blank" rel="nofollow noopener">rrcser.co.in</a></td></tr>
 <tr><td>Notice of last year (closed)</td><td><a href="https://www.rrcser.co.in/pdf/Notification%20for%20Act%20Apprentices%202025-26.pdf" target="_blank" rel="nofollow noopener">PDF</a></td></tr>
 </table>
 
-<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 30 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
-
+<p style="font-size:20px;line-height:1.9;"><em>Source: notice SER/P-HQ/RRC/PERS/ACT APPRENTICES/2026-27 of 30 December 2026. The official notice is final.</em></p>
 `;
 JOB_CONTENT["assam-rifles-technical-tradesman-354-2027"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
@@ -2823,30 +2822,32 @@ JOB_CONTENT["hppa-haryana-information-manager-programmer-2027"] = `
 
 JOB_CONTENT["neepco-apprentice-2026-27"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
-<strong>By Ankush Jain</strong> | <time datetime="2026-12-29">Published: 29 December 2026</time>
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-29">Published: 29 December 2026</time>, updated 31 December 2026
 </div>
 
 <p style="font-size:20px;line-height:1.9;">This one is only for young people <strong>from the North East</strong>. The power company NEEPCO has <strong>140 apprentice seats</strong> for one year at its power stations and in Shillong, for engineers, diploma holders, ITI pass and also for B.A., B.Sc and B.Com graduates.</p>
 
-<p style="font-size:20px;line-height:1.9;">Time is short: the last date is <strong>2 January 2027</strong>. There is no fee and no written test.</p>
+<p style="font-size:20px;line-height:1.9;">Time is short: the last date is <strong>2 January 2027</strong>. There is no fee, and the notice mentions no written test. We checked this page with the official notice of 24 December 2026.</p>
 
-<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+<h2 style="font-size:36px;margin-top:40px;">Seats at Each Station</h2>
 
-<h2 style="font-size:36px;margin-top:40px;">Seats in Each State</h2>
-
-<p style="font-size:20px;line-height:1.9;">We added up the seats of all power stations, because the state matters here. For each seat, people from the state of the power station come first, and people from other North East states after them.</p>
+<p style="font-size:20px;line-height:1.9;">The state matters here. For each seat, people from the state of the power station come first, and people from the other North East states after them.</p>
 
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
-<tr><th>State</th><th>Seats</th><th>Of these ITI</th></tr>
-<tr><td>Arunachal Pradesh</td><td>37</td><td>11</td></tr>
-<tr><td>Tripura</td><td>30</td><td>4</td></tr>
-<tr><td>Assam</td><td>28</td><td>3</td></tr>
-<tr><td>Meghalaya</td><td>15</td><td>4</td></tr>
-<tr><td>Mizoram</td><td>15</td><td>6</td></tr>
-<tr><td>Nagaland</td><td>15</td><td>4</td></tr>
+<tr><th>Station</th><th>State</th><th>Seats</th><th>ITI</th></tr>
+<tr><td>Kimi (Kameng)</td><td>Arunachal</td><td>15</td><td>0</td></tr>
+<tr><td>Doimukh (Pare)</td><td>Arunachal</td><td>15</td><td>6</td></tr>
+<tr><td>Yazali (Panyor)</td><td>Arunachal</td><td>7</td><td>5</td></tr>
+<tr><td>Bokuloni, Dibrugarh</td><td>Assam</td><td>15</td><td>0</td></tr>
+<tr><td>Umrongso (Kopili)</td><td>Assam</td><td>13</td><td>3</td></tr>
+<tr><td>Ramchandra Nagar</td><td>Tripura</td><td>15</td><td>4</td></tr>
+<tr><td>Monarchak</td><td>Tripura</td><td>15</td><td>0</td></tr>
+<tr><td>Wokha (Doyang)</td><td>Nagaland</td><td>15</td><td>4</td></tr>
+<tr><td>Kolasib (Turial)</td><td>Mizoram</td><td>15</td><td>6</td></tr>
+<tr><td>Shillong, head office</td><td>Meghalaya</td><td>15</td><td>4</td></tr>
 </table>
 
-<p style="font-size:20px;line-height:1.9;">There is no power station in Manipur or Sikkim on the list. From there you stand in the second group for every seat.</p>
+<p style="font-size:20px;line-height:1.9;">So Arunachal Pradesh has 37 seats, Tripura 30 and Assam 28. Nothing is in Manipur or Sikkim. From there you stand in the second group for every seat.</p>
 
 <h2 style="font-size:36px;margin-top:40px;">Four Groups and Their Money</h2>
 
@@ -2858,19 +2859,25 @@ JOB_CONTENT["neepco-apprentice-2026-27"] = `
 <tr><td>B.A., B.Sc, B.Com</td><td>21</td><td>Rs. 15,000</td></tr>
 </table>
 
-<p style="font-size:20px;line-height:1.9;">The degree and diploma seats are for Electrical or Mechanical, Civil and IT. The ITI trades are Electrician, Lineman, Plumber and one seat for a Fitter.</p>
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Engineering degree:</strong> Electrical or Mechanical 39, Civil 16, IT 7</li>
+<li><strong>Diploma:</strong> Electrical or Mechanical 15, Civil 9, IT 1</li>
+<li><strong>ITI:</strong> Electrician 14, Plumber 10, Lineman 7, Fitter 1</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">An ITI Fitter has only one seat in the whole list, at Ramchandra Nagar in Tripura.</p>
 
 <h2 style="font-size:36px;margin-top:40px;">Check These Five Points</h2>
 
 <ul style="font-size:18px;line-height:1.8;">
 <li>You live in one of the North East states</li>
-<li>You were 18 to 28 years old on <strong>1 September 2025</strong>. This date is more than a year back, so do not count with today's age. SC, ST, OBC, disabled people and ex-servicemen get extra years</li>
+<li>You were 18 to 28 years old on <strong>1 September 2025</strong>. This date is more than a year back, so do not count with today's age. SC, ST, OBC, disabled people and ex-servicemen get extra years under the government rules</li>
 <li>Marks: at least 40% for engineers and diploma holders, 35% for B.A., B.Sc and B.Com</li>
-<li>Degree or diploma finished on or after 31 March 2025. ITI needs a completed course; for Electrician and Plumber after Class 10, for Lineman after Class 8</li>
-<li>No earlier apprenticeship, and less than one year of work experience</li>
+<li>Degree or diploma finished on or after 31 March 2025</li>
+<li>Less than one year of apprentice training or work experience so far</li>
 </ul>
 
-<p style="font-size:20px;line-height:1.9;">If you still wait for your final result, you cannot apply this time.</p>
+<p style="font-size:20px;line-height:1.9;">If you still study or wait for your final result, you cannot apply this time. An example: Rupa from Agartala finished her B.Sc in June 2025 with 48%. She was 23 on 1 September 2025 and has never worked. All five points fit, and Monarchak in her own state has two seats for B.Sc.</p>
 
 <h2 style="font-size:36px;margin-top:40px;">Two Portals: Do Not Take the Wrong One</h2>
 
@@ -2882,26 +2889,28 @@ JOB_CONTENT["neepco-apprentice-2026-27"] = `
 
 <ol style="font-size:18px;line-height:1.8;">
 <li>Open the official PDF and find your power station and your trade in the seat table. Write down the code next to it.</li>
-<li>Log in to the right portal. A first registration needs Aadhaar, and your bank account should be linked with it.</li>
+<li>Log in to the right portal. A first registration needs Aadhaar, and your bank account must be linked with it.</li>
 <li>Search for NEEPCO. On NAPS the company has the number E02161700001.</li>
 <li>Apply on the line with <strong>your exact code</strong>. A form without the right code does not count.</li>
 <li>Save a screenshot that shows the code and the date.</li>
 </ol>
 
+<p style="font-size:20px;line-height:1.9;">Scan your papers cleanly: a blurred document can end your application. You need proof of age, the mark sheets with percentage or CGPA, and a caste or disability certificate if you use one. ITI people need the mark sheets of all semesters.</p>
+
 <h2 style="font-size:36px;margin-top:40px;">How to Choose a Station</h2>
 
-<p style="font-size:20px;line-height:1.9;">There is no exam, only a list by your marks. So the choice of the seat is your only tool. Two examples:</p>
+<p style="font-size:20px;line-height:1.9;">For the degree and diploma seats a merit list is made from the marks of your course. So the choice of the seat is your best tool. Two examples:</p>
 
 <ul style="font-size:18px;line-height:1.8;">
-<li>A Mechanical engineer from Arunachal finds 12 Electrical/Mechanical seats at Kimi (KaHPS) and 6 at Doimukh (PHPS). With average marks, Kimi is the better bet.</li>
+<li>A Mechanical engineer from Arunachal finds 12 Electrical or Mechanical seats at Kimi and 6 at Doimukh. With average marks, Kimi is the better bet.</li>
 <li>A B.Com graduate from Meghalaya looks at the Shillong office first. It has 6 of the 21 general seats, more than any other place.</li>
 </ul>
 
-<p style="font-size:20px;line-height:1.9;">Think about rent too. Some stations are far from a town. Ask at the station if there is a hostel; we found nothing about it.</p>
+<p style="font-size:20px;line-height:1.9;">Think about rent too. The notice says nothing about a hostel, and it pays no travel money for joining.</p>
 
-<h2 style="font-size:36px;margin-top:40px;">After the Year</h2>
+<h2 style="font-size:36px;margin-top:40px;">After You Apply</h2>
 
-<p style="font-size:20px;line-height:1.9;">An apprenticeship is training, not a job with NEEPCO. What stays is a certificate and a year in a power station, and that helps in later forms of power companies.</p>
+<p style="font-size:20px;line-height:1.9;">The lists come on neepco.co.in, and the call letter comes <strong>only by email</strong>. Keep the address from your registration open and look into the spam folder. An apprenticeship is training, not a job with NEEPCO. What stays is a certificate and a year in a power station, and that helps in later forms of power companies.</p>
 
 <h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
 
@@ -2911,9 +2920,8 @@ JOB_CONTENT["neepco-apprentice-2026-27"] = `
 <tr><td>Website</td><td><a href="https://www.neepco.co.in" target="_blank" rel="nofollow noopener">neepco.co.in</a></td></tr>
 </table>
 
-<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 29 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+<p style="font-size:20px;line-height:1.9;"><em>Source: notice NEEPCO/TM/02 of 24 December 2026. The company can raise or lower the number of seats. The official notice is final.</em></p>
 `;
-
 JOB_CONTENT["ladakh-lssssb-matriculation-posts-2027"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-29">Published: 29 December 2026</time>

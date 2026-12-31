@@ -617,15 +617,15 @@ const JOBS_DATA = [
       { "addressLocality": "Rourkela", "addressRegion": "Odisha" }
     ],
     "location": "West Bengal, Jharkhand and Odisha",
-    "qualification": "10th with 50% and ITI in the trade, as in the notice of last year; the detailed notice for 2026-27 decides",
-    "ageLimit": "Last year 15 to 24 Years; check the new notice",
-    "fee": "Not reported yet; last year Rs. 100, free for SC/ST/PwD/women",
-    "description": "South Eastern Railway takes 3,565 apprentices for 2026-27, twice as many as last year. Form from 30 December 2026 to 29 January 2027 on rrcser.co.in.",
+    "qualification": "10th with 50% and ITI certificate (NCVT or SCVT) in the trade",
+    "ageLimit": "15 to 24 Years on 1 January 2027, relaxation as per rules",
+    "fee": "Rs. 100; SC, ST, PwD and women: no fee",
+    "description": "South Eastern Railway takes 3,565 apprentices for 2026-27, twice as many as last year. No exam, 10th marks decide. Fee Rs. 100. Form until 29 January 2027.",
     "category": "Railway Jobs",
     "advertisementNo": "SER/P-HQ/RRC/PERS/ACT APPRENTICES/2026-27",
     "applicationStartDate": "2026-12-30",
     "applyLink": "https://www.rrcser.co.in/",
-    "officialNotification": "https://www.rrcser.co.in/notification.html",
+    "officialNotification": "https://www.rrcser.co.in/pdf/Notification%20for%20Act%20Apprentices%202026-27%20SER.pdf",
     "officialWebsite": "https://www.rrcser.co.in/",
     "fits": [
       "iti"
