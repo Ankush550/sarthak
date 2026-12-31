@@ -1,6 +1,40 @@
 // Auto structure: one object per job. Newest first.
 const JOBS_DATA = [
   {
+    "id": "nabfid-analyst-senior-analyst-2027",
+    "shortName": "NaBFID Analyst",
+    "needShort": "CA, MBA, MCA, B.Tech or LLB",
+    "title": "NaBFID Analyst and Senior Analyst 2027 – 40 Posts",
+    "organization": "National Bank for Financing Infrastructure and Development (NaBFID)",
+    "image": "NaBFID-Analyst-2027.jpg",
+    "totalPosts": 40,
+    "lastDate": "2027-01-21",
+    "lastDateDisplay": "21 January 2027",
+    "validThrough": "2027-01-21T23:59:00+05:30",
+    "employmentType": "FULL_TIME",
+    "salary": "About Rs. 16.76 lakh a year (Analyst), about Rs. 27 lakh a year (Senior Analyst)",
+    "location": "All India",
+    "qualification": "CA, CMA, CFA, MBA or PG diploma, MCA, B.Tech or LLB, by stream; Senior Analyst: 4 years of experience too",
+    "ageLimit": "Analyst 21 to 32, Senior Analyst 21 to 40 Years on 30 November 2026 | SC/ST: +5 | OBC: +3 | PwBD: +10",
+    "fee": "Rs. 800 plus tax | SC/ST/PwBD: Rs. 100 plus tax",
+    "description": "NaBFID has 21 Analyst and 19 Senior Analyst posts. See which degree fits which stream, why 40% in both parts is not enough, and the fee. Apply by 21 January.",
+    "category": "Bank Jobs",
+    "advertisementNo": "NaBFID/REC/ANA/2026-27/01 and NaBFID/REC/SNA/2026-27/01",
+    "applicationStartDate": "2026-12-31",
+    "applyLink": "https://nabfid.org/careers",
+    "officialNotification": "https://nabfid.org/careers",
+    "officialWebsite": "https://nabfid.org/",
+    "fits": [
+      "be",
+      "mba",
+      "law"
+    ],
+    "addressCountry": "IN",
+    "status": "open",
+    "isNew": true,
+    "datePosted": "2026-12-31"
+  },
+  {
     "id": "ap-district-courts-office-subordinate-process-server-2027",
     "shortName": "AP Courts Office Subordinate",
     "needShort": "7th class or 10th pass",

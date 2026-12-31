@@ -601,6 +601,7 @@ RESULT_CONTENT["results-december-2026"] = `
 <tr><td><a href="/result/rrb-ntpc-graduate-result-cen-06-2025.html">NTPC Graduate, CEN 06/2025</a></td><td>Lists for document verification, region by region, since 18 December</td></tr>
 <tr><td><a href="/result/rrb-je-cbt-1-result-cen-04-2026.html">Junior Engineer, CEN 04/2026</a></td><td>CBT 1 lists, region by region, since 21 December. Score card until 5 January. CBT 2 planned for 19 January</td></tr>
 <tr><td><a href="https://rrb.indianrailways.gov.in/" target="_blank" rel="nofollow noopener">Technician Grade I, CEN 02/2026</a></td><td>Result of the test of 9 October. Lists are reported for Ajmer, Bengaluru, Ranchi, Siliguri and Thiruvananthapuram. Next: documents and medical test. Score card until 11 January</td></tr>
+<tr><td><a href="https://rrb.indianrailways.gov.in/" target="_blank" rel="nofollow noopener">Technician Grade III</a></td><td>Score card of the computer test, reported on 30 December. Only with your login</td></tr>
 <tr><td><a href="https://www.rrcpryj.org/" target="_blank" rel="nofollow noopener">Group D, CEN 08/2024, Prayagraj</a></td><td>First part panel with 1,603 roll numbers</td></tr>
 </table>
 <p>Railway results come region by region. If your region has no list yet, that is not a rejection.</p>

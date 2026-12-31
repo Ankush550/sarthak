@@ -1,4 +1,88 @@
 const ADMIT_CARD_CONTENT = {};
+ADMIT_CARD_CONTENT["tnpsc-group-4-hall-ticket-2027"] = `
+<div class="article-meta">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-31">Published: 31 December 2026</time>
+</div>
+
+<p>The hall ticket for <strong>TNPSC Group IV</strong> can be downloaded. The written exam is on <strong>Sunday, 10 January 2027</strong>. It is the exam of Notification No. 11/2026, with 6,574 posts as reported.</p>
+
+<p><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<p>Three things we did see on the official exam portal of TNPSC: the exam date, the hall ticket link in the row of 11/2026, and the helpdesk number.</p>
+
+<h2>The Exam Day at a Glance</h2>
+
+<table class="detail-table">
+<tr><th>Point</th><th>Detail</th></tr>
+<tr><td>Date</td><td>10 January 2027</td></tr>
+<tr><td>Time</td><td>9:30 AM to 12:30 PM</td></tr>
+<tr><td>In your seat</td><td>By 9:00 AM</td></tr>
+<tr><td>Type of exam</td><td>On paper, with an OMR sheet</td></tr>
+<tr><td>Pen</td><td>Black ink ballpoint</td></tr>
+</table>
+
+<h2>Two Websites, Both Correct</h2>
+
+<p>Many people open tnpsc.gov.in and look for the hall ticket there. That website has the notices. The hall ticket is on another address, <strong>apply.tnpscexams.in</strong>, where you also filled the form. Type the address yourself or use the button on this page. Do not use a link from a message of somebody you do not know.</p>
+
+<h2>Download in Five Steps</h2>
+
+<ol>
+<li>Open the portal and find the row <strong>11/2026</strong>, Combined Civil Services Examination IV.</li>
+<li>Tap "Download Hall Ticket" in this row.</li>
+<li>Log in with your One Time Registration (OTR).</li>
+<li>Open the hall ticket. TNPSC also calls it "Memorandum of Admission", so do not be surprised by this name.</li>
+<li>Save the PDF and print it.</li>
+</ol>
+
+<p>Several TNPSC exams stand in the same list. If your ticket shows another notification number, you are in the wrong row.</p>
+
+<h2>No Photo on the Ticket, or a Bad One?</h2>
+
+<p>You can still write the exam, but you have to prepare for it. Bring one separate photo of yourself together with the hall ticket and your ID. The Chief Invigilator checks it at the centre. Go there earlier than the others, because this takes time.</p>
+
+<p>Check these points today, while there is still time to ask:</p>
+
+<ul>
+<li>Name and register number</li>
+<li>Photo</li>
+<li>Name and full address of the centre</li>
+<li>Date and session</li>
+</ul>
+
+<p>The centre cannot be changed. TNPSC does not allow another venue, also not in the same town.</p>
+
+<h2>What Goes Into Your Bag</h2>
+
+<ul>
+<li>The printed hall ticket</li>
+<li>A <strong>photocopy</strong> of one photo ID: Aadhaar, passport, driving licence, PAN or voter ID. We advise you to carry the original too.</li>
+<li>Two black ballpoint pens, one as a spare</li>
+</ul>
+
+<p>Phone and smartwatch stay at home or outside. After the exam no second copy of the hall ticket is given, so keep the paper and the PDF until the whole selection is over.</p>
+
+<h2>Plan the Way Back From 9 O'Clock</h2>
+
+<p>The exam is on a Sunday, and on many routes fewer buses run early on that day. An example: the way to the centre takes 60 minutes. You want to be at the gate at 8:15, so that you find your room without a rush. Then you leave at 7:15, and a bus at 7:30 is already too late. Ask about the first Sunday bus this week. If the centre is far away, go there once before the exam.</p>
+
+<h2>Login Does Not Work?</h2>
+
+<p>Try the recovery link on the login page first. If this does not help, call the helpdesk of the portal: <strong>1800 419 0958</strong>. The call is free, from 10:00 AM to 5:45 PM. You can also write to helpdesk@tnpscexams.in. Keep your OTR number and the application number ready. Do not leave this for the evening before the exam. More help is in our guide <a href="/guide/admit-card-nahi-khul-raha.html">when the admit card does not open</a>.</p>
+
+<h2>What We Do Not Know Yet</h2>
+
+<p>We found no date for the answer key or the result. The number of posts is called tentative, so it can still change.</p>
+
+<h2>Official Links</h2>
+<table class="detail-table">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Hall ticket, row 11/2026</td><td><a href="https://apply.tnpscexams.in/notification?app_id=UElZMDAwMDAwMQ%3D%3D" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>TNPSC website</td><td><a href="https://www.tnpsc.gov.in/English/" target="_blank" rel="nofollow noopener">tnpsc.gov.in</a></td></tr>
+</table>
+
+<p><small>Written on 31 December 2026 with details from a job portal, because the official notice did not open for us. The official website is final.</small></p>
+`;
 ADMIT_CARD_CONTENT["wbsetcl-je-linesman-admit-card-2027"] = `
 <div class="article-meta">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-30">Published: 30 December 2026</time>
@@ -1011,6 +1095,7 @@ ADMIT_CARD_CONTENT["admit-cards-out-january-2027"] = `
 <tr><td><a href="https://exams.nta.nic.in/acccee/" target="_blank" rel="nofollow noopener">Army Cadet College entrance (NTA)</a></td><td>4 January, 12 noon to 3 PM</td></tr>
 <tr><td><a href="https://rectt.bsf.gov.in/" target="_blank" rel="nofollow noopener">BSF Air Wing, documents and medical</a></td><td>From 8 January, Gurugram</td></tr>
 <tr><td><a href="/admit-card/upsc-principal-vice-principal-admit-card-2026.html">UPSC Principal and Vice Principal, 828 posts</a></td><td>9 January, 9:30 AM</td></tr>
+<tr><td><a href="/admit-card/tnpsc-group-4-hall-ticket-2027.html">TNPSC Group IV, Tamil Nadu, 6,574 posts</a></td><td>10 January, 9:30 AM</td></tr>
 <tr><td><a href="https://iforms.mponline.gov.in/" target="_blank" rel="nofollow noopener">NHM Madhya Pradesh Staff Nurse, 301 contract posts</a></td><td>13 January</td></tr>
 <tr><td><a href="/admit-card/wbsetcl-je-linesman-admit-card-2027.html">WBSETCL, West Bengal: JE, Linesman and more, 202 posts</a></td><td>13 and 14 January</td></tr>
 </table>

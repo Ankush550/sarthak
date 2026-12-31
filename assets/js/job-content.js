@@ -1,5 +1,123 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
+JOB_CONTENT["nabfid-analyst-senior-analyst-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-31">Published: 31 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">NaBFID, the government bank that lends for roads, power plants and other big projects, is looking for <strong>21 Analysts and 19 Senior Analysts</strong>. Both are regular posts. The form opened on 31 December 2026 and closes on <strong>21 January 2027</strong>.</p>
+
+<p style="font-size:20px;line-height:1.9;">You need a professional degree such as CA, MBA, MCA, B.Tech or LLB. For the Analyst post, work experience is welcome but not a must.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<p style="font-size:20px;line-height:1.9;">On the careers page of NaBFID we saw both notices, their numbers, the form dates and the links to apply. The PDF files did not open for us.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Analyst or Senior Analyst?</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Point</th><th>Analyst</th><th>Senior Analyst</th></tr>
+<tr><td>Posts</td><td>21</td><td>19</td></tr>
+<tr><td>Age on 30 November 2026</td><td>21 to 32 years</td><td>21 to 40 years</td></tr>
+<tr><td>Experience after the degree</td><td>1 year preferred</td><td>4 years needed, in the same field</td></tr>
+<tr><td>Fixed pay in a year</td><td>About Rs. 16.76 lakh</td><td>About Rs. 27 lakh</td></tr>
+<tr><td>Notice number ends with</td><td>ANA/2026-27/01</td><td>SNA/2026-27/01</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Up to 20% more can come as variable pay for good work. The four years for a Senior Analyst must fit the stream. A lawyer, for example, needs them in legal work on project loans or company loans, not in general court practice.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Posts in Each Stream</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Stream</th><th>Analyst</th><th>Senior Analyst</th></tr>
+<tr><td>Lending Operations</td><td>6</td><td>6</td></tr>
+<tr><td>Risk Management</td><td>3</td><td>5</td></tr>
+<tr><td>Risk (Information Security)</td><td>0</td><td>1</td></tr>
+<tr><td>Information Technology</td><td>5</td><td>0</td></tr>
+<tr><td>Accounts</td><td>3</td><td>1</td></tr>
+<tr><td>Investment and Treasury</td><td>1</td><td>2</td></tr>
+<tr><td>Legal</td><td>1</td><td>2</td></tr>
+<tr><td>Human Resources</td><td>1</td><td>1</td></tr>
+<tr><td>Internal Audit</td><td>1</td><td>0</td></tr>
+<tr><td>Compliance</td><td>0</td><td>1</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Which Degree Opens Which Stream</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>CA or CMA:</strong> Lending, Accounts, Treasury and Internal Audit. Risk takes a CA, but a CMA is not named there. Compliance takes only a CA.</li>
+<li><strong>MBA or PG diploma in finance or banking:</strong> Lending, Accounts, Treasury, Risk and Internal Audit</li>
+<li><strong>MBA in HR:</strong> Human Resources</li>
+<li><strong>B.Tech, M.Tech, M.Sc in computers, IT or electronics, or MCA:</strong> Information Technology. For Information Security you also need CISA, CISM, CISSP or CRISC.</li>
+<li><strong>LLB:</strong> Legal</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">An MBA must be a full-time course of two years. Your final result has to be from 30 November 2026 or earlier. If the marksheet does not name your specialisation, ask your college for a letter now, because it is wanted at the interview.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Why 40% in Both Parts Is Not Enough</h2>
+
+<p style="font-size:20px;line-height:1.9;">The Analyst exam has 80 questions for 100 marks in one hour. There are two parts of 30 minutes each:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Part</th><th>Questions</th><th>Marks</th></tr>
+<tr><td>A: Reasoning and maths</td><td>15</td><td>15</td></tr>
+<tr><td>A: English</td><td>10</td><td>10</td></tr>
+<tr><td>A: Data analysis</td><td>15</td><td>15</td></tr>
+<tr><td>B: Knowledge of your field</td><td>40</td><td>60</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">You need 40% in each part and <strong>50% in total</strong>. SC, ST, OBC and PwBD candidates need 35% in each part and 45% in total.</p>
+
+<p style="font-size:20px;line-height:1.9;">Let us count. 40% of part A is 16 marks and 40% of part B is 24 marks. Together that is 40, so a general candidate with exactly these marks is still out. Ten more marks are missing. In part B one question gives 1.5 marks, so seven more right answers there close the gap. In part A you would need ten.</p>
+
+<p style="font-size:20px;line-height:1.9;">A wrong answer costs a quarter of its marks: 0.25 in part A and 0.375 in part B. The Senior Analyst paper is reported to be different, with 50 questions only from your field, for 100 marks in 60 minutes.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">After the Exam</h2>
+
+<p style="font-size:20px;line-height:1.9;">Between 5 and 15 people for each post are called to an interview in Mumbai. The exam counts 70% and the interview 30% in the final list. The exam is planned for February or March 2027, and the call letter should come about ten days before it.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age Relaxation and Fee</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>SC and ST: 5 years more. OBC (non-creamy layer): 3 years more</li>
+<li>PwBD: 10 years more, OBC 13, SC and ST 15</li>
+<li>Fee for General, EWS and OBC: Rs. 800 plus tax</li>
+<li>Fee for SC, ST and PwBD: Rs. 100 plus tax</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">The fee does not come back, even if you turn out to be not eligible. So check age, degree and stream before you pay.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Fill the Form</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open the careers page and find the notice number of your post. The two posts have separate forms.</li>
+<li>Register with an email address and a mobile number that will still work in spring.</li>
+<li>Upload photo, signature in black ink, left thumb impression and the handwritten declaration.</li>
+<li>Add the PDF files: resume, ID, proof of age, degrees, and papers for caste and experience if you need them.</li>
+<li>Pay by 21 January 2027. Without the payment the form does not count.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">Write the declaration yourself and in English. If somebody else writes it, or if it is in another language, the form is not valid. A signature in capital letters is refused too. Our <a href="/guide/photo-signature-size-kb-kaise-kare.html">guide to photo and signature size</a> helps with the files.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Common Questions</h2>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Where will I work?</strong> In Mumbai, New Delhi or any other place in India. The bank decides.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Is an older OBC certificate fine?</strong> For the Senior Analyst post it is reported that it must be from 1 April 2026 or later. Take a fresh one for both posts to be safe.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>What is the third notice on the careers page?</strong> It is for Senior Analysts on a contract for a fixed time (SNA/2026-27/02), reported with 10 posts. The last date is the same, but the form is another one. Do not mix them up.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Notices and forms</td><td><a href="https://nabfid.org/careers" target="_blank" rel="nofollow noopener">nabfid.org/careers</a></td></tr>
+<tr><td>Form: Analyst</td><td><a href="https://ibpsreg.ibps.in/nabananov26" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Form: Senior Analyst</td><td><a href="https://ibpsreg.ibps.in/nabsagnov26/" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 31 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
 JOB_CONTENT["ap-district-courts-office-subordinate-process-server-2027"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-31">Published: 31 December 2026</time>
