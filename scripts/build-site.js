@@ -36,7 +36,7 @@ const D = sandbox('/');
   .forEach(f => D.run(read(`assets/js/${f}.js`), f + '.js'));
 const G = D.run(`({ job: JOBS_DATA, result: RESULTS_DATA, admit: ADMIT_CARDS_DATA, answer: ANSWER_KEYS_DATA, guides: GUIDES_DATA, sections: GUIDE_SECTIONS,
   content: { job: JOB_CONTENT, result: RESULT_CONTENT, admit: ADMIT_CARD_CONTENT, answer: ANSWER_KEY_CONTENT },
-  itemUrl, shortName, lastDateOf, daysLeft, months: MONTHS, cleanArticle, resolveJobStatus, statusBadge, renderHeader, renderFooter, followLinks, jobSchema: _buildJobPostingSchema })`);
+  itemUrl, shortName, lastDateOf, daysLeft, months: MONTHS, cleanArticle, resolveJobStatus, statusBadge, renderHeader, renderFooter, followLinks, jobSchema: _buildJobPostingSchema, states: _STATES })`);
 const has = Object.fromEntries(['job', 'result', 'admit', 'answer'].map(t => [t, new Set(G[t].map(x => x.id))]));
 const exists = (t, id) => !!has[t] && has[t].has(id);
 
@@ -127,8 +127,10 @@ function detailPage(t, x) {
     // Google wants the full description of the job here, not one sentence: use the facts that the page itself shows
     const facts = [['Posts', show(x.totalPosts)], ['Qualification', show(x.qualification)], ['Age', show(x.ageLimit)], ['Fee', show(x.fee)], ['Location', show(x.location)], ['Last date', show(x.lastDateDisplay)], ['Advertisement', show(x.advertisementNo)]].filter(f => f[1]);
     const posting = G.jobSchema(Object.assign({}, x, { datePosted: date }));
-    // Search Console, 31 December 2026: every workplace needs its state. A nationwide job without a known place gets no job data, never an invented place.
-    if ([].concat(posting.jobLocation).every(p => p.address.addressRegion)) schema.push(Object.assign(posting, { description: `<p>${esc(plain(x.description || x.title))}</p><ul>${facts.map(f => `<li>${f[0]}: ${esc(f[1])}</li>`).join('')}</ul>` }));
+    // Search Console, 31 December 2026: every workplace needs its state. A page without a known place, or one that is closed for Google (noindex), gets no job data. Never invent a place.
+    const placed = [].concat(posting.jobLocation).every(p => p.address.addressLocality && G.states.includes(p.address.addressRegion));
+    if (index && !placed) console.log('NO JOB DATA FOR GOOGLE, city or state missing in jobs-data.js:', x.id);
+    if (index && placed) schema.push(Object.assign(posting, { description: `<p>${esc(plain(x.description || x.title))}</p><ul>${facts.map(f => `<li>${f[0]}: ${esc(f[1])}</li>`).join('')}</ul>` }));
   }
   const main = x.applyLink || x.resultLink || x.admitCardLink || x.answerKeyLink || x.officialLink || x.officialWebsite;
   const mainText = t === 'job' ? (status === 'expired' ? 'Official website' : 'Apply on the official site') : { result: 'See the result on the official site', admit: 'Get the admit card on the official site', answer: 'Get the answer key on the official site' }[t];
