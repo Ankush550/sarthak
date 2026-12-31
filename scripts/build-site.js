@@ -259,7 +259,7 @@ for (const [k, S] of Object.entries(G.sections)) {
   write(url.slice(1), shell({ url, title: S.title, desc: S.intro, noads: true, C: chrome(S.nav), crumb: S.nav,
     body: `<div class="page-title-box"><h1>${S.title}</h1><p>${S.intro}</p></div>
 <div class="guide-list">${G.guides.filter(g => g.sec === k).map(card).join('')}</div>
-<div class="content-section"><h2>Why these guides?</h2><p>${S.why}</p>${(S.more || []).map(block).join('\n')}</div>
+<div class="content-section"><h2>Why these guides?</h2><p>${S.why}</p></div>${S.more ? `<article class="content-article" style="padding-top:0">${S.more.map(block).join('\n')}</article>` : ''}
 <h2 class="sub">Other topics</h2>
 <div class="guide-list">${Object.values(G.sections).filter(x => x !== S).map(x => `<a class="guide-card" href="/pages/${x.page}"><strong>${x.title}</strong><span>${x.intro}</span></a>`).join('')}</div>` }));
 }
