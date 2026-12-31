@@ -238,13 +238,13 @@ const block = b => typeof b === 'string' ? `<p>${b}</p>` : b.h ? `<h2>${b.h}</h2
 const hiDate = d => new Date(d + 'T00:00:00+05:30').toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' });
 for (const g of G.guides) {
   const S = G.sections[g.sec], url = G.itemUrl('guide', g.id);
-  pages.push({ t: 'guide', url, title: g.title, desc: g.short, date: g.date });
+  pages.push({ t: 'guide', url, title: g.title, desc: g.short, date: g.updated || g.date });
   write(url.slice(1), shell({ url, title: g.title, desc: g.short, C: chrome(S.nav), copy: g.body.some(b => b.c),
     crumb: `<a href="/pages/${S.page}">${S.nav}</a>`,
-    schema: [{ '@context': 'https://schema.org', '@type': 'Article', headline: g.title, description: g.short, inLanguage: 'en', datePublished: g.date, dateModified: g.date, mainEntityOfPage: DOMAIN + url, author: { '@type': 'Person', name: 'Ankush Jain' }, publisher: { '@type': 'Organization', name: 'SarthakYojana.in' } }],
+    schema: [{ '@context': 'https://schema.org', '@type': 'Article', headline: g.title, description: g.short, inLanguage: 'en', datePublished: g.date, dateModified: g.updated || g.date, mainEntityOfPage: DOMAIN + url, author: { '@type': 'Person', name: 'Ankush Jain' }, publisher: { '@type': 'Organization', name: 'SarthakYojana.in' } }],
     body: `<div class="page-title-box"><h1>${esc(g.title)}</h1><p>${esc(g.short)}</p></div>
 <div class="cols" style="padding-top:0"><main><article class="content-article" style="padding-top:0">
-<p class="guide-meta"><strong>Ankush Jain</strong> | Checked on ${hiDate(g.date)}</p>
+<p class="guide-meta"><strong>Ankush Jain</strong> | Checked on ${hiDate(g.date)}${g.updated ? ` | Extended on ${hiDate(g.updated)}` : ''}</p>
 ${g.body.map(block).join('\n')}
 <h2>Frequently asked questions</h2>
 ${g.faq.map(f => `<h3>${f[0]}</h3><p>${f[1]}</p>`).join('\n')}
@@ -259,7 +259,7 @@ for (const [k, S] of Object.entries(G.sections)) {
   write(url.slice(1), shell({ url, title: S.title, desc: S.intro, noads: true, C: chrome(S.nav), crumb: S.nav,
     body: `<div class="page-title-box"><h1>${S.title}</h1><p>${S.intro}</p></div>
 <div class="guide-list">${G.guides.filter(g => g.sec === k).map(card).join('')}</div>
-<div class="content-section"><h2>Why these guides?</h2><p>${S.why}</p></div>
+<div class="content-section"><h2>Why these guides?</h2><p>${S.why}</p></div>${S.more ? `<article class="content-article" style="padding-top:0">${S.more.map(block).join('\n')}</article>` : ''}
 <h2 class="sub">Other topics</h2>
 <div class="guide-list">${Object.values(G.sections).filter(x => x !== S).map(x => `<a class="guide-card" href="/pages/${x.page}"><strong>${x.title}</strong><span>${x.intro}</span></a>`).join('')}</div>` }));
 }
@@ -340,7 +340,8 @@ ${other.length ? `<h2 class="sub">${t.state ? 'Jobs by qualification' : 'Jobs by
   }
 }
 
-// ---- 404 page: no redirect to *-detail.html?id=, so a removed entry stays a plain 404 for Google
+// ---- 404 page. The old pages/job-detail.html, item-detail.html and admit-card-detail.html were deleted on 31 December 2026: Search Console listed about 120 of their ?id= addresses
+// as "crawled, not indexed". Google now gets a plain 404 for them; a visitor with an old link is taken to the new page if it exists. Never bring these three files back.
 const C404 = chrome('');
 write('404.html', `<!DOCTYPE html>
 <html lang="en">
@@ -357,6 +358,7 @@ write('404.html', `<!DOCTYPE html>
 <p>This page does not exist or has moved.</p>
 <p><a href="/pages/jobs.html">Latest jobs</a> | <a href="/pages/results.html">Results</a> | <a href="/pages/schemes.html">Schemes</a> | <a href="/pages/search.html">Search</a></p></div></div>
 <div id="site-footer">${C404.footer}</div>
+<script>(function(){var m=location.pathname.match(/^\\/pages\\/(job|item|admit-card)-detail\\.html$/),q=new URLSearchParams(location.search),id=q.get('id');if(!m||!/^[a-z0-9-]+$/i.test(id||''))return;var d=m[1]==='job'?'jobs':m[1]==='admit-card'?'admit-card':{job:'jobs',admit:'admit-card',result:'result',answer:'answer-key',answerkey:'answer-key'}[q.get('type')];if(!d)return;var u='/'+d+'/'+id+'.html';fetch(u,{method:'HEAD'}).then(function(r){if(r.ok)location.replace(u)}).catch(function(){})})();</script>
 </body>
 </html>
 `);

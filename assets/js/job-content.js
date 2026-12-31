@@ -1,136 +1,5 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
-JOB_CONTENT["ap-district-court-2060-posts-2027"] = `
-<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
-<strong>By Ankush Jain</strong> | <time datetime="2026-12-31">Published: 31 December 2026</time>
-</div>
-
-<p style="font-size:20px;line-height:1.9;">The district courts of Andhra Pradesh are filling <strong>2,060 posts at once</strong>. The High Court put ten notices on its website on 30 December 2026, one for each kind of post. More than half of the posts, 1,063, are for Office Subordinates, where class 7 is enough.</p>
-
-<p style="font-size:20px;line-height:1.9;">Nobody can apply yet. The form opens on <strong>18 January</strong> and closes on <strong>8 February 2027 at 11:59 PM</strong>. Use the time before that to choose the right notice and to find your old school papers. They matter more here than in most recruitments.</p>
-
-<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
-
-<p style="font-size:20px;line-height:1.9;">What we did see on the official website is the list of the ten notices with their numbers and the date. The files themselves are pictures without readable text for us.</p>
-
-<h2 style="font-size:36px;margin-top:40px;">Which of the Ten Notices Is Yours?</h2>
-
-<p style="font-size:20px;line-height:1.9;">Start with your highest certificate and read across:</p>
-
-<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
-<tr><th>Notice and post</th><th>Posts</th><th>You need</th><th>Pay (Rs. a month)</th></tr>
-<tr><td>10: Office Subordinate</td><td>1,063</td><td>Class 7, but not Intermediate pass</td><td>20,000 to 61,960</td></tr>
-<tr><td>7: Driver</td><td>19</td><td>Class 7, car licence and 3 years of driving</td><td>23,780 to 76,730</td></tr>
-<tr><td>9: Process Server</td><td>213</td><td>Class 10 (SSC)</td><td>23,780 to 76,730</td></tr>
-<tr><td>5: Examiner</td><td>75</td><td>Intermediate</td><td>23,780 to 76,730</td></tr>
-<tr><td>8: Record Assistant</td><td>10</td><td>Intermediate; only in Ananthapuramu</td><td>23,120 to 74,770</td></tr>
-<tr><td>6: Copyist</td><td>54</td><td>Intermediate and English typing, higher grade</td><td>23,780 to 76,730</td></tr>
-<tr><td>2: Junior Assistant</td><td>292</td><td>Degree and computer knowledge</td><td>25,220 to 80,910</td></tr>
-<tr><td>4: Field Assistant</td><td>85</td><td>Degree</td><td>25,220 to 80,910</td></tr>
-<tr><td>3: Typist</td><td>136</td><td>Degree, English typing higher grade, computer</td><td>25,220 to 80,910</td></tr>
-<tr><td>1: Stenographer Grade III</td><td>113</td><td>Degree, English typing and shorthand higher grade, computer</td><td>34,580 to 1,07,210</td></tr>
-</table>
-
-<p style="font-size:20px;line-height:1.9;"><strong>The trap in notice 10:</strong> for Office Subordinate you can be too educated. Somebody who has <em>passed</em> Intermediate or anything higher cannot apply. Two portals say that a person who failed Intermediate can. If you are a graduate, look at Junior Assistant and Field Assistant instead: no typing certificate is asked for either.</p>
-
-<h2 style="font-size:36px;margin-top:40px;">Posts in Each District</h2>
-
-<p style="font-size:20px;line-height:1.9;">The old 13 judicial districts count, not the new ones made in 2022. So a person from Eluru, for example, should check in the notice which old district the village belonged to.</p>
-
-<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
-<tr><th>District</th><th>Office Subordinate</th><th>All ten posts</th></tr>
-<tr><td>Ananthapuramu</td><td>113</td><td>249</td></tr>
-<tr><td>Chittoor</td><td>27</td><td>60</td></tr>
-<tr><td>East Godavari</td><td>72</td><td>128</td></tr>
-<tr><td>Guntur</td><td>100</td><td>171</td></tr>
-<tr><td>Krishna</td><td>140</td><td>244</td></tr>
-<tr><td>Kurnool</td><td>131</td><td>290</td></tr>
-<tr><td>SPSR Nellore</td><td>63</td><td>102</td></tr>
-<tr><td>Prakasam</td><td>78</td><td>158</td></tr>
-<tr><td>Srikakulam</td><td>22</td><td>54</td></tr>
-<tr><td>Visakhapatnam</td><td>150</td><td>308</td></tr>
-<tr><td>Vizianagaram</td><td>13</td><td>29</td></tr>
-<tr><td>West Godavari</td><td>108</td><td>187</td></tr>
-<tr><td>YSR Kadapa</td><td>46</td><td>80</td></tr>
-<tr><td>Total</td><td>1,063</td><td>2,060</td></tr>
-</table>
-
-<h2 style="font-size:36px;margin-top:40px;">The 95 Percent Rule and Your School Papers</h2>
-
-<p style="font-size:20px;line-height:1.9;">In every district <strong>95% of the posts are for local candidates</strong>. Only 5% are open to everybody. Local is decided by where you went to school from class 4 to class 7, not by the address on your Aadhaar card. If you changed districts as a child, the certificates from class 1 to 7 are used, and the district with the longest time wins.</p>
-
-<p style="font-size:20px;line-height:1.9;">Example: Ravi lives in Guntur today, but he studied classes 4 to 7 in Prakasam. He is local in Prakasam. In Guntur he can only hope for the 5%. Prakasam has 78 Office Subordinate posts, so his real chance is there.</p>
-
-<p style="font-size:20px;line-height:1.9;">Did you never go to school in those years? Then a residence certificate from the Tahsildar is reported as the way. Old schools need days or weeks to find a register, so ask in the first week of January.</p>
-
-<h2 style="font-size:36px;margin-top:40px;">Language of the District</h2>
-
-<ul style="font-size:18px;line-height:1.8;">
-<li>Ananthapuramu: Telugu and Kannada</li>
-<li>Chittoor: Telugu and Tamil</li>
-<li>Srikakulam and Vizianagaram: Telugu and Odia</li>
-<li>All other districts: Telugu</li>
-</ul>
-
-<h2 style="font-size:36px;margin-top:40px;">Age</h2>
-
-<p style="font-size:20px;line-height:1.9;">You must have completed 18 years and must not have completed 44 years on <strong>1 July 2026</strong>. In birthdays: born from 2 July 1982 to 1 July 2008. SC, ST, BC and EWS get 5 more years, so for them the first birthday is 2 July 1977. Persons with a benchmark disability get 10 years. There is also a relaxation for people who already work in the courts on contract, by outsourcing or on daily wages.</p>
-
-<h2 style="font-size:36px;margin-top:40px;">What It Costs</h2>
-
-<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
-<tr><th>Group</th><th>First district</th><th>Each further district</th></tr>
-<tr><td>OC, EWS, BC</td><td>Rs. 800</td><td>Rs. 400</td></tr>
-<tr><td>SC, ST, persons with disability</td><td>Rs. 400</td><td>Rs. 200</td></tr>
-</table>
-
-<p style="font-size:20px;line-height:1.9;">Example: a BC candidate who applies for one post in two districts pays Rs. 1,200. SC and ST people whose caste is not recognised in Andhra Pradesh pay like OC. Each post is a separate application, so ten notices do not mean that you should fill in ten forms. The fee does not come back. Stenographers, Typists, Copyists and Drivers who pass the computer test pay again for the skill test. One portal also reports a security deposit of Rs. 10,000 when you join, for every post except Office Subordinate.</p>
-
-<h2 style="font-size:36px;margin-top:40px;">The Computer Test</h2>
-
-<p style="font-size:20px;line-height:1.9;">There are 80 questions for 80 marks in 90 minutes. What stands in the paper depends on the post:</p>
-
-<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
-<tr><th>Post</th><th>General knowledge</th><th>English</th><th>Mental ability</th></tr>
-<tr><td>Office Subordinate, Driver</td><td>50</td><td>30</td><td>none</td></tr>
-<tr><td>Process Server</td><td>40</td><td>10</td><td>30</td></tr>
-<tr><td>All other posts</td><td>40</td><td>40</td><td>none</td></tr>
-</table>
-
-<p style="font-size:20px;line-height:1.9;">General knowledge comes in English and Telugu. To qualify, OC and EWS need 32 marks, BC 28, and SC, ST and persons with disability 24. This only keeps you in the race; the posts go to the highest marks. None of the reports speaks about minus marks, so read that line in the notice.</p>
-
-<p style="font-size:20px;line-height:1.9;">For Stenographer, Typist and Copyist the test is only the first door. The final list is made from a skill test of 50 marks. Drivers get a driving test of 20 marks. The exam days are not announced.</p>
-
-<h2 style="font-size:36px;margin-top:40px;">What to Do Before 18 January</h2>
-
-<ol style="font-size:18px;line-height:1.8;">
-<li>Download the notice of your post, only that one, and read the table of your district.</li>
-<li>Collect the study certificates from class 4 to 7.</li>
-<li>BC candidates: check that you have a non-creamy layer certificate. EWS candidates: check the date of yours.</li>
-<li>Choose one mobile number and keep it. The one-time profile and all your forms run on the same number.</li>
-<li>From 18 January: make the one-time profile on the High Court website, then fill in the form of the post, choose the test centres, pay and save the receipt.</li>
-</ol>
-
-<h2 style="font-size:36px;margin-top:40px;">Common Questions</h2>
-
-<p style="font-size:20px;line-height:1.9;"><strong>Can I apply for two posts?</strong> Yes, with one profile and a separate application number for each.</p>
-<p style="font-size:20px;line-height:1.9;"><strong>Can people from Telangana or Karnataka apply?</strong> They compete for the open 5%, if they know the language of the district. Families who moved from Telangana to Andhra Pradesh between 2 June 2014 and 1 June 2021 should ask about the local status certificate.</p>
-<p style="font-size:20px;line-height:1.9;"><strong>Whom can I call?</strong> The number of the help desk is reported as 0863-2372752, on working days from 10:30 AM to 5 PM.</p>
-
-<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
-
-<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
-<tr><th>Purpose</th><th>Link</th></tr>
-<tr><td>All ten notices</td><td><a href="https://aphc.gov.in/recruitments.php?year=2026" target="_blank" rel="nofollow noopener">Recruitment page of the High Court</a></td></tr>
-<tr><td>Office Subordinate, 10/2026</td><td><a href="https://aphc.gov.in/docs/notification_1798638137_0.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
-<tr><td>Process Server, 9/2026</td><td><a href="https://aphc.gov.in/docs/notification_1798638119_0.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
-<tr><td>Junior Assistant, 2/2026</td><td><a href="https://aphc.gov.in/docs/notification_1798637556_0.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
-<tr><td>Typist, 3/2026</td><td><a href="https://aphc.gov.in/docs/notification_1798637606_0.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
-<tr><td>Stenographer, 1/2026</td><td><a href="https://aphc.gov.in/docs/notification_1798637524_0.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
-</table>
-
-<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 31 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
-`;
 JOB_CONTENT["osssc-junior-assistant-1712-posts-2027"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-31">Published: 31 December 2026</time>
@@ -262,109 +131,994 @@ JOB_CONTENT["osssc-junior-assistant-1712-posts-2027"] = `
 
 <p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 31 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
 `;
-JOB_CONTENT["mp-anganwadi-worker-helper-phase-2-2027"] = `
+JOB_CONTENT["ap-district-courts-office-subordinate-process-server-2027"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-31">Published: 31 December 2026</time>
 </div>
 
-<p style="font-size:20px;line-height:1.9;">Madhya Pradesh is looking for women for <strong>3,125 places in Anganwadi centres</strong>: 868 workers (Karyakarta) and 2,257 helpers (Sahayika). It is the second round of the 2026 recruitment. A 12th pass is asked for both posts, and there is no report of a written exam.</p>
+<p style="font-size:20px;line-height:1.9;">The district courts of Andhra Pradesh need <strong>1,063 Office Subordinates, 213 Process Servers and 19 Drivers</strong>. For Office Subordinate and Driver the 7th class is enough, for Process Server the 10th. The form is not open yet: it runs from <strong>18 January to 8 February 2027, 11:59 PM</strong>.</p>
 
-<p style="font-size:20px;line-height:1.9;">The form opens today, 31 December 2026, and closes on <strong>11 January 2027</strong>. That is 12 days, with a new year in between.</p>
+<p style="font-size:20px;line-height:1.9;">You have more than two weeks before the form opens. Use them for the certificates, because most seats go to people of the same district.</p>
 
 <p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
 
-<p style="font-size:20px;line-height:1.9;">We could read the official page of this second round on the Chayan portal. It shows that the notice and two rule books were put up on 30 December, but not the facts inside them.</p>
+<p style="font-size:20px;line-height:1.9;">The numbers and titles of the three notices are on the recruitment page of the High Court.</p>
 
-<h2 style="font-size:36px;margin-top:40px;">First Look at the Map, Then at the Form</h2>
+<h2 style="font-size:36px;margin-top:40px;">Too Much Education Can Stop You</h2>
 
-<p style="font-size:20px;line-height:1.9;">The place where you live decides everything. A free place in a village is only for women who live in <strong>the same revenue village</strong>. In a town it is only for women of <strong>the same ward</strong>. Three examples:</p>
-
-<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
-<tr><th>Who</th><th>Free place</th><th>Can she apply?</th></tr>
-<tr><td>Sunita lives in village A</td><td>Village A</td><td>Yes</td></tr>
-<tr><td>Rekha lives in village B, 1 km away</td><td>Village A</td><td>No, although she could walk there</td></tr>
-<tr><td>Farzana lives in ward 12 of a town</td><td>Ward 14 of the same town</td><td>No</td></tr>
-</table>
-
-<p style="font-size:20px;line-height:1.9;">So before you pay anything, open the list of free places and look for your own village or ward. If it is not there, this round has nothing for you, and the form would only cost you money.</p>
-
-<h2 style="font-size:36px;margin-top:40px;">What the Hindi Links on the Portal Mean</h2>
-
-<p style="font-size:20px;line-height:1.9;">The official page is in Hindi and looks full. For this round you need only these three lines:</p>
+<p style="font-size:20px;line-height:1.9;">This is the rule that surprises most people. For Office Subordinate you must have passed the 7th class, but <strong>if you have passed Intermediate or any higher exam, you cannot apply</strong>. A person who failed Intermediate still can.</p>
 
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
-<tr><th>Line on the page</th><th>What it is</th></tr>
-<tr><td>Rikt padon ki vigyapti</td><td>The notice with the free places</td></tr>
-<tr><td>Rulebook 1</td><td>Rules for choosing and appointing workers and helpers</td></tr>
-<tr><td>Rulebook 2</td><td>Instructions for the online form</td></tr>
+<tr><th>Your education</th><th>Office Subordinate</th><th>Process Server</th></tr>
+<tr><td>7th or 8th pass</td><td>Yes</td><td>No</td></tr>
+<tr><td>10th pass</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Intermediate failed</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Intermediate or degree passed</td><td>No</td><td>Yes</td></tr>
 </table>
 
-<p style="font-size:20px;line-height:1.9;">Rulebook 1 is the one to read for the merit list. Take care with the older links: the portal also keeps the pages of 2025 and of the first round of 2026, with other dates and other places. The right page has "2026" and "Phase II" in its name.</p>
+<p style="font-size:20px;line-height:1.9;">Do not hide a higher certificate. The originals are checked after the exam, and there are other posts for you in the same courts: see the <a href="/jobs/ap-district-courts-junior-assistant-typist-2027.html">Junior Assistant, Typist and Examiner posts</a>.</p>
 
-<h2 style="font-size:36px;margin-top:40px;">Can I Apply?</h2>
+<h2 style="font-size:36px;margin-top:40px;">Posts and Pay</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Notice</th><th>Posts</th><th>Monthly pay</th></tr>
+<tr><td>Office Subordinate</td><td>10/2026</td><td>1,063</td><td>Rs. 20,000 to 61,960</td></tr>
+<tr><td>Process Server</td><td>9/2026</td><td>213</td><td>Rs. 23,780 to 76,730</td></tr>
+<tr><td>Driver (Light Vehicle)</td><td>7/2026</td><td>19</td><td>Rs. 23,780 to 76,730</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">A Process Server carries court papers such as summons to people at their homes. A Driver also needs a valid licence for light motor vehicles and <strong>three years of driving</strong>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Local Candidate and Language</h2>
 
 <ul style="font-size:18px;line-height:1.8;">
-<li>You are a woman and live in the village or ward of the centre.</li>
-<li>You have passed Higher Secondary (12th). This holds for the helper too.</li>
-<li>You were <strong>18 to 35 years old on 1 January 2026</strong>. If you were born on 2 January 2008 or later, you are too young for this round, even if you are 18 today.</li>
+<li>95 of every 100 posts are for local candidates of that judicial district. Only 5 are open to everybody.</li>
+<li>You must know the language of the district: Telugu, and in some districts Kannada, Tamil or Oriya.</li>
+<li>Office Subordinates are wanted in all 13 judicial districts. For Process Server our source names eight: Ananthapuramu, East Godavari, Guntur, Krishna, Kurnool, Prakasam, Srikakulam and Visakhapatnam.</li>
 </ul>
 
-<p style="font-size:20px;line-height:1.9;">The reports name no extra years for SC, ST or OBC. If you are a little over 35, look for this in Rulebook 1 before you give up or pay.</p>
+<h2 style="font-size:36px;margin-top:40px;">Age on 1 July 2026</h2>
 
-<h2 style="font-size:36px;margin-top:40px;">Districts With Many Places</h2>
+<p style="font-size:20px;line-height:1.9;">You must be at least 18 and not yet 44 years old. SC, ST, BC and EWS candidates get 5 more years, persons with disabilities 10. Ex-servicemen and people who already work in the courts on contract have their own rule.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What Two Districts Cost</h2>
 
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
-<tr><th>District</th><th>Worker</th><th>Helper</th><th>Together</th></tr>
-<tr><td>Dhar</td><td>30</td><td>116</td><td>146</td></tr>
-<tr><td>Sagar</td><td>30</td><td>76</td><td>106</td></tr>
-<tr><td>Balaghat</td><td>26</td><td>76</td><td>102</td></tr>
-<tr><td>Chhindwara</td><td>31</td><td>68</td><td>99</td></tr>
-<tr><td>Shivpuri</td><td>34</td><td>63</td><td>97</td></tr>
-<tr><td>Ratlam</td><td>29</td><td>66</td><td>95</td></tr>
+<tr><th>Group</th><th>First district</th><th>Each extra district</th></tr>
+<tr><td>Open, BC, EWS</td><td>Rs. 800</td><td>Rs. 400</td></tr>
+<tr><td>SC, ST of Andhra Pradesh, disability</td><td>Rs. 400</td><td>Rs. 200</td></tr>
+<tr><td>SC, ST of other states</td><td>Rs. 800</td><td>Rs. 400</td></tr>
 </table>
 
-<p style="font-size:20px;line-height:1.9;">Niwari, Maihar and Mauganj have 14 each. A big number for the district does not help you if your own village is not on the list.</p>
+<p style="font-size:20px;line-height:1.9;">Example: a BC candidate who chooses Guntur and Krishna pays 800 + 400 = Rs. 1,200 for one post. In the second district the same person is usually not local, so this money buys only a chance in the 5% open part. The fee is not given back.</p>
 
-<h2 style="font-size:36px;margin-top:40px;">Worker or Helper?</h2>
+<h2 style="font-size:36px;margin-top:40px;">The Computer Test: 80 Questions in 90 Minutes</h2>
 
-<p style="font-size:20px;line-height:1.9;">There are more than two helper places for every worker place. The worker leads the centre: she teaches the small children, keeps the registers and enters data on the phone. The helper cooks or serves the food, cleans, and brings the children. If both are free in your village and you like to write and explain, look at the worker post first. If only one is free, the question is answered already.</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Subject</th><th>Office Subordinate</th><th>Process Server</th></tr>
+<tr><td>General Knowledge</td><td>50</td><td>40</td></tr>
+<tr><td>General English</td><td>30</td><td>10</td></tr>
+<tr><td>Mental Ability</td><td>None</td><td>30</td></tr>
+</table>
 
-<h2 style="font-size:36px;margin-top:40px;">How the Women Are Chosen</h2>
+<p style="font-size:20px;line-height:1.9;">Every question has one mark. To pass you need 40% in the Open and EWS group, 35% in BC, and 30% in SC, ST and disability. In marks this is <strong>32, 28 or 24 out of 80</strong>. Passing is only the start: the list is made by marks, and between equal marks the older person comes first.</p>
 
-<p style="font-size:20px;line-height:1.9;">The choice is made by merit under the rules of the department. Our sources do not say how many marks count for the 12th, for a degree or for a widow, and we do not want to guess. The table is a matter for Rulebook 1. What helps in any case: type your marks exactly as they stand on the mark sheet, and upload every certificate that you mention.</p>
+<p style="font-size:20px;line-height:1.9;">English decides a lot for Office Subordinate, because 30 of 80 marks come from it. Read a short English news text aloud every day until the test. The exam pattern for Drivers and the exam date are not told yet.</p>
 
-<h2 style="font-size:36px;margin-top:40px;">Money</h2>
+<h2 style="font-size:36px;margin-top:40px;">What to Do Before 18 January</h2>
 
-<p style="font-size:20px;line-height:1.9;">The form costs Rs. 100 plus 18% GST, so <strong>Rs. 118</strong>, for everybody. A kiosk may ask for its own service charge on top; ask for the price before it starts. The work itself is paid by an honorarium. It is a temporary place and not a regular government job. We found no amount in the reports.</p>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Find your 7th or 10th certificate and check the spelling of your name.</li>
+<li>Collect the study papers that prove your local district.</li>
+<li>Decide on one mobile number. The same number is used for all posts.</li>
+<li>When the form opens, first make the One Time Profile, then fill in the application with its number.</li>
+</ul>
 
-<h2 style="font-size:36px;margin-top:40px;">A Plan for the 12 Days</h2>
-
-<ol style="font-size:18px;line-height:1.8;">
-<li><strong>31 December to 2 January:</strong> find your village or ward in the list. Check your age.</li>
-<li><strong>3 to 5 January:</strong> collect the 10th mark sheet (it proves your age), the 12th mark sheet, a proof of residence for this village or ward, and a new photo. Scan the papers as PDF.</li>
-<li><strong>6 to 8 January:</strong> fill in the form on the Chayan portal of MP Online and pay.</li>
-<li><strong>9 January:</strong> open the saved form once more and compare every name and mark.</li>
-<li><strong>11 January:</strong> last day. One portal says that mistakes can be corrected until 13 January, another says 11 January. Plan with the 11th.</li>
-</ol>
-
-<h2 style="font-size:36px;margin-top:40px;">Questions Women Ask</h2>
-
-<p style="font-size:20px;line-height:1.9;"><strong>I married into this village last year. Does it count?</strong> You must live there and prove it. If your papers still show the village of your parents, go to the Panchayat or ward office this week.</p>
-<p style="font-size:20px;line-height:1.9;"><strong>Can I send the form by post?</strong> No, only online.</p>
-<p style="font-size:20px;line-height:1.9;"><strong>Somebody offers me a sure place for money.</strong> Say no. The list is made by merit, and nobody at a kiosk can change it.</p>
-<p style="font-size:20px;line-height:1.9;"><strong>Is there a number to call?</strong> One portal names 0755-6720208.</p>
+<p style="font-size:20px;line-height:1.9;">Whoever is chosen as Process Server pays a security deposit of Rs. 10,000 when joining.</p>
 
 <h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
 
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
 <tr><th>Purpose</th><th>Link</th></tr>
-<tr><td>Notice, rule books and form, Phase II of 2026</td><td><a href="https://chayan.mponline.gov.in/Portal/Services/WCDR/links.aspx?langid=en-US&amp;Post=226" target="_blank" rel="nofollow noopener">Chayan portal</a></td></tr>
-<tr><td>Start page of the recruitment</td><td><a href="https://chayan.mponline.gov.in/Portal/Services/WCDR/WCDRHome.aspx" target="_blank" rel="nofollow noopener">All rounds</a></td></tr>
+<tr><td>Office Subordinate notice</td><td><a href="https://aphc.gov.in/docs/notification_1798638137_0.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Process Server notice</td><td><a href="https://aphc.gov.in/docs/notification_1798638119_0.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Driver notice</td><td><a href="https://aphc.gov.in/docs/notification_1798638075_0.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Form, from 18 January</td><td><a href="https://aphc.gov.in" target="_blank" rel="nofollow noopener">aphc.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 31 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+
+JOB_CONTENT["ap-district-courts-junior-assistant-typist-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-31">Published: 31 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Seven of the ten new notices of the Andhra Pradesh High Court are for people with Intermediate or a degree. Together they have <strong>765 posts</strong> in the district courts, and Junior Assistant is the biggest with 292.</p>
+
+<p style="font-size:20px;line-height:1.9;">Forms are taken online from <strong>18 January to 8 February 2027</strong>. You may apply for more than one post, so the useful question today is: which of the seven fits the certificates that you already have?</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<p style="font-size:20px;line-height:1.9;">All seven notices are listed on the recruitment page of the High Court, with the date 30 December 2026.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Find Your Post by Your Certificate</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>You have</th><th>Posts open to you</th></tr>
+<tr><td>Intermediate only</td><td>Examiner 75, Record Assistant 10</td></tr>
+<tr><td>Intermediate and typing, higher grade</td><td>Copyist 54 too</td></tr>
+<tr><td>Degree in any subject</td><td>Junior Assistant 292, Field Assistant 85</td></tr>
+<tr><td>Degree and typing, higher grade</td><td>Typist 136 too</td></tr>
+<tr><td>Degree, typing and shorthand, higher grade</td><td>Stenographer 113 too</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The typing and shorthand certificates are those of the <strong>Andhra Pradesh Government Technical Examination in English</strong>, or an equal exam. For Copyist and Stenographer a lower grade may be looked at only if too few higher grade candidates come. For Junior Assistant, Typist and Stenographer you also need to know how to work on a computer.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What Each Post Pays</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Pay per month</th></tr>
+<tr><td>Stenographer Grade III</td><td>Rs. 34,580 to 1,07,210</td></tr>
+<tr><td>Junior Assistant, Typist, Field Assistant</td><td>Rs. 25,220 to 80,910</td></tr>
+<tr><td>Examiner, Copyist</td><td>Rs. 23,780 to 76,730</td></tr>
+<tr><td>Record Assistant</td><td>Rs. 23,120 to 74,770</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Shorthand is worth money here: a Stenographer starts Rs. 9,360 a month above a Typist.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">One Test, but It Counts Differently</h2>
+
+<p style="font-size:20px;line-height:1.9;">Junior Assistants, Typists, Examiners and Copyists sit a computer test with 80 questions in 90 minutes: 40 of General Knowledge and 40 of General English.</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Junior Assistant and Examiner:</strong> the marks of this test make the merit list. There is no second test.</li>
+<li><strong>Typist, Copyist and Stenographer:</strong> the computer test only decides who is called to the skill test. After that it does not count any more. The skill test has 50 marks, and it alone makes the list.</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">So a good typist with average general knowledge has a better chance as Typist or Copyist. Somebody who is strong in English and general knowledge but slow at the keyboard should put the first effort into Junior Assistant.</p>
+
+<p style="font-size:20px;line-height:1.9;">For Typists the pass mark of the computer test is 40% in the Open and EWS group, 35% for BC and 30% for SC, ST and disability. For the Record Assistant and Field Assistant papers our source gives no details.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Rules for All Seven</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>18 years completed and not yet 44 on 1 July 2026. SC, ST, BC, EWS: 5 years more. Persons with disabilities: 10 years more.</li>
+<li>95% of the seats in a district are for its local candidates.</li>
+<li>You know the language of the district. This is Telugu, with Kannada in Anantapur, Tamil in Chittoor and Oriya in Srikakulam and Vizianagaram.</li>
+<li>OBC certificates are not accepted. The state works with its BC groups.</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Count the Fee Before You Choose Many Posts</h2>
+
+<p style="font-size:20px;line-height:1.9;">One application costs Rs. 800, or Rs. 400 for SC, ST of the state and persons with disabilities. Another district for the same post is half of that. Copyists who reach the skill test pay the same sum once more for it.</p>
+
+<p style="font-size:20px;line-height:1.9;">Example: an Open candidate who applies for Junior Assistant and Typist in one district pays two times 800 = Rs. 1,600. With a third post it is Rs. 2,400. Two posts that you prepare for well are better than five forms.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How the Form Works</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Part A is a One Time Profile. You get an ID from it.</li>
+<li>Part B is the application for the post. Use the same mobile number everywhere.</li>
+<li>Pay online and save both numbers and the receipt.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">The exam date is not out. Selected Junior Assistants, Typists, Examiners and Copyists give a deposit of Rs. 10,000 when they join.</p>
+
+<p style="font-size:20px;line-height:1.9;">Did you pass only the 7th or 10th class? Then look at the <a href="/jobs/ap-district-courts-office-subordinate-process-server-2027.html">Office Subordinate and Process Server posts</a> of the same courts.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Notice</th></tr>
+<tr><td>Junior Assistant</td><td><a href="https://aphc.gov.in/docs/notification_1798637556_0.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Typist</td><td><a href="https://aphc.gov.in/docs/notification_1798637606_0.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Stenographer</td><td><a href="https://aphc.gov.in/docs/notification_1798637524_0.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Field Assistant</td><td><a href="https://aphc.gov.in/docs/notification_1798637997_0.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Examiner</td><td><a href="https://aphc.gov.in/docs/notification_1798638017_0.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Copyist</td><td><a href="https://aphc.gov.in/docs/notification_1798638036_0.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Record Assistant</td><td><a href="https://aphc.gov.in/docs/notification_1798638099_0.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Form, from 18 January</td><td><a href="https://aphc.gov.in" target="_blank" rel="nofollow noopener">aphc.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 31 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+
+JOB_CONTENT["mp-anganwadi-worker-helper-phase-2-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-31">Published: 31 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Madhya Pradesh has opened the second phase of its Anganwadi recruitment with <strong>3,125 places in 55 districts</strong>: 868 for Workers (Karyakarta) and 2,257 for Helpers (Sahayika).</p>
+
+<p style="font-size:20px;line-height:1.9;">The window is short. The online form opened on 31 December 2026 and closes on <strong>11 January 2027</strong>. Mistakes can be corrected until 13 January.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<p style="font-size:20px;line-height:1.9;">The department published its notice on 29 December 2026.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">First Question: Is There a Centre in Your Own Village?</h2>
+
+<p style="font-size:20px;line-height:1.9;">The place where you live decides everything here.</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>In a rural area</strong> you must live in the same revenue village in which the centre lies. The next village does not count, even if it belongs to the same Panchayat.</li>
+<li><strong>In a town</strong> you must live in the same ward.</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">So look for your village or ward in the vacancy list first. If it is not there, you cannot use the vacancy of a neighbour village, and you should not pay the fee.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Who Can Apply</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Point</th><th>Rule</th></tr>
+<tr><td>Education</td><td>12th pass, for Worker and for Helper</td></tr>
+<tr><td>Age</td><td>18 to 35 years on 1 January 2026</td></tr>
+<tr><td>Proof of age</td><td>Class 10 mark sheet, this one is compulsory</td></tr>
+<tr><td>Home</td><td>Same village or same ward</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">A quick check of the age: on 1 January 2026 you must already have been 18 and not above 35. A girl who turned 18 in March 2026 has to wait for the next phase. Our sources do not mention extra years for any group.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Where the Most Places Are</h2>
+
+<p style="font-size:20px;line-height:1.9;">Three districts together have 354 of the 3,125 places:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>District</th><th>Worker and Helper together</th></tr>
+<tr><td>Dhar</td><td>146</td></tr>
+<tr><td>Sagar</td><td>106</td></tr>
+<tr><td>Balaghat</td><td>102</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The most Helpers are wanted in Dhar (116), the most Workers in Shivpuri (34). On average a district has about 57 places, spread over many villages. In one village there is often a single one, so nobody should count on a second chance next door.</p>
+
+<p style="font-size:20px;line-height:1.9;">Places that become free until June 2027 are already part of the list. For your village this can mean that the work starts some months later.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Worker or Helper?</h2>
+
+<p style="font-size:20px;line-height:1.9;">A Worker runs the centre: she teaches the small children, keeps the registers and the records on the phone, and visits mothers at home. A Helper cooks or serves the food, cleans, and brings the children to the centre. For every Worker place there are between two and three Helper places in this phase, so the chance to find one in your village is higher as Helper.</p>
+
+<p style="font-size:20px;line-height:1.9;">Both are paid by <strong>honorarium</strong>. It is not a regular government post with a pay scale. Our sources do not name the monthly sum, and they do not say how the merit list is made. Read both points in the notice before you decide.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Fee</h2>
+
+<p style="font-size:20px;line-height:1.9;">Rs. 100 plus 18% GST. That makes <strong>Rs. 118</strong>. If you fill in the form at a kiosk, ask first what the kiosk takes for its own work.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Papers to Keep Ready as PDF</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Class 10 mark sheet</li>
+<li>Class 12 mark sheet</li>
+<li>Proof that you live in the village or ward</li>
+<li>Photo and signature</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">All papers are uploaded as PDF files. A phone can scan them, but look at each file once in full size: a mark sheet that cannot be read is a common reason for trouble.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">A Plan for the Few Days</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Today:</strong> look for your village or ward in the list and check the name on the 10th and 12th mark sheets.</li>
+<li><strong>Until 5 January:</strong> get the residence paper. Offices are full in the last days.</li>
+<li><strong>Until 8 January:</strong> fill in the form, yourself or at an MP Online kiosk. Print it.</li>
+<li><strong>12 and 13 January:</strong> only for corrections. A new form is not possible any more.</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">Forms on paper are not taken. For help with the form call MP Online at 0755-6720208. The directorate can be reached at 0755-2550909 or 2550910.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Form and vacancy list</td><td><a href="https://chayan.mponline.gov.in/" target="_blank" rel="nofollow noopener">chayan.mponline.gov.in</a></td></tr>
 <tr><td>Department</td><td><a href="https://mpwcdmis.gov.in/" target="_blank" rel="nofollow noopener">mpwcdmis.gov.in</a></td></tr>
 </table>
 
 <p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 31 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
 `;
+
+JOB_CONTENT["hp-assistant-forest-guard-468-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-31">Published: 31 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Himachal Pradesh is looking for <strong>468 Assistant Forest Guards</strong> with 12th pass. But only 218 of these places are open to everybody: the other 250 are kept for Van Mitras, who already work with the Forest Department.</p>
+
+<p style="font-size:20px;line-height:1.9;">The form is open until <strong>27 January 2027, 11:59 PM</strong> on the website of the state selection commission (HPRCA), under post code 26084.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<p style="font-size:20px;line-height:1.9;">This is Advertisement 20/2026 of the commission.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">This Is a Five-Year Engagement</h2>
+
+<p style="font-size:20px;line-height:1.9;">Read this before you pay. The job is for about <strong>five years with a fixed Rs. 16,000 a month</strong>. It is temporary work and not a regular post with a pay scale. In five years this makes 60 x 16,000 = Rs. 9,60,000 in all. For a young person near home this can still be a good start, but do not mix it up with the regular Forest Guard post.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Your Forest Circle and Its Places</h2>
+
+<p style="font-size:20px;line-height:1.9;">You must be a bona fide Himachali <strong>and a permanent resident of the forest circle</strong> for which you apply. The table shows how many places are left for people who are not Van Mitras:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Circle</th><th>All</th><th>Van Mitra</th><th>Others</th></tr>
+<tr><td>Mandi</td><td>64</td><td>35</td><td>29</td></tr>
+<tr><td>Shimla</td><td>51</td><td>27</td><td>24</td></tr>
+<tr><td>Nahan</td><td>50</td><td>27</td><td>23</td></tr>
+<tr><td>Dharamshala</td><td>45</td><td>24</td><td>21</td></tr>
+<tr><td>Hamirpur</td><td>44</td><td>24</td><td>20</td></tr>
+<tr><td>Chamba</td><td>43</td><td>23</td><td>20</td></tr>
+<tr><td>Rampur</td><td>37</td><td>19</td><td>18</td></tr>
+<tr><td>Kullu</td><td>34</td><td>18</td><td>16</td></tr>
+<tr><td>Bilaspur</td><td>28</td><td>15</td><td>13</td></tr>
+<tr><td>Solan</td><td>27</td><td>15</td><td>12</td></tr>
+<tr><td>Wildlife Shimla</td><td>20</td><td>10</td><td>10</td></tr>
+<tr><td>Wildlife Dharamshala</td><td>15</td><td>8</td><td>7</td></tr>
+<tr><td>GHNP Shamshi</td><td>10</td><td>5</td><td>5</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">By category there are 249 General, 89 SC, 13 ST, 77 OBC and 40 EWS places, Van Mitras included. The commission calls all numbers tentative.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age and Education</h2>
+
+<p style="font-size:20px;line-height:1.9;">12th pass from a recognised board, and 18 to 35 years on <strong>1 January 2026</strong>. SC, ST, OBC, persons with disabilities, ex-servicemen and government employees of Himachal get up to 5 years more.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Field Test Comes First</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Test</th><th>Men</th><th>Women</th></tr>
+<tr><td>Height</td><td>165 cm</td><td>150 cm</td></tr>
+<tr><td>Chest</td><td>79 cm, 5 cm more when expanded</td><td>74 cm</td></tr>
+<tr><td>Run of 1.6 km</td><td>6 minutes 15 seconds</td><td>8 minutes</td></tr>
+<tr><td>Second test</td><td>6 pull-ups</td><td>9 ft long jump</td></tr>
+<tr><td>Third test</td><td>9 ft ditch</td><td>Zig-zag balance</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">ST candidates get up to 5 cm in height and 4 cm in chest. Van Mitras do not have to take this test. You only have to pass it, it gives no marks.</p>
+
+<p style="font-size:20px;line-height:1.9;">What does the run mean in practice? 1.6 km in 6:15 is a speed of about <strong>94 seconds for each 400 m round</strong>. A woman needs 2 minutes for each round. Run four rounds this week and write down your time. If you are more than a minute too slow, three runs a week until the test are the best use of your time. The test date is not told yet.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Written Test Decides</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>120 questions in 90 minutes, that is 45 seconds for each one</li>
+<li>The result is turned into marks out of 100</li>
+<li>You need 45%, or 40% for SC, ST, OBC and wards of freedom fighters</li>
+<li>Subjects: 12th level questions, general knowledge, Himachal, current affairs, everyday science, reasoning, social science, English and Hindi</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">After it there is one merit list for each circle and category. Because the circle is small, a few marks can move you many places.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Fee and Form</h2>
+
+<p style="font-size:20px;line-height:1.9;">The fee is Rs. 800 for all categories and is not given back. Corrections cost Rs. 100 and are possible for four days after the closing date.</p>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Do the One Time Registration on the HPRCA website.</li>
+<li>Choose post code 26084 and your own circle.</li>
+<li>Upload the 10th and 12th certificates, the Himachali certificate, the proof of residence in the circle and the category certificate.</li>
+<li>Pay by card or net banking and keep the printed form.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">Questions: 01972-222204 on working days, 10 AM to 5 PM.</p>
+
+<p style="font-size:20px;line-height:1.9;">If you have an ITI certificate and teaching experience in a trade, the same commission also has 105 posts for ITI instructors on <a href="/pages/new-jobs.html">our list of new jobs</a>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Advertisement 20/2026</td><td><a href="https://hprca.hp.gov.in/advertisements" target="_blank" rel="nofollow noopener">HPRCA advertisements</a></td></tr>
+<tr><td>Form</td><td><a href="https://hprca.hp.gov.in/" target="_blank" rel="nofollow noopener">hprca.hp.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 31 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+
+JOB_CONTENT["odisha-pharmacy-officer-1108-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-31">Published: 31 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Odisha will fill <strong>1,108 posts of Pharmacy Officer</strong> in its hospitals and health centres. The form opens on 22 January and closes on <strong>22 February 2027</strong>, so you have about three weeks until it opens to bring your papers in order.</p>
+
+<p style="font-size:20px;line-height:1.9;">One paper matters most: a valid registration as a pharmacist with the State Pharmacy Council.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<p style="font-size:20px;line-height:1.9;">On the website of the commission (OSSSC) we saw the title of the notice: IIE-98/2026 of 30 December 2026.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Check These Five Points First</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>12th <strong>with Science</strong> from the Odisha board (CHSE) or an equal board</li>
+<li>Diploma in Pharmacy or B.Pharm</li>
+<li>The college was a government medical college of the state, or a private one approved by AICTE</li>
+<li>Registration with the State Pharmacy Council is valid</li>
+<li>You read, write and speak Odia</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">A D.Pharm holder with 12th in Arts or Commerce does not meet the first point. If your registration ends in the next months, renew it before 22 January. A renewal can take longer than the form is open.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age: 21 to 42 Years</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>Upper age</th></tr>
+<tr><td>General</td><td>42</td></tr>
+<tr><td>SC, ST, SEBC, women</td><td>47</td></tr>
+<tr><td>Persons with disabilities</td><td>52</td></tr>
+<tr><td>Persons with disabilities of SC, ST, SEBC</td><td>57</td></tr>
+<tr><td>Pharmacy Officers on contract with the state health society</td><td>45</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">We worked out this table from the extra years that our source gives. The age is counted on the date of the advertisement, which is 30 December 2026. Ex-servicemen may take off their years of service.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">District Cadre: Think About Where You Want to Live</h2>
+
+<p style="font-size:20px;line-height:1.9;">The posts belong to 21 district establishments of the Health Department. This is a <strong>district cadre</strong>: you are posted in one district, and later transfers also stay inside it. In a state-wide post you could one day ask for a place near home. Here the first choice may hold for your whole service.</p>
+
+<p style="font-size:20px;line-height:1.9;">So compare two things before you name a district: the number of posts of your category, and whether you can live there for many years. Our source does not give the district table. It is in the detailed advertisement.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Pay and Fee</h2>
+
+<p style="font-size:20px;line-height:1.9;">The pay is <strong>Rs. 25,500 to 81,100 a month</strong> plus the allowances of the state. The fee is Rs. 500. SC, ST and persons with disabilities pay nothing. You can pay with net banking, card or UPI.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Selection: 100 Marks</h2>
+
+<p style="font-size:20px;line-height:1.9;">There is one written test with 100 marks, with multiple choice questions on an OMR sheet or a computer. After it come the check of the documents and the allotment of a district. An interview is not mentioned. So the written marks carry the full weight.</p>
+
+<p style="font-size:20px;line-height:1.9;">Time and negative marking are not known to us yet. For the first weeks take the subjects of your own diploma:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Week</th><th>Subject</th><th>Do this</th></tr>
+<tr><td>1</td><td>Pharmacology</td><td>Drug groups, use, side effects</td></tr>
+<tr><td>2</td><td>Pharmaceutics</td><td>Dosage forms, calculation of doses</td></tr>
+<tr><td>3</td><td>Hospital and clinical pharmacy</td><td>Storage, expiry, stock books</td></tr>
+<tr><td>4</td><td>Law and ethics</td><td>Drugs and Cosmetics Act, schedules</td></tr>
+<tr><td>5</td><td>Chemistry and pharmacognosy</td><td>Short notes from your books</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">This is our own suggestion and not an official syllabus. Change it as soon as the commission publishes one.</p>
+
+<p style="font-size:20px;line-height:1.9;">A small exercise of the kind a pharmacist needs every day: a child has to get 150 mg, and the syrup has 125 mg in 5 ml. 150 divided by 125 is 1.2, and 1.2 x 5 ml = <strong>6 ml</strong>. Practise such sums until you do not need paper.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply From 22 January</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open the website of OSSSC and register. Old users log in with their number.</li>
+<li>Enter the 12th, pharmacy and registration details exactly as printed.</li>
+<li>Upload photo, signature and the documents.</li>
+<li>Pay the fee if you have to, and send the form before the evening of 22 February.</li>
+<li>Save the form and the receipt.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">A Common Mix-up</h2>
+
+<p style="font-size:20px;line-height:1.9;">OSSSC is the commission for district posts. OSSC is another commission with an almost equal name and its own website. The Pharmacy Officer form is only with <strong>OSSSC, with three S</strong>.</p>
+
+<p style="font-size:20px;line-height:1.9;">The same commission has announced 1,712 Junior Assistant posts too. They are on <a href="/pages/new-jobs.html">our list of new jobs</a>, and we add the details when they are clear. More openings are on the page for <a href="/pages/medical-nursing-govt-jobs.html">medical and nursing jobs</a>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Notices of OSSSC</td><td><a href="https://www.osssc.gov.in/Public/OSSSC/Default.aspx" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Form, from 22 January</td><td><a href="https://www.osssc.gov.in/" target="_blank" rel="nofollow noopener">osssc.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 31 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+
+JOB_CONTENT["jkssb-warder-288-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-31">Published: 31 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">The jails of Jammu and Kashmir need <strong>288 Warders</strong>, and the form is open a second time. The posts were advertised in July 2026. Now applications are taken again until <strong>22 January 2027</strong>.</p>
+
+<p style="font-size:20px;line-height:1.9;">It is a job for people with 10th or 12th pass. Whoever has passed a degree is above the limit of this notice.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>What we checked:</strong> we read the official Advertisement 05 of 2026 (6 July 2026) ourselves. The website of the board also lists two new Warder notices of 23 December 2026, but no text could be read from these two files. The new dates, 24 December to 22 January, come from a job portal. Check them on jkssb.nic.in before you pay.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The 288 Posts by Category</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Posts</th></tr>
+<tr><td>Open Merit</td><td>115</td></tr>
+<tr><td>SC</td><td>23</td></tr>
+<tr><td>ST-1</td><td>29</td></tr>
+<tr><td>ST-2</td><td>29</td></tr>
+<tr><td>RBA</td><td>29</td></tr>
+<tr><td>EWS</td><td>28</td></tr>
+<tr><td>OBC</td><td>24</td></tr>
+<tr><td>ALC/IB</td><td>11</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">All posts are in the UT cadre of the Prisons Department, under the Home Department. The item number is 92, and you need it in the form. The pay is Level 2, Rs. 19,900 to 63,200 a month.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Minimum 10th, Maximum 12th</h2>
+
+<p style="font-size:20px;line-height:1.9;">The notice sets a floor and a ceiling: "Minimum Matric Maximum 10+2". The other conditions are:</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>A domicile certificate of Jammu and Kashmir</li>
+<li>Age on 1 January 2026: not above 40 in Open Merit, not above 43 in SC, ST-1, ST-2, RBA, ALC/IB, EWS and OBC</li>
+<li>Born on or before 1 January 2008</li>
+<li>Open Merit candidates are born on or after 1 January 1986, the other groups on or after 1 January 1983</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">Persons with benchmark disabilities cannot apply for this post. Ex-servicemen may take off their service, and the rest may be up to three years above the limit.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Look at the Date on Your Certificates</h2>
+
+<p style="font-size:20px;line-height:1.9;">In the July notice all certificates had to be valid <strong>on or before 25 August 2026</strong>, the old last date. This holds for the domicile, category, birth and school certificates. We do not know if the December notice moved this date.</p>
+
+<p style="font-size:20px;line-height:1.9;">What does this mean for you? If your category certificate was made in October 2026, do not simply pay and hope. Open the new instructions on the website of the board, or ask the board first. If all your papers are older than 25 August, you are safe in both cases.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Four Steps, and Only One Gives Marks</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Step</th><th>What happens</th></tr>
+<tr><td>Written exam</td><td>Makes the merit</td></tr>
+<tr><td>Physical Standard Test</td><td>Height and chest, pass or fail</td></tr>
+<tr><td>Physical Endurance Test</td><td>Run and strength, pass or fail</td></tr>
+<tr><td>Documents and medical check</td><td>Pass or fail</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">For the physical tests the board calls <strong>six times the number of posts in each category</strong>. In Open Merit this is 6 x 115 = 690 people, in OBC 6 x 24 = 144 and in ALC/IB 6 x 11 = 66. Your rank in the written exam must be inside this number.</p>
+
+<p style="font-size:20px;line-height:1.9;">The paper has multiple choice questions and is <strong>in English only</strong>. A wrong answer costs one fourth of the marks of that question. Four wrong guesses eat one right answer. So leave a question empty if you cannot rule out at least one or two options. The number of questions and the syllabus will be published separately.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Height, Run and Push-ups</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Test</th><th>Men</th><th>Women</th></tr>
+<tr><td>Height</td><td>5 ft 6 in</td><td>5 ft 2 in</td></tr>
+<tr><td>Chest</td><td>32 to 33.5 in</td><td>Not measured</td></tr>
+<tr><td>Run</td><td>1,600 m in 6 minutes 30 seconds</td><td>1,000 m in 6 minutes 30 seconds</td></tr>
+<tr><td>Second test</td><td>20 push-ups</td><td>Shot put, 4 kg, 14.5 ft in three tries</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">For men the run means 97 seconds for each round of 400 m. Women have 2 minutes 36 seconds for each round, but the shot put needs practice: 14.5 feet are about 4.4 metres. Ask a school with a sports teacher if you may use its 4 kg ball.</p>
+
+<p style="font-size:20px;line-height:1.9;">Ex-servicemen have easier limits by age. A man above 40, for example, gets 8 minutes 30 seconds for the run and does 12 push-ups.</p>
+
+<p style="font-size:20px;line-height:1.9;">Measure your height at home without shoes before you pay. Nobody can train two missing centimetres.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Fee</h2>
+
+<p style="font-size:20px;line-height:1.9;">Rs. 700. SC, ST-1, ST-2 and EWS pay Rs. 600. Payment is only online, with net banking or a card, and the fee does not come back. A form without payment is not complete.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Fill In the Form</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Log in at jkssb.nic.in, or make your One Time Registration first.</li>
+<li>Choose Advertisement 05 of 2026, item 92.</li>
+<li>Check name, date of birth and category against your certificates. After you send the form, nothing can be changed.</li>
+<li>Upload the certificates, pay, and look for the status of the form.</li>
+<li>Government employees mark this in the form. They print it, let the head of their office sign the certificate on it and bring it by the last day of the document check.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">On the exam day you need two photos not older than six months and a photo ID.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Applied Already in Summer?</h2>
+
+<p style="font-size:20px;line-height:1.9;">Our sources do not say clearly whether the forms of July and August still count. Log in with your old account and look at the status of the application before you pay a second time. The instructions of 23 December are the place where the board explains it.</p>
+
+<p style="font-size:20px;line-height:1.9;">Do you want to compare it with the police? The <a href="/jobs/jkssb-constable-executive-police-15-2026.html">JKSSB Constable posts</a> open on another day and have their own limits.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Advertisement 05 of 2026</td><td><a href="https://jkssb.nic.in/Pdf/Advt_05OF2026_06072026.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Notice on the new form, 23 December</td><td><a href="https://jkssb.nic.in/Pdf/Online_Applications_Warder_23122026.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Instructions, 23 December</td><td><a href="https://jkssb.nic.in/Pdf/Instructions_Notice_Warder_23122026.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Form</td><td><a href="https://jkssb.nic.in/" target="_blank" rel="nofollow noopener">jkssb.nic.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>Written on 31 December 2026 from Advertisement 05 of 2026. The new dates are as reported by a job portal. The notices of the board are final.</em></p>
+`;
+
+JOB_CONTENT["ladakh-lssssb-graduate-level-300-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-31">Published: 31 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Graduates of Ladakh can choose from <strong>300 posts with 40 different post codes</strong>. The Ladakh board LSSSSB takes the forms until <strong>22 January 2027, 6 PM</strong>, and the fee one day longer.</p>
+
+<p style="font-size:20px;line-height:1.9;">Not every graduate has the same chance, though. 271 of the 300 posts are for ST candidates, and only 6 are unreserved. So start with your category and not with the name of the post.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<p style="font-size:20px;line-height:1.9;">The advertisement is dated 18 December 2026.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Category Table</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Posts</th></tr>
+<tr><td>ST</td><td>271</td></tr>
+<tr><td>EWS</td><td>18</td></tr>
+<tr><td>UR</td><td>6</td></tr>
+<tr><td>ALC</td><td>4</td></tr>
+<tr><td>SC</td><td>1</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Inside these numbers 10 posts are for persons with disabilities, 2 for ex-servicemen and 2 for sportspersons. You need a domicile certificate of Ladakh.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Biggest Groups of Posts</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Posts</th></tr>
+<tr><td>Accounts Assistant</td><td>45</td></tr>
+<tr><td>Livestock Assistant, Flock and Agriculture Supervisor</td><td>43</td></tr>
+<tr><td>Senior Veterinary Pharmacist, Lab Assistant and similar</td><td>34</td></tr>
+<tr><td>Junior Assistant</td><td>27</td></tr>
+<tr><td>Assistant Handicraft Training Officer</td><td>23</td></tr>
+<tr><td>Junior Stenographer</td><td>17</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">For <strong>Accounts Assistant</strong> any degree is enough. <strong>Junior Assistant</strong> needs a degree, a computer course of 200 hours or six months, and typing at 35 words a minute. <strong>Junior Stenographer</strong> needs a one-year certificate in English stenography, shorthand at 65 words and typing at 35 words a minute. A Prosecuting Officer needs a law degree, a Junior Agriculture Extension Officer a B.Sc in Agriculture. The certificate must be in your hand by 22 January 2027.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">One Paper or Two?</h2>
+
+<p style="font-size:20px;line-height:1.9;">All papers are taken on a tablet, in English, with 100 questions in 90 minutes.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Paper</th><th>Who</th><th>Content</th></tr>
+<tr><td>Paper I</td><td>Everybody</td><td>Reasoning, general awareness, maths, English: 25 questions each</td></tr>
+<tr><td>Paper II</td><td>Only technical posts</td><td>Questions on the subject of the post</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">For a non-technical post such as Accounts Assistant only Paper I counts. For a technical post both papers are added up, and you must pass each one. The pass mark is 35% for UR, 30% for EWS and 25% for all others.</p>
+
+<p style="font-size:20px;line-height:1.9;">A wrong answer takes away 0.25 marks. Example: 60 right, 20 wrong and 20 empty answers give 60 - 5 = <strong>55 marks</strong>. If the same person guesses the last 20 too and gets only 3 right, 3 marks come and 4.25 go. Empty answers are cheaper than blind guesses.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age on 1 January 2026</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>Age</th></tr>
+<tr><td>General</td><td>18 to 40</td></tr>
+<tr><td>SC, ST, ALC</td><td>Up to 45</td></tr>
+<tr><td>Persons with disabilities</td><td>Up to 50</td></tr>
+<tr><td>Persons with disabilities of SC, ST, ALC</td><td>Up to 55</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">What Several Posts Cost</h2>
+
+<p style="font-size:20px;line-height:1.9;">Each post code is its own application with its own fee of <strong>Rs. 200</strong>. Persons with disabilities pay nothing. One registration is enough for all of them. Three codes make Rs. 600.</p>
+
+<p style="font-size:20px;line-height:1.9;">A sensible choice for a graduate without a special subject: Accounts Assistant first, because it has the most posts and only one paper. Then Junior Assistant, if you type well enough. The same Paper I subjects help you in both.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Pay</h2>
+
+<p style="font-size:20px;line-height:1.9;">The posts are in Levels 2 to 7, from Rs. 19,900 to Rs. 1,42,400 a month. An Accounts Assistant is in Level 5 (Rs. 29,200 to 92,300), a Junior Assistant in Level 4 (Rs. 25,500 to 81,100).</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Before You Press Submit</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Choose your three exam centres with care: Leh, Kargil, Nubra, Zanskar, Changthang, Drass, Sham or Sankoo. The choice of your <strong>first form is kept for all later forms</strong>.</li>
+<li>Think of the roads in winter. A centre in your own valley can be worth more than a bigger town.</li>
+<li>The photo has a white background and is not older than three months before the notice.</li>
+<li>At the end the status must read "Completed". Print the form then.</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">The exam date is not known yet.</p>
+
+<p style="font-size:20px;line-height:1.9;">Friends with 10th or 12th pass have their own lists in Ladakh: <a href="/jobs/ladakh-lssssb-matriculation-posts-2027.html">120 posts for 10th pass</a> and <a href="/jobs/ladakh-lssssb-technical-posts-recruitment-2027.html">150 technical posts</a>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Advertisement</td><td><a href="https://lssssb.ladakh.gov.in/storage/uploads/advertisements/ktO7asPL4kRSQyVNEyuqyuZP4CivFFTC3IQnNCHx.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Registration and form</td><td><a href="https://lssssb.ladakh.gov.in/" target="_blank" rel="nofollow noopener">lssssb.ladakh.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 31 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+
+JOB_CONTENT["karnataka-valmiki-residential-school-teacher-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-31">Published: 31 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Teachers with a D.El.Ed and a TET pass have a new chance in Karnataka: <strong>187 posts in the Maharshi Valmiki residential schools</strong> of the Scheduled Tribes Welfare Department. The Karnataka Examinations Authority (KEA) runs the recruitment, and the form closes on <strong>20 January 2027</strong>.</p>
+
+<p style="font-size:20px;line-height:1.9;">These are boarding schools for tribal children. Ask yourself early if you like to live and work at such a place, often far from a town.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<p style="font-size:20px;line-height:1.9;">The number of the notice is ED/KEA/55/NE.VI/2026(RPC).</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Three Kinds of Teachers</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>General teacher for Kannada</li>
+<li>Teacher for English</li>
+<li>Teacher for Science and Mathematics</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">Our source gives only the total of 187 and not how many posts each kind has. The split is in the notice, and it is worth a look before you choose.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Do You Meet All Five Conditions?</h2>
+
+<p style="font-size:20px;line-height:1.9;">Many forms fail because one of these is missing. Go through them one by one:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Condition</th><th>What it means</th></tr>
+<tr><td>PUC (12th)</td><td>50% in all; 45% for SC, ST, Category 1 and disability</td></tr>
+<tr><td>Teacher training</td><td>Two-year D.El.Ed, or four-year B.El.Ed, or two-year Diploma in Special Education</td></tr>
+<tr><td>TET</td><td>Karnataka TET Paper 1 or the central TET, passed</td></tr>
+<tr><td>Subject marks</td><td>50% in PUC in the language concerned and in English</td></tr>
+<tr><td>Kannada</td><td>School in Kannada medium, or Kannada as first or second language</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">You also need basic computer knowledge: Windows, Excel and PowerPoint.</p>
+
+<p style="font-size:20px;line-height:1.9;">Example: Asha has 56% in PUC, 48% in English, a D.El.Ed and the KAR TET. Her total is fine, but the 48% in English is below 50%. She should ask KEA before she pays Rs. 750. A B.Ed alone is not in this list of accepted courses either.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age and Fee</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>Age up to</th><th>Fee</th></tr>
+<tr><td>General</td><td>40</td><td>Rs. 750</td></tr>
+<tr><td>2A, 2B, 3A, 3B</td><td>43</td><td>Rs. 750</td></tr>
+<tr><td>SC, ST, Category 1</td><td>45</td><td>Rs. 500</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The lowest age is 18. Ex-servicemen and third gender candidates pay Rs. 500 too, persons with disabilities Rs. 250. An order of 29 January 2026 gives five extra years once. Read in the notice if the ages above already include them.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Pay</h2>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Rs. 41,300 to 81,800</strong> a month on the pay scale of 2024. For a post with PUC and a diploma this is a strong start.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How the Marks Come Together</h2>
+
+<p style="font-size:20px;line-height:1.9;">The choice is not made by one exam alone. Four things go into the merit list:</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>The competitive exam on an OMR sheet</li>
+<li>Your TET marks</li>
+<li>Your PUC marks</li>
+<li>Your D.El.Ed or B.El.Ed marks</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">Before that comes a <strong>compulsory Kannada exam</strong> of 150 marks, in which 50 are needed. Only candidates who are exempted by the rules may skip it. The result of three of the four parts is already fixed today, so the exam is the only part that you can still change. We do not know the weight of each part, nor the number of questions.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Kannada Paper Is a Gate</h2>
+
+<p style="font-size:20px;line-height:1.9;">50 of 150 is one third. This sounds easy, but somebody who fails here is out, even with a very good TET. If you studied in English medium, write one page of Kannada by hand every day until the exam: a letter to a parent, a report of a school day, a short summary of a news item. Reading alone is not enough for a written paper.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What to Do This Week</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Put the PUC, D.El.Ed and TET mark sheets next to each other. Name and date of birth must be the same on all three.</li>
+<li>Look for the caste, rural or Kannada medium certificate if you want to claim one.</li>
+<li>Read the notice for the split of posts and the exam pattern.</li>
+<li>Fill in the form some days before 20 January and not on the last evening.</li>
+<li>Pay, download the form and keep it with the receipt.</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">KEA is busy at the moment. It also takes the forms for <a href="/jobs/karnataka-motor-vehicle-inspector-84-2027.html">Motor Vehicle Inspectors</a>, so check that you are inside the right recruitment before you pay.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Notice in Kannada</td><td><a href="https://cetonline.karnataka.gov.in/keawebentry456/stwdrstrrpc2026/20261220204326_rpckannada.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>KEA website and form</td><td><a href="https://cetonline.karnataka.gov.in/kea/" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 31 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+
+JOB_CONTENT["mandya-district-court-peon-process-server-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-31">Published: 31 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">A 10th mark sheet and an interview: that is how the Mandya District Court fills <strong>74 of its 102 posts</strong>. There is no written exam for the 39 Peons and 35 Process Servers. The other 28 posts are for people who can type or write shorthand.</p>
+
+<p style="font-size:20px;line-height:1.9;">The online form closes on <strong>20 January 2027, 11:59 PM</strong>. You can still pay the fee on the 21st.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<p style="font-size:20px;line-height:1.9;">It is notification DR 01/2026 of 15 December 2026, with an addendum of 18 December.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">All Five Posts</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Posts</th><th>Pay per month</th></tr>
+<tr><td>Peon</td><td>39</td><td>Rs. 27,000 to 46,675</td></tr>
+<tr><td>Process Server</td><td>35</td><td>Rs. 31,775 to 61,300</td></tr>
+<tr><td>Data Entry Assistant</td><td>15</td><td>Rs. 34,100 to 67,600</td></tr>
+<tr><td>Typist-Copyist</td><td>8</td><td>Rs. 34,100 to 67,600</td></tr>
+<tr><td>Stenographer Grade III</td><td>5</td><td>Rs. 44,425 to 83,700</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Peon or Process Server: Where Is the Door Wider?</h2>
+
+<p style="font-size:20px;line-height:1.9;">Both need SSLC (10th) and Kannada in reading and writing. The court makes a list by 10th marks, but it does not call the same number of people:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Called for each post</th><th>Called in all, about</th></tr>
+<tr><td>Peon</td><td>10</td><td>390</td></tr>
+<tr><td>Process Server</td><td>25</td><td>875</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">So with average 10th marks you reach the interview more easily as <strong>Process Server</strong>, because more than twice as many people are called. The pay is better too. The work is different: you travel in the district and hand over court papers, in every weather. A licence for light and heavy vehicles is a plus.</p>
+
+<p style="font-size:20px;line-height:1.9;">At the end only the marks of the interview count for both posts. Be ready to say in simple Kannada what a summons is, which taluks Mandya district has, and why you want to work in a court.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Who Gets the Posts</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>Peon</th><th>Process Server</th></tr>
+<tr><td>General</td><td>20</td><td>18</td></tr>
+<tr><td>SC</td><td>5</td><td>5</td></tr>
+<tr><td>ST</td><td>1</td><td>1</td></tr>
+<tr><td>Category 1</td><td>2</td><td>1</td></tr>
+<tr><td>2A</td><td>6</td><td>5</td></tr>
+<tr><td>2B</td><td>1</td><td>1</td></tr>
+<tr><td>3A</td><td>2</td><td>2</td></tr>
+<tr><td>3B</td><td>2</td><td>2</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">One of the 18 General posts for Process Server is an old vacancy for a person with a disability. The addendum divides the SC posts into the groups A, B and C, so SC candidates should read it as well.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">For Typists and Stenographers</h2>
+
+<p style="font-size:20px;line-height:1.9;">You need second PUC or a three-year diploma, and typewriting in Kannada and English:</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Data Entry Assistant:</strong> senior grade in both languages</li>
+<li><strong>Typist-Copyist:</strong> junior grade in both languages</li>
+<li><strong>Stenographer:</strong> senior grade typewriting and senior grade shorthand in both</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">There is a test of 100 marks, and 50 are needed. Five people for each post go on to the interview. Your PUC or diploma marks, the test and the interview together make the result. With a junior grade certificate, Typist-Copyist is your only post here, so do not spend the fee on the others.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>18 years and up to</th></tr>
+<tr><td>General</td><td>40</td></tr>
+<tr><td>2A, 2B, 3A, 3B</td><td>43</td></tr>
+<tr><td>SC, ST, Category 1</td><td>45</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The five extra years that Karnataka gives once are already inside. Widows and persons with disabilities get up to 10 years more, with a certificate.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Fee</h2>
+
+<p style="font-size:20px;line-height:1.9;">General candidates pay Rs. 400, and 2A, 2B, 3A and 3B pay Rs. 200. SC, ST, Category 1 and persons with disabilities pay nothing. Use net banking, card or UPI through the State Bank of India. A demand draft or postal order is not taken.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Three Mistakes That Cost the Seat</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Reservation left out.</strong> You claim all your reservations in one form, and they cannot be added later.</li>
+<li><strong>Certificate too late.</strong> It must exist on the last date of the form, not only on the day of the interview.</li>
+<li><strong>Wrong photo.</strong> It is 5 cm by 3.6 cm, on white, JPG and up to 50 KB. The signature is 2.5 cm by 7.5 cm and up to 25 KB. The photo itself is not signed.</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">Government employees need a No Objection Certificate within 30 days after the selection list.</p>
+
+<p style="font-size:20px;line-height:1.9;">In the same weeks the <a href="/jobs/belagavi-district-court-peon-typist-2027.html">Belagavi District Court</a> takes 72 Peons. A person who can move may apply in both districts.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Form</td><td><a href="https://mandya.dcourts.gov.in/online-recruitment/" target="_blank" rel="nofollow noopener">mandya.dcourts.gov.in</a></td></tr>
+<tr><td>Notification</td><td><a href="https://cdnbbsr.s3waas.gov.in/s3ec02731309c4bb223491a9f67eac5214/uploads/2026/12/2026121771.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Addendum on SC groups</td><td><a href="https://cdnbbsr.s3waas.gov.in/s3ec02731309c4bb223491a9f67eac5214/uploads/2026/12/2026121851.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 31 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+
+JOB_CONTENT["ri-bhoi-district-recruitment-114-posts-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-31">Published: 31 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">The district administration of Ri Bhoi in Meghalaya has <strong>114 posts in 27 trades</strong>, from Grade IV with Class 6 to Stenographer with a degree. The online form is open until <strong>31 January 2027, 5 PM</strong>.</p>
+
+<p style="font-size:20px;line-height:1.9;">There is one condition above all others: <strong>only permanent residents of Ri Bhoi District</strong> can apply. If your home is in East Khasi Hills or in Assam, this list is not for you.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<p style="font-size:20px;line-height:1.9;">The advertisement of the Deputy Commissioner in Nongpoh is dated 16 December 2026.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Find Your Row</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Your education</th><th>Posts that fit</th></tr>
+<tr><td>Class 6</td><td>Combined Grade IV: 31</td></tr>
+<tr><td>Class 8 and heavy licence</td><td>Driver: 9</td></tr>
+<tr><td>Class 9, licence and 3 years of driving</td><td>Bus Driver 1, Truck Driver 1</td></tr>
+<tr><td>10th (SSLC)</td><td>Store Keeper 1, Gram Sevak 1</td></tr>
+<tr><td>10th, computer and typing at 30 words</td><td>Lower Division Assistant: 30</td></tr>
+<tr><td>10th and ITI mechanic</td><td>Mechanic 1, Junior Mechanic 3</td></tr>
+<tr><td>10th and DTP course</td><td>Enforcement Checker 4, Mandal 2</td></tr>
+<tr><td>12th and computer diploma</td><td>Data Entry Operator: 2</td></tr>
+<tr><td>Sericulture certificate, 15 months</td><td>Sericulture Demonstrator: 10</td></tr>
+<tr><td>Handloom certificate, 2 years</td><td>Weaving Demonstrator: 2</td></tr>
+<tr><td>Degree in social work or home science</td><td>Lady Supervisor: 3</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">There are single posts too: Electrician, Plumber, Pump Operator, Receptionist, Typist, Technical Assistant, Lab Attendant, and instructors for craft, carpentry and knitting.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>More than half of all posts</strong> are in two rows: Grade IV with 31 and Lower Division Assistant with 30. If you type 30 words a minute, the second one gives you the better pay level.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age and Fee</h2>
+
+<p style="font-size:20px;line-height:1.9;">You must be 18 to 32 years old on <strong>1 January 2027</strong>. SC and ST candidates get 5 years more. The text on persons with disabilities is not clear in our source, so read that line in the advertisement.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>Fee</th></tr>
+<tr><td>General</td><td>Rs. 100</td></tr>
+<tr><td>SC, ST</td><td>Rs. 50</td></tr>
+<tr><td>Persons with disabilities, with certificate</td><td>No fee</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">You can pay online or in cash at any branch of the State Bank of India with an e-challan. The fee does not come back.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Pay Levels, Not Rupees</h2>
+
+<p style="font-size:20px;line-height:1.9;">Our source names only the levels of the state: Level 1 for Grade IV, Level 3 for drivers, Level 4 for mechanics and the Typist, Level 5 for the Lower Division Assistant and Level 8 for Stenographer and Lady Supervisor. For the sum in rupees look at the pay rules of the state or ask in the office.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Written Exam</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>Papers</th></tr>
+<tr><td>Grade III</td><td>General English; Elementary Mathematics, Elementary Science or Aptitude</td></tr>
+<tr><td>Grade IV</td><td>General Knowledge</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">After it there is a <strong>Khasi language test</strong>. It gives no marks, but you have to pass it. Then come typing, shorthand or driving tests for the posts that need them, the check of documents and an interview. Only those who pass the written exam are called.</p>
+
+<p style="font-size:20px;line-height:1.9;">Number of questions, time and exam date are not told yet. School books of Class 8 to 10 are a good base for the Grade III papers.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Two People, Two Good Choices</h2>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Banri</strong> has SSLC, a six-month computer course and types 32 words a minute. The Lower Division Assistant is made for her: 30 posts, and she is only a little above the needed speed. She should practise ten minutes a day, because a test under pressure is slower than typing at home.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Kitbok</strong> left school after Class 8 and has driven a pick-up for years. The nine Driver posts need a <strong>heavy</strong> licence. With a light licence he can only try Grade IV, or he gets the heavy licence first and waits for another year.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open the recruitment portal of Meghalaya and make or update your profile.</li>
+<li>Choose the post. Check the name and date of birth with your SSLC certificate, because that is the proof of age.</li>
+<li>Fill in every field with a star.</li>
+<li>Pay, and send the form before 5 PM on 31 January. The portal does not wait until midnight.</li>
+<li>Government employees apply through their office with a No Objection Certificate.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">At the interview you must show the originals. Whoever comes without them is out, and travel is at your own cost.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Prepare These Papers in January</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Proof that you are a permanent resident of the district</li>
+<li>SSLC certificate or mark sheet</li>
+<li>ST or SC certificate for the lower fee and the extra years</li>
+<li>Trade, typing or driving papers for your post</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Advertisement</td><td><a href="https://cdn.s3waas.gov.in/s3fe8c15fed5f808006ce95eddb7366e35/uploads/2026/12/17979203403223.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Form</td><td><a href="https://rpa.meghalaya.gov.in/rpaonline/" target="_blank" rel="nofollow noopener">rpa.meghalaya.gov.in</a></td></tr>
+<tr><td>District website</td><td><a href="http://ribhoi.gov.in" target="_blank" rel="nofollow noopener">ribhoi.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 31 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+
 JOB_CONTENT["oicl-administrative-officer-2026-27"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-30">Published: 30 December 2026</time>
@@ -12911,323 +13665,8 @@ JOB_CONTENT["indian-oil-guwahati-digboi-apprentice-2026-27"] = `
 <p style="font-size:15px;color:#555;">Details on this page are based on the official notice as available on 24 December 2026. Please match dates, fee and eligibility with the <a href="https://iocl.com/admin/img/Apprenticeships/Files/f91812c4556d4e86bbab7a58920aa03a.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
 `;
 
-JOB_CONTENT["apsrtc-medical-officer-recruitment-2026"] = `
-<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
-<strong>By Ankush Jain</strong> | <time datetime="2026-12-24">Published: 24 December 2026</time>
-</div>
 
-<p style="font-size:20px;line-height:1.9;">The state bus corporation of Andhra Pradesh runs its own hospital and dispensaries for its staff. It now needs <strong>7 Medical Officers (General)</strong> on contract, at Rs. 61,960 a month.</p>
 
-<p style="font-size:20px;line-height:1.9;">Time is very short. The paper application has to <strong>reach Vijayawada by 5:30 PM on 29 December 2026</strong>. APSRTC says it is not responsible for delays in the post.</p>
-
-<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
-<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
-<tr><th>Organisation</th><td>Andhra Pradesh State Road Transport Corporation</td></tr>
-<tr><th>Notice Date</th><td>15 December 2026</td></tr>
-<tr><th>Total Posts</th><td>7 (provisional)</td></tr>
-<tr><th>Form Must Reach By</th><td><strong>29 December 2026, 5:30 PM</strong></td></tr>
-<tr><th>Qualification</th><td>MBBS, one-year internship, medical council registration, 3 years of experience</td></tr>
-<tr><th>Age</th><td>Not above 34 years on 1 July 2026</td></tr>
-<tr><th>Fee</th><td>Rs. 400 by demand draft, not returned</td></tr>
-<tr><th>Pay</th><td>Rs. 61,960 a month, fixed; no other allowances</td></tr>
-</table>
-
-<h2 style="font-size:36px;margin-top:40px;">Where Are the Posts?</h2>
-<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
-<tr><th>Place</th><th>Posts</th></tr>
-<tr><td>APSRTC Central Hospital, Vidyadharapuram, Vijayawada</td><td>2</td></tr>
-<tr><td>Dispensary, Rajahmundry</td><td>1</td></tr>
-<tr><td>Dispensary, Anakapalli</td><td>1</td></tr>
-<tr><td>Dispensary, Amalapuram</td><td>1</td></tr>
-<tr><td>Dispensary, Bhimavaram</td><td>1</td></tr>
-<tr><td>Dispensary, Madanapalle</td><td>1</td></tr>
-<tr><td><strong>Total</strong></td><td><strong>7</strong></td></tr>
-</table>
-
-<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
-<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
-<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You are an MBBS doctor below 34 with three years of work after your internship, and you want regular general practice in a fixed place.</p>
-<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You finished your internship recently. Three years of experience in a government, recognised, missionary or private hospital is a must. Also think twice if you plan to leave for PG soon; see the contract rules below.</p>
-</div>
-
-<h2 style="font-size:36px;margin-top:40px;">Contract Rules to Read Before You Sign</h2>
-<p style="font-size:20px;line-height:1.9;">Many doctors look only at the salary. These conditions matter as much:</p>
-
-<ul style="font-size:18px;line-height:1.8;">
-<li>The contract is for one year at first and can be extended if your work is satisfactory.</li>
-<li>You must serve at least 6 months. If you leave earlier, you pay six months of notice pay. At Rs. 61,960 a month that is about Rs. 3.72 lakh.</li>
-<li>After 6 months you can leave with one month of notice.</li>
-<li>You get one day of casual leave for each completed month and no other leave.</li>
-<li>There is no DA, HRA or other allowance. Tax is cut from the pay, and you join the Provident Fund.</li>
-<li>APSRTC can end the contract at any time, and there is no claim to a permanent post.</li>
-<li>You get one week of training at the Vijayawada hospital first.</li>
-</ul>
-
-<p style="font-size:20px;line-height:1.9;">If a PG result or another selection may come in the next few months, the six-month rule can cost you a lot. Decide with that in mind.</p>
-
-<h2 style="font-size:36px;margin-top:40px;">Selection</h2>
-<p style="font-size:20px;line-height:1.9;">There is no written test in the notice. APSRTC looks at your final-year MBBS marks, any PG degree or diploma, your experience and an interview. A PG qualification gives extra marks. The weight of each part is not printed. Doctors with a foreign MBBS must have passed the FMGE.</p>
-
-<h2 style="font-size:36px;margin-top:40px;">How to Apply in Time</h2>
-<ol style="font-size:18px;line-height:1.8;">
-<li>Download the form and the notice from the <a href="https://apsrtc.ap.gov.in/Recruitments.php" target="_blank" rel="nofollow noopener">APSRTC recruitment page</a>.</li>
-<li>Get a demand draft of Rs. 400 in the name written in the notice.</li>
-<li>Fill in the form, paste a recent photo and attach self-attested copies.</li>
-<li>Write on the envelope: Application for the post of Medical Officer on contract basis.</li>
-<li>Address: Chief Manager (Personnel) and Board Secretary, VC&MD Office, RTC House, NTR Administrative Block, PNBS, Vijayawada 520013.</li>
-<li>Because of the short time, ask the office on 9959224900 whether you can hand the form in. The notice counts only forms that arrive in time.</li>
-</ol>
-
-<h2 style="font-size:36px;margin-top:40px;">Documents to Attach</h2>
-<ul style="font-size:18px;line-height:1.8;">
-<li>10th (SSC) certificate</li>
-<li>MBBS certificate, mark sheets and internship certificate</li>
-<li>Andhra Pradesh or other state medical council registration</li>
-<li>PG degree or diploma with registration, if any</li>
-<li>Experience certificate in the form given with the notice</li>
-<li>Copy of Aadhaar</li>
-</ul>
-
-<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
-<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
-<tr><th>Purpose</th><th>Link</th></tr>
-<tr><td>Application Form</td><td><a href="https://apsrtc.ap.gov.in/Recruitments.php" target="_blank" rel="nofollow noopener">Open APSRTC Recruitment Page</a></td></tr>
-<tr><td>Official Notification</td><td><a href="https://apsrtc.ap.gov.in/Tenders/Medical_Officers_Contract_basis.pdf" target="_blank" rel="nofollow noopener">Open Notice (PDF)</a></td></tr>
-<tr><td>Official Website</td><td><a href="https://apsrtc.ap.gov.in" target="_blank" rel="nofollow noopener">apsrtc.ap.gov.in</a></td></tr>
-</table>
-
-<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
-<h3 style="font-size:22px;">1. Is there age relaxation?</h3>
-<p style="font-size:20px;line-height:1.9;">We did not find any in the notice.</p>
-<h3 style="font-size:22px;">2. Can I choose the place?</h3>
-<p style="font-size:20px;line-height:1.9;">The notice lists the places. Ask the office how the posting is decided.</p>
-<h3 style="font-size:22px;">3. Is the post permanent?</h3>
-<p style="font-size:20px;line-height:1.9;">No, it is a contract.</p>
-<h3 style="font-size:22px;">4. I have an Andhra Pradesh registration that is still in process. Can I apply?</h3>
-<p style="font-size:20px;line-height:1.9;">The notice asks for registration. Call the office before you send the draft.</p>
-
-<p style="font-size:15px;color:#555;">Details on this page are based on the official notice as available on 24 December 2026. Please match dates, fee and eligibility with the <a href="https://apsrtc.ap.gov.in/Tenders/Medical_Officers_Contract_basis.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
-`;
-
-JOB_CONTENT["kerala-fire-rescue-officer-driver-2026"] = `
-<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
-<strong>By Ankush Jain</strong> | <time datetime="2026-12-24">Published: 24 December 2026</time>
-</div>
-
-<p style="font-size:20px;line-height:1.9;">The driver of a fire engine does much more than drive. Kerala PSC has invited applications for <strong>Fire and Rescue Officer (Driver) Trainee</strong> in the Fire and Rescue Services, Category No. 196/2026.</p>
-
-<p style="font-size:20px;line-height:1.9;">You need a 12th pass, a heavy vehicle licence with badge and a fit body. There is no fee. The form closes at midnight on <strong>30 December 2026</strong>.</p>
-
-<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
-<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
-<tr><th>Organisation</th><td>Kerala Public Service Commission</td></tr>
-<tr><th>Department</th><td>Fire and Rescue Services</td></tr>
-<tr><th>Category No.</th><td>196/2026</td></tr>
-<tr><th>Number of Posts</th><td>Anticipated; no number is given</td></tr>
-<tr><th>Last Date</th><td><strong>30 December 2026</strong>, midnight</td></tr>
-<tr><th>Qualification</th><td>Plus Two or equal, and a heavy vehicle licence with badge</td></tr>
-<tr><th>Age</th><td>18 to 30; born from 2 January 1996 to 1 January 2008</td></tr>
-<tr><th>Fee</th><td>None</td></tr>
-<tr><th>Pay</th><td>Rs. 27,900 to Rs. 63,700</td></tr>
-</table>
-
-<h2 style="font-size:36px;margin-top:40px;">Who Can Apply?</h2>
-<ul style="font-size:18px;line-height:1.8;">
-<li>Men only. The notice says women and differently abled candidates are not eligible.</li>
-<li>You need a valid licence to drive heavy goods vehicles or heavy passenger vehicles, with badge.</li>
-<li>The licence must stay valid at every stage, up to the physical test. If it ends in 2027, renew it early.</li>
-<li>A Diploma in Computer Application is a preference, not a must.</li>
-</ul>
-
-<p style="font-size:20px;line-height:1.9;">OBC, SC and ST candidates get the usual age relaxation of Kerala PSC.</p>
-
-<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
-<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
-<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You already hold the heavy licence, you are close to the height limit or above it, and you exercise often.</p>
-<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You have only a light vehicle licence, or you wear glasses. The eyes are tested without glasses, and there is no time to get a heavy licence before 30 December.</p>
-</div>
-
-<h2 style="font-size:36px;margin-top:40px;">Body Standards</h2>
-<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
-<tr><th>Measure</th><th>General</th><th>SC and ST</th></tr>
-<tr><td>Height (without shoes)</td><td>165 cm</td><td>160 cm</td></tr>
-<tr><td>Weight</td><td>50 kg</td><td>48 kg</td></tr>
-<tr><td>Chest</td><td>81 cm</td><td>76 cm</td></tr>
-<tr><td>Chest expansion</td><td>5 cm</td><td>5 cm</td></tr>
-</table>
-
-<p style="font-size:20px;line-height:1.9;">Each eye must have 6/6 distant vision and 0.5 near vision without glasses. Colour blindness and squint are not accepted.</p>
-
-<h2 style="font-size:36px;margin-top:40px;">Physical Test: Pick Your Best Five</h2>
-<p style="font-size:20px;line-height:1.9;">There are eight events and you must pass at least five. You do not have to be good at all of them.</p>
-
-<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
-<tr><th>Event</th><th>Standard</th></tr>
-<tr><td>100 metre run</td><td>14 seconds</td></tr>
-<tr><td>High jump</td><td>132.20 cm</td></tr>
-<tr><td>Long jump</td><td>457.20 cm</td></tr>
-<tr><td>Shot put (7.26 kg)</td><td>609.60 cm</td></tr>
-<tr><td>Cricket ball throw</td><td>60.96 metres</td></tr>
-<tr><td>Rope climbing (hands only)</td><td>365.80 cm</td></tr>
-<tr><td>Pull-ups</td><td>8 times</td></tr>
-<tr><td>1,500 metre run</td><td>5 minutes 44 seconds</td></tr>
-</table>
-
-<p style="font-size:20px;line-height:1.9;"><strong>A way to choose:</strong> time yourself once in each event this week. Mark the ones you pass today, then the ones where you are within 10% of the standard. Train those first. Most people improve quickly in the 1,500 metres and pull-ups, while high jump and rope climbing need a coach and equipment. Keep six events ready, so that one bad attempt does not end your chance.</p>
-
-<h2 style="font-size:36px;margin-top:40px;">What Happens After You Apply</h2>
-<p style="font-size:20px;line-height:1.9;">Kerala PSC does not print the test plan in this notice. Usually a test date and syllabus are put on the PSC website later. The heavy driving skill itself is important for this post, so stay in practice. The number of posts is not fixed, because the list is used as vacancies come.</p>
-
-<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
-<ol style="font-size:18px;line-height:1.8;">
-<li>Open <a href="https://www.keralapsc.gov.in" target="_blank" rel="nofollow noopener">keralapsc.gov.in</a> and complete One Time Registration, if you have not done it before.</li>
-<li>Log in to your profile, find Category No. 196/2026 and click Apply Now.</li>
-<li>Check your name, date of birth, community and qualification first. The form cannot be changed after you submit it.</li>
-<li>Your profile photo must follow the PSC rules: your name and the date of the photo are printed at the bottom.</li>
-<li>Save a copy from "My applications". If a test is announced, you must confirm in your profile that you will write it. Without this your application is rejected.</li>
-</ol>
-
-<h2 style="font-size:36px;margin-top:40px;">Documents to Keep Ready</h2>
-<ul style="font-size:18px;line-height:1.8;">
-<li>Plus Two and SSLC certificates</li>
-<li>Heavy vehicle licence with badge</li>
-<li>Community or non-creamy-layer certificate, where it applies</li>
-<li>Aadhaar card</li>
-<li>Computer diploma, if you have one</li>
-</ul>
-
-<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
-<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
-<tr><th>Purpose</th><th>Link</th></tr>
-<tr><td>Apply Online</td><td><a href="https://www.keralapsc.gov.in" target="_blank" rel="nofollow noopener">Open Kerala PSC</a></td></tr>
-<tr><td>Official Notification</td><td><a href="https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-196-2026.pdf" target="_blank" rel="nofollow noopener">Open Notice (PDF)</a></td></tr>
-<tr><td>Official Website</td><td><a href="https://www.keralapsc.gov.in" target="_blank" rel="nofollow noopener">keralapsc.gov.in</a></td></tr>
-</table>
-
-<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
-<h3 style="font-size:22px;">1. I have a heavy licence but no badge. Can I apply?</h3>
-<p style="font-size:20px;line-height:1.9;">The notice asks for a licence with badge. Do not apply without checking with PSC.</p>
-<h3 style="font-size:22px;">2. Can people from other states apply?</h3>
-<p style="font-size:20px;line-height:1.9;">Read the general conditions of Kerala PSC. Daily work and training are in Kerala, so Malayalam is very useful.</p>
-<h3 style="font-size:22px;">3. Is there a fee?</h3>
-<p style="font-size:20px;line-height:1.9;">No.</p>
-<h3 style="font-size:22px;">4. Where can I see other Kerala PSC jobs?</h3>
-<p style="font-size:20px;line-height:1.9;">See the <a href="/jobs/kerala-police-constable-trainee-227-2026.html">Kerala Police Constable Trainee</a> page, open until 20 January 2027.</p>
-
-<p style="font-size:15px;color:#555;">Details on this page are based on the official notice as available on 24 December 2026. Please match dates, fee and eligibility with the <a href="https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-196-2026.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
-`;
-
-JOB_CONTENT["kerala-beat-forest-officer-2026"] = `
-<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
-<strong>By Ankush Jain</strong> | <time datetime="2026-12-24">Published: 24 December 2026</time>
-</div>
-
-<p style="font-size:20px;line-height:1.9;">Kerala PSC is filling <strong>9 posts of Beat Forest Officer</strong> that stayed empty in an earlier recruitment. These are NCA posts, which means "no candidate available". Each one is kept for one community in one district.</p>
-
-<p style="font-size:20px;line-height:1.9;">If your community and district are in the table below, only a few people can compete with you. If not, you cannot apply. The form closes on <strong>30 December 2026</strong>.</p>
-
-<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
-<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
-<tr><th>Organisation</th><td>Kerala Public Service Commission</td></tr>
-<tr><th>Department</th><td>Forest and Wildlife</td></tr>
-<tr><th>Category No.</th><td>215/2026 to 220/2026</td></tr>
-<tr><th>Total Posts</th><td>9</td></tr>
-<tr><th>Last Date</th><td><strong>30 December 2026</strong>, midnight</td></tr>
-<tr><th>Qualification</th><td>Plus Two or equal</td></tr>
-<tr><th>Age</th><td>19 to 37 years; SC and ST 19 to 39</td></tr>
-<tr><th>Fee</th><td>None</td></tr>
-<tr><th>Pay</th><td>Rs. 27,900 to Rs. 63,700</td></tr>
-</table>
-
-<h2 style="font-size:36px;margin-top:40px;">Find Your Community and District</h2>
-<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
-<tr><th>Category No.</th><th>Community</th><th>District and posts</th></tr>
-<tr><td>215/2026</td><td>Scheduled Caste</td><td>Kannur 1</td></tr>
-<tr><td>216/2026</td><td>Scheduled Tribe</td><td>Wayanad 1, Thiruvananthapuram 1</td></tr>
-<tr><td>217/2026</td><td>Muslim</td><td>Wayanad 2, Ernakulam 1, Kottayam 1</td></tr>
-<tr><td>218/2026</td><td>Hindu Nadar</td><td>Idukki 1</td></tr>
-<tr><td>219/2026</td><td>Ezhava, Billava, Thiyya</td><td>Thiruvananthapuram 1</td></tr>
-<tr><td>220/2026</td><td>Viswakarma</td><td>Palakkad 1</td></tr>
-</table>
-
-<p style="font-size:20px;line-height:1.9;">An application from any other community is rejected. A person who already works as Beat Forest Officer in any district cannot apply.</p>
-
-<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
-<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
-<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> Your community is in the table, you passed 12th, and you can run 2 km without stopping.</p>
-<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You are looking for desk work. A beat officer walks through the forest in all weather, often far from a town. The first year is spent at a forest training school.</p>
-</div>
-
-<h2 style="font-size:36px;margin-top:40px;">Age: Check Your Birth Date</h2>
-<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
-<tr><th>Group</th><th>You must be born between</th></tr>
-<tr><td>SC and ST</td><td>2 January 1987 to 1 January 2007</td></tr>
-<tr><td>Other communities in the table</td><td>2 January 1989 to 1 January 2007</td></tr>
-</table>
-
-<h2 style="font-size:36px;margin-top:40px;">Physical Standards</h2>
-<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
-<tr><th>Test</th><th>Men</th><th>Women</th></tr>
-<tr><td>Height</td><td>168 cm (SC and ST 160)</td><td>157 cm (SC and ST 150)</td></tr>
-<tr><td>Chest</td><td>81 cm with 5 cm expansion</td><td>Not measured</td></tr>
-<tr><td>Events to pass</td><td>5 of 8</td><td>5 of 9</td></tr>
-<tr><td>2 km run</td><td>13 minutes</td><td>15 minutes</td></tr>
-</table>
-
-<p style="font-size:20px;line-height:1.9;">Eyesight must be 6/6 in each eye without glasses. Normal colour vision and hearing are needed, and night blindness is not accepted. Differently abled candidates are not eligible.</p>
-
-<h2 style="font-size:36px;margin-top:40px;">A Four-Week Plan for the 2 km Run</h2>
-<p style="font-size:20px;line-height:1.9;">The run can end the chance of a good candidate. For men, 13 minutes means 6 minutes 30 seconds for each kilometre. For women, 15 minutes means 7 minutes 30 seconds. This is a slow run, not a race, and most healthy people can reach it with practice.</p>
-
-<ul style="font-size:18px;line-height:1.8;">
-<li><strong>Week 1:</strong> run 2 minutes, walk 1 minute, eight times. Four days.</li>
-<li><strong>Week 2:</strong> run 5 minutes, walk 1 minute, four times.</li>
-<li><strong>Week 3:</strong> run 2 km without a break. Do not look at the time.</li>
-<li><strong>Week 4:</strong> run 2 km with a watch. Start slowly and keep the speed even.</li>
-</ul>
-
-<p style="font-size:20px;line-height:1.9;">If you have a heart or breathing problem, or chest pain while running, see a doctor before you start.</p>
-
-<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
-<ol style="font-size:18px;line-height:1.8;">
-<li>Open <a href="https://www.keralapsc.gov.in" target="_blank" rel="nofollow noopener">keralapsc.gov.in</a> and complete One Time Registration, if you have not done it before.</li>
-<li>Log in to your profile, find Category No. 215 to 220/2026, the one for your community and click Apply Now.</li>
-<li>Check your name, date of birth, community and qualification first. The form cannot be changed after you submit it.</li>
-<li>Your profile photo must follow the PSC rules: your name and the date of the photo are printed at the bottom.</li>
-<li>Save a copy from "My applications". If a test is announced, you must confirm in your profile that you will write it. Without this your application is rejected.</li>
-</ol>
-
-<h2 style="font-size:36px;margin-top:40px;">Documents to Keep Ready</h2>
-<ul style="font-size:18px;line-height:1.8;">
-<li>Plus Two and SSLC certificates</li>
-<li>Community certificate; non-creamy-layer certificate for the OBC groups</li>
-<li>Aadhaar card</li>
-<li>Medical certificate from a government doctor, when PSC asks for it</li>
-</ul>
-
-<h2 style="font-size:36px;margin-top:40px;">Training and Probation</h2>
-<p style="font-size:20px;line-height:1.9;">Selected candidates get one year of training at a forest school. Probation is two years of service within three years.</p>
-
-<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
-<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
-<tr><th>Purpose</th><th>Link</th></tr>
-<tr><td>Apply Online</td><td><a href="https://www.keralapsc.gov.in" target="_blank" rel="nofollow noopener">Open Kerala PSC</a></td></tr>
-<tr><td>Official Notification</td><td><a href="https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-215-220-26.pdf" target="_blank" rel="nofollow noopener">Open Notice (PDF)</a></td></tr>
-<tr><td>Official Website</td><td><a href="https://www.keralapsc.gov.in" target="_blank" rel="nofollow noopener">keralapsc.gov.in</a></td></tr>
-</table>
-
-<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
-<h3 style="font-size:22px;">1. What does NCA mean?</h3>
-<p style="font-size:20px;line-height:1.9;">No Candidate Available. The post was reserved for a community, nobody was found, and it is now advertised again for the same community.</p>
-<h3 style="font-size:22px;">2. Can I apply for two districts?</h3>
-<p style="font-size:20px;line-height:1.9;">Each post belongs to one category number and community. Follow the instructions in the notice for choosing the district.</p>
-<h3 style="font-size:22px;">3. Can women apply?</h3>
-<p style="font-size:20px;line-height:1.9;">Yes. The notice gives separate standards for women.</p>
-<h3 style="font-size:22px;">4. Is there a fee?</h3>
-<p style="font-size:20px;line-height:1.9;">No.</p>
-
-<p style="font-size:15px;color:#555;">Details on this page are based on the official notice as available on 24 December 2026. Please match dates, fee and eligibility with the <a href="https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-215-220-26.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
-`;
 
 JOB_CONTENT["kerala-junior-chemist-221-2026"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
