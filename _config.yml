@@ -1,0 +1,7 @@
+# GitHub Pages: keep internal notes and packages off the public website (and out of Google)
+exclude:
+  - scripts/NEW-JOB.md
+  - node_modules
+  - vendor
+  - Gemfile
+  - Gemfile.lock
