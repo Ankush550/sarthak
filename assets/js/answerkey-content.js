@@ -327,10 +327,10 @@ ANSWER_KEY_CONTENT["answer-keys-december-2026"] = `
 <h2>Objections: Nearest Date First</h2>
 <table class="detail-table">
 <tr><th>Exam</th><th>Until</th><th>Fee for one question</th></tr>
-<tr><td><a href="https://msuniversity.ac.in/" target="_blank" rel="nofollow noopener">MSU Saharanpur Assistant Professor</a></td><td>31 December, 12 noon</td><td>None mentioned</td></tr>
 <tr><td><a href="https://cisfrectt.cisf.gov.in/login.php" target="_blank" rel="nofollow noopener">CISF ASI Paramedical, 24 posts</a></td><td>1 January, 11:59 AM</td><td>None mentioned</td></tr>
 <tr><td><a href="/answer-key/wbpsc-clerkship-part-1-answer-key-2026.html">WBPSC Clerkship Part I</a></td><td>1 January</td><td>Rs. 100, as reported</td></tr>
 <tr><td><a href="/answer-key/up-tgt-2026-answer-key.html">UP TGT 2026, Advt 07/2026</a></td><td>1 January, 11:59 PM</td><td>Rs. 100</td></tr>
+<tr><td><a href="https://psc.ap.gov.in/" target="_blank" rel="nofollow noopener">APPSC Assistant Professor, and Lecturer in RGUKT</a>, tests of 20 to 24 December</td><td>2 January, only online</td><td>None mentioned</td></tr>
 <tr><td><a href="/answer-key/cgssb-assistant-teacher-lsat26-answer-key.html">CGSSB Assistant Teacher (LSAT26)</a></td><td>4 January, 3 PM</td><td>Rs. 50</td></tr>
 <tr><td><a href="/answer-key/jtet-2026-answer-key.html">JTET 2026, Jharkhand</a></td><td>11 January, as reported</td><td>Not reported</td></tr>
 </table>

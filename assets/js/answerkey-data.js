@@ -83,7 +83,7 @@ const ANSWER_KEYS_DATA = [
     "releaseDateDisplay": "December 2026",
     "category": "Answer Key",
     "status": "released",
-    "description": "All objection dates in one table: UP TGT, CGSSB Assistant Teacher, WBPSC, MSU and JTET, and the keys of UGVCL, UPSSSC, SSC JHT and RAS.",
+    "description": "All objection dates in one table: UP TGT, CGSSB Assistant Teacher, WBPSC, APPSC and JTET, and the keys of UGVCL, UPSSSC, SSC JHT and RAS.",
     "datePosted": "2026-12-28",
     "isNew": true,
   },

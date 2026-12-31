@@ -1,5 +1,276 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
+JOB_CONTENT["ukpsc-review-officer-aro-74-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-31">Published: 31 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Uttarakhand has a new desk job for graduates of any subject, and it starts at Level 7 or Level 8. The state Public Service Commission wants <strong>74 Review Officers and Assistant Review Officers</strong>. Most of them, 63, will work in the state Secretariat.</p>
+
+<p style="font-size:20px;line-height:1.9;">The notice is dated 31 December 2026. The form and the fee both close on <strong>20 January 2027</strong>. We found no separate opening date, so look at the website of the commission today.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Where the 74 Posts Are</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>Secretariat</th><th>Revenue Council</th><th>UKPSC (ARO)</th></tr>
+<tr><td>Unreserved</td><td>21</td><td>1</td><td>6</td></tr>
+<tr><td>SC</td><td>24</td><td>0</td><td>1</td></tr>
+<tr><td>ST</td><td>2</td><td>0</td><td>0</td></tr>
+<tr><td>OBC</td><td>10</td><td>0</td><td>1</td></tr>
+<tr><td>EWS</td><td>6</td><td>1</td><td>1</td></tr>
+<tr><td>Total</td><td>63</td><td>2</td><td>9</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Three places for persons with disability are counted inside these numbers. For SC candidates of the state this is a rare list: 24 Secretariat posts, more than for the unreserved group. The reserved places and the age relaxation are for people of Uttarakhand.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Who Can Apply</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>A degree in any subject from a recognised university</li>
+<li>Hindi typing at 4,000 key depressions an hour</li>
+<li>Basic knowledge of computers</li>
+<li>21 to 42 years on <strong>1 July 2026</strong>: born between 2 July 1984 and 1 July 2005</li>
+<li>SC, ST and OBC of Uttarakhand get 5 years more, persons with disability 10 years more</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">English typing is only a plus: 8,000 key depressions an hour for Review Officer, 9,000 for the assistant post.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>You also need a link with Uttarakhand.</strong> The portals name a school education in the state or a card of a district employment office there. They do not agree if one of these is enough. Read this paragraph of the notice first if you live in another state, before you pay.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What Is 4,000 Key Depressions an Hour?</h2>
+
+<p style="font-size:20px;line-height:1.9;">It sounds like a lot, but it is about 67 keys a minute. In Hindi that is roughly 13 words, if you count five keys for a word. The typing test takes 10 minutes, so you press about 670 keys. Someone who has never typed Hindi can often get there with regular practice over a few weeks. Check in the notice which keyboard layout is used before you begin, because changing it later costs you all of that work.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Exam, Step by Step</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Paper</th><th>Marks</th><th>Time</th></tr>
+<tr><td>Prelims: general studies 100, aptitude 50</td><td>150</td><td>2 hours</td></tr>
+<tr><td>Main 1: general studies, objective</td><td>200</td><td>3 hours</td></tr>
+<tr><td>Main 2: Hindi composition</td><td>100</td><td>3 hours</td></tr>
+<tr><td>Main 3: three essays</td><td>100</td><td>3 hours</td></tr>
+<tr><td>Computer practical, pass mark 40</td><td>100</td><td>1 hour</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">A wrong answer in an objective paper costs a quarter of its marks. The computer paper only has to be passed. It does not lift your rank.</p>
+
+<p style="font-size:20px;line-height:1.9;">Now look at the main exam again: <strong>200 of its 400 marks are for writing in full sentences</strong>. Many people prepare for months with multiple choice sets and write their first essay in the exam hall. Write one essay a week from now on, with a limit of 600 words, and let somebody else read it.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Pay and Fee</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Pay</th></tr>
+<tr><td>Review Officer</td><td>Level 8, Rs. 47,600 to 1,51,100</td></tr>
+<tr><td>Assistant Review Officer</td><td>Level 7, Rs. 44,900 to 1,42,400</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">General and OBC candidates pay Rs. 166.36. SC, ST, EWS and persons with disability pay Rs. 76.36. Orphans who live in a state orphanage pay nothing.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open the website of the commission and go to the recruitment section.</li>
+<li>Find advertisement A-1/E-3/DR(RO/ARO)/2026 and read the part about Uttarakhand conditions.</li>
+<li>Register, fill in the form, and add photo, signature and papers.</li>
+<li>Pay by card, UPI or net banking by 20 January 2027 and save the receipt.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">Mistakes can be corrected from 25 January. One portal gives 3 February as the last day for it. The exam dates are not announced.</p>
+
+<p style="font-size:20px;line-height:1.9;">Engineers can look at the <a href="/jobs/ukpsc-assistant-engineer-junior-engineer-2027.html">487 AE and JE posts</a> of the same commission. That form closes one day earlier, on 19 January.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Notice</td><td><a href="https://psc.uk.gov.in/public/uploads/recruitment/818758625.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Form and website</td><td><a href="https://psc.uk.gov.in/" target="_blank" rel="nofollow noopener">psc.uk.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 31 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+
+JOB_CONTENT["durg-child-care-institutions-10-posts-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-31">Published: 31 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Government child care homes in Durg, Chhattisgarh, need <strong>10 people for seven kinds of work</strong>, from cook to counsellor. The lowest school level asked for is Class 8, the highest a degree with B.Ed.</p>
+
+<p style="font-size:20px;line-height:1.9;">This is a contract job under Mission Vatsalya, the child protection scheme. Your envelope has to <strong>arrive by 15 January 2027, 5 PM</strong>, by speed post. Nobody takes it at the door.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Find Your Post</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Posts</th><th>Pay</th></tr>
+<tr><td>Counsellor</td><td>2 (UR 1, OBC 1)</td><td>Rs. 23,170</td></tr>
+<tr><td>House Father</td><td>1 (ST)</td><td>Rs. 14,564</td></tr>
+<tr><td>Paramedical Staff</td><td>1 (UR)</td><td>Rs. 11,916</td></tr>
+<tr><td>Teacher</td><td>2 (UR 1, ST 1)</td><td>Rs. 10,000</td></tr>
+<tr><td>Art, Craft and Music Teacher</td><td>1 (ST)</td><td>Rs. 10,000</td></tr>
+<tr><td>PT Instructor and Yoga Trainer</td><td>2 (UR 1, ST 1)</td><td>Rs. 10,000</td></tr>
+<tr><td>Cook</td><td>1 (UR)</td><td>Rs. 9,930</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Five posts are unreserved, four are for ST and one is for OBC. There is no SC post in this list.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Every Post Asks for Experience</h2>
+
+<p style="font-size:20px;line-height:1.9;">Freshers have no chance here, not even as a cook. This is what you need:</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Cook:</strong> Class 8 and 3 years as a cook in a government, semi-government or well-known private institution</li>
+<li><strong>Art, Craft and Music:</strong> Class 12 and 1 year as a teacher of art, craft or music</li>
+<li><strong>PT and Yoga:</strong> Class 12, a degree or diploma in yoga or a BPEd, and 1 year in this work</li>
+<li><strong>Paramedical:</strong> ANM, MPW or a nursing certificate, and 2 years in a hospital</li>
+<li><strong>Teacher:</strong> degree, B.Ed and 1 year in a school or similar place</li>
+<li><strong>House Father:</strong> degree in sociology, social work, psychology or law, and 2 years in child care or protection</li>
+<li><strong>Counsellor:</strong> degree in social work, sociology, psychology, public health or counselling, or a PG diploma in counselling, and 1 year in work for women and children</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">You must be 21 to 35 years old on 1 January 2026. The rules of Chhattisgarh give some groups more, but never above 45. For most posts you also need to work with MS Office. For the cook this is not asked.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How Your Marks Are Counted</h2>
+
+<p style="font-size:20px;line-height:1.9;">There is no written exam. The office makes a list from your papers and then calls about 10 people for one post to an interview or a skill test.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Part</th><th>Most you can get</th></tr>
+<tr><td>70% of the percentage in your required exam</td><td>70</td></tr>
+<tr><td>Experience beyond the minimum</td><td>10</td></tr>
+<tr><td>Interview or skill test</td><td>20</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">An example with invented people. Sunita has 58% in her exam and long extra experience: 40.6 + 10 = 50.6. Ravi has 70% and only the experience that is required: 49 + 0 = 49. Sunita is ahead before the interview. So <strong>send a certificate for every year you worked</strong>, not only for the last job. A letter without dates helps nobody: ask for one that names the first and the last day.</p>
+
+<p style="font-size:20px;line-height:1.9;">If two people are equal, the older one goes first.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Send It the Right Way</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Use the form that is printed with the notice. Paste a photo on it and sign the photo.</li>
+<li>Add copies, each signed by you, of all certificates that the notice lists: school and college, experience, and the Chhattisgarh residence certificate.</li>
+<li>Write the name of the post on the envelope.</li>
+<li>Two posts? Then two forms in two envelopes.</li>
+<li>Send it by speed post to: Office of the District Programme Officer, Women and Child Development Department, Panch Building Parisar, Durg.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">Speed post needs a few days, and around New Year sometimes longer. Go to the post office by 8 January, keep the receipt and follow the number on the India Post website. If you work for the government now, add a no-objection letter. The portal found no application fee in the notice.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What the Contract Means</h2>
+
+<p style="font-size:20px;line-height:1.9;">The first contract runs for up to three years or until the scheme ends. It can be extended after a yearly review. Either side can end it with a notice of one month. It is not a permanent post and does not become one. A waiting list stays valid for one year, so a place can still come later.</p>
+
+<p style="font-size:20px;line-height:1.9;">Counsellors should think about one more thing: this is daily work with children who lived through hard times. Be ready to say in the interview what you did in such a case and whom you informed.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Notice and form</td><td><a href="https://cdn.s3waas.gov.in/s3851ddf5058cf22df63d3344ad89919cf/uploads/2026/12/17986178338480.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Website of the district</td><td><a href="https://durg.gov.in/" target="_blank" rel="nofollow noopener">durg.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 31 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+
+JOB_CONTENT["mcd-mata-gujri-hospital-resident-doctor-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-31">Published: 31 December 2026</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Doctors in and around Delhi can get a residency on one morning. Mata Gujri Hospital in Tilak Nagar, run by the Municipal Corporation of Delhi, has a walk-in interview for <strong>19 Senior Residents and 10 Junior Residents on Thursday, 14 January 2027</strong>.</p>
+
+<p style="font-size:20px;line-height:1.9;">Registration is open only from <strong>9:30 to 11:00 AM</strong>. After that the interviews run until 4 PM. There is no online form.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Senior Resident: Posts by Department</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Department</th><th>Posts</th><th>Groups</th></tr>
+<tr><td>Emergency Medicine</td><td>5</td><td>UR 2, SC 1, ST 1, EWS 1</td></tr>
+<tr><td>Medicine</td><td>4</td><td>UR 1, OBC 2, SC 1</td></tr>
+<tr><td>Obstetrics and Gynaecology</td><td>4</td><td>OBC 3, EWS 1</td></tr>
+<tr><td>Paediatrics</td><td>3</td><td>OBC 2, EWS 1</td></tr>
+<tr><td>Anaesthesia</td><td>2</td><td>OBC 1, ST 1</td></tr>
+<tr><td>Surgery</td><td>1</td><td>SC 1</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The post in Surgery is new. A correction of 29 December added it, so an older copy of the notice shows 18 posts and not 19.</p>
+
+<p style="font-size:20px;line-height:1.9;">The 10 Junior Resident posts are for OBC (6), SC (3) and EWS (1). <strong>There is no unreserved seat for Junior Residents.</strong> If you are in the general group with an MBBS only, read the next part before you travel.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Who Can Come</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Senior Resident:</strong> MBBS with a PG degree, DNB or PG diploma in the subject; up to 45 years</li>
+<li><strong>Senior Resident without PG:</strong> only three posts, one EWS in Emergency Medicine and one UR and one OBC in Medicine. You need 2 years in a hospital with 100 beds, 1 of them in the subject, and you are taken only if no PG doctor is available</li>
+<li><strong>Junior Resident:</strong> MBBS with the one-year internship finished not more than 2 years ago; up to 40 years</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">SC and ST get 5 years more, OBC 3 and persons with disability 10.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How Selection Works</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Senior Resident</th><th>Marks</th></tr>
+<tr><td>PG degree</td><td>20</td></tr>
+<tr><td>PG diploma</td><td>17</td></tr>
+<tr><td>No PG, with 2 years of experience</td><td>14</td></tr>
+<tr><td>Interview</td><td>up to 5</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">So a diploma holder with a perfect interview reaches 22. A doctor with a PG degree needs only 3 of 5 in the interview to beat that. For diploma holders it helps to look at the department where fewer people come, not at the one with the best name.</p>
+
+<p style="font-size:20px;line-height:1.9;">For Junior Residents the MBBS marks count for 85 and the interview for 15. With 60% in MBBS you bring 51 marks into the room. Doctors with a degree from abroad are counted by their FMGE marks, so take that result with you.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Fee: a Demand Draft, No Cash</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>Fee</th></tr>
+<tr><td>General, EWS, OBC</td><td>Rs. 1,000</td></tr>
+<tr><td>SC, ST</td><td>Rs. 500</td></tr>
+<tr><td>Persons with disability</td><td>Nil</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Make it out to "Commissioner, Municipal Corporation of Delhi", payable at Delhi. You hand it over at the interview and it does not come back. Banks need time for a draft, so get it by 12 January.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Your Folder for 14 January</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>The printed form from the notice, filled in. Another format is not accepted</li>
+<li>Demand draft</li>
+<li>Originals of your degrees, marksheets and internship certificate, and any council registration you have</li>
+<li>One set of copies, each signed by you</li>
+<li>Caste or EWS certificate, if you use one</li>
+<li>A no-objection letter, if you are employed now. Without it you are not let in</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">The place is the Administration Department, Block 11, near Tilak Nagar metro station, New Delhi 110018. Aim for 9 AM: the desk registers people for only 90 minutes.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Pay and Length</h2>
+
+<p style="font-size:20px;line-height:1.9;">Senior Residents are in Level 11 and Junior Residents in Level 10 of the pay matrix, with the usual allowances. The portal says that the notice prints no amount in rupees. A Senior Resident starts with 1 year, and a PG doctor can go up to 3. A Junior Resident gets 6 months, once more extended by 6. Time that you already spent as a resident in another government hospital counts too.</p>
+
+<p style="font-size:20px;line-height:1.9;">Not free on this day? PG doctors of a reserved group can also come on other Thursdays, as long as posts are empty. The MCD website is said to show the open seats every Monday.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Notice and form</td><td><a href="https://mcdonline.nic.in/portal/downloadFile/walk-in-interview_of_senior_resident_to_be_held_on_14.01.2027at_mata_gujri_hospital_(mcd)_261223043904124.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Correction of 29 December</td><td><a href="https://mcdonline.nic.in/portal/downloadFile/corrigendum_reg._walk-in-interview_of_senior_resident_to_be_held_on_14.01.2027at_mata_gujri_hospital_(mcd),_block-11,_tilak_nagar,_new_delhi_261230113709129.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Official website</td><td><a href="https://mcdonline.nic.in/" target="_blank" rel="nofollow noopener">mcdonline.nic.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 31 December 2026 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+
 JOB_CONTENT["ossc-junior-executive-assistant-128-2027"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-31">Published: 31 December 2026</time>

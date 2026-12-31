@@ -1256,9 +1256,8 @@ ADMIT_CARD_CONTENT["admit-cards-out-january-2027"] = `
 <tr><td><a href="/admit-card/cg-state-power-company-admit-card-2026.html">CG State Power Company, 1,501 posts</a></td><td>28 December to 15 January</td></tr>
 <tr><td><a href="/admit-card/ap-dsc-hall-ticket-2026.html">AP DSC, 2,721 teacher posts</a></td><td>Until 9 January</td></tr>
 <tr><td><a href="https://recruitment.crpf.gov.in/login" target="_blank" rel="nofollow noopener">CRPF Tradesman physical test, 9,183 posts</a></td><td>Until 13 January; day on your card</td></tr>
-<tr><td><a href="https://hprca.hp.gov.in/latest-notifications" target="_blank" rel="nofollow noopener">HPRCA Teacher: History</a></td><td>31 December</td></tr>
 <tr><td><a href="/admit-card/isro-ursc-technician-driver-admit-card-2026.html">ISRO URSC Technician-B and Driver</a></td><td>31 December</td></tr>
-<tr><td><a href="/admit-card/jk-bank-po-prelims-admit-card-2026.html">J&amp;K Bank PO, 343 posts</a></td><td>31 December, 4 and 5 January</td></tr>
+<tr><td><a href="/admit-card/jk-bank-po-prelims-admit-card-2026.html">J&amp;K Bank PO, 343 posts</a></td><td>First day was 31 December; next 4 and 5 January</td></tr>
 <tr><td><a href="/admit-card/rvunl-junior-assistant-admit-card-january-2027.html">RVUNL Junior Assistant, Rajasthan, 765 posts</a></td><td>1 January</td></tr>
 <tr><td><a href="/admit-card/haryana-police-constable-pst-admit-card-2027.html">Haryana Police Constable, men: physical screening</a></td><td>1 to 7 January, by registration number</td></tr>
 <tr><td><a href="/admit-card/rrb-ntpc-undergraduate-cbt-1-admit-card-2027.html">RRB NTPC Undergraduate, CEN 07/2026</a></td><td>2 to 11 January; card 4 days before</td></tr>
@@ -1288,12 +1287,11 @@ ADMIT_CARD_CONTENT["admit-cards-out-january-2027"] = `
 <li>Assam DLRS, written exam for LRA: <a href="https://dlrs.assam.gov.in/document-details/notification-downloading-admit-card-written-exam-post-lra" target="_blank" rel="nofollow noopener">dlrs.assam.gov.in</a></li>
 <li>Sainik School Chittorgarh, TGT Computer Science: <a href="https://sschittorgarh.edu.in/recruitments/" target="_blank" rel="nofollow noopener">sschittorgarh.edu.in</a></li>
 </ul>
-<h2>Five Things That Differ From Exam to Exam</h2>
+<h2>Four Things That Differ From Exam to Exam</h2>
 <ul>
 <li><strong>UPSC:</strong> the gate closes at 9:00 AM, half an hour before the start. One third is cut for a wrong answer.</li>
 <li><strong>J&amp;K Bank PO:</strong> 100 questions in 60 minutes, and each of the three sections has its own 20 minutes. You cannot carry time over.</li>
 <li><strong>CG State Power:</strong> three shifts a day. The gate closes 30 minutes before each shift. The plan by post is not final, so check your own card.</li>
-<li><strong>HPRCA:</strong> the download closes at 6 PM on the exam day. Save the PDF now.</li>
 <li><strong>CRPF Tradesman:</strong> the centre at 44th Bn SSB, Narkatiaganj was moved to the CRPF Group Centre, Mokamaghat, Patna. Your day and time stay the same.</li>
 </ul>
 <h2>Card Does Not Open?</h2>
