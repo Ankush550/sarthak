@@ -285,24 +285,6 @@ const ADMIT_CARDS_DATA = [
     "description": "RRB NTPC Graduate Level CBT 1 is on 23, 24, 28, 29, 30 and 31 December 2026. City slips are released in phases, and the admit card comes about four days before each exam date."
   },
   {
-    "id": "ibps-clerk-mains-admit-card-2026",
-    "title": "IBPS Clerk Mains Admit Card 2026 (CRP CSA XVI)",
-    "organization": "Institute of Banking Personnel Selection (IBPS)",
-    "image": "IBPS-Clerk-Mains-Admit-2026.jpg",
-    "postName": "Customer Service Associate (Clerk)",
-    "postType": "Admit Card",
-    "releaseDate": "2026-12-19",
-    "datePosted": "2026-12-23",
-    "releaseDateDisplay": "19 December 2026",
-    "examDate": "See your call letter page",
-    "officialWebsite": "https://www.ibps.in",
-    "admitCardLink": "https://www.ibps.in/index.php/clerical-cadre-xvi/",
-    "status": "Released",
-    "category": "Admit Card",
-    "isNew": true,
-    "description": "IBPS has released the mains call letter for CRP CSA XVI (Clerk). Candidates who cleared prelims can download it from ibps.in with their login details."
-  },
-  {
     "id": "ssc-chsl-tier-1-admit-card-2026",
     "title": "SSC CHSL Tier 1 Admit Card 2026",
     "organization": "Staff Selection Commission (SSC)",
