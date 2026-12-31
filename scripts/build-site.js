@@ -111,7 +111,10 @@ function detailPage(t, x) {
   const author = t === 'job' ? 'Ankush Jain' : 'Nitesh Jain', line = `<strong>Content by ${author}</strong>`;
   article = article.replace(/<strong>By (Ankush Jain|Nitesh Jain|SarthakYojana Editorial Team)<\/strong>/, line);
   if (!article.includes(line)) article = `<p class="guide-meta">${line}</p>\n${article}`;
-  const index = words(article) >= MIN_WORDS && !x.noindex; // "noindex": true keeps a list whose facts were not read in the official notice out of Google
+  // AdSense review (Ankush, 31 December 2026): a page with the "Please note: we could not open..." paragraph stays out of Google until its facts are checked
+  // with the official notice. Take the paragraph out after the check, and the page opens for Google by itself.
+  const unchecked = /<strong>Please note:<\/strong>\s*we could not open/i.test(raw);
+  const index = words(article) >= MIN_WORDS && !x.noindex && !unchecked; // "noindex": true keeps a list whose facts were not read in the official notice out of Google
   let desc = plain(x.seoDescription || x.description || x.shortDescription || x.title);
   if (desc.length > 158) desc = desc.slice(0, 155).replace(/\s+\S*$/, '') + '...';
   const org = x.organization || x.provider || '';
