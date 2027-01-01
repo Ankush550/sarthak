@@ -33,6 +33,7 @@
     {"text": "Formal clothes for the interview", "search": "formal shirt trousers office wear"}
   ],
   "interviewJobs": [
+    "aiims-bathinda-faculty-38-posts-2027",
     "grid-india-graduate-apprentice-2027",
     "durg-child-care-institutions-10-posts-2027",
     "mcd-mata-gujri-hospital-resident-doctor-2027",
@@ -356,6 +357,8 @@
     ],
     "nabfid-analyst-senior-analyst-2027": [{"text": "Reasoning and data interpretation", "search": "reasoning data analysis interpretation bank exam book"}, {"text": "Banking and finance knowledge", "search": "professional knowledge banking finance specialist officer book"}],
     "uksssc-iti-instructor-297-posts-2027": [{"text": "ITI instructor exam books", "search": "ITI instructor exam book trade theory"}, {"text": "Uttarakhand general knowledge", "search": "Uttarakhand general knowledge book"}],
-    "uksssc-library-clerk-deputy-librarian-2027": [{"text": "Library science objective questions", "search": "library and information science objective questions book"}, {"text": "Computer basics for exams", "search": "computer awareness book competitive exam"}]
+    "uksssc-library-clerk-deputy-librarian-2027": [{"text": "Library science objective questions", "search": "library and information science objective questions book"}, {"text": "Computer basics for exams", "search": "computer awareness book competitive exam"}],
+    "ibps-professor-deputy-manager-ai-2027": [{"text": "Reasoning and aptitude practice", "search": "reasoning quantitative aptitude bank exam practice book"}, {"text": "Machine learning with Python", "search": "machine learning with python book"}],
+    "mppsc-assistant-director-industrial-safety-2027": [{"text": "Factories Act, 1948", "search": "factories act 1948 bare act book"}, {"text": "Industrial safety basics", "search": "industrial safety engineering book"}]
   }
 }

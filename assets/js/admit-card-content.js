@@ -1272,6 +1272,7 @@ ADMIT_CARD_CONTENT["admit-cards-out-january-2027"] = `
 <tr><td><a href="/admit-card/upsc-principal-vice-principal-admit-card-2026.html">UPSC Principal and Vice Principal, 828 posts</a></td><td>9 January, 9:30 AM</td></tr>
 <tr><td><a href="https://cpri.res.in/index.php/en/career" target="_blank" rel="nofollow noopener">CPRI Assistant, Technician, MTS and more</a></td><td>9 or 10 January, not final. Only the city slip is out, no admit card yet</td></tr>
 <tr><td><a href="/admit-card/tnpsc-group-4-hall-ticket-2027.html">TNPSC Group IV, Tamil Nadu, 6,574 posts</a></td><td>10 January, 9:30 AM</td></tr>
+<tr><td><a href="https://grse.in/career/" target="_blank" rel="nofollow noopener">GRSE Journeyman and Driver, Kolkata, 58 posts</a></td><td>10 January, in Kolkata and Ranchi. The card is not out yet; it is planned for 4 January</td></tr>
 <tr><td><a href="https://iforms.mponline.gov.in/" target="_blank" rel="nofollow noopener">NHM Madhya Pradesh Staff Nurse, 301 contract posts</a></td><td>13 January</td></tr>
 <tr><td><a href="/admit-card/wbsetcl-je-linesman-admit-card-2027.html">WBSETCL, West Bengal: JE, Linesman and more, 202 posts</a></td><td>13 and 14 January</td></tr>
 </table>

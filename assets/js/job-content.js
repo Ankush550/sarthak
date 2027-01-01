@@ -1,5 +1,266 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
+JOB_CONTENT["aiims-bathinda-faculty-38-posts-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2027-01-01">Published: 1 January 2027</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">AIIMS Bathinda in Punjab is filling <strong>38 teaching posts for doctors</strong>. There are two last dates, and you need both: the online form closes on <strong>29 January 2027 at 11:59 PM</strong>, and the printed set must be in the office by <strong>2 February 2027 at 5 PM</strong>.</p>
+
+<p style="font-size:20px;line-height:1.9;">Only six of the 38 places are unreserved. So look at the tables first. They tell you in two minutes if there is a place for your subject and your group.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Assistant Professor: 19 Places</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Department</th><th>Group and places</th></tr>
+<tr><td>General Medicine</td><td>OBC 2</td></tr>
+<tr><td>Trauma Surgery</td><td>UR 1, EWS 1</td></tr>
+<tr><td>Anaesthesiology, Nuclear Medicine, Paediatric Surgery</td><td>UR 1 each</td></tr>
+<tr><td>Community Medicine, Endocrinology, General Surgery, Pulmonary Medicine, Surgical Oncology, Urology</td><td>OBC 1 each</td></tr>
+<tr><td>Emergency Medicine, Gastroenterology, Radiology, Surgical Gastroenterology</td><td>SC 1 each</td></tr>
+<tr><td>Cardiology, Nephrology</td><td>ST 1 each</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The Pulmonary Medicine and the Radiology place are meant for doctors with a disability.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Associate Professor: 16 Places</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Department</th><th>Group and places</th></tr>
+<tr><td>Gastroenterology</td><td>UR 1, OBC 1</td></tr>
+<tr><td>Emergency Medicine</td><td>UR 1</td></tr>
+<tr><td>Physiology</td><td>ST 2, one of them for a doctor with a disability</td></tr>
+<tr><td>Cardiology, ENT, General Surgery, Medical Oncology, Neurology, Pathology, Radiology, Surgical Oncology</td><td>OBC 1 each</td></tr>
+<tr><td>Dermatology</td><td>OBC 1, for a doctor with a disability</td></tr>
+<tr><td>Anatomy, Paediatrics</td><td>SC 1 each</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Additional Professor: 3 Places</h2>
+
+<p style="font-size:20px;line-height:1.9;">Obstetrics and Gynaecology (OBC), Physiology (OBC, for a doctor with a disability) and Nuclear Medicine (SC).</p>
+
+<h2 style="font-size:36px;margin-top:40px;">One Rank Higher Than You Think</h2>
+
+<p style="font-size:20px;line-height:1.9;">Two rules in this recruitment work together. A doctor of a lower rank may apply for a department that is listed only in a higher rank. And if nobody suitable is found for the higher post, it can be filled one rank lower, in the same group.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>An example:</strong> Dr. Meena belongs to the SC group and has just enough experience for Assistant Professor in Paediatrics. The Assistant Professor table has no Paediatrics. But there is one Associate Professor place in Paediatrics for SC, so she can still send a form. It is a chance, not a promise. She pays the fee of that form and does not get it back.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age, Fee and Pay</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Age up to</th><th>Basic pay a month</th></tr>
+<tr><td>Additional Professor</td><td>58</td><td>Rs. 1,48,200 to 2,11,400</td></tr>
+<tr><td>Associate Professor</td><td>50</td><td>Rs. 1,38,300 to 2,09,200</td></tr>
+<tr><td>Assistant Professor</td><td>50</td><td>Rs. 1,01,500 to 1,67,400</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">SC and ST get 5 years more, OBC 3, government servants 5. Everything is counted on 29 January 2027. Nobody gets extra years on an unreserved place. Allowances, and NPA where it applies, are added to the pay.</p>
+
+<p style="font-size:20px;line-height:1.9;">The fee is Rs. 2,360 for General, OBC and EWS, and Rs. 1,180 for SC and ST, tax included. Doctors with a benchmark disability pay nothing. Each post needs its own form, its own fee and its own envelope.</p>
+
+<p style="font-size:20px;line-height:1.9;">The degree and the years of experience for each post are in Annexure-A on the website of the institute. Read it before you pay.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Form, Then Envelope</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Fill in the Google Form that is linked in the official notice. It closes on 29 January.</li>
+<li>Download the application form from the website, type it in Word and print it.</li>
+<li>Pay the fee through SBI Collect and write the transaction number on the form.</li>
+<li>Add signed copies of your mark sheets, degrees, council registration, age proof, category paper and experience letters, and two photos.</li>
+<li>In a government job already? Add the no-objection certificate (NOC). Without it the form is not looked at.</li>
+<li>Write the post and the department on the envelope and send it by Speed Post or Registered Post, or hand it in: Recruitment Cell, Administrative Block, Medical College Building, AIIMS, Mandi Dabwali Road, Bathinda 151001.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">Do not wait for the last evening of the online form. Then only four days are left for the post.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Interview and the Time After</h2>
+
+<p style="font-size:20px;line-height:1.9;">The papers are checked and then you are called to an interview in Bathinda. There is no video call and no travel money. If very many doctors apply, a written test is possible. The date is not fixed.</p>
+
+<p style="font-size:20px;line-height:1.9;">The first two years are probation. Private practice is not allowed. You join within 30 days of the letter, so a doctor in the middle of a DM or M.Ch course can only join if the course is finished by then.</p>
+
+<p style="font-size:20px;line-height:1.9;">OBC and EWS papers must be issued between 1 April 2026 and 29 January 2027. Our guide explains <a href="/guide/obc-ncl-ews-certificate-antar.html">the difference between the OBC-NCL and the EWS certificate</a>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Notice</td><td><a href="https://aiimsbathinda.edu.in/images/Reqruitment/20261231014910.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Official website</td><td><a href="https://www.aiimsbathinda.edu.in" target="_blank" rel="nofollow noopener">aiimsbathinda.edu.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 1 January 2027 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+
+JOB_CONTENT["ibps-professor-deputy-manager-ai-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2027-01-01">Published: 1 January 2027</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">IBPS, the institute that runs the bank exams, is looking for two people for its own office in Mumbai: a <strong>Deputy Manager who builds AI applications</strong> and a <strong>Professor</strong> for the science of testing. The form is open from 1 January to <strong>14 January 2027</strong>.</p>
+
+<p style="font-size:20px;line-height:1.9;">These are permanent posts. But they sit at two ends of a career: for one you may be at most 30 years old, for the other you must be at least 47.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Two Posts Side by Side</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Point</th><th>Deputy Manager (AI)</th><th>Professor</th></tr>
+<tr><td>Degree</td><td>B.E. or B.Tech in Computer Science, AI, Data Science or ML; MCA; or M.Sc Computer Science</td><td>Ph.D. in psychology of work, educational or psychological measurement, and 55% in the PG degree</td></tr>
+<tr><td>Experience</td><td>3 years of AI or ML work with Python</td><td>12 years, 3 of them as Associate Professor or equal</td></tr>
+<tr><td>Age on 1 January 2027</td><td>23 to 30</td><td>47 to 55</td></tr>
+<tr><td>Born</td><td>2 January 1997 to 1 January 2004</td><td>2 January 1972 to 1 January 1980</td></tr>
+<tr><td>Basic pay a month</td><td>Rs. 44,900</td><td>Rs. 1,59,100</td></tr>
+<tr><td>All together at the start</td><td>About Rs. 92,525</td><td>About Rs. 3,18,799</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The portal counts one place for each post. It adds that the notice itself does not print the number. No extra years are reported for any group.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Check These Before You Pay Rs. 1,000</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Distance degrees do not count.</strong> The same is true for correspondence courses and open universities.</li>
+<li><strong>Your result must be out</strong> on or before 14 January 2027.</li>
+<li><strong>Experience starts after the degree.</strong> Training during college is not part of the three years.</li>
+<li><strong>54.99% is not 55%</strong> for the Professor post. Nothing is rounded up.</li>
+<li><strong>The fee is the same for everybody.</strong> Two posts mean two forms and two fees.</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;"><strong>An example:</strong> Arjun finished his B.Tech in June 2024 and has written Python models for a company since July 2024. On 14 January 2027 he has two and a half years. That is short of three, so he should save the Rs. 1,000. His colleague Divya started in January 2023 and has four years. She can apply, if her letters say that the work was AI or ML.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Exam for the Deputy Manager</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Part</th><th>Questions</th><th>Minutes</th></tr>
+<tr><td>Reasoning</td><td>40</td><td>35</td></tr>
+<tr><td>Quantitative Aptitude</td><td>40</td><td>35</td></tr>
+<tr><td>English</td><td>40</td><td>35</td></tr>
+<tr><td>General Awareness</td><td>40</td><td>15</td></tr>
+<tr><td>Professional Knowledge</td><td>40</td><td>30</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Each part carries 50 marks, and the whole paper takes 150 minutes. A wrong answer costs marks. Look at General Awareness: 40 questions in 15 minutes are about 22 seconds for each one. There is no time to think there, so you either know it or you go on.</p>
+
+<p style="font-size:20px;line-height:1.9;">After the exam come a skill test, group exercises and an interview. For the skill test, keep one small project ready that you can explain from the data to the finished tool. Language models, text analysis and generative AI are the fields that are named.</p>
+
+<p style="font-size:20px;line-height:1.9;">For the Professor we could not confirm which of these steps apply. Read that part of the notice. Everything is planned for January and February, but these months are not fixed.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Two Lakh Rupees if You Leave Early</h2>
+
+<p style="font-size:20px;line-height:1.9;">You sign a bond: three years of service, or Rs. 2 lakh. Put this against your plans. If you want to move abroad or start a master's degree next year, the bond is a real cost. People who live in Mumbai already are reported to be preferred, so say it in your resume if it is true for you.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open ibps.in and look for the advertisement IBPS/2026-27/07.</li>
+<li>Register with an email address that you read every day.</li>
+<li>Upload photo, signature, left thumb print and the declaration written by hand in English.</li>
+<li>Add your resume as a PDF, the 10th certificate and the papers for your degree and work.</li>
+<li>Read all of it again. After "Complete Registration" nothing can be changed.</li>
+<li>Pay Rs. 1,000 online and save the receipt. Do not post anything to IBPS.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">The photo is refused? Our guide shows <a href="/guide/photo-signature-size-kb-kaise-kare.html">how to bring photo and signature to the right size</a>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Notice</td><td><a href="https://www.ibps.in/wp-content/uploads/1.ADVERTISEMENT_FOR_PROFESSOR_AND_DM-AI_APPLICATION_DEVELOPER.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Form and website</td><td><a href="https://www.ibps.in" target="_blank" rel="nofollow noopener">ibps.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 1 January 2027 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+
+JOB_CONTENT["mppsc-assistant-director-industrial-safety-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2027-01-01">Published: 1 January 2027</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">This is a job for engineers who want to inspect factories and not work in one. The Madhya Pradesh Public Service Commission has six posts of <strong>Assistant Director, Industrial Health and Safety</strong>, also called Inspector of Factories. It is a gazetted Class II post in the Labour Department.</p>
+
+<p style="font-size:20px;line-height:1.9;">You cannot apply today. The form opens on <strong>15 April 2027</strong> and closes on <strong>14 May 2027</strong>. But one thing makes it worth knowing now: your degree only has to be complete by 14 May.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">All Dates</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>What</th><th>Date</th></tr>
+<tr><td>Advertisement 43/2026</td><td>31 December 2026</td></tr>
+<tr><td>Form opens</td><td>15 April 2027</td></tr>
+<tr><td>Corrections, Rs. 50 each time</td><td>20 April to 16 May 2027</td></tr>
+<tr><td>Last date</td><td>14 May 2027</td></tr>
+<tr><td>Late form, with a late fee of Rs. 3,000</td><td>15 to 21 May 2027</td></tr>
+<tr><td>Corrections for late forms</td><td>Until 23 May 2027</td></tr>
+<tr><td>Written exam</td><td>Not announced</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Who Can Apply</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>A degree in <strong>any branch</strong> of engineering or technology, from a recognised university</li>
+<li>At least 21 and not yet 40 years old on 1 January 2027</li>
+<li>No work experience is needed</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">People who live in Madhya Pradesh and belong to SC, ST or OBC, and women of the state, get 5 years more. With all relaxations the limit is 45. Candidates from other states can apply, but they get no extra years as SC, ST, OBC or women.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Final-year students:</strong> you are in the last semester of a B.Tech? Ask your college now when the final result comes. If the degree is complete by 14 May 2027, you can fill in the form. Paying the late fee does not give you more time for the degree.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Six Places</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>Posts</th></tr>
+<tr><td>Unreserved</td><td>3, one of them for a woman of Madhya Pradesh</td></tr>
+<tr><td>SC</td><td>1</td></tr>
+<tr><td>ST</td><td>1</td></tr>
+<tr><td>OBC</td><td>1</td></tr>
+<tr><td>EWS</td><td>0</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The number can still go down, because a case about these posts is open in the Supreme Court.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Under 500 Forms, No Written Exam</h2>
+
+<p style="font-size:20px;line-height:1.9;">This is the special point of this recruitment. Normally there is a written exam on an OMR sheet in Indore, Bhopal, Jabalpur or Gwalior, and wrong answers cost marks. After it up to three people for each place go to the interview, and the marks of both are added.</p>
+
+<p style="font-size:20px;line-height:1.9;">If <strong>fewer than 500 people</strong> apply, the Commission can leave the exam out and select by interview alone. Then the interview has 100 marks. You need at least 41 as an unreserved candidate and 31 in a reserved group, and up to 36 people can be called.</p>
+
+<p style="font-size:20px;line-height:1.9;">Nobody knows before May which of the two ways it will be. So prepare for both: read the Factories Act, 1948 and the basics of safety at machines, with chemicals and at heights. That is our suggestion and not a syllabus. It helps you in a written paper and in a talk.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Fee and Pay</h2>
+
+<p style="font-size:20px;line-height:1.9;">The fee is Rs. 250 for SC, ST, OBC (non-creamy layer), EWS and disabled candidates of Madhya Pradesh. Everybody else pays Rs. 500, also all candidates from other states. You pay by card, net banking or in cash at an MP Online kiosk.</p>
+
+<p style="font-size:20px;line-height:1.9;">The pay is given in the old way: Rs. 15,600 to 39,100 with a grade pay of Rs. 5,400. Our guide shows <a href="/guide/sarkari-naukri-in-hand-salary.html">how pay level and pay in hand fit together</a>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What to Do Until April</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>January: compare name, father's name and birthday on your 10th mark sheet with your Aadhaar card. The form must match the mark sheet.</li>
+<li>February: apply for the domicile and the caste certificate if you need them. Both must be dated 14 May 2027 or earlier.</li>
+<li>March: order missing mark sheets from the university.</li>
+<li>15 April: fill in the form, pay, and print the page that shows "Payment Done". A saved form without payment does not count.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">You want something in Madhya Pradesh sooner? The <a href="/jobs/mppsc-state-service-exam-2027.html">MPPSC State Service Examination</a> takes forms until 8 January and is open to graduates.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Notice</td><td><a href="https://mppsc.mp.gov.in/uploads/advertisement/Advt_Ass_Director_Industrial_Health_and_Safety_%28Inspector_of_Factories%29-_2027_Dated_31_12_2026.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Form and website</td><td><a href="https://mppsc.mp.gov.in/" target="_blank" rel="nofollow noopener">mppsc.mp.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 1 January 2027 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+
 JOB_CONTENT["lic-hfl-junior-assistant-2027"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2027-01-01">Published: 1 January 2027</time>
@@ -17560,7 +17821,7 @@ JOB_CONTENT["crpf-paramedical-staff-recruitment-2027"] = `
 
 <p style="font-size:20px;line-height:1.9;">CRPF has notified <strong>502 paramedical and hospital support posts</strong>. They range from Staff Nurse and Lab Technician to Ward Boy and Kitchen Service, so both 10th pass and diploma holders can find a post.</p>
 
-<p style="font-size:20px;line-height:1.9;">The form is <strong>not open yet</strong>. It starts on 1 January 2027 on rect.crpf.gov.in and closes on 30 January 2027. Use the time before that to collect your certificates and to practise the running test.</p>
+<p style="font-size:20px;line-height:1.9;">The form runs from <strong>1 to 30 January 2027</strong> on rect.crpf.gov.in. Put your certificates together first, fill it in well before the last weekend, and use the month to practise the running test.</p>
 
 <h2 style="font-size:36px;margin-top:40px;">Overview</h2>
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
@@ -17644,7 +17905,7 @@ JOB_CONTENT["crpf-paramedical-staff-recruitment-2027"] = `
 
 <h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
 <ol style="font-size:18px;line-height:1.8;">
-<li>On or after 1 January 2027, open rect.crpf.gov.in.</li>
+<li>Open rect.crpf.gov.in. The form is planned there from 1 January 2027.</li>
 <li>Register with your mobile number and email.</li>
 <li>Choose the one post for which you hold the exact qualification.</li>
 <li>Upload photo, signature and certificates.</li>
@@ -17685,7 +17946,7 @@ JOB_CONTENT["crpf-paramedical-staff-recruitment-2027"] = `
 <h2 style="font-size:36px;margin-top:40px;">Age Relaxation</h2>
 <p style="font-size:20px;line-height:1.9;">SC and ST candidates get five extra years and OBC candidates get three. UR and EWS candidates get none. For Kitchen Service and Steward the limit is 18 to 23 years, which is lower than many candidates expect. Staff Nurse and Radiographer (SI) go up to 30 years.</p>
 
-<h2 style="font-size:36px;margin-top:40px;">Use the Days Before 1 January</h2>
+<h2 style="font-size:36px;margin-top:40px;">Before You Fill in the Form</h2>
 <ul style="font-size:18px;line-height:1.8;">
 <li>Get your 10th certificate, caste certificate and course certificate scanned.</li>
 <li>Staff Nurse candidates should check that their council registration is still valid.</li>
@@ -18384,10 +18645,10 @@ JOB_CONTENT["up-police-si-confidential-asi-clerk-2026"] = `
 
 JOB_CONTENT["ed-legal-consultant-recruitment-2026"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
-<strong>By Ankush Jain</strong> | <time datetime="2026-12-23">Published: 23 December 2026</time>
+<strong>By Ankush Jain</strong> | <time datetime="2026-12-23">Published: 23 December 2026</time> | Updated: 1 January 2027
 </div>
 
-<p style="font-size:20px;line-height:1.9;">The Directorate of Enforcement wants <strong>124 Legal Consultants</strong> for its offices across India. The fee is a fixed <strong>Rs. 80,000 per month</strong>. The work relates to money laundering cases under PMLA.</p>
+<p style="font-size:20px;line-height:1.9;">The Directorate of Enforcement wants <strong>124 Legal Consultants</strong> for its offices across India. The fee is a fixed <strong>Rs. 80,000 per month</strong>. The work is about money laundering (PMLA) and foreign exchange (FEMA). The law on fugitive economic offenders and old cases under FERA are part of it too.</p>
 
 <p style="font-size:20px;line-height:1.9;">You need a law degree and at least three years at the Bar or in court with criminal and fiscal law matters. A Bar Association certificate has to support that experience.</p>
 
@@ -18395,20 +18656,24 @@ JOB_CONTENT["ed-legal-consultant-recruitment-2026"] = `
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
 <tr><th>Organisation</th><td>Directorate of Enforcement (ED)</td></tr>
 <tr><th>Total Posts</th><td>124</td></tr>
-<tr><th>Advertisement No.</th><td>Legal/PMLA/LCs MATTERS/HO/21/2026</td></tr>
+<tr><th>Advertisement No.</th><td>Legal / PMLA / LCs MATTERS / HO / 21 / 2026</td></tr>
 <tr><th>Start Date</th><td>21 December 2026</td></tr>
-<tr><th>Last Date</th><td><strong>20 January 2027 (30 days from publication)</strong></td></tr>
+<tr><th>Last Date</th><td><strong>20 January 2027, as counted by a job portal (see below)</strong></td></tr>
 <tr><th>Qualification</th><td>LLB + 3 Years Practice</td></tr>
 <tr><th>Age</th><td>Up to 35 Years</td></tr>
 <tr><th>Application Fee</th><td>Not mentioned in the notice</td></tr>
 <tr><th>Location</th><td>All India</td></tr>
-<tr><th>Official Website</th><td><a href="https://enforcementdirectorate.gov.in" target="_blank" rel="nofollow noopener">enforcementdirectorate.gov.in</a></td></tr>
+<tr><th>Official Website</th><td><a href="https://enforcementdirectorate.gov.in" target="_blank" rel="nofollow noopener">ED website</a></td></tr>
 </table>
+
+<h2 style="font-size:36px;margin-top:40px;">Why You Should Not Wait for 20 January</h2>
+<p style="font-size:20px;line-height:1.9;">The notice prints no calendar date. It only says that the application must come within 30 days after the notice was published on the website of the ED. A job portal counts from 21 December 2026 and gets 20 January 2027. We could not see the exact day of publication. So send both parts, the email and the Google Form, by the middle of January, and the question does not matter for you.</p>
+<p style="font-size:20px;line-height:1.9;">The number of 124 stands in the file name of the notice and in the lists of job portals. The text of the notice gives neither a total nor a list of posts by city.</p>
 
 <h2 style="font-size:36px;margin-top:40px;">Main Conditions</h2>
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
 <tr><th>Point</th><th>Detail</th></tr>
-<tr><td>Posts</td><td>124 (can change at final selection)</td></tr>
+<tr><td>Posts</td><td>124, as reported; can change</td></tr>
 <tr><td>Type</td><td>Short-term contract</td></tr>
 <tr><td>Notice period</td><td>One month, from either side</td></tr>
 <tr><td>Posting</td><td>Anywhere in India; name at least three stations</td></tr>
@@ -18451,13 +18716,24 @@ JOB_CONTENT["ed-legal-consultant-recruitment-2026"] = `
 <tr><th>Purpose</th><th>Link</th></tr>
 <tr><td>Apply Online</td><td><a href="https://enforcementdirectorate.gov.in" target="_blank" rel="nofollow noopener">Open Official Page</a></td></tr>
 <tr><td>Official Notification</td><td><a href="https://enforcementdirectorate.gov.in/media/vacancy-documents/da8b065c-15af-4e79-9b7e-2ea33787cdbd_Notice%20for%20hiring%20the%20additional%20124%20LCs.pdf" target="_blank" rel="nofollow noopener">Open PDF</a></td></tr>
-<tr><td>Official Website</td><td><a href="https://enforcementdirectorate.gov.in" target="_blank" rel="nofollow noopener">enforcementdirectorate.gov.in</a></td></tr>
+<tr><td>Official Website</td><td><a href="https://enforcementdirectorate.gov.in" target="_blank" rel="nofollow noopener">ED website</a></td></tr>
 </table>
+
+<h2 style="font-size:36px;margin-top:40px;">What a Consultant Does</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Supports the officers of the ED in their cases, as they ask</li>
+<li>Appears before the PMLA Adjudicating Authority, the appellate tribunals and other courts</li>
+<li>Briefs senior law officers, standing counsels and panel advocates</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">Before the first day you sign a contract with a confidentiality clause. Who breaks it can lose the contract and can be shut out from later work with the ED.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Count Your Experience in Months</h2>
+<p style="font-size:20px;line-height:1.9;">Proforma-A does not only ask how many years you have worked. It asks for the months in criminal and fiscal law, and again for the months in PMLA, FEMA, COFEPOSA and NDPS matters. <strong>An example:</strong> Neha has practised for 4 years, which is 48 months. About 40 of them were criminal and tax cases, and in 9 months she also worked on an NDPS trial. She writes 40 in the first field and 9 in the second. Go through your case diary before you fill this in, because you have to show the originals later.</p>
 
 <h2 style="font-size:36px;margin-top:40px;">Who Gets Extra Weight in Shortlisting</h2>
 <ul style="font-size:18px;line-height:1.8;">
 <li>An LLM with three years of experience</li>
-<li>Domicile in the states listed in the notice. These include Telangana, Tamil Nadu, Kerala, Karnataka, Andhra Pradesh, Jammu and Kashmir, and several North-Eastern states</li>
+<li>Domicile in the states listed in the notice. These include Telangana, Tamil Nadu, Kerala, Karnataka, Andhra Pradesh, Puducherry, Lakshadweep, Andaman and Nicobar, Jammu and Kashmir, Sikkim and the seven other North-Eastern states</li>
 <li>An LLB from your own place of domicile</li>
 </ul>
 <p style="font-size:20px;line-height:1.9;">This does not close the door for others. If you belong to one of these states, attach the domicile proof, because the claim is not counted without it.</p>
@@ -18485,8 +18761,8 @@ JOB_CONTENT["ed-legal-consultant-recruitment-2026"] = `
 <h2 style="font-size:36px;margin-top:40px;">Is the Contract Worth It?</h2>
 <p style="font-size:20px;line-height:1.9;">A fixed Rs. 80,000 a month is steady income for a young advocate, and the case exposure is rare. On the other side, either party can end the contract with one month of notice, and you may be posted far from your home court. Ask yourself how you will handle your running private cases before you accept.</p>
 
-<h2 style="font-size:36px;margin-top:40px;">Contact for Doubts</h2>
-<p style="font-size:20px;line-height:1.9;">Room No. 133, A-Block, Pravartan Bhawan, Dr. A.P.J. Abdul Kalam Road, New Delhi 110011. Phone: 011-23339144.</p>
+<h2 style="font-size:36px;margin-top:40px;">No Calls, Only Email</h2>
+<p style="font-size:20px;line-height:1.9;">The ED does not answer questions by phone or in person. Only people on the shortlist hear from the office, at the email address of their form. So check that address twice, and look into the spam folder from the end of January.</p>
 
 <h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
 <h3 style="font-size:22px;">1. Can a fresh law graduate apply?</h3>
@@ -18496,11 +18772,11 @@ JOB_CONTENT["ed-legal-consultant-recruitment-2026"] = `
 <h3 style="font-size:22px;">3. What is the monthly fee?</h3>
 <p style="font-size:20px;line-height:1.9;">A consolidated Rs. 80,000.</p>
 <h3 style="font-size:22px;">4. Is the age relaxed for SC and ST?</h3>
-<p style="font-size:20px;line-height:1.9;">The listing does not mention any relaxation. The limit is 35 years on the last date.</p>
+<p style="font-size:20px;line-height:1.9;">The notice names no relaxation for any group. You may not be older than 35 on the last date.</p>
 <h3 style="font-size:22px;">5. How will I know the interview date?</h3>
 <p style="font-size:20px;line-height:1.9;">Shortlisted candidates are informed by email.</p>
 
-<p style="font-size:15px;color:#555;">Details on this page are based on the recruitment notice and public listings available on 23 December 2026. Please match dates, fee and eligibility with the <a href="https://enforcementdirectorate.gov.in/media/vacancy-documents/da8b065c-15af-4e79-9b7e-2ea33787cdbd_Notice%20for%20hiring%20the%20additional%20124%20LCs.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
+<p style="font-size:15px;color:#555;">We read the official notice again on 1 January 2027. The number of posts, the advertisement number and the date of 20 January come from a job portal. Please match dates, fee and eligibility with the <a href="https://enforcementdirectorate.gov.in/media/vacancy-documents/da8b065c-15af-4e79-9b7e-2ea33787cdbd_Notice%20for%20hiring%20the%20additional%20124%20LCs.pdf" target="_blank" rel="nofollow noopener">official notification</a> before you apply.</p>
 `;
 
 JOB_CONTENT["indian-navy-10-2-btech-cadet-entry-july-2027"] = `

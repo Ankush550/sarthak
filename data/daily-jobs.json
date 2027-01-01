@@ -1,5 +1,87 @@
 [
  {
+  "id": "aiims-bathinda-faculty-2027",
+  "title": "AIIMS Bathinda Additional, Associate and Assistant Professor",
+  "org": "AIIMS Bathinda",
+  "posts": 38,
+  "need": "Medical PG degree and experience by post, see Annexure-A of the notice",
+  "level": "PG",
+  "state": "Punjab",
+  "last": "2027-01-29",
+  "age": "Up to 50 years, Additional Professor 58; SC and ST 5 years more, OBC 3",
+  "pay": "Rs 1,01,500 to 2,11,400 basic, by post",
+  "fee": "Rs 2,360; SC and ST Rs 1,180; disabled nil",
+  "apply": "Google Form in the notice until 29 January, 11:59 PM; printed form must arrive in Bathinda by 2 February, 5 PM",
+  "note": "Assistant Professor 19, Associate Professor 16, Additional Professor 3. Interview in Bathinda. We could not open the official notice ourselves. These details are as reported by a job portal, so match them with the notice before you apply.",
+  "link": "https://aiimsbathinda.edu.in/images/Reqruitment/20261231014910.pdf",
+  "fits": [
+   "med"
+  ],
+  "page": "/jobs/aiims-bathinda-faculty-38-posts-2027.html",
+  "added": "2027-01-01"
+ },
+ {
+  "id": "ibps-professor-dm-ai-2027",
+  "title": "IBPS Deputy Manager (AI) and Professor",
+  "org": "Institute of Banking Personnel Selection",
+  "posts": 2,
+  "need": "Deputy Manager: degree in Computer Science or AI, MCA or M.Sc CS with 3 years of AI work. Professor: Ph.D. and 12 years",
+  "level": "Graduate",
+  "state": "Maharashtra",
+  "last": "2027-01-14",
+  "age": "Deputy Manager 23 to 30 years; Professor 47 to 55, on 1 January 2027",
+  "pay": "About Rs 92,525 or Rs 3,18,799 a month at the start",
+  "fee": "Rs 1,000 for each post",
+  "apply": "Online at ibps.in until 14 January",
+  "note": "Advertisement IBPS/2026-27/07, permanent, Mumbai. Bond of Rs 2 lakh for three years. We could not open the official notice ourselves. These details are as reported by a job portal, so match them with the notice before you apply.",
+  "link": "https://www.ibps.in",
+  "fits": [
+   "be",
+   "pg"
+  ],
+  "page": "/jobs/ibps-professor-deputy-manager-ai-2027.html",
+  "added": "2027-01-01"
+ },
+ {
+  "id": "ibps-executive-secretary-hindi-officer-2027",
+  "title": "IBPS Executive Secretary and Chief Hindi Officer (former bank officers)",
+  "org": "Institute of Banking Personnel Selection",
+  "posts": 2,
+  "need": "Former officers of public sector banks, Chief Manager rank or above. Secretary: any degree; Hindi Officer: Master's degree with Hindi and English",
+  "level": "Graduate",
+  "state": "Maharashtra",
+  "last": "2027-01-14",
+  "age": "Secretary 45 to 61 years, Hindi Officer 56 to 61, on 1 January 2027",
+  "pay": "Rs 90,000 a month, fixed",
+  "fee": "No fee",
+  "apply": "Online at ibps.in until 14 January",
+  "note": "Advertisement IBPS/2026-27/08. Contract for 3 years in Mumbai, interview only. We could not open the official notice ourselves. These details are as reported by a job portal, so match them with the notice before you apply.",
+  "link": "https://www.ibps.in",
+  "added": "2027-01-01"
+ },
+ {
+  "id": "mppsc-inspector-of-factories-2027",
+  "title": "MPPSC Assistant Director Industrial Health and Safety (Inspector of Factories)",
+  "org": "Madhya Pradesh Public Service Commission",
+  "posts": 6,
+  "need": "Degree in any branch of engineering or technology by 14 May 2027",
+  "level": "Graduate",
+  "state": "Madhya Pradesh",
+  "opens": "2027-04-15",
+  "last": "2027-05-14",
+  "age": "21 to 40 years on 1 January 2027; SC, ST, OBC and women of Madhya Pradesh 5 years more",
+  "pay": "Rs 15,600 to 39,100 with grade pay 5,400",
+  "fee": "Rs 500; reserved groups of Madhya Pradesh Rs 250",
+  "apply": "Online at mppsc.mp.gov.in, 15 April to 14 May 2027; with a late fee until 21 May",
+  "note": "Advertisement 43/2026. Written exam and interview; only an interview if fewer than 500 people apply. We could not open the official notice ourselves. These details are as reported by a job portal, so match them with the notice before you apply.",
+  "link": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_Ass_Director_Industrial_Health_and_Safety_%28Inspector_of_Factories%29-_2027_Dated_31_12_2026.pdf",
+  "fits": [
+   "be"
+  ],
+  "page": "/jobs/mppsc-assistant-director-industrial-safety-2027.html",
+  "added": "2027-01-01"
+ },
+ {
   "id": "hssc-group-c-05-2027",
   "title": "HSSC Auditor, Clerk, Junior Coach and more (CET Phase 2)",
   "org": "Haryana Staff Selection Commission",
