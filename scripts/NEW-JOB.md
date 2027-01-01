@@ -75,3 +75,7 @@ He said: all the latest jobs of India, admit cards, answer keys and results must
 - `scripts/make-festival.py` makes the pictures (`assets/festivals/<id>.jpg`, simple English, no gods or real people drawn).
 - Eid and Bakrid depend on the moon: if the official holiday is moved, correct the date there.
 - In December add the dates of the next year from the central government holiday list, and a new "new-year" poster.
+
+## Thought of the day on the home page (Ankush, 2 January 2027)
+
+- `assets/js/quote.js` shows one line in Hindi and English with a small drawing above "Latest jobs". It changes by itself every midnight, India time, after 90 days it begins again. No run has to do anything. Do not remove `#dayQuote` or its `<script>` from `index.html`. This is the one place on the site where Hindi is wanted.
