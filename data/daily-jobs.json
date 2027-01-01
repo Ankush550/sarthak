@@ -1,5 +1,85 @@
 [
  {
+  "id": "cci-sriganganagar-temporary-mts-2026-12",
+  "title": "CCI Sriganganagar Temporary Multi-Tasking Staff",
+  "org": "The Cotton Corporation of India Limited",
+  "posts": 1,
+  "need": "12th pass, living in Sriganganagar city",
+  "level": "12th",
+  "state": "Rajasthan",
+  "last": "2027-01-19",
+  "age": "Up to 35 years on 1 January 2027; SC, ST +5, OBC +3",
+  "pay": "Rs 22,000 a month, all included",
+  "fee": "None mentioned",
+  "apply": "Walk-in on 19 January 2027, 11 AM to 4 PM, Kapas Bhawan, Jawahar Nagar, Sriganganagar, with the filled form",
+  "note": "Temporary work for up to 85 days. The notice gives no right to a permanent post.",
+  "link": "https://cotcorp.org.in/storage/recruitments-documents/recruitment_6b35ed61edf181798696289.pdf",
+  "added": "2027-01-01",
+  "page": "/jobs/cci-sriganganagar-multi-tasking-staff-2027.html"
+ },
+ {
+  "id": "gtbh-junior-resident-mbbs-2027-01",
+  "title": "GTB Hospital Junior Resident (MBBS)",
+  "org": "Guru Teg Bahadur Hospital, Delhi",
+  "posts": 39,
+  "need": "MBBS, internship completed on or after 12 January 2025",
+  "level": "Other",
+  "state": "Delhi",
+  "last": "2027-01-05",
+  "age": "General and EWS up to 30, OBC 33, SC and ST 35, PwD 40 years",
+  "pay": "Level 10, Rs 56,100 basic plus NPA and allowances",
+  "fee": "General and OBC Rs 500 by bank draft; SC, ST, EWS, PwD nil",
+  "apply": "Google Form linked in the notice until 5 January, 2 PM; interview on 12 January 2027, 10:30 AM",
+  "note": "Ad hoc for 44 days, can be extended to one year in all. We could not open the official notice ourselves. These details are as reported by a job portal, so match them with the notice before you apply.",
+  "link": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wgtb_37.pdf",
+  "fits": [
+   "med"
+  ],
+  "added": "2027-01-01",
+  "page": "/jobs/gtb-hospital-delhi-junior-resident-39-2027.html"
+ },
+ {
+  "id": "dhs-goa-walk-in-68-posts-2027-01",
+  "title": "DHS Goa Health Worker, ANM, Field Worker, Doctors",
+  "org": "Directorate of Health Services, Goa",
+  "posts": 68,
+  "need": "12th with health worker course or ANM; 10th with ITI; medical degrees; Konkani",
+  "level": "Other",
+  "state": "Goa",
+  "last": "2027-01-05",
+  "age": "Up to 45 years, specialist doctors up to 60",
+  "pay": "Rs 25,830 to Rs 1,20,000 a month by post",
+  "fee": "None mentioned",
+  "apply": "Walk-in at 9:30 AM: 4 January 2027, Field and Surveillance Worker 5 January; address in the notice",
+  "note": "Contract posts. 15 years of residence in Goa needed. We could not open the official notice ourselves. These details are as reported by a job portal, so match them with the notice before you apply.",
+  "link": "https://dhs.goa.gov.in/cms-gov-be/storage/app/public/uploads/newsNotices/XWsfw8WLr6PtSyMdOA16YSMym5rj4wvCAC9HDpGY.pdf",
+  "fits": [
+   "iti",
+   "med"
+  ],
+  "added": "2027-01-01",
+  "page": "/jobs/dhs-goa-walk-in-health-worker-doctor-68-2027.html"
+ },
+ {
+  "id": "rvskvv-gwalior-dean-professor-41-2026",
+  "title": "RVSKVV Gwalior Dean, Professor, Associate Professor, Senior Scientist",
+  "org": "Rajmata Vijayaraje Scindia Krishi Vishwa Vidyalaya, Gwalior",
+  "posts": 13,
+  "need": "Ph.D in the subject, Master's with 55%, 8 to 15 years of teaching or research",
+  "level": "PG",
+  "state": "Madhya Pradesh",
+  "opens": "2027-01-05",
+  "last": "2027-01-22",
+  "pay": "Level 14 (Dean, Professor), Level 13A (others)",
+  "apply": "Online at rvskvv.net or chayan.mponline.gov.in from 5 to 22 January 2027; no paper copy",
+  "note": "Advt 41. Dean 1, Professor 1, Associate Professor 8, Senior Scientist 3. People who applied under Advt 32, 34, 36, 38 or 40 need a new form. Age limit and fee are in the notice. We could not open the official notice ourselves. These details are as reported by a job portal, so match them with the notice before you apply.",
+  "link": "https://rvskvv.net/images/Vacancies/Advt%20No.%2041-%20Dean%20Prof%20%20Assoc.%20Prof.pdf",
+  "fits": [
+   "pg"
+  ],
+  "added": "2027-01-01"
+ },
+ {
   "id": "aiims-bathinda-faculty-2027",
   "title": "AIIMS Bathinda Additional, Associate and Assistant Professor",
   "org": "AIIMS Bathinda",

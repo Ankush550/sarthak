@@ -327,13 +327,15 @@ ANSWER_KEY_CONTENT["answer-keys-december-2026"] = `
 <h2>Objections: Nearest Date First</h2>
 <table class="detail-table">
 <tr><th>Exam</th><th>Until</th><th>Fee for one question</th></tr>
-<tr><td><a href="https://cisfrectt.cisf.gov.in/login.php" target="_blank" rel="nofollow noopener">CISF ASI Paramedical, 24 posts</a></td><td>1 January, 11:59 AM</td><td>None mentioned</td></tr>
 <tr><td><a href="/answer-key/wbpsc-clerkship-part-1-answer-key-2026.html">WBPSC Clerkship Part I</a></td><td>1 January</td><td>Rs. 100, as reported</td></tr>
 <tr><td><a href="/answer-key/up-tgt-2026-answer-key.html">UP TGT 2026, Advt 07/2026</a></td><td>1 January, 11:59 PM</td><td>Rs. 100</td></tr>
 <tr><td><a href="https://psc.ap.gov.in/" target="_blank" rel="nofollow noopener">APPSC Assistant Professor, and Lecturer in RGUKT</a>, tests of 20 to 24 December</td><td>2 January, only online</td><td>None mentioned</td></tr>
 <tr><td><a href="/answer-key/cgssb-assistant-teacher-lsat26-answer-key.html">CGSSB Assistant Teacher (LSAT26)</a></td><td>4 January, 3 PM</td><td>Rs. 50</td></tr>
+<tr><td><a href="https://hprca.hp.gov.in/" target="_blank" rel="nofollow noopener">HPRCA Teacher and Radiographer, Himachal</a>, tests of 25 and 26 December</td><td>4 January, 11:55 PM</td><td>On the portal</td></tr>
 <tr><td><a href="/answer-key/jtet-2026-answer-key.html">JTET 2026, Jharkhand</a></td><td>11 January, as reported</td><td>Not reported</td></tr>
 </table>
+<p><strong>HPRCA, Himachal Pradesh:</strong> the keys are for the Teacher posts in Political Science (26049), Physics (26052), Sanskrit (26055), Music (26057) and Fine Arts (26060), and for Radiographer (26061). Each post code has its own link and login, so open the one with your number.</p>
+<p><strong>Closed on 1 January at 11:59 AM:</strong> <a href="https://cisfrectt.cisf.gov.in/login.php" target="_blank" rel="nofollow noopener">CISF ASI Paramedical</a>.</p>
 <p><strong>Closed on 29 December:</strong> <a href="/answer-key/ugc-net-december-2026-answer-key.html">UGC NET December 2026</a> and <a href="/answer-key/supreme-court-junior-court-attendant-answer-key-2026.html">Supreme Court Junior Court Attendant</a>. Our pages show how to count your marks.</p>
 <p><strong>Closed on 30 December, 5 PM:</strong> <a href="/answer-key/htet-2026-answer-key.html">HTET 2026, Haryana</a>. The result comes next, then the final key.</p>
 <p><strong>Rajasthan, closed on 28 December:</strong> <a href="https://rssb.rajasthan.gov.in/answerkeys" target="_blank" rel="nofollow noopener">RSSB CET Senior Secondary (12th level)</a>, exam of 1 to 3 December. Online objections ended on 25 December, offline ones on 28 December. The final key is still to come. The board is reported to aim for the result by the end of January.</p>

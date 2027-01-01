@@ -1,5 +1,201 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
+JOB_CONTENT["cci-sriganganagar-multi-tasking-staff-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2027-01-01">Published: 1 January 2027</time>
+</div>
+<p style="font-size:20px;line-height:1.9;">You live in Sriganganagar, you have passed class 12 and you need work for the next months? The Cotton Corporation of India (CCI) wants <strong>one Temporary Multi-Tasking Staff</strong> for its branch office in the city. There is no online form and no written test in the notice, only a walk-in interview on <strong>Tuesday, 19 January 2027, from 11 AM to 4 PM</strong>.</p>
+<p style="font-size:20px;line-height:1.9;">CCI is a company of the Government of India that buys and sells cotton. Please read one line first: this work ends after <strong>85 days at most</strong>. It is honest short-term income, not a way into a permanent post.</p>
+<h2 style="font-size:36px;margin-top:40px;">The Job in Short</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Point</th><th>Detail</th></tr>
+<tr><td>Post</td><td>Temporary Multi-Tasking Staff (MTS)</td></tr>
+<tr><td>Number</td><td>1. CCI can change the number without notice</td></tr>
+<tr><td>Pay</td><td>Rs. 22,000 a month, everything included, before legal deductions</td></tr>
+<tr><td>Length</td><td>Up to 85 days</td></tr>
+<tr><td>Place</td><td>CCI Branch Office, Sriganganagar</td></tr>
+<tr><td>Selection</td><td>Walk-in interview</td></tr>
+<tr><td>Date of the notice</td><td>29 December 2026</td></tr>
+</table>
+<h2 style="font-size:36px;margin-top:40px;">Three Conditions Decide</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li><strong>Class 12 passed.</strong> No subject and no minimum marks are named.</li>
+<li><strong>You live in Sriganganagar city.</strong> The notice asks for people residing in the city itself. Somebody from Suratgarh or Padampur who only plans to move does not fit this line.</li>
+<li><strong>Not older than 35 years on 1 January 2027.</strong> SC and ST may be up to 40, OBC (non-creamy layer) up to 38.</li>
+</ol>
+<p style="font-size:20px;line-height:1.9;">Here is the age rule with real dates. If you turned 35 on 1 January 2027 or a little before, and your next birthday is still to come, ask the office whether you count, because the notice only says "maximum 35 years". A general candidate who is already 36 is out. An OBC candidate of 37 and an ST candidate of 39 can come, with the right certificate.</p>
+<p style="font-size:20px;line-height:1.9;">Experience is not asked for. If you have worked in an office, a shop or a warehouse, still take the letter with you, as it gives you something to talk about.</p>
+<h2 style="font-size:36px;margin-top:40px;">What You Would Do All Day</h2>
+<p style="font-size:20px;line-height:1.9;">The title sounds like an office job, but the list of duties in the notice is mostly practical work:</p>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Carry files, papers, cotton samples and bags inside the building</li>
+<li>Help in the section where cotton samples are tested</li>
+<li>Make photocopies and scans, and keep records in order</li>
+<li>Take letters and samples to the post office or courier, and fetch papers from the bank</li>
+<li>Open and close the office, dust furniture and computers, clean the rooms</li>
+<li>Watchman duty, also at night, when it is needed</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">So think about two things before you go: can you lift bags, and is a night duty possible for you and your family? CCI may change the tasks at any time, and a question about this is likely in the interview.</p>
+<h2 style="font-size:36px;margin-top:40px;">How Much Money Is It Really?</h2>
+<p style="font-size:20px;line-height:1.9;">Rs. 22,000 is for a full month. For the whole 85 days it comes to roughly <strong>Rs. 62,000</strong> before deductions (22,000 divided by 30, times 85). If you started on 20 January, day 85 would be 14 April 2027. That is our own calculation; the notice gives no starting day.</p>
+<p style="font-size:20px;line-height:1.9;">CCI can also end the work earlier, without giving a reason, or take you again for another period. Nothing of this gives you a right to a permanent job. If you are preparing for the <a href="/jobs/rrb-group-d-cen-10-2026-level-1.html">Railway Group D exam</a> or another big test, such a short job can pay for books and travel. If you already have steady work, do not leave it for this.</p>
+<h2 style="font-size:36px;margin-top:40px;">Get the Form Ready Before the 19th</h2>
+<p style="font-size:20px;line-height:1.9;">The form is printed inside the notice. Fill it in at home, in capital letters where it asks for them, and paste your photo. These fields cost people the most time:</p>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Your full name begins with the <strong>surname</strong></li>
+<li>Aadhaar and PAN number, with a copy of each. No PAN yet? Apply for it now</li>
+<li>Marks of class 10 and 12 in per cent, with month and year of passing</li>
+<li>UAN, the number of your provident fund account, if you ever had one</li>
+<li>Questions about arrests, court cases and exam bans. Answer them truthfully: a false statement cancels everything, and the police check comes before you join</li>
+</ul>
+<h2 style="font-size:36px;margin-top:40px;">Your File for the Interview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Paper</th><th>Who needs it</th></tr>
+<tr><td>Filled form with photo</td><td>Everybody</td></tr>
+<tr><td>Originals and one set of copies signed by you</td><td>Everybody</td></tr>
+<tr><td>Identity proof and address proof</td><td>Everybody; the address should be in Sriganganagar</td></tr>
+<tr><td>Proof of the date of birth, marksheets and certificate</td><td>Everybody</td></tr>
+<tr><td>Caste certificate</td><td>SC, ST and OBC</td></tr>
+<tr><td>OBC non-creamy layer certificate and the declaration, Annexure-I</td><td>OBC</td></tr>
+<tr><td>Medical Board certificate, 40% or more</td><td>Persons with disability</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">OBC candidates should look at the date on the certificate today. It must be valid on the day of the advertisement, or issued on or after <strong>1 June 2026</strong>. If yours is older, go to the office that issues it this week.</p>
+<h2 style="font-size:36px;margin-top:40px;">Where to Go</h2>
+<p style="font-size:20px;line-height:1.9;">Kapas Bhawan, 158-185, District Centre, Jawahar Nagar, Sriganganagar 335001. You may report until 4 PM, but come near 11 AM: the office can shorten the list of people it calls in, and a missing copy is easier to get before lunch. You pay your own travel. For questions the notice prints the phone number 0154-2463377.</p>
+<h2 style="font-size:36px;margin-top:40px;">Questions People Ask</h2>
+<p style="font-size:20px;line-height:1.9;"><strong>Is there a fee?</strong> The notice does not ask for one. Do not pay anybody who promises you this post; using influence leads to disqualification.</p>
+<p style="font-size:20px;line-height:1.9;"><strong>Can I send the form by post?</strong> The notice describes a walk-in. Bring it yourself on 19 January.</p>
+<p style="font-size:20px;line-height:1.9;"><strong>Can women apply?</strong> Nothing in the notice limits the post to men. Ask about the night duty.</p>
+<p style="font-size:20px;line-height:1.9;"><strong>I do not live in the city. What else is there?</strong> See our list of <a href="/pages/rajasthan-govt-jobs.html">open government jobs in Rajasthan</a>.</p>
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Notice with the form</td><td><a href="https://cotcorp.org.in/storage/recruitments-documents/recruitment_6b35ed61edf181798696289.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Website of CCI</td><td><a href="https://cotcorp.org.in/" target="_blank" rel="nofollow noopener">cotcorp.org.in</a></td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;"><em>Source: notice of the CCI Branch Office, Sriganganagar, of 29 December 2026, read on 1 January 2027. The official notice is final.</em></p>
+`;
+JOB_CONTENT["gtb-hospital-delhi-junior-resident-39-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2027-01-01">Published: 1 January 2027</time>
+</div>
+<p style="font-size:20px;line-height:1.9;">GTB Hospital in Dilshad Garden, one of the big hospitals of the Delhi government, is calling <strong>39 Junior Residents with an MBBS</strong>. The time is very short: the online form closes on <strong>Tuesday, 5 January 2027, at 2 PM</strong>. The interview follows one week later, on 12 January.</p>
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+<h2 style="font-size:36px;margin-top:40px;">First Check Your Internship Date</h2>
+<p style="font-size:20px;line-height:1.9;">This is the line that sends most people home. If you finished your internship <strong>before 12 January 2025</strong>, you are not eligible. The hospital counts two years back from the interview.</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Internship completed</th><th>Can you apply?</th></tr>
+<tr><td>December 2024</td><td>No</td></tr>
+<tr><td>11 January 2025</td><td>No</td></tr>
+<tr><td>March 2025</td><td>Yes</td></tr>
+<tr><td>Any day in 2026</td><td>Yes</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">You also need an MBBS recognised by the National Medical Commission, Indian citizenship, and registration with the <strong>Delhi Medical Council</strong>. If you are registered in another state, apply in Delhi now. The receipt of that application is enough for the interview; the certificate itself is needed when you join.</p>
+<h2 style="font-size:36px;margin-top:40px;">Age on 12 January 2027</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>Up to</th></tr>
+<tr><td>General, EWS</td><td>30 years</td></tr>
+<tr><td>OBC</td><td>33 years</td></tr>
+<tr><td>SC, ST</td><td>35 years</td></tr>
+<tr><td>Persons with disability</td><td>40 years</td></tr>
+</table>
+<h2 style="font-size:36px;margin-top:40px;">44 Days at a Time</h2>
+<p style="font-size:20px;line-height:1.9;">The posts are ad hoc. The first term is only 44 days. On a written request it can be extended by 44 days again, and the limit is <strong>one year in all</strong>. Earlier work as a Junior Resident in a government hospital counts towards that year. If you have done seven months elsewhere, about five months are left for you here.</p>
+<p style="font-size:20px;line-height:1.9;">The work can also stop earlier, when the regular Junior Residents join. So this fits a doctor who is between the internship and NEET PG, and who wants ward experience and a salary in the meantime. It does not fit somebody who has to plan a whole year.</p>
+<p style="font-size:20px;line-height:1.9;">The pay is good for such a short job: <strong>Level 10, Rs. 56,100 basic</strong>, with non-practising allowance and the other allowances on top. The number of 39 posts can go up or down, and no split by group is reported.</p>
+<h2 style="font-size:36px;margin-top:40px;">What to Do on Which Day</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Day</th><th>Your task</th></tr>
+<tr><td>1 to 3 January</td><td>Read the notice, scan your papers, fill in the Google Form that is linked there</td></tr>
+<tr><td>By 5 January, 2 PM</td><td>Form sent. The link stops working at that minute</td></tr>
+<tr><td>By 9 January</td><td>Bank draft made, if you have to pay. Banks are slow on the last day</td></tr>
+<tr><td>12 January, 10:30 AM</td><td>Interview with originals and the signed copy of your form</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">Save a PDF or a screenshot of your answers before you press the last button, because you have to bring a <strong>signed copy of the form</strong>. If many doctors come, the interviews go on the next working day, and you hear about it by email. Use an address that you read every day.</p>
+<h2 style="font-size:36px;margin-top:40px;">Fee</h2>
+<p style="font-size:20px;line-height:1.9;">General and OBC candidates pay <strong>Rs. 500</strong> by bank draft in favour of "PAO-VIII GNCT of Delhi", payable at New Delhi. SC, ST, EWS and persons with disability pay nothing. The money is not returned.</p>
+<h2 style="font-size:36px;margin-top:40px;">Papers for the Interview</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Signed copy of the Google Form</li>
+<li>Bank draft in original, if it applies to you</li>
+<li>MBBS degree, marksheets and internship certificate</li>
+<li>Delhi Medical Council registration, or the receipt</li>
+<li>OBC: a certificate of <strong>Delhi</strong> and the non-creamy layer certificate for 2026-27</li>
+<li>EWS: income and asset certificate for 2026-27; SC and ST: caste certificate</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">The place is the Advance Skill Lab, Room 372, third floor of the Administrative Block. Selection is by merit in the interview. Revise common emergencies, as this is what a new resident meets first. Travel costs are not paid.</p>
+<p style="font-size:20px;line-height:1.9;">Cannot make it by Tuesday? The MCD hospital in Tilak Nagar has a <a href="/jobs/mcd-mata-gujri-hospital-resident-doctor-2027.html">walk-in on 14 January</a>, but its Junior Resident seats are only for OBC, SC and EWS.</p>
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Notice with the form link</td><td><a href="https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wgtb_37.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Health Department, Delhi</td><td><a href="https://health.delhi.gov.in/" target="_blank" rel="nofollow noopener">health.delhi.gov.in</a></td></tr>
+<tr><td>GTB Hospital</td><td><a href="https://gtbh.delhi.gov.in/" target="_blank" rel="nofollow noopener">gtbh.delhi.gov.in</a></td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 1 January 2027 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+JOB_CONTENT["dhs-goa-walk-in-health-worker-doctor-68-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2027-01-01">Published: 1 January 2027</time>
+</div>
+<p style="font-size:20px;line-height:1.9;">Goa needs health workers at once. The Directorate of Health Services fills <strong>68 contract posts</strong> by walk-in interview on <strong>Monday, 4 January, and Tuesday, 5 January 2027</strong>. 50 of them are for Multi Purpose Health Workers and ANMs.</p>
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+<h2 style="font-size:36px;margin-top:40px;">Can You Go? Two Rules for Everybody</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>You need a certificate that shows <strong>15 years of residence in Goa</strong>.</li>
+<li>You must know <strong>Konkani</strong>. Marathi is an advantage.</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">So for most readers outside Goa the answer is no, and a journey for this interview would be wasted money. If you live in Goa and the certificate is missing, ask at your Mamlatdar office whether it can still be made in time.</p>
+<h2 style="font-size:36px;margin-top:40px;">Which Day Is Yours</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Posts</th><th>Pay</th><th>Day</th></tr>
+<tr><td>Health Worker (Male)</td><td>35</td><td>Rs. 26,200</td><td>4 Jan</td></tr>
+<tr><td>Health Worker (Female), ANM</td><td>15</td><td>Rs. 26,200</td><td>4 Jan</td></tr>
+<tr><td>Clinical Psychologist</td><td>2</td><td>Rs. 44,550</td><td>4 Jan</td></tr>
+<tr><td>Ayurvedic Physician</td><td>1</td><td>Rs. 65,000</td><td>4 Jan</td></tr>
+<tr><td>Homeopathic Physician</td><td>1</td><td>Rs. 65,000</td><td>4 Jan</td></tr>
+<tr><td>Specialist doctors</td><td>5</td><td>Rs. 1,20,000</td><td>4 Jan</td></tr>
+<tr><td>Prosthodontist</td><td>1</td><td>Rs. 5,000 a visit</td><td>4 Jan</td></tr>
+<tr><td>Field Worker</td><td>5</td><td>Rs. 25,830</td><td>5 Jan</td></tr>
+<tr><td>Surveillance Worker</td><td>3</td><td>Rs. 25,830</td><td>5 Jan</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">The five specialists are one each: surgeon, anaesthetist, physician, psychiatrist and gynaecologist. The Prosthodontist comes once a week and is paid for each visit.</p>
+<h2 style="font-size:36px;margin-top:40px;">Qualification</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Health Worker and ANM:</strong> class 12 or an AICTE diploma, and the 18-month health worker course. For women a two-year ANM course is fine too</li>
+<li><strong>Field and Surveillance Worker:</strong> class 10 with an ITI course in a suitable trade</li>
+<li><strong>Clinical Psychologist:</strong> Master's degree in Clinical Psychology with training in psychometric testing</li>
+<li><strong>Ayurveda and Homeopathy:</strong> degree, registration and three years of experience</li>
+<li><strong>Specialists:</strong> MBBS with a PG degree in the subject</li>
+<li><strong>Prosthodontist:</strong> MDS and Dental Council registration</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">The age limit is 45 years, and 60 for the five specialists. No extra years for any group are reported.</p>
+<h2 style="font-size:36px;margin-top:40px;">Be There at 9:30 AM</h2>
+<p style="font-size:20px;line-height:1.9;">Reporting time is 9:30 AM. The notice also has a closing time, reported as "10.00 am/2.30 pm". The portal does not explain which posts belong to the afternoon. Do not bet on it: whoever stands at the door at 9:30 is safe in both cases.</p>
+<p style="font-size:20px;line-height:1.9;"><strong>The address of the interview is not on this page.</strong> The portal does not give it, and we do not want to guess. It stands in the official PDF below. Panaji and Bambolim are named only as places of work.</p>
+<h2 style="font-size:36px;margin-top:40px;">What to Put in Your Bag</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Paper</th><th>For whom</th></tr>
+<tr><td>Application form, filled in</td><td>All</td></tr>
+<tr><td>Birth certificate, signed copy</td><td>All</td></tr>
+<tr><td>Marksheets and certificates, originals and copies</td><td>All</td></tr>
+<tr><td>15-year residence certificate</td><td>All</td></tr>
+<tr><td>Valid employment card</td><td>Psychologist, Health Worker, ANM, Field and Surveillance Worker</td></tr>
+<tr><td>Internship certificate and Goa Medical Council registration</td><td>Doctors</td></tr>
+<tr><td>Experience certificate</td><td>Where experience is asked for</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">The <strong>employment card</strong> is the paper that people forget, because private jobs never ask for it. Look at its date before the weekend. An expired card has to be renewed at the employment exchange, and the weekend lies between now and Monday.</p>
+<h2 style="font-size:36px;margin-top:40px;">Contract, Not Permanent</h2>
+<p style="font-size:20px;line-height:1.9;">All posts are on contract. Health Workers and ANMs are taken for <strong>one year</strong>; at Rs. 26,200 a month that is Rs. 3,14,400 before deductions. No fee is mentioned, and travel is not paid. First the papers are checked, and only then comes the interview. Somebody with an incomplete file may not get to the second step.</p>
+<p style="font-size:20px;line-height:1.9;">With 35 places, male health workers have the best chance in numbers. An ANM with both the two-year course and experience should show the experience letter first, even if nobody asks for it. More work in the state is in our page on <a href="/jobs/goa-samagra-shiksha-contract-teacher-2027.html">contract teachers in Goa</a>, open until 8 January.</p>
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Notice with the address</td><td><a href="https://dhs.goa.gov.in/cms-gov-be/storage/app/public/uploads/newsNotices/XWsfw8WLr6PtSyMdOA16YSMym5rj4wvCAC9HDpGY.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Directorate of Health Services</td><td><a href="https://dhs.goa.gov.in/" target="_blank" rel="nofollow noopener">dhs.goa.gov.in</a></td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 1 January 2027 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
 JOB_CONTENT["aiims-bathinda-faculty-38-posts-2027"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2027-01-01">Published: 1 January 2027</time>
