@@ -1,5 +1,773 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
+JOB_CONTENT["lic-hfl-junior-assistant-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2027-01-01">Published: 1 January 2027</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Did you plan to fill in this form next week? Then it will be too late. LIC Housing Finance has pulled its last date forward, from 10 January to <strong>4 January 2027</strong>. The company gives the large number of applications as the reason, and says that it will take no form after that day.</p>
+
+<p style="font-size:20px;line-height:1.9;">There are <strong>16 posts of Junior Assistant</strong> in 14 cities. We read the notice of 23 December 2026 and the correction of 30 December. Here is what you need for a decision today.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Is Your City on the List?</h2>
+
+<p style="font-size:20px;line-height:1.9;">The company fills these posts city by city, with its own merit list. This is the whole list:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>State</th><th>City and posts</th></tr>
+<tr><td>Maharashtra</td><td>Pune-Pimpri-Chinchwad 3, Amravati 1</td></tr>
+<tr><td>Uttar Pradesh</td><td>Gorakhpur 1, Jhansi 1, Mathura 1</td></tr>
+<tr><td>Uttarakhand</td><td>Haldwani 1, Haridwar 1, Udham Singh Nagar 1</td></tr>
+<tr><td>Rajasthan</td><td>Jaipur 1</td></tr>
+<tr><td>Haryana</td><td>Sirsa 1</td></tr>
+<tr><td>West Bengal</td><td>Kolkata-Howrah-Chinsurah 1</td></tr>
+<tr><td>Tamil Nadu</td><td>Madurai 1</td></tr>
+<tr><td>Karnataka</td><td>Tumakuru 1</td></tr>
+<tr><td>Andhra Pradesh</td><td>Rajahmundry 1</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Only the Pune area has more than one place. In every other city one person will be taken. If you live in Delhi, Bihar, Gujarat or Madhya Pradesh, there is no post in your state this time, and you should ask yourself if you would really move to one of these cities.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Three Checks Before You Open the Form</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Birthday:</strong> you were born from 2 December 1996 to 1 December 2005. That is 21 to 30 years on 1 December 2026. The notice names no extra years for any group.</li>
+<li><strong>Degree:</strong> any subject, at least 55% in total, from a recognised university. Distance, correspondence and part-time degrees do not count.</li>
+<li><strong>Result date:</strong> the final result was out on or before 1 December 2026. The date on the mark sheet or provisional certificate decides.</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">You must also know how to work with a computer. Experience is welcome but not a must. One year in recovery work, which means collecting late loan payments, is called desirable.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">54.99% Is Not 55%</h2>
+
+<p style="font-size:20px;line-height:1.9;">The notice is strict about the percentage. Add the marks of all semesters, divide by the maximum marks of all semesters and multiply by 100. Parts of a percent are cut off and never rounded up.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>An example:</strong> Kavita has 1,319 of 2,400 marks. That is 54.96%. It looks like 55, but for this form it counts as below 55, and she cannot apply. With 1,320 marks she has exactly 55% and can. Do this sum with your own mark sheets, and type the result with two decimals.</p>
+
+<p style="font-size:20px;line-height:1.9;">If your university gives a CGPA, turn it into a percentage by the rule of the university. At the interview you need a paper that shows this rule, so ask the college for it early.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What Reaches Your Bank Account</h2>
+
+<p style="font-size:20px;line-height:1.9;">The notice shows a yearly cost of up to Rs. 5,03,556 for the company. Your own account sees less. The cities are put into three groups:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Monthly, in Rs.</th><th>Group I</th><th>Group II</th><th>Group III</th></tr>
+<tr><td>Basic pay</td><td>20,000</td><td>20,000</td><td>20,000</td></tr>
+<tr><td>Gross pay</td><td>32,800</td><td>31,200</td><td>30,000</td></tr>
+<tr><td>Cut (PF, insurance, tax)</td><td>3,237</td><td>3,237</td><td>3,237</td></tr>
+<tr><td>Net pay</td><td>29,563</td><td>27,963</td><td>26,763</td></tr>
+<tr><td>Meal coupon, extra</td><td>5,520</td><td>5,520</td><td>5,520</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The meal coupon is Rs. 230 for each working day and is counted for 24 days. On leave and holidays you get none. Income tax can lower the net pay further. The notice does not say which city is in which group, so do not plan with the highest column.</p>
+
+<p style="font-size:20px;line-height:1.9;">The basic pay can grow by up to 10% a year, depending on your performance. There is also gratuity, a housing loan scheme for staff and health insurance for the family. Staff quarters are not part of this job. The first 6 months are probation.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Exam and Interview</h2>
+
+<p style="font-size:20px;line-height:1.9;">First comes an online exam with five parts:</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>English Language</li>
+<li>Logical Reasoning</li>
+<li>Numerical Ability</li>
+<li>Computer Skill</li>
+<li>General Awareness, mainly about housing finance</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">The number of questions, the marks and the time are not printed. Then there is an interview with its own pass mark. The marks of both are added for the final list, and after that come a background check and a medical report.</p>
+
+<p style="font-size:20px;line-height:1.9;">The last part is the one that most people forget. Learn what a home loan, an EMI, a mortgage and a floating rate are, and who supervises housing finance companies. That is a few evenings of reading.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply by 4 January</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open the careers page of LIC Housing Finance with the link below and choose the Junior Assistant form.</li>
+<li>Use your own email address. The exam call letter comes only there. Do not use the address of a cyber café.</li>
+<li>Keep your date of birth, mark sheets and the percentage ready.</li>
+<li>Check every line before you send it. Nothing can be changed later.</li>
+<li>Save the registration number.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">Send one form only. If there are several, the newest complete one counts. The notice says nothing about a fee. If a page asks you for money, look twice at the address in your browser.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Questions People Ask</h2>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Is this a government job?</strong> It is a job in a finance company that belongs to the LIC group. It is not a post in a ministry, and the notice speaks of company rules for pay and benefits.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>I am 31 and in a reserved group. Can I apply?</strong> The notice gives no extra years. A bigger choice for you is the <a href="/jobs/uiic-assistant-2026-27.html">UIIC Assistant</a> recruitment with 400 posts, open until 14 January.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>When is the exam?</strong> There is no date yet. Centre and time come by email.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Form, careers page</td><td><a href="https://www.lichousing.com/careers" target="_blank" rel="nofollow noopener">lichousing.com</a></td></tr>
+<tr><td>Notice of 23 December</td><td><a href="https://cdn.lichousing.com/2026/12/Junior-Assistant-Recruitment-Notification-December-2027.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>New last date</td><td><a href="https://cdn.lichousing.com/2026/12/Junior-Assistant-Recruitment-Notification-Addendum-2026.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>Source: notice of LIC Housing Finance of 23 December 2026 and its addendum of 30 December 2026, read by us on 1 January 2027.</em></p>
+`;
+
+JOB_CONTENT["hssc-group-c-cet-phase-2-05-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2027-01-01">Published: 1 January 2027</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">The CET was only the ticket. Now the train leaves. HSSC has opened a second-round recruitment for <strong>1,230 Group C posts</strong> in Haryana, and it is only for people who passed the Group C CET of advertisement 01/2025.</p>
+
+<p style="font-size:20px;line-height:1.9;">The form opens on <strong>11 January 2027</strong> and closes on <strong>23 January at 11:59 PM</strong>. It costs nothing. From 24 to 26 January you can correct mistakes.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Four Groups, Four Kinds of People</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>Posts</th><th>Made for</th></tr>
+<tr><td>Accounts</td><td>507</td><td>B.Com, M.Com, MBA Finance</td></tr>
+<tr><td>Statistics</td><td>102</td><td>Economics, Maths, Statistics</td></tr>
+<tr><td>Agriculture</td><td>226</td><td>12th with Science or Chemistry</td></tr>
+<tr><td>Junior Coach</td><td>395</td><td>Graduates with a coaching diploma</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Each group writes a paper on its own subject. So look for your subject first and for the name of the post second.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Bigger Posts</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Posts</th><th>Main condition</th></tr>
+<tr><td>Auditor, State Audit</td><td>169</td><td>B.Com first division, or M.Com or MBA Finance with 55%</td></tr>
+<tr><td>Junior Scientific Assistant</td><td>97</td><td>12th with Chemistry</td></tr>
+<tr><td>Agriculture Inspector, Soil Conservation</td><td>91</td><td>12th with Science, or agriculture engineering diploma</td></tr>
+<tr><td>Lower Division Clerk, DHBVN</td><td>58</td><td>B.Com with 50%, SC of Haryana 45%</td></tr>
+<tr><td>Assistant Audit Officer</td><td>50</td><td>See Appendix A</td></tr>
+<tr><td>Accountant, Market Committee</td><td>48</td><td>B.Com with 55% and a 6-month computer certificate</td></tr>
+<tr><td>Junior Auditor, Cooperative Societies</td><td>38</td><td>B.Com, or BA with Economics</td></tr>
+<tr><td>Agriculture Inspector</td><td>38</td><td>12th with Science</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The two agriculture groups are the rare part here: 226 posts for which the 12th class is enough. Among the coaches, yoga has 42 places, football 31, boxing 26, and volleyball and kabaddi 25 each.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Who Gets a Seat in the Exam Hall</h2>
+
+<p style="font-size:20px;line-height:1.9;">Not everybody who applies will write the exam. For each post HSSC calls up to <strong>ten times as many people as there are posts</strong>, by their CET marks. Everyone level with the last one called comes in too.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>An example:</strong> for the 58 clerk posts of DHBVN about 580 people are called, category by category. For a post with one vacancy it is about ten. With average CET marks, a preference for the big posts gives you a better chance to sit in the hall at all. Only the posts that you tick in the form are looked at.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">100 Questions, and a Trap With Empty Lines</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>100 questions, 100 marks, 105 minutes, on an OMR sheet, in Hindi and English</li>
+<li>70% your subject, 20% general knowledge with Haryana, 10% computer; the shares can change a little</li>
+<li>Pass mark: 50% for general, 40% for reserved groups</li>
+<li>A wrong answer costs nothing</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">Each question has a fifth circle for "not answered". If you leave a question empty and do not fill this fifth circle, <strong>one mark is taken away</strong>. Ten forgotten lines are ten marks. Since a wrong answer is free, mark an answer in every line and check the sheet in the last five minutes.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Age and Papers</h2>
+
+<p style="font-size:20px;line-height:1.9;">The age is 18 to 42 years, with more for some groups by Haryana rules. Hindi or Sanskrit in the 10th, or Hindi in higher classes, is needed. Some certificates are refused when they are too old:</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>BC-A, BC-B and EWS: issued on or after <strong>1 April 2026</strong></li>
+<li>DSC and OSC: issued after <strong>13 November 2024</strong></li>
+<li>Ex-servicemen family eligibility: on or after 12 January 2026</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">You have ten days until the form opens. That is the time to get a new certificate. Somebody who passed in a lab or pharmacy subject should look at the <a href="/jobs/hssc-pharmacy-officer-lab-technician-07-2027.html">877 medical posts of advertisement 07/2027</a>, which are open on the same days.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Keep your CET registration details ready.</li>
+<li>From 11 January open the form for advertisement 05/2027. The official website links to it.</li>
+<li>Tick the posts in your real order of wish.</li>
+<li>Upload both sides of every certificate that is printed on both sides.</li>
+<li>Send the form, save it as a PDF and print it for later.</li>
+</ol>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Notice 05/2027</td><td><a href="https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cde0490a004a/advertisements" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Form, from 11 January</td><td><a href="https://adv052027.hryssc.com" target="_blank" rel="nofollow noopener">adv052027.hryssc.com</a></td></tr>
+<tr><td>Official website</td><td><a href="https://hssc.gov.in" target="_blank" rel="nofollow noopener">hssc.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 1 January 2027 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+
+JOB_CONTENT["hssc-pharmacy-officer-lab-technician-07-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2027-01-01">Published: 1 January 2027</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">More than half of this list is one job: <strong>496 Pharmacy Officers</strong> in the Health Department of Haryana. Together with lab staff, operation theatre assistants and Ayurvedic dispensers there are <strong>877 posts</strong>.</p>
+
+<p style="font-size:20px;line-height:1.9;">Two things are needed, and one alone is not enough: the right medical course, and a pass in the Group C CET of advertisement 01/2025. The form is open from <strong>11 to 23 January 2027</strong> and free of charge.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">All 11 Posts</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Department</th><th>Posts</th></tr>
+<tr><td>Pharmacy Officer or Pharmacist</td><td>Health</td><td>496</td></tr>
+<tr><td>Dispenser, Ayurvedic</td><td>AYUSH</td><td>141</td></tr>
+<tr><td>Operation Theatre Assistant</td><td>Health</td><td>96</td></tr>
+<tr><td>Laboratory Technician</td><td>Health</td><td>72</td></tr>
+<tr><td>Pharmacist</td><td>Medical Education</td><td>53</td></tr>
+<tr><td>Laboratory Technician</td><td>Food and Drugs</td><td>10</td></tr>
+<tr><td>Pharmacist</td><td>HPGCL</td><td>3</td></tr>
+<tr><td>Pharmacist</td><td>DHBVN</td><td>2</td></tr>
+<tr><td>Laboratory Assistant</td><td>AYUSH</td><td>2</td></tr>
+<tr><td>Laboratory Technician</td><td>AYUSH</td><td>1</td></tr>
+<tr><td>Laboratory Technician</td><td>HVPNL</td><td>1</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">B.Pharm or D.Pharm?</h2>
+
+<p style="font-size:20px;line-height:1.9;">This is the question that decides for most pharmacists. For the 496 posts in the Health Department the rule is 12th with Physics and Chemistry, a B.Pharm or Pharm.D, and registration with the Haryana State Pharmacy Council.</p>
+
+<p style="font-size:20px;line-height:1.9;">A diploma holder is not always out. People with a diploma, or who had started it, before the new rules of <strong>17 December 2021</strong> are reported to be allowed as well. If this is your case, read the remark under category 1 in the notice word by word, and keep the admission paper of your diploma ready.</p>
+
+<p style="font-size:20px;line-height:1.9;">The other 58 pharmacist posts ask for the 10th with Science and a <strong>Diploma in Pharmacy</strong>. So with a new D.Pharm your real choice is 58 posts and not 554.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Lab, Theatre and Ayurveda</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Lab Technician, Health:</strong> 12th with Physics and Chemistry and a one-year lab diploma, or 10th with a lab diploma recognised by the state technical board</li>
+<li><strong>Operation Theatre Assistant:</strong> 12th with Science and a B.Sc in Medical Technology (operation theatre or anaesthesia). A plain nursing diploma is not named</li>
+<li><strong>Ayurvedic Dispenser:</strong> Up Vaidya with the 10th, or a diploma in Ayurvedic pharmacy with Physics, Chemistry and Biology in the 12th</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">For all posts Hindi or Sanskrit must have been a subject in the 10th, or Hindi in a higher class. The age is 18 to 42 years.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Written Exam</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Point</th><th>Rule</th></tr>
+<tr><td>Questions</td><td>100 in 105 minutes, Hindi and English</td></tr>
+<tr><td>Your own subject</td><td>70%</td></tr>
+<tr><td>General knowledge</td><td>20%, with Haryana</td></tr>
+<tr><td>Computer</td><td>10%</td></tr>
+<tr><td>Pass mark</td><td>50%, reserved groups 40%</td></tr>
+<tr><td>Wrong answer</td><td>No mark taken away</td></tr>
+<tr><td>Empty line without the fifth circle</td><td>One mark taken away</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><strong>What 70% means:</strong> a pharmacist who gets 50 of the 70 subject questions right has reached the general pass mark before the first question on Haryana. Pharmaceutics, pharmacology and pharmacy law from your course books are worth more than any new GK book.</p>
+
+<p style="font-size:20px;line-height:1.9;">Before the exam HSSC makes a list by CET marks and calls up to ten people for each post. With 496 posts that is close to 5,000 pharmacists. For the single lab post at HVPNL it is about ten, so do not put all your hope there.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Get These Ready Before 11 January</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Registration of the pharmacy council, still valid</li>
+<li>Diploma or degree and all mark sheets</li>
+<li>BC or EWS certificate issued on or after 1 April 2026</li>
+<li>SC certificate in the new DSC or OSC form, issued after 13 November 2024</li>
+<li>Residence certificate of Haryana, if you want reservation</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">A council registration that has run out is the slowest thing on this list. Renew it first.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open the form for advertisement 07/2027 from 11 January.</li>
+<li>Log in with your CET details and tick the posts that fit your course.</li>
+<li>Upload the papers, send the form and save the PDF.</li>
+<li>Look at it once more. Corrections are open from 24 to 26 January.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">You have a B.Com or the 12th with Science instead? Then <a href="/jobs/hssc-group-c-cet-phase-2-05-2027.html">advertisement 05/2027 with 1,230 posts</a> is the right one.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Notice 07/2027, in the list</td><td><a href="https://hssc.gov.in/advertisement" target="_blank" rel="nofollow noopener">hssc.gov.in</a></td></tr>
+<tr><td>Form, from 11 January</td><td><a href="https://adv072027.hryssc.com" target="_blank" rel="nofollow noopener">adv072027.hryssc.com</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 1 January 2027 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+
+JOB_CONTENT["maharashtra-rto-vehicle-driver-117-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2027-01-01">Published: 1 January 2027</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">The office that gives out driving licences is looking for drivers. The Motor Vehicle Department of Maharashtra has <strong>117 Group C posts of Vehicle Driver</strong> in its RTO offices, with a basic pay of Rs. 19,900 to 63,200 a month.</p>
+
+<p style="font-size:20px;line-height:1.9;">You need the 10th, a permanent licence and three years behind the wheel. The form closes on <strong>13 January 2027 at 11:55 PM</strong>, and the fee can be paid one day longer.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Choose One of 13 Regions</h2>
+
+<p style="font-size:20px;line-height:1.9;">You may apply in <strong>one region only</strong>, and you will work in one of its offices. So this is the most important line of the form.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Region</th><th>Posts</th><th>Region</th><th>Posts</th></tr>
+<tr><td>Brihanmumbai</td><td>24</td><td>Panvel</td><td>8</td></tr>
+<tr><td>Pune</td><td>11</td><td>Nanded</td><td>8</td></tr>
+<tr><td>Nagpur (Rural)</td><td>11</td><td>Sambhajinagar</td><td>7</td></tr>
+<tr><td>Amravati</td><td>10</td><td>Kolhapur</td><td>6</td></tr>
+<tr><td>Nashik</td><td>9</td><td>Nagpur (City)</td><td>6</td></tr>
+<tr><td>Thane</td><td>8</td><td>Dhule</td><td>5</td></tr>
+<tr><td></td><td></td><td>Latur</td><td>4</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">By group there are 36 open posts, 20 for SEBC, 19 for EWS, 13 for OBC, 8 for SC, and 7 each for ST, VJ-A and NT-B. Of the 117 posts, 31 are kept for women and 5 for ex-servicemen. Not every group has a post in every region. First find the regions with a post for your group, then choose the one nearest to your home.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Who Can Apply</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>10th pass</li>
+<li>Permanent licence for light, medium or heavy passenger vehicles, valid on 13 January 2027</li>
+<li>At least 3 years of driving such a vehicle by the same day</li>
+<li>Clean record: no punishment for drunk driving and no accident case</li>
+<li>You speak and read Marathi and Hindi and can read English</li>
+<li>Good eyes, no night blindness and no colour blindness</li>
+<li>Domicile of Maharashtra</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">Marathi speakers who have lived for 15 years in one of the 865 border villages can also apply, but only for open posts.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>Age on 13 January 2027</th></tr>
+<tr><td>Open</td><td>21 to 39 years</td></tr>
+<tr><td>Backward classes, EWS</td><td>21 to 44 years</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">One of these years is a special extra year for the present recruitments. Ex-servicemen get more, by their length of service.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">A Driver Must Also Pass a Computer Test</h2>
+
+<p style="font-size:20px;line-height:1.9;">The first test has 60 questions for 120 marks in 90 minutes, in Marathi and English. Nothing is taken away for a wrong answer.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Subject</th><th>Questions</th><th>Marks</th></tr>
+<tr><td>Traffic rules and road safety</td><td>20</td><td>40</td></tr>
+<tr><td>Arithmetic and reasoning</td><td>10</td><td>20</td></tr>
+<tr><td>Marathi</td><td>10</td><td>20</td></tr>
+<tr><td>English</td><td>10</td><td>20</td></tr>
+<tr><td>General knowledge</td><td>10</td><td>20</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">You need 45%, which is 54 of 120 marks. Then comes the driving test for 80 marks. About ten people for each post are called to it. There is no interview.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>An example:</strong> Sanjay has driven a school bus for six years, but left school long ago. He knows the traffic signs and gets 17 of the 20 road questions right: 34 marks. Now he needs only 20 more marks, or 10 right answers out of the other 40 questions. So learn the road signs and the fines completely first. They are also useful for the driving test.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Fee and Papers</h2>
+
+<p style="font-size:20px;line-height:1.9;">Open group Rs. 1,000, backward classes Rs. 900, ex-servicemen nothing. The fee for EWS is not clear in the details that we have, so look at the amount that the form shows. It is paid online until 14 January, 11:55 PM, and does not come back.</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Licence and proof of experience with dates</li>
+<li>10th mark sheet and domicile certificate</li>
+<li>Caste certificate, and a non-creamy layer certificate for 2026-27 where it is needed</li>
+<li>Declaration about the size of your family</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">The experience letter is what many drivers lack. Ask your employer now for a letter with the type of vehicle, the first day and the last day.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open the page "वाहन चालक भरती-2026" on the website of the department.</li>
+<li>Choose the region and your group.</li>
+<li>Fill in the numbers and dates of your certificates.</li>
+<li>Name three cities for the exam, in your order of wish.</li>
+<li>Send the form, pay and print the form.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">You have the 10th but no licence? See all <a href="/pages/10th-pass-govt-jobs.html">open jobs for 10th pass</a>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Form and news</td><td><a href="https://transport.maharashtra.gov.in/1215/Vehicle-Driver-Recruitment" target="_blank" rel="nofollow noopener">Recruitment page</a></td></tr>
+<tr><td>Notice, in Marathi</td><td><a href="https://transport.maharashtra.gov.in/Site/Upload/GR/Vehicle-Driver-Recruitment-Advertisement-2026.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 1 January 2027 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+
+JOB_CONTENT["grid-india-graduate-apprentice-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2027-01-01">Published: 1 January 2027</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">In the control rooms of GRID-INDIA people watch the electricity of the whole country, second by second. The company offers <strong>52 graduates</strong> a year of training there, with a stipend of <strong>Rs. 20,000 a month</strong>.</p>
+
+<p style="font-size:20px;line-height:1.9;">It is not only for engineers: 12 seats are for graduates in arts, management and commerce. The last date is <strong>14 January 2027</strong>, and there is no fee.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Seats and Degrees</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Subject</th><th>Seats</th><th>Degree, full time</th></tr>
+<tr><td>Electrical</td><td>17</td><td>4-year B.E., B.Tech or B.Sc Engineering</td></tr>
+<tr><td>Computer Science, IT</td><td>17</td><td>4-year B.E., B.Tech or B.Sc Engineering</td></tr>
+<tr><td>Civil</td><td>6</td><td>4-year B.E., B.Tech or B.Sc Engineering</td></tr>
+<tr><td>Human Resource</td><td>6</td><td>3-year BA, BBA or B.Com</td></tr>
+<tr><td>Finance</td><td>6</td><td>3-year BA, BBA or B.Com</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The training is in New Delhi, Mumbai, Bengaluru, Kolkata, Shillong or Guwahati. You can apply for <strong>one region only</strong>. Rs. 20,000 goes further in Guwahati than in Mumbai, and a city where you can stay with family is worth more than a famous name.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Who Is Out</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Under 18 or over 28 years on 14 January 2027</li>
+<li>Still waiting for the last result</li>
+<li>Degree by distance, correspondence or part time</li>
+<li>Was an apprentice before, or is one now</li>
+<li>Has one year or more of work experience</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">The last line surprises many people. Apprenticeship is made for beginners. If you have worked for 14 months in a software company, this seat is not for you, even if your marks are excellent.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">No Exam: How the Merit List Works</h2>
+
+<p style="font-size:20px;line-height:1.9;">Your degree marks count for 85% and a personal interview for 15%. Then the company checks your papers and your health.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Person</th><th>Degree</th><th>Counts as</th><th>Interview</th><th>Total</th></tr>
+<tr><td>Anil</td><td>78%</td><td>66.3</td><td>8</td><td>74.3</td></tr>
+<tr><td>Farah</td><td>70%</td><td>59.5</td><td>14</td><td>73.5</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Farah is much better in the interview, and still Anil stays in front. Eight percent in the degree are 6.8 points, which is almost half of the whole interview. So with marks under 65% do not wait for this one result. Apply in other places too, for example to the <a href="/pages/apprentice-jobs.html">other apprentice seats</a> on our list.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">First NATS, Then the Form</h2>
+
+<p style="font-size:20px;line-height:1.9;">There are two websites, and the order matters. Without the number from the first one you cannot finish the second.</p>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Register on the NATS portal nats.education.gov.in and fill in the whole profile.</li>
+<li>Write down the enrolment number and take a screenshot of the profile.</li>
+<li>Open the apprentice page of GRID-INDIA and start the form there.</li>
+<li>Upload certificates, mark sheets, proof of birth, category certificate, Aadhaar, PAN, photo, signature and bank details.</li>
+<li>Send it and save a copy.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">NATS may need some days to approve a new profile. Do this step this weekend and not on 13 January.</p>
+
+<p style="font-size:20px;line-height:1.9;">The stipend is paid by direct transfer. Your bank account must therefore be linked with your Aadhaar number and switched on for DBT. Ask your bank for this, it takes one visit.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What You Have After One Year</h2>
+
+<p style="font-size:20px;line-height:1.9;">The year begins by 31 March 2027 at the latest, and it cannot be extended. An apprenticeship is training. It does not promise a job at GRID-INDIA. What stays is a certificate and a year in a place that very few people see from inside. For later jobs in power companies that is a good line in a CV, and for engineers it goes well with the preparation for GATE.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Questions People Ask</h2>
+
+<p style="font-size:20px;line-height:1.9;"><strong>I have a diploma in electrical engineering. Can I apply?</strong> Not here. All 52 seats are for graduates.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>I have a B.Com. HR or Finance?</strong> Both take a B.Com. Choose the one that you can talk about in the interview.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Form, step 2</td><td><a href="https://grid-india.in/en/engagement-of-apprentices/" target="_blank" rel="nofollow noopener">grid-india.in</a></td></tr>
+<tr><td>NATS, step 1</td><td><a href="https://nats.education.gov.in/" target="_blank" rel="nofollow noopener">nats.education.gov.in</a></td></tr>
+<tr><td>Official notice</td><td><a href="https://webcdn.grid-india.in/files/grdw/2026/12/Advt%20Apprentice%202026-27%20-%20FINAL_196.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 1 January 2027 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+
+JOB_CONTENT["pgimer-chandigarh-group-b-c-47-posts-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2027-01-01">Published: 1 January 2027</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">A big hospital needs many people who are not doctors. PGIMER in Chandigarh has <strong>47 posts in Group B and C</strong>, and for 26 of them the 10th class is enough: 19 Masalchi or Bearer and 7 Security Guards.</p>
+
+<p style="font-size:20px;line-height:1.9;">The form is open until <strong>30 January 2027</strong>. The fee is high and is asked again for each post, so choose first and pay afterwards.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Posts and Who Can Get Them</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Posts</th><th>UR</th><th>Others</th></tr>
+<tr><td>Masalchi or Bearer</td><td>19</td><td>8</td><td>SC 5, OBC 3, EWS 3</td></tr>
+<tr><td>Pharmacist</td><td>9</td><td>6</td><td>SC 1, ST 1, OBC 1</td></tr>
+<tr><td>Security Guard</td><td>7</td><td>3</td><td>SC 1, ST 1, OBC 2</td></tr>
+<tr><td>Data Entry Operator</td><td>3</td><td>2</td><td>ST 1</td></tr>
+<tr><td>Dental Operating Room Assistant</td><td>3</td><td>0</td><td>SC 1, OBC 1, EWS 1</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Then there are six single posts: Hindi Translator, Auditory Verbal Therapist, Junior Technician (Telemedicine), Projectionist, Photographic Assistant, all unreserved, and one Staff Car Driver for OBC.</p>
+
+<p style="font-size:20px;line-height:1.9;">There is no place for ST among the Bearers and none for EWS among the Security Guards. A person from a reserved group may use an unreserved place, but then without extra years of age.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What Each Post Asks For</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Bearer:</strong> 10th pass</li>
+<li><strong>Security Guard:</strong> 10th pass; men 167 cm with an 80 cm chest, women 155 cm; people from hill areas 162 cm and 76 cm</li>
+<li><strong>Data Entry Operator:</strong> 12th and 8,000 key depressions in an hour</li>
+<li><strong>Pharmacist:</strong> 10th, Diploma in Pharmacy and registration</li>
+<li><strong>Dental Assistant:</strong> 10th with Science and 5 years of experience</li>
+<li><strong>Driver:</strong> 10th, heavy licence and 3 years of driving</li>
+<li><strong>Hindi Translator:</strong> Hindi and English in the degree, and a translation course or experience if you have no master</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">The age is 18 to 30 years on 30 January 2027.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Pay</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Level</th><th>Basic pay from</th></tr>
+<tr><td>Bearer, Security Guard</td><td>1</td><td>Rs. 18,000</td></tr>
+<tr><td>Driver, Photographic and Dental Assistant</td><td>2</td><td>Rs. 19,900</td></tr>
+<tr><td>Data Entry Operator</td><td>4</td><td>Rs. 25,500</td></tr>
+<tr><td>Pharmacist, Technician, Projectionist</td><td>5</td><td>Rs. 29,200</td></tr>
+<tr><td>Translator, Therapist</td><td>6</td><td>Rs. 35,400</td></tr>
+</table>
+
+<h2 style="font-size:36px;margin-top:40px;">Is the Fee Worth It?</h2>
+
+<p style="font-size:20px;line-height:1.9;">General, OBC and EWS pay Rs. 1,500 and the bank charges. SC and ST pay Rs. 800, persons with disability nothing. It does not come back. Two posts mean two fees, so Rs. 3,000.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Think about it like this:</strong> Ravi is 168 cm tall, unreserved and has passed the 10th. He can apply as Bearer (8 places for him) and as Security Guard (3 places). Both jobs are Level 1. The guard post also has a physical test, where short or unfit people drop out. If he is fit, it can be the better choice in spite of fewer places. If he does not train, he saves the second fee and applies as Bearer only.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Computer Test</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>100 questions, 100 marks, 100 minutes</li>
+<li><strong>English only</strong></li>
+<li>A wrong answer costs 0.25</li>
+<li>Pass mark 40%, for SC, ST and OBC 35%</li>
+<li>No interview; the marks of this test make the list</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">With 60 right and 20 wrong answers you have 60 minus 5, so 55 marks. The English paper is the real hurdle for people from a Hindi or Punjabi school. Read the words for kitchen, cleaning, safety and hospital in English, and practise with old papers in English from the first day.</p>
+
+<p style="font-size:20px;line-height:1.9;">Three to five people for each post are called to the next step. Data entry, driving and the guard post have a practical or physical test, which you only need to pass.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Open the recruitment section on the website of PGIMER.</li>
+<li>Register with your name and date of birth as on the 10th certificate.</li>
+<li>Upload the papers and a photo that was taken on or after <strong>1 October 2026</strong>.</li>
+<li>Pay online and save the form.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">OBC and EWS certificates must be issued from 1 April 2026 to 30 January 2027. If you already work for the government, your office has to send a no-objection letter.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Notice and form</td><td><a href="https://pgimer.edu.in/" target="_blank" rel="nofollow noopener">pgimer.edu.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Look there for advertisement PGI/RC/057/2026/3502. You find more places in <a href="/pages/medical-nursing-govt-jobs.html">our list of medical jobs</a>.</p>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 1 January 2027 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+
+JOB_CONTENT["igims-patna-senior-resident-195-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2027-01-01">Published: 1 January 2027</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">The postman decides here. IGIMS in Patna takes <strong>195 Senior Residents</strong>, but only on paper, and the envelope must be in the office by <strong>11 January 2027 at 3 PM</strong>. A form that was posted in time and comes late does not count.</p>
+
+<p style="font-size:20px;line-height:1.9;">For doctors with a PG degree it is one of the larger lists of this winter: 41 departments, from Anatomy to Urology.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Where the Seats Are</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Department</th><th>Posts</th></tr>
+<tr><td>Ophthalmology</td><td>27</td></tr>
+<tr><td>Anaesthesia</td><td>17</td></tr>
+<tr><td>General Surgery</td><td>16</td></tr>
+<tr><td>Radiology</td><td>12</td></tr>
+<tr><td>Cardiology</td><td>9</td></tr>
+<tr><td>G.I. Surgery</td><td>7</td></tr>
+<tr><td>Orthopaedics, Paediatrics</td><td>6 each</td></tr>
+<tr><td>Gastroenterology, Neuro-Medicine</td><td>6 each</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Anaesthesia has 5 more places in Trauma and Emergency, and General Surgery 3 more in Emergency. The other departments have one to five places each. The number can still change, because a court case about the roster is open.</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>Places</th></tr>
+<tr><td>Unreserved</td><td>74, of them 13 for women</td></tr>
+<tr><td>EBC</td><td>39, of them 4 for women</td></tr>
+<tr><td>SC</td><td>38, of them 2 for women</td></tr>
+<tr><td>BC</td><td>23, of them 1 for women</td></tr>
+<tr><td>EWS</td><td>15, of them 1 for women</td></tr>
+<tr><td>ST</td><td>3</td></tr>
+<tr><td>Women of backward classes (WBC)</td><td>3</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Reservation is only for people with a domicile in Bihar. Doctors from other states compete for the unreserved places.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Who Can Apply</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>MD, MS, DNB or MDS in the subject or a near subject, recognised by the NMC or DCI</li>
+<li>Registration with a state or the national medical council</li>
+<li>Up to 45 years on 11 January 2027; SC and ST 5 years more, EBC, BC and women 3</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Three Years and a Price for Leaving</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Year</th><th>Basic pay a month</th></tr>
+<tr><td>First</td><td>Rs. 67,700</td></tr>
+<tr><td>Second</td><td>Rs. 69,700</td></tr>
+<tr><td>Third</td><td>Rs. 71,800</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">NPA and other allowances are added. Private practice is not allowed, and you have to live on the campus. If no room is free, you get house rent.</p>
+
+<p style="font-size:20px;line-height:1.9;">Read this before you sign: whoever leaves in the middle pays <strong>one month of pay for each year that is not complete</strong>. A doctor who goes after 14 months has the second and the third year open. That would be around two months of pay. Somebody who is waiting for a DM or M.Ch seat should put this sum into the plan.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Fee Adds Up</h2>
+
+<p style="font-size:20px;line-height:1.9;">Rs. 1,000 for unreserved, EWS and BC. Rs. 250 for EBC, SC and ST. It is paid with a demand draft in favour of "Director, IGIMS, Patna", payable at Patna. <strong>Each department needs its own form and its own draft.</strong> A surgeon who wants General Surgery, Urology and G.I. Surgery sends three forms and three drafts, Rs. 3,000 in all.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Selection</h2>
+
+<p style="font-size:20px;line-height:1.9;">A written paper of 80 marks and a talk of 20 marks. The date of the paper is not out. Employed doctors need a no-objection letter, or they are not called to the interview.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Your Envelope, Step by Step</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Print the form from the notice (page 5) or from igims.org.</li>
+<li>Get the demand draft on the next bank day.</li>
+<li>Sign copies of MBBS, PG degree, mark sheets, council registration, 10th certificate and category papers yourself.</li>
+<li>Add the admit card sheet two times, with photos.</li>
+<li>Write the advertisement number and the post in thick letters on the envelope.</li>
+<li>Send it by Speed Post, Registered Post or courier to: Director, Indira Gandhi Institute of Medical Sciences, Sheikhpura, Patna 800014.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">From Delhi or Kolkata, send it by 6 January at the latest and follow the tracking number. A Sunday lies just before the last day.</p>
+
+<p style="font-size:20px;line-height:1.9;">You want to apply online and without a draft? <a href="/jobs/aiims-patna-senior-resident-128-2027.html">AIIMS Patna has 128 Senior Resident posts</a> until 20 January. You can try for both.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Notice and form</td><td><a href="https://www.igims.org/resources/uploads/TenderManagement/179741857799.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Official website</td><td><a href="https://www.igims.org" target="_blank" rel="nofollow noopener">igims.org</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 1 January 2027 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+
+JOB_CONTENT["aiims-patna-senior-resident-128-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2027-01-01">Published: 1 January 2027</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Your PG exam was in December and the result is still open? AIIMS Patna lets you apply all the same. It has <strong>128 places for Senior Residents</strong> in 25 departments, and the degree only has to be complete by <strong>28 February 2027</strong>.</p>
+
+<p style="font-size:20px;line-height:1.9;">The online form is open until <strong>20 January 2027, 11:59 PM</strong>. The written test already has a date: Sunday, 14 February.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Departments With the Most Places</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Department</th><th>Places</th></tr>
+<tr><td>General Medicine</td><td>16</td></tr>
+<tr><td>Anaesthesiology, Pain Medicine, Critical Care</td><td>15</td></tr>
+<tr><td>Orthopaedics</td><td>10</td></tr>
+<tr><td>General Surgery</td><td>9</td></tr>
+<tr><td>Pathology</td><td>9</td></tr>
+<tr><td>Radiation Oncology</td><td>7</td></tr>
+<tr><td>Ophthalmology, Paediatrics, Radiodiagnosis</td><td>6 each</td></tr>
+<tr><td>Obstetrics and Gynaecology, Community Medicine</td><td>5 each</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">By group: 51 unreserved, 24 SC, 21 OBC, 18 EWS and 14 ST. Five of the unreserved places are for persons with disability. In small departments there is often no place for your group at all, so look at the table of the department before you pay.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Conditions</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>MD, MS, DNB, DM or M.Ch in the subject. For Dentistry an MDS in oral surgery or conservative dentistry</li>
+<li>Clinical Haematology also takes an MD in General Medicine or Paediatrics</li>
+<li>Up to 45 years; SC and ST 5 years more, OBC 3, persons with disability 10 and more</li>
+<li>Not possible if you have already done three years as Senior Resident</li>
+<li>Employed doctors need a no-objection letter</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">There are two different dates in circulation for counting the age, 20 January and 28 February. If you turn 46 between these two days, ask the recruitment office in writing before you pay.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">80 Marks on Paper, 20 in the Room</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Point</th><th>Written test</th></tr>
+<tr><td>Date</td><td>14 February 2027, 10:00 to 11:30 AM</td></tr>
+<tr><td>Place</td><td>AIIMS Patna</td></tr>
+<tr><td>Questions</td><td>80, one mark each</td></tr>
+<tr><td>Wrong answer</td><td>No mark taken away</td></tr>
+<tr><td>Pass mark</td><td>UR and EWS 40%, OBC 35%, SC, ST and PwBD 30%</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Up to three people for each place are called to the interview. At equal marks the older doctor stands first.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>An example:</strong> Dr. Neha applies in Orthopaedics, where 10 places mean about 30 interviews, counted group by group. She passes with 32 marks, which is 40%, but that alone does not bring her into the first 30. Since a wrong answer costs nothing, she should answer all 80 questions. If there are four choices, ten blind guesses bring two or three marks on average, and that can be the difference.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">AIIMS or IGIMS? Two Forms in the Same City</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Point</th><th>AIIMS Patna</th><th>IGIMS Patna</th></tr>
+<tr><td>Places</td><td>128</td><td>195</td></tr>
+<tr><td>Form</td><td>Online</td><td>By post</td></tr>
+<tr><td>Last date</td><td>20 January</td><td>11 January, 3 PM</td></tr>
+<tr><td>Fee, unreserved</td><td>Rs. 1,500</td><td>Rs. 1,000 each department</td></tr>
+<tr><td>Women</td><td>No fee</td><td>Fee by group</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The pay of the first year is the same, Rs. 67,700 basic with NPA. The work is for up to three years in both. Details of the other one are on our page about <a href="/jobs/igims-patna-senior-resident-195-2027.html">Senior Residents at IGIMS</a>.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Fee and Form</h2>
+
+<p style="font-size:20px;line-height:1.9;">General and OBC pay Rs. 1,500, SC, ST and EWS Rs. 1,200, both with bank charges. Women, ex-servicemen and persons with disability pay nothing.</p>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Register on the website with email and mobile number.</li>
+<li>Fill in category, degree and job details.</li>
+<li>Photo: JPG, 200 x 230 pixels, 80 to 100 KB. Signature: JPG, 140 x 60 pixels, 50 to 80 KB.</li>
+<li>Certificates as PDF, each up to 1 MB. OBC and EWS papers must be issued from 1 April 2026.</li>
+<li>Look at the preview. After you send it, nothing can be changed.</li>
+<li>Pay and print the form.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">A photo that is 120 KB is refused just like a wrong one. Our <a href="/guide/photo-signature-size-kb-kaise-kare.html">guide for photo and signature size</a> shows how to bring it under the limit.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Notice and form</td><td><a href="https://www.aiimspatna.edu.in/" target="_blank" rel="nofollow noopener">aiimspatna.edu.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 1 January 2027 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+
 JOB_CONTENT["uksssc-iti-instructor-297-posts-2027"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-31">Published: 31 December 2026</time>

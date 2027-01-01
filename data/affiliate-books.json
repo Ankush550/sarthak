@@ -33,6 +33,7 @@
     {"text": "Formal clothes for the interview", "search": "formal shirt trousers office wear"}
   ],
   "interviewJobs": [
+    "grid-india-graduate-apprentice-2027",
     "durg-child-care-institutions-10-posts-2027",
     "mcd-mata-gujri-hospital-resident-doctor-2027",
     "iit-kharagpur-junior-executive-78-2027",
@@ -66,6 +67,13 @@
     "mandya-district-court-peon-process-server-2027"
   ],
   "jobs": {
+    "lic-hfl-junior-assistant-2027": [{"text": "LIC HFL Junior Assistant practice sets", "search": "LIC HFL assistant exam book"}, {"text": "Reasoning and numerical ability", "search": "bank clerk reasoning quantitative aptitude book"}],
+    "hssc-group-c-cet-phase-2-05-2027": [{"text": "HSSC Group C commerce and accounts", "search": "HSSC Group C accounts commerce book"}, {"text": "Haryana general knowledge", "search": "Haryana GK book HSSC"}],
+    "hssc-pharmacy-officer-lab-technician-07-2027": [{"text": "Pharmacist exam books", "search": "pharmacist recruitment exam book"}, {"text": "Lab technician objective questions", "search": "lab technician DMLT exam book"}],
+    "maharashtra-rto-vehicle-driver-117-2027": [{"text": "RTO driver exam: traffic rules", "search": "RTO driver bharti book Marathi"}, {"text": "Marathi grammar and GK", "search": "Marathi vyakaran samanya dnyan bharti book"}],
+    "pgimer-chandigarh-group-b-c-47-posts-2027": [{"text": "Hospital Group C exam books", "search": "AIIMS PGIMER Group C exam book"}, {"text": "English for beginners", "search": "general English competitive exams beginners book"}],
+    "igims-patna-senior-resident-195-2027": [{"text": "Senior Resident exam: MCQs for doctors", "search": "senior resident exam MCQ book medical"}],
+    "aiims-patna-senior-resident-128-2027": [{"text": "Senior Resident and NEET SS MCQ books", "search": "NEET SS MCQ book"}],
     "ukpsc-review-officer-aro-74-2027": [{"text": "UKPSC RO and ARO exam books", "search": "UKPSC RO ARO exam book"}, {"text": "Hindi composition and essay", "search": "Hindi nibandh lekhan competitive exam book"}],
     "ossc-junior-executive-assistant-128-2027": [{"text": "OSSC language test: English and Odia grammar", "search": "OSSC English Odia grammar book"}, {"text": "MS Excel and PowerPoint practice", "search": "MS Office Excel PowerPoint practical book"}],
     "dsssb-nursing-officer-various-posts-07-2026": [
