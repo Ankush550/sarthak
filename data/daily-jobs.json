@@ -1,5 +1,27 @@
 [
  {
+  "id": "nmdc-kirandul-apprentice-walk-in-2027-01",
+  "title": "NMDC Kirandul Apprentice: ITI (172), Graduate (55), Diploma (20), walk-in",
+  "org": "NMDC Limited, Kirandul Complex",
+  "posts": 247,
+  "need": "Class 10 with ITI (Fitter, Machinist, Welder, Diesel or Motor Mechanic, Electrician, COPA), full-time diploma, or degree in the subject",
+  "level": "ITI",
+  "state": "Chhattisgarh",
+  "last": "2027-01-14",
+  "age": "From 18 years; no upper limit given",
+  "fee": "No fee",
+  "apply": "Walk-in from 6 to 14 January 2027, before 1 PM, at the Training Institute, BIOM, Kirandul. First get your profile approved on apprenticeshipindia.gov.in (ITI) or nats.education.gov.in (degree, diploma)",
+  "note": "Fitter and Machinist 6 January, Welder 7, Mechanics 8, Electrician 9, COPA 11, degree and diploma 12 to 14. Training for one year, no travel money. We could not open the official notice ourselves. These details are as reported by a job portal, so match them with the notice before you apply.",
+  "link": "https://www.nmdc.co.in/cms-admin/Upload/Career_Documents/7ff0dade80b84ad0a75df255f88eb145_20261224110302135.pdf",
+  "fits": [
+   "iti",
+   "dip",
+   "be"
+  ],
+  "page": "/jobs/nmdc-kirandul-apprentice-walk-in-january-2027.html",
+  "added": "2027-01-01"
+ },
+ {
   "id": "hssc-group-c-05-2027",
   "title": "HSSC Auditor, Clerk, Junior Coach and more (CET Phase 2)",
   "org": "Haryana Staff Selection Commission",
@@ -371,7 +393,8 @@
   "age": "18 to 25 years on 31 December 2026; OBC up to 28, SC and ST up to 30, PwD +10",
   "apply": "Register at apprenticeshipindia.gov.in, then online at ecil.co.in until 17 January 2027; bring originals on 19 or 20 January to ECIL, Nalanda Complex, Hyderabad",
   "note": "Advertisement 15/2026. Training of one year from 1 February 2027, chosen by ITI marks. UR 21, EWS 28, OBC 33, SC 19, ST 7. Not for people who did an apprenticeship before. We could not open the official notice ourselves. These details are as reported by a job portal, so match them with the notice before you apply.",
-  "link": "https://www.ecil.co.in/jobs/ITI_Advt_15_2026.pdf"
+  "link": "https://www.ecil.co.in/jobs/ITI_Advt_15_2026.pdf",
+  "page": "/jobs/ecil-hyderabad-iti-apprentice-108-2027.html"
  },
  {
   "id": "ananthapuramu-anganwadi-worker-helper-2026-12",

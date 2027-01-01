@@ -1,5 +1,237 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
+JOB_CONTENT["ecil-hyderabad-iti-apprentice-108-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2027-01-01">Published: 1 January 2027</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Electronics Corporation of India Limited (ECIL) in Hyderabad still has <strong>108 apprentice seats</strong> free for people with an ITI. They were left over from an earlier round in September 2026, so this round moves fast: from the form to the first day of training it takes only one month.</p>
+
+<p style="font-size:20px;line-height:1.9;">You can register until <strong>17 January 2027, 11:59 PM</strong>. Only people who live in Telangana or Andhra Pradesh can apply.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The Whole Month on One Page</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Day</th><th>What happens</th></tr>
+<tr><td>Sunday, 17 January</td><td>Last day for the online form</td></tr>
+<tr><td>Tuesday, 19 and Wednesday, 20 January</td><td>Certificates are checked in Hyderabad</td></tr>
+<tr><td>Monday, 25 January</td><td>Offer letters go out by email</td></tr>
+<tr><td>Monday, 1 February</td><td>Training starts, for one year</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">There is only one day between the last form and the first check. Your originals should be in one folder before you press "Submit".</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Who Can Apply</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>ITI pass with an NCVT certificate in the trade</li>
+<li>Home in any district of Telangana or Andhra Pradesh</li>
+<li>At least 18 years old on 31 December 2026</li>
+<li>Not more than 25 years; OBC 28, SC and ST 30; persons with at least 40% disability get 10 years more</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">You cannot apply if you have done an apprenticeship before, or if you are doing one now. This is true for a private company too.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">The 12 Trades</h2>
+
+<p style="font-size:20px;line-height:1.9;">Electronics Mechanic, Fitter, Electrician, COPA, Refrigeration and Air Conditioning Mechanic, Turner, Welder, Machinist, Machinist (Grinder), Painter, Carpenter and Plumber.</p>
+
+<p style="font-size:20px;line-height:1.9;">The number of seats for each trade is not given. Only the total is known, so nobody can tell you today how many Fitters or Electricians will be taken. Phone the training centre if this matters for your travel.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Seats by Category</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Seats</th></tr>
+<tr><td>OBC</td><td>33</td></tr>
+<tr><td>EWS</td><td>28</td></tr>
+<tr><td>Open to all (UR)</td><td>21</td></tr>
+<tr><td>SC</td><td>19</td></tr>
+<tr><td>ST</td><td>7</td></tr>
+<tr><td>Total</td><td><strong>108</strong></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Look at the second line. EWS has more seats than the open list, which is unusual. If your family falls under the EWS rule and you have no certificate yet, visit your MeeSeva centre or Tahsildar office this week. ECIL wants the certificate in its own format.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Government ITI or Private ITI: What the 70:30 Rule Means</h2>
+
+<p style="font-size:20px;line-height:1.9;">There is no exam and no interview. ECIL makes a list by ITI marks, but it keeps two lists:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Your ITI</th><th>Share</th><th>About how many seats</th></tr>
+<tr><td>Government ITI</td><td>70%</td><td>76</td></tr>
+<tr><td>Private ITI</td><td>30%</td><td>32</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">So you compete first with people from the same kind of ITI. Suppose that Lakshmi has 78% from a private ITI and Kiran has 74% from a government ITI. Kiran can get a seat and Lakshmi can miss one, because they stand on different lists. If the government list does not fill up, its free seats go to private ITI students. For this reason it makes sense to go to the check in Hyderabad even if your marks are not at the top.</p>
+
+<p style="font-size:20px;line-height:1.9;">The seat numbers in this table are our own calculation from 108. ECIL can also raise or lower the total.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Two Registrations, and You Need Both</h2>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Register on the apprenticeship portal of the government, apprenticeshipindia.gov.in. Note the registration number.</li>
+<li>Open ecil.co.in, then Careers, then Current Job Openings. Fill in the form for Advertisement 15/2026 with this number.</li>
+<li>Print the form with its application number. Put a new colour photo on it and sign it.</li>
+<li>Take the print to Hyderabad on 19 or 20 January.</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">Many people stop after step 1. A portal profile alone is not an application: ECIL counts only the form on its own website.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Papers for the Check</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Signed print of the online form</li>
+<li>Proof of registration on the apprenticeship portal</li>
+<li>ITI certificate and mark sheets</li>
+<li>Proof of the date of birth</li>
+<li>Aadhaar card, driving licence or passport</li>
+<li>Caste, EWS or disability certificate, if you use one; OBC must be non-creamy layer</li>
+<li>One set of photocopies of everything</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Place:</strong> Corporate Learning and Development Centre, Nalanda Complex, TIFR Road, ECIL, Hyderabad 500062. Phone: 040 2718 6454 or 2279. We found no reporting time, so ask by phone and plan to be there in the morning. Travel costs are not paid.</p>
+
+<p style="font-size:20px;line-height:1.9;">If you are selected, you also need a police certificate from the office of your district SP and a fitness certificate from a government doctor. Ask about the police certificate early: there is only one week between the offer and the first day.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Stipend, Fee and the Time After</h2>
+
+<p style="font-size:20px;line-height:1.9;">No fee is mentioned. The amount of the stipend is not given either, so ask for it at the check. Training lasts one year and ends with a practical test. After that you get the National Apprenticeship Certificate. It does <strong>not</strong> give you a right to a job at ECIL, but it does help when a later job asks for experience or an apprenticeship.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Is It Right for You?</h2>
+
+<p style="font-size:20px;line-height:1.9;">Yes, if you finished your ITI, have no apprenticeship behind you and can live in or near Hyderabad for a year. Think twice if you already have a steady job in your trade, because you would give it up for one year of training.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Step 1: portal</td><td><a href="https://www.apprenticeshipindia.gov.in" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Step 2: ECIL form</td><td><a href="https://www.ecil.co.in" target="_blank" rel="nofollow noopener">ecil.co.in</a></td></tr>
+<tr><td>Official notice</td><td><a href="https://www.ecil.co.in/jobs/ITI_Advt_15_2026.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 1 January 2027 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+
+JOB_CONTENT["nmdc-kirandul-apprentice-walk-in-january-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2027-01-01">Published: 1 January 2027</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">NMDC runs large iron ore mines in the south of Chhattisgarh. Its Kirandul complex wants <strong>247 apprentices</strong> for one year: 172 with an ITI, 55 graduates and 20 with a diploma. There is no exam and no fee. You go there on the day of your trade with your papers.</p>
+
+<p style="font-size:20px;line-height:1.9;">The days run from <strong>6 to 14 January 2027</strong>. The first trades are only a few days away, so check your day first.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Find Your Day</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Trade or course</th><th>Day in January 2027</th></tr>
+<tr><td>Fitter, Machinist</td><td>Wednesday, 6</td></tr>
+<tr><td>Welder</td><td>Thursday, 7</td></tr>
+<tr><td>Diesel Mechanic, Motor Vehicle Mechanic</td><td>Friday, 8</td></tr>
+<tr><td>Electrician</td><td>Saturday, 9</td></tr>
+<tr><td>COPA</td><td>Monday, 11</td></tr>
+<tr><td>Graduates and diploma holders</td><td>Tuesday, 12 to Thursday, 14, by subject</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Report <strong>before 1:00 PM</strong>. Interviews run from 9:00 AM to 5:30 PM. For graduates and diploma holders, the notice has the exact day of each subject.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Seats: What We Know and What We Do Not</h2>
+
+<p style="font-size:20px;line-height:1.9;">This is the second round. A first round for the same totals was planned for 14 to 22 December 2026. For that round the seats were divided like this:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Level</th><th>Seats in the first round</th></tr>
+<tr><td>ITI, 172</td><td>COPA 47, Electrician 34, Diesel Mechanic 32, Welder 27, Fitter 16, Motor Vehicle Mechanic 12, Machinist 4</td></tr>
+<tr><td>Graduate, 55</td><td>Mechanical 14, Mining 14, Civil 8, Electrical 8, Computer 3, Electrical and Electronics 3, BBA 2, Chemical 2, Pharmacy 1</td></tr>
+<tr><td>Diploma, 20</td><td>Electrical 6, Mechanical 6, Mining 5, Civil 3</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">The totals for January are the same, but we could not confirm the seats of each trade for this round. Seats can change. If you come from far away for a trade with few seats, such as Machinist, write to NMDC or call before you travel.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Who Can Come</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>At least 18 years old; no upper age limit is given</li>
+<li>ITI: Class 10 and a certificate of NCVT or SCVT in the trade</li>
+<li>Graduate: full-time degree in the subject</li>
+<li>Diploma: full-time engineering diploma in the subject</li>
+<li>Final result already out</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">You cannot join if one of these is true:</p>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>You have done an apprenticeship, or you are in one now.</li>
+<li>You have worked for more than one year after your course.</li>
+<li>More than five years lie between your pass date and the start of the contract.</li>
+</ul>
+
+<p style="font-size:20px;line-height:1.9;">An example for the five years: you passed your ITI in July 2022. In January 2027 that is four and a half years ago, so you can come. With a certificate from November 2021 you are too late.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Register First, Travel Later</h2>
+
+<p style="font-size:20px;line-height:1.9;">You need an <strong>approved</strong> registration on a government portal before the interview. Which portal depends on your course:</p>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Your course</th><th>Portal</th></tr>
+<tr><td>ITI</td><td><a href="https://www.apprenticeshipindia.gov.in" target="_blank" rel="nofollow noopener">apprenticeshipindia.gov.in</a> (NAPS)</td></tr>
+<tr><td>Degree or diploma</td><td><a href="https://nats.education.gov.in" target="_blank" rel="nofollow noopener">nats.education.gov.in</a> (NATS)</td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;">Approval is a second step after you send the profile, and it may not come on the same day. Do it today. If your profile still shows "pending" on the evening before your day, ask NMDC before you buy a ticket.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Plan the Journey and the Money</h2>
+
+<p style="font-size:20px;line-height:1.9;">The place is the Training Institute, B.I.O.M., Kirandul Complex, Kirandul, district Dantewada, Chhattisgarh 494556. Kirandul is a small mining town at the end of a railway line, far from the big cities. NMDC pays no travel cost, and you must find your own room and food, for the interview and for the whole year.</p>
+
+<p style="font-size:20px;line-height:1.9;">Work it out before you go. Write four numbers on a sheet:</p>
+
+<ol style="font-size:18px;line-height:1.8;">
+<li>Ticket there and back</li>
+<li>Two nights in a room, because you may have to wait until the evening</li>
+<li>Rent and food for one month in Kirandul</li>
+<li>The stipend for your level</li>
+</ol>
+
+<p style="font-size:20px;line-height:1.9;">The fourth number is missing: only "as per the apprenticeship rules" is known. Ask for the amount at the help desk <strong>before</strong> you sign. If rent and food cost more than the stipend, your family has to add money each month for a year. For people from Dantewada, Bastar or Sukma the sum looks much better than for somebody from Bihar or Tamil Nadu.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">What to Carry</h2>
+
+<ul style="font-size:18px;line-height:1.8;">
+<li>Print of the approved portal profile with the registration number</li>
+<li>Class 10 certificate or birth certificate as proof of age</li>
+<li>ITI, diploma or degree certificate and mark sheets</li>
+<li>Caste certificate if you use one. In the first round the OBC certificate could not be older than six months.</li>
+<li>Passport photos and a bio-data sheet; the form is at the help desk</li>
+<li>Originals and signed photocopies of all papers</li>
+</ul>
+
+<h2 style="font-size:36px;margin-top:40px;">Questions People Ask</h2>
+
+<p style="font-size:20px;line-height:1.9;"><strong>Is this a permanent job?</strong> No. It is training for one year. NMDC fills its regular and fixed-term posts with separate notices.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>I came in December. Can I come again?</strong> We found no rule about this. Ask the help desk by phone or email before you travel.</p>
+
+<p style="font-size:20px;line-height:1.9;"><strong>I study by distance learning. Is that enough?</strong> For degree and diploma seats a full-time course is asked for.</p>
+
+<p style="font-size:20px;line-height:1.9;">NMDC also has 200 fixed-term posts for people whose ITI is in Bastar Division. Our page on the <a href="/jobs/nmdc-maintenance-assistant-iti-06-2026.html">NMDC Maintenance Assistant job</a> explains them.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Official notice</td><td><a href="https://www.nmdc.co.in/cms-admin/Upload/Career_Documents/7ff0dade80b84ad0a75df255f88eb145_20261224110302135.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>NMDC Careers page</td><td><a href="https://www.nmdc.co.in/careers" target="_blank" rel="nofollow noopener">nmdc.co.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 1 January 2027 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+
 JOB_CONTENT["lic-hfl-junior-assistant-2027"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2027-01-01">Published: 1 January 2027</time>
