@@ -68,3 +68,10 @@ He said: all the latest jobs of India, admit cards, answer keys and results must
 
 - `assets/js/my-jobs.js` shows a visitor the jobs for their qualification. Accounts are in Firebase (project `sarthak-yojana`), the details in Firestore `jobUsers`, protected by `scripts/firestore.rules` (paste changes in the Firebase console). Without an account the details stay in the visitor's browser. Never copy user data into this repo.
 - It reads the qualification words of `jobs-data.js` and `data/daily-jobs.json` (10th, 12th, ITI, Diploma, B.Com, Graduate and so on). When the words are not clear, for example only "Degree", add `"fits"` to the entry: any of `10 12 iti dip ba bcom bsc bca be pg mba law med`, each in quotes.
+
+## Festival posters on the home page (Ankush, 1 January 2027)
+
+- He asked: on every festival or occasion a poster comes on the home page by itself, as a popup with a close button. `assets/js/festival.js` holds the dates (India time) and does this alone; no run has to do anything on the day. Do not remove its `<script>` from `index.html`.
+- `scripts/make-festival.py` makes the pictures (`assets/festivals/<id>.jpg`, simple English, no gods or real people drawn).
+- Eid and Bakrid depend on the moon: if the official holiday is moved, correct the date there.
+- In December add the dates of the next year from the central government holiday list, and a new "new-year" poster.
