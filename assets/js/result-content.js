@@ -565,7 +565,7 @@ RESULT_CONTENT["rrb-ntpc-graduate-result-cen-06-2025"] = `
 <tr><td>Aptitude test</td><td>30 September 2026</td></tr>
 </table>
 
-<p>NTPC for the new round, CEN 06/2026, is another exam. For that one see our <a href="/admit-card/rrb-ntpc-graduate-cbt-1-admit-card-2026.html">admit card page</a>.</p>
+<p>NTPC for the new round, CEN 06/2026, is another exam. Its CBT 1 ended on 31 December 2026, and there is no result yet.</p>
 
 <h2>Official Links</h2>
 <table class="detail-table">
@@ -631,6 +631,7 @@ RESULT_CONTENT["results-december-2026"] = `
 <tr><td><a href="https://upsssc.gov.in/" target="_blank" rel="nofollow noopener">UPSSSC Junior Assistant and Junior Analyst, UP</a></td><td>Result reported on 29 December</td></tr>
 <tr><td><a href="https://esb.mp.gov.in/" target="_blank" rel="nofollow noopener">MP ESB Subedar (Steno) and ASI</a></td><td>First phase result of 28 December</td></tr>
 <tr><td><a href="https://cetonline.karnataka.gov.in/kea/" target="_blank" rel="nofollow noopener">KEA SDA, Karnataka</a></td><td>Final score list of 29 December with the marks of Paper 1 and Paper 2. It names no cut-off</td></tr>
+<tr><td><a href="https://cetonline.karnataka.gov.in/kea/" target="_blank" rel="nofollow noopener">KEA Residential School (KREIS) Teacher, Karnataka</a></td><td>Provisional score list, reported on 31 December. Provisional means that marks can still change</td></tr>
 <tr><td><a href="https://www.mahapolice.gov.in/" target="_blank" rel="nofollow noopener">Mumbai Police Constable</a></td><td>Provisional selection list, reported on 30 December</td></tr>
 <tr><td><a href="https://www.opsc.gov.in/" target="_blank" rel="nofollow noopener">Odisha Assistant Horticulture Officer (OPSC)</a></td><td>Result reported on 29 December</td></tr>
 <tr><td><a href="https://rites.com/" target="_blank" rel="nofollow noopener">RITES Apprentice</a></td><td>Merit list of 28 December</td></tr>

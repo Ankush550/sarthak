@@ -1,5 +1,173 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
+JOB_CONTENT["jalandhar-court-peon-process-server-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2027-01-01">Published: 1 January 2027</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">The Sessions Division of Jalandhar has <strong>23 seats in Pay Level 1: 17 for Peon, Orderly or Waterman and 6 for Process Server</strong>. For the first kind, school Punjabi up to class 8 is enough. Nobody has to sit in a written exam, as far as the notice tells us. You are called to an interview.</p>
+<p style="font-size:20px;line-height:1.9;">Your paper form has to lie in the court office on <strong>Tuesday, 12 January 2027, before 5:00 PM</strong>. The day on the post stamp does not help you.</p>
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Office</th><td>District and Sessions Judge, Jalandhar, Punjab</td></tr>
+<tr><th>Last Date</th><td><strong>12 January 2027, 5 PM</strong>, form in the office</td></tr>
+<tr><th>Posts</th><td>23: Peon, Orderly, Waterman 17; Process Server 6</td></tr>
+<tr><th>Age</th><td>18 to 35 years on 1 January 2027</td></tr>
+<tr><th>Pay</th><td>Basic pay Rs. 18,000, Pay Matrix Level 1</td></tr>
+<tr><th>Interviews</th><td>17 to 23 January 2027, by first letter</td></tr>
+<tr><th>Fee</th><td>None is named in the notice</td></tr>
+<tr><th>Official Website</th><td><a href="https://jalandhar.dcourts.gov.in/notice-category/recruitments/" target="_blank" rel="nofollow noopener">jalandhar.dcourts.gov.in</a></td></tr>
+</table>
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You can read and write Punjabi, your certificate proves it, and a job in the courts of Jalandhar suits you.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You count on one exact seat. The court can change the number of posts, and it first looks for surplus court staff who can be moved into them.</p>
+</div>
+<h2 style="font-size:36px;margin-top:40px;">All 23 Seats by Category</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Peon</th><th>Process Server</th></tr>
+<tr><td>General</td><td>4</td><td>2</td></tr>
+<tr><td>General, women</td><td>2</td><td>1</td></tr>
+<tr><td>EWS</td><td>1</td><td>0</td></tr>
+<tr><td>EWS, women</td><td>1</td><td>1</td></tr>
+<tr><td>SC (Mazhabi Sikh, Valmiki)</td><td>0</td><td>1</td></tr>
+<tr><td>SC (Mazhabi Sikh, Valmiki), women</td><td>1</td><td>0</td></tr>
+<tr><td>SC (other), women</td><td>1</td><td>0</td></tr>
+<tr><td>BC</td><td>1</td><td>0</td></tr>
+<tr><td>Ex-servicemen</td><td>1</td><td>0</td></tr>
+<tr><td>Ex-servicemen, women</td><td>2</td><td>0</td></tr>
+<tr><td>Ex-servicemen, SC (other)</td><td>1</td><td>0</td></tr>
+<tr><td>Ex-servicemen, SC (Mazhabi Sikh, Valmiki)</td><td>0</td><td>1</td></tr>
+<tr><td>Hard of hearing, women</td><td>1</td><td>0</td></tr>
+<tr><td>Low vision, women</td><td>1</td><td>0</td></tr>
+<tr><td>Total</td><td>17</td><td>6</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">Count the women's seats and you see how this list leans: <strong>9 of the 17 Peon seats</strong> and 2 of the 6 Process Server seats are for women only. A man without any reservation has six seats to aim at, four as Peon and two as Process Server.</p>
+<p style="font-size:20px;line-height:1.9;">An SC man who is neither Mazhabi Sikh nor Valmiki finds no seat of his own here, unless he served in the forces. He can still compete for the General seats. If nobody suitable comes for a reserved seat, the court may offer it to a General candidate.</p>
+<h2 style="font-size:36px;margin-top:40px;">What Each Post Asks</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Peon, Orderly, Waterman:</strong> knowledge of Punjabi up to middle standard. The form asks you to attach the class 8 certificate or a higher one.</li>
+<li><strong>Process Server:</strong> matriculation, which is 10th pass, and Punjabi.</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">A Process Server carries summons and other court papers to people at their homes, so this post means a lot of time outdoors. Both posts begin at the same basic pay.</p>
+<h2 style="font-size:36px;margin-top:40px;">Jalandhar or Ludhiana? You May Have to Choose</h2>
+<p style="font-size:20px;line-height:1.9;">The <a href="/jobs/ludhiana-court-peon-process-server-2026.html">Ludhiana court</a> is filling the same two posts right now, also with 23 seats. The two notices look alike, but three things are not the same:</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Point</th><th>Jalandhar</th><th>Ludhiana</th></tr>
+<tr><td>Form must arrive</td><td>12 January</td><td>11 January</td></tr>
+<tr><td>Age counted on</td><td>1 January 2027</td><td>1 January 2026</td></tr>
+<tr><td>Process Server seats</td><td>6</td><td>3</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">The age date decides for some people. If you were born in June 2008, you are old enough for Jalandhar, but you were too young for Ludhiana on its date. If you were born in June 1991, both courts still count you as 35 or younger. If you were born in June 1990, you are over the General limit in Jalandhar, but were 35 on the date of Ludhiana.</p>
+<p style="font-size:20px;line-height:1.9;">Now the catch. Both courts call the <strong>same letters on the same days at the same hours</strong>. You can send a form to both, but you can sit in only one interview. Jalandhar gives no other day, not even on request.</p>
+<h2 style="font-size:36px;margin-top:40px;">Find Your Interview Day</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Your name starts with</th><th>Day</th></tr>
+<tr><td>A or B</td><td>Sunday, 17 January</td></tr>
+<tr><td>C, D, E, F, G, H, I or J</td><td>Monday, 18 January</td></tr>
+<tr><td>K, L or M</td><td>Tuesday, 19 January</td></tr>
+<tr><td>N, O, P or Q</td><td>Wednesday, 20 January</td></tr>
+<tr><td>R</td><td>Thursday, 21 January</td></tr>
+<tr><td>S</td><td>Friday, 22 January</td></tr>
+<tr><td>T to Z</td><td>Saturday, 23 January</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">Example: Gurpreet goes on Monday, Simran on Friday. People whose names were sent by the employment bureau or the Sainik Welfare Office all come on Saturday, whatever their letter is.</p>
+<p style="font-size:20px;line-height:1.9;">Papers are checked from <strong>11:30 AM</strong> and the interviews start at 2:00 PM, in the Judicial Court Complex opposite Maya Hotel. Take the originals and one photo ID. No call letter will be sent and no travel money is paid. The court can also move or cancel the interviews, so open its website the day before.</p>
+<h2 style="font-size:36px;margin-top:40px;">Filling In the Form</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Print the right form from the end of the notice. The Peon form and the Process Server form are different.</li>
+<li>Write in capital letters and sign. Paste a photo and sign it too.</li>
+<li>Tick <strong>one</strong> category. With two ticks only the first one counts, and no change is possible later.</li>
+<li>Add attested copies: school certificate, Aadhaar, proof of age, and the category and Punjab residence certificates if you use a reserved seat.</li>
+<li>Put a second recent photo inside. The notice asks for two in its first lines, although the list at the end names only one.</li>
+<li>On the envelope write APPLICATION FOR THE POST OF PEON or APPLICATION FOR THE POST OF PROCESS SERVER.</li>
+</ol>
+<p style="font-size:20px;line-height:1.9;">For both posts you need two complete sets. The notice gives no full postal address with PIN code, and the office takes no blame for late or wrong delivery. If you live near Jalandhar, hand the form in yourself. If not, ask the office for the address before you post it.</p>
+<h2 style="font-size:36px;margin-top:40px;">Mistakes That Cost the Seat</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>An EWS certificate of the wrong year. It must rest on the family income of 2025-26 and be valid for 2026-27.</li>
+<li>A reserved category without a Punjab residence certificate. Then you are counted as General.</li>
+<li>An empty line in the form. Incomplete forms are refused, and the office does not write to you about it.</li>
+</ul>
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:24px;">1. How many extra years do reserved categories get?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice only points to the rules of the High Court and of Punjab. It prints no number. Ask the office if you are older than 35.</p>
+<h3 style="font-size:24px;">2. Can people from other states apply?</h3>
+<p style="font-size:20px;line-height:1.9;">The notice does not shut them out. They need Punjabi all the same, and the reserved seats are only for residents of Punjab.</p>
+<h3 style="font-size:24px;">3. How are the interview marks given?</h3>
+<p style="font-size:20px;line-height:1.9;">That is not explained. Be ready for simple talk in Punjabi and for questions about your papers.</p>
+<h2 style="font-size:36px;margin-top:40px;">Important Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Notice with both forms</td><td><a href="https://cdnbbsr.s3waas.gov.in/s3ec03d54ce9de9df77c579775a7b6b1a4/uploads/2027/01/2027010142.pdf" target="_blank" rel="nofollow noopener">Open Notice (PDF, 6 pages)</a></td></tr>
+<tr><td>Changes and results</td><td><a href="https://jalandhar.dcourts.gov.in/notice-category/recruitments/" target="_blank" rel="nofollow noopener">Recruitment page of the court</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>Details on this page are based on the official notice, read on 1 January 2027. Please match dates, category and eligibility with it before you apply.</em></p>
+`;
+JOB_CONTENT["esic-varanasi-medical-college-faculty-34-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2027-01-01">Published: 1 January 2027</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">ESIC Medical College in Pandeypur, Varanasi, is looking for <strong>34 medical teachers on contract</strong>. Selection is by interview on one single day: <strong>Tuesday, 12 January 2027</strong>. You report between 9:00 and 11:00 AM.</p>
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+<h2 style="font-size:36px;margin-top:40px;">Seats and Pay</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Posts</th><th>Basic pay</th></tr>
+<tr><td>Professor</td><td>10</td><td>Rs. 1,23,100</td></tr>
+<tr><td>Associate Professor</td><td>16</td><td>Rs. 78,800</td></tr>
+<tr><td>Assistant Professor</td><td>8</td><td>Rs. 67,700</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">These are figures for basic pay. Which allowances come on top is something to read in the notice or to ask on the interview day.</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>UR</th><th>OBC</th><th>SC</th><th>ST</th><th>EWS</th></tr>
+<tr><td>Professor</td><td>4</td><td>3</td><td>1</td><td>1</td><td>1</td></tr>
+<tr><td>Associate</td><td>8</td><td>4</td><td>2</td><td>1</td><td>1</td></tr>
+<tr><td>Assistant</td><td>2</td><td>3</td><td>3</td><td>0</td><td>0</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">At Assistant level there is <strong>no seat for EWS or ST</strong> this time, and only two are unreserved. The numbers are provisional. The 34 posts are spread over 20 departments, among them Pharmacology, Microbiology, General Medicine, Surgery, Paediatrics, Anaesthesiology and ICU. Look for your department in the table of the notice before you book a ticket.</p>
+<h2 style="font-size:36px;margin-top:40px;">Two Drafts, Two Cities</h2>
+<p style="font-size:20px;line-height:1.9;">This is the detail that is easy to get wrong. Two demand drafts are mentioned, and they are not payable at the same place:</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th></th><th>Interview fee</th><th>Security deposit</th></tr>
+<tr><td>Amount</td><td>Rs. 500</td><td>Rs. 20,000</td></tr>
+<tr><td>Payable at</td><td>Varanasi</td><td>Faridabad</td></tr>
+<tr><td>Comes back?</td><td>No</td><td>Yes, at the end of the contract</td></tr>
+<tr><td>In favour of</td><td>ESI Fund A/c No. 1</td><td>ESI Fund A/c No. 1</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">Women, SC, ST, people with a disability, ex-servicemen and regular ESIC staff do not pay the Rs. 500. Copy the name of the account letter by letter from the notice when you order a draft. Ask the college when it wants the deposit, before you pay for that one.</p>
+<h2 style="font-size:36px;margin-top:40px;">Who Can Apply</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Degree and teaching experience by the NMC rules of 30 June 2025, complete on 1 January 2027</li>
+<li>Not older than 69 years on 1 January 2027</li>
+<li>Updated medical registration. If you have only applied for it, you may show that proof at the interview, but you need the registration when you join</li>
+<li>If you work for the government, a no-objection certificate is preferred</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">Retired teachers can be taken too. Every contract ends at 70 at the latest, so a person of 68 should not plan with the full three years.</p>
+<h2 style="font-size:36px;margin-top:40px;">The Contract</h2>
+<p style="font-size:20px;line-height:1.9;">It runs for one year and can be extended up to three. Either side can end it with one month of notice. Private practice is forbidden, and there is no pension, provident fund or gratuity. Seven days of absence without leave end the contract.</p>
+<h2 style="font-size:36px;margin-top:40px;">What to Do, Step by Step</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Download the notice and use only the form that it prescribes. Each post needs its own form.</li>
+<li>Scan the form and email it to the address in the notice. The portal names no last day for this email, so do it now and not on the evening before.</li>
+<li>Get the draft for the fee, if you have to pay.</li>
+<li>Put together the originals and copies: 10th certificate, MBBS and PG degree with mark sheets, registration, experience, publications, Aadhaar, and the category certificate in the format of the Central Government.</li>
+<li>Come on 12 January with the signed form. Ask in your email for the exact room, because we found none named.</li>
+</ol>
+<p style="font-size:20px;line-height:1.9;">Papers are checked before the interview. The result is put up on the website of ESIC, and the offer comes by email.</p>
+<h2 style="font-size:36px;margin-top:40px;">Super-Speciality Doctors: a Second Notice</h2>
+<p style="font-size:20px;line-height:1.9;">On the same day, 30 December 2026, the college also published a separate notice for its super-speciality departments. The numbers on this page do not include it. If you have a DM, M.Ch or DrNB, open that one as well.</p>
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Notice for these 34 posts</td><td><a href="https://esic.gov.in/attachments/recruitmentfile/Recruitment_of_Teaching_Faculty_on_contract_basis_at_ESIC_Medical_College_amp_Hospital_Pandeypur_Varanasi_1798628330.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Notice, super-speciality</td><td><a href="https://esic.gov.in/attachments/recruitmentfile/Recruitment_of_Teaching_Faculty_in_Super_Speciality_Departments_on_contract_basis_at_ESIC_Medical_College_amp_Hospital_Pandeypur_Varanasi_1798628416.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Results and changes</td><td><a href="https://esic.gov.in/recruitments" target="_blank" rel="nofollow noopener">esic.gov.in</a></td></tr>
+</table>
+
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 1 January 2027 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
 JOB_CONTENT["mp-medical-college-professor-1011-2027"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2027-01-01">Published: 1 January 2027</time>
@@ -9279,7 +9447,7 @@ JOB_CONTENT["ludhiana-court-peon-process-server-2026"] = `
 <tr><td>S</td><td>Friday, 22</td></tr>
 <tr><td>T to Z, and people sent by an employment exchange or the Zila Sainik Board</td><td>Saturday, 23</td></tr>
 </table>
-<p style="font-size:20px;line-height:1.9;"><strong>Did you also apply in Gurugram?</strong> The <a href="/jobs/gurugram-court-peon-process-server-2026.html">Gurugram court</a> uses the same letters on the same days and at the same time. You can be at only one of them, so decide early which one you want more.</p>
+<p style="font-size:20px;line-height:1.9;"><strong>Did you also apply in Gurugram?</strong> The <a href="/jobs/gurugram-court-peon-process-server-2026.html">Gurugram court</a> uses the same letters on the same days and at the same time, and so does the <a href="/jobs/jalandhar-court-peon-process-server-2027.html">Jalandhar court</a>. You can be at only one of them, so decide early which one you want more.</p>
 <p style="font-size:20px;line-height:1.9;">The place is the New Judicial Courts Complex, behind the DC Office in Ludhiana. Look at the court website the evening before, because the date can move without a message to you. Travel money is not paid.</p>
 <h2 style="font-size:36px;margin-top:40px;">How to Send the Form</h2>
 <ol style="font-size:18px;line-height:1.8;">
