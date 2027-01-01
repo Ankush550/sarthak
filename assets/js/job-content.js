@@ -1,5 +1,74 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
+JOB_CONTENT["becil-medical-staff-575-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2027-01-01">Published: 1 January 2027</time>
+</div>
+<p style="font-size:20px;line-height:1.9;">BECIL has opened a second list for hospital work in Delhi NCR. Advertisement No. 575 of 1 January 2027 has <strong>46 contract posts</strong>, from Mortuary Attendant with a 10th certificate to Assistant Dietician with an M.Sc. You can apply online until <strong>15 January 2027, 11:59 PM</strong>.</p>
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+<h2 style="font-size:36px;margin-top:40px;">Seven Posts and Their Pay</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Posts</th><th>Pay a month</th><th>Age</th></tr>
+<tr><td>Dental Technician</td><td>10</td><td>Rs. 29,325</td><td>up to 35</td></tr>
+<tr><td>Phlebotomist</td><td>10</td><td>Rs. 28,444</td><td>up to 35</td></tr>
+<tr><td>Dissection Hall Attendant</td><td>6</td><td>Rs. 21,502</td><td>18 to 30</td></tr>
+<tr><td>Mortuary Attendant</td><td>6</td><td>Rs. 21,502</td><td>18 to 30</td></tr>
+<tr><td>Khalasi for Bus</td><td>5</td><td>Rs. 21,502</td><td>up to 40</td></tr>
+<tr><td>Assistant Dietician</td><td>5</td><td>Rs. 40,710</td><td>up to 35</td></tr>
+<tr><td>Library Attendant</td><td>4</td><td>Rs. 26,208</td><td>up to 40</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">The age is counted on the day of the advertisement, 1 January 2027. The 10 dental places are 5 for hygienists and 5 for mechanics. Of the 5 Khalasi places, 3 are for men and 2 for women. The numbers can still change.</p>
+<h2 style="font-size:36px;margin-top:40px;">Start With the Certificate You Have</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>You have</th><th>You can look at</th></tr>
+<tr><td>10th pass, no experience</td><td>Mortuary Attendant, Khalasi for Bus</td></tr>
+<tr><td>10th pass and 3 years of work</td><td>Dissection Hall Attendant too</td></tr>
+<tr><td>12th pass and 1 year of work</td><td>Dissection Hall or Library Attendant</td></tr>
+<tr><td>12th Science, 2-year dental diploma and 2 years of work</td><td>Dental Technician</td></tr>
+<tr><td>12th Science with DMLT, or a lab degree, and 1 year in a government institution</td><td>Phlebotomist</td></tr>
+<tr><td>M.Sc. Food and Nutrition and 2 years of work</td><td>Assistant Dietician</td></tr>
+</table>
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Khalasi:</strong> a licence for heavy vehicles helps, but it is only "desirable".</li>
+<li><strong>Phlebotomist:</strong> the year must be in a government institution. A year in a private lab may not count, so ask before you pay.</li>
+<li><strong>Dental Technician:</strong> the diploma must be recognised by the Dental Council of India.</li>
+</ul>
+<h2 style="font-size:36px;margin-top:40px;">Know What the Work Is</h2>
+<p style="font-size:20px;line-height:1.9;">Two of these jobs are not for everybody, and nobody should find that out on the first day. In general, a Mortuary Attendant moves, cleans and keeps the bodies of the dead and deals with their families. A Dissection Hall Attendant prepares the hall and the bodies with which medical students learn. The work is calm and useful, but it can be heavy for the mind. Talk to somebody who does it before you spend money on the form.</p>
+<h2 style="font-size:36px;margin-top:40px;">Two BECIL Hospital Lists Are Open Now</h2>
+<p style="font-size:20px;line-height:1.9;">Do not mix them up. Each has its own number, its own form and its own fee.</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Point</th><th>Advt 573</th><th>Advt 575</th></tr>
+<tr><td>Posts</td><td>24</td><td>46</td></tr>
+<tr><td>Last date</td><td>11 January</td><td>15 January</td></tr>
+<tr><td>For 10th pass</td><td>Multi-tasking Staff</td><td>Mortuary Attendant, Khalasi</td></tr>
+<tr><td>Assistant Dietician</td><td>2 posts</td><td>5 posts, same pay</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">If you have an M.Sc. in Food and Nutrition, both lists are for you. Read our page on <a href="/jobs/becil-hospital-staff-573-2026.html">Advertisement 573</a> as well. Its form closes four days earlier.</p>
+<h2 style="font-size:36px;margin-top:40px;">Fee</h2>
+<p style="font-size:20px;line-height:1.9;">You pay <strong>Rs. 295 for every post</strong>. SC, ST and disabled candidates pay nothing. Somebody who applies for Mortuary Attendant and for Khalasi fills in two forms and pays Rs. 590. The money does not come back, also not when you are not called.</p>
+<h2 style="font-size:36px;margin-top:40px;">How the Selection Works</h2>
+<p style="font-size:20px;line-height:1.9;">BECIL checks the forms first. Then the hospital decides if it wants an interview, a skill test or another check. Only the final list goes on the BECIL website, so the call for the interview will come to you directly. Keep the same phone number and email until spring. Nobody pays for your journey.</p>
+<h2 style="font-size:36px;margin-top:40px;">Apply in Five Steps</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Scan your certificates and the letters about your work. The letter should show your post, the first day and the last day.</li>
+<li>Register on <a href="https://becilregistration.in" target="_blank" rel="nofollow noopener">becilregistration.in</a>.</li>
+<li>Choose Advertisement No. 575 and one post.</li>
+<li>Upload the papers, pay if you have to, and save the receipt.</li>
+<li>For another post, start again with a new form.</li>
+</ol>
+<p style="font-size:20px;line-height:1.9;">All posts are on contract, and the length of the contract is not reported. Ask for it before you sign. What you gain and lose with such a job is in our guide on <a href="/guide/contract-aur-permanent-naukri.html">contract and permanent jobs</a>.</p>
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Notice, Advt 575</td><td><a href="https://www.becil.com/sites/default/files/2027-01/advt575aiims-capfims1jan27.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Form</td><td><a href="https://becilregistration.in" target="_blank" rel="nofollow noopener">becilregistration.in</a></td></tr>
+<tr><td>Company</td><td><a href="https://www.becil.com" target="_blank" rel="nofollow noopener">becil.com</a></td></tr>
+<tr><td>Phone</td><td>0120-4177850, 0120-4177860</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 1 January 2027 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+
 JOB_CONTENT["jalandhar-court-peon-process-server-2027"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2027-01-01">Published: 1 January 2027</time>

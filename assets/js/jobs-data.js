@@ -1,6 +1,40 @@
 // Auto structure: one object per job. Newest first.
 const JOBS_DATA = [
   {
+    "id": "becil-medical-staff-575-2027",
+    "shortName": "BECIL Hospital Staff, Advt 575",
+    "needShort": "10th, 12th, DMLT, dental diploma, M.Sc",
+    "title": "BECIL Hospital Medical Staff Delhi, Advt 575 – 46 Posts",
+    "organization": "Broadcast Engineering Consultants India Limited (BECIL)",
+    "image": "BECIL-Hospital-575-2027.jpg",
+    "totalPosts": 46,
+    "lastDate": "2027-01-15",
+    "lastDateDisplay": "15 January 2027 (11:59 PM)",
+    "validThrough": "2027-01-15T23:59:00+05:30",
+    "employmentType": "CONTRACTOR",
+    "salaryMin": 21502,
+    "salaryMax": 40710,
+    "location": "Delhi NCR",
+    "addressRegion": "Delhi",
+    "qualification": "10th (Mortuary Attendant, Khalasi), 12th, DMLT, dental diploma or M.Sc. Food and Nutrition, by post",
+    "ageLimit": "18 to 30 Years (attendants); up to 35 or 40 for other posts",
+    "fee": "Rs. 295 for each post | SC/ST/PwD: Nil",
+    "description": "46 contract posts in a Central Government hospital in Delhi NCR: Phlebotomist, Dental Technician, Mortuary Attendant and more. Apply by 15 January 2027.",
+    "category": "Medical Jobs",
+    "advertisementNo": "575",
+    "applyLink": "https://becilregistration.in",
+    "officialNotification": "https://www.becil.com/sites/default/files/2027-01/advt575aiims-capfims1jan27.pdf",
+    "officialWebsite": "https://www.becil.com",
+    "fits": [
+      "10",
+      "12"
+    ],
+    "addressCountry": "IN",
+    "status": "open",
+    "isNew": true,
+    "datePosted": "2027-01-01"
+  },
+  {
     "id": "jalandhar-court-peon-process-server-2027",
     "shortName": "Jalandhar Court Peon, Process Server",
     "needShort": "Punjabi up to 8th, or 10th pass",

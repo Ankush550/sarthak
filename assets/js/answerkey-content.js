@@ -1,4 +1,187 @@
 const ANSWER_KEY_CONTENT = {};
+ANSWER_KEY_CONTENT["telangana-police-constable-answer-key-2026"] = `
+<div class="article-meta">
+<strong>By Ankush Jain</strong> | <time datetime="2027-01-01">Published: 1 January 2027</time>
+</div>
+
+<p>Telangana police constable candidates can now check their paper. The police recruitment board put up the <strong>preliminary key of the Preliminary Written Test (PWT)</strong> on 1 January 2027, for booklet codes A, B, C and D. The test was held on 20 December 2026, and 3,89,246 people wrote it.</p>
+
+<p><strong>Objections open on Saturday, 2 January, at 8 AM and close on Monday, 4 January 2027, at 5 PM.</strong></p>
+
+<p><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates and fee with the official notice before you act.</p>
+
+<h2>In Short</h2>
+
+<table class="detail-table">
+<tr><th>Point</th><th>Detail</th></tr>
+<tr><td>Board</td><td>Telangana State Level Police Recruitment Board</td></tr>
+<tr><td>Notification</td><td>Rc No. 189 / Rect. / Rect-2 / 2026</td></tr>
+<tr><td>Posts</td><td>7,112</td></tr>
+<tr><td>Paper</td><td>200 questions, 200 marks, 3 hours</td></tr>
+<tr><td>Wrong answer</td><td>0.2 mark is cut</td></tr>
+<tr><td>Objection fee</td><td>Rs. 500 for each question, paid back if the board agrees</td></tr>
+<tr><td>Where</td><td>Your login on <a href="https://www.tgprb.in/" target="_blank" rel="nofollow noopener">tgprb.in</a></td></tr>
+</table>
+
+<h2>How Many Right Answers Do You Need?</h2>
+
+<p>The PWT only decides who goes on to the physical tests. Its marks do not make the final list, so a score of 130 brings you no more than a score of 70. What counts is the pass mark:</p>
+
+<table class="detail-table">
+<tr><th>Group</th><th>Pass mark</th></tr>
+<tr><td>SC, ST, Home Guards, ex-servicemen</td><td>40 of 200</td></tr>
+<tr><td>OBC</td><td>50 of 200</td></tr>
+<tr><td>All others</td><td>60 of 200</td></tr>
+</table>
+
+<p>Because of the negative marks, the number of right answers you need depends on how many questions you answered. We worked it out:</p>
+
+<table class="detail-table">
+<tr><th>You answered</th><th>For 40</th><th>For 50</th><th>For 60</th></tr>
+<tr><td>100</td><td>50 right</td><td>59 right</td><td>67 right</td></tr>
+<tr><td>150</td><td>59 right</td><td>67 right</td><td>75 right</td></tr>
+<tr><td>200</td><td>67 right</td><td>75 right</td><td>84 right</td></tr>
+</table>
+
+<p>An example: Ravi answered 150 questions. 72 are right and 78 are wrong. He gets 72 minus 15.6, which is <strong>56.4 marks</strong>. As an OBC candidate he is through. In the general group he would be 3.6 marks short.</p>
+
+<h2>When Is an Objection Worth Rs. 500?</h2>
+
+<p>If your answer was counted as wrong and the board accepts it, you gain 1 mark and get the lost 0.2 back. That is <strong>1.2 marks for one question</strong>. So look at your distance from the pass mark:</p>
+
+<ul>
+<li><strong>Clearly above it:</strong> you do not need an objection. Use the three days for running practice.</li>
+<li><strong>Up to about 4 marks below:</strong> three or four accepted questions can carry you over. Ravi, in the general group, would need three.</li>
+<li><strong>10 marks below:</strong> you would need nine accepted questions, and the fee would be Rs. 4,500. That is a big risk for a small chance.</li>
+</ul>
+
+<p>The fee comes back only for the questions where you were right. Pay for an objection only if a school textbook or a government book clearly shows another answer.</p>
+
+<h2>What to Do, Day by Day</h2>
+
+<ol>
+<li><strong>Friday evening:</strong> find your booklet code. The question numbers differ between A, B, C and D, so the key of another code gives you a wrong score.</li>
+<li><strong>Saturday:</strong> count right and wrong answers two times, then mark the questions where you do not agree.</li>
+<li><strong>Sunday:</strong> find each of these answers in a book. Note the title, the page and the line.</li>
+<li><strong>Monday morning:</strong> send what is left. Do not wait for 5 PM, when everybody tries to log in.</li>
+</ol>
+
+<p>Forgot your password? Try to log in before the first day, so that you have time to solve it.</p>
+
+<h2>The 7,112 Posts</h2>
+
+<table class="detail-table">
+<tr><th>Post</th><th>Posts</th></tr>
+<tr><td>Constable, Civil</td><td>3,697</td></tr>
+<tr><td>Constable, TGSP</td><td>1,380</td></tr>
+<tr><td>Constable, AR</td><td>1,052</td></tr>
+<tr><td>Firefighter</td><td>751</td></tr>
+<tr><td>Warder, male</td><td>196</td></tr>
+<tr><td>Warder, female</td><td>12</td></tr>
+<tr><td>Constable, SAR CPL</td><td>24</td></tr>
+</table>
+
+<h2>What Comes Next</h2>
+
+<p>The board reads the objections, makes the final key and then the result. After that come the body measurements and the physical efficiency test, then the final written exam, and the document check at the end. We found no date for the result. If your count is safe, start to train now, because the running test does not wait for the slow ones.</p>
+
+<h2>Official Links</h2>
+<table class="detail-table">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Key and login</td><td><a href="https://www.tgprb.in/" target="_blank" rel="nofollow noopener">tgprb.in</a></td></tr>
+<tr><td>Notification</td><td><a href="https://www.tgprb.in/SI_PC_2026/PC%20(Civil%20et%20al)%202026%20Notification%20dated%2029-07-2026.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+</table>
+
+<p><small>Written on 1 January 2027 with details from a job portal, because the official notice did not open for us. The official website is final.</small></p>
+`;
+
+ANSWER_KEY_CONTENT["gsssb-cce-prelims-answer-key-2026"] = `
+<div class="article-meta">
+<strong>By Ankush Jain</strong> | <time datetime="2027-01-01">Published: 1 January 2027</time>
+</div>
+
+<p>Your answers from the Gujarat CCE prelims are online. The Gujarat Subordinate Services Selection Board (GSSSB) has opened the <strong>provisional answer key with your own response sheet</strong> for Advertisement 468/202627, the combined exam for Class III posts in Group A and Group B. The computer test ran from 16 to 23 December 2026.</p>
+
+<p><strong>You can object from 1 January, 4 PM, until Thursday, 7 January 2027, 11:55 PM.</strong></p>
+
+<p><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates and fee with the official notice before you act.</p>
+
+<h2>In Short</h2>
+
+<table class="detail-table">
+<tr><th>Point</th><th>Detail</th></tr>
+<tr><td>Exam</td><td>CCE prelims, Group A and Group B</td></tr>
+<tr><td>Test days</td><td>16 to 23 December 2026</td></tr>
+<tr><td>Objections</td><td>Until 7 January, 11:55 PM</td></tr>
+<tr><td>Way</td><td>Only online. No letter, no email</td></tr>
+<tr><td>Who</td><td>Only people who sat in the test</td></tr>
+<tr><td>Proof</td><td>PDF, JPG or JPEG, up to 400 KB</td></tr>
+<tr><td>Fee</td><td>Not reported. Look at the form before you send</td></tr>
+</table>
+
+<h2>Open Your Response Sheet</h2>
+
+<ol>
+<li>Go to <a href="https://gsssb.gujarat.gov.in/" target="_blank" rel="nofollow noopener">gsssb.gujarat.gov.in</a> and open the answer key link for Advertisement 468/202627.</li>
+<li>Enter your <strong>confirmation number</strong> and your date of birth, and type the letters of the picture.</li>
+<li>Click the link that creates your candidate response.</li>
+<li>Save it as a PDF and send a copy to your own email. You will want it again when the final key comes.</li>
+</ol>
+
+<p>The confirmation number stands on your application form and your call letter. It is not the same as the application number, and mixing up the two is an easy mistake.</p>
+
+<h2>Question ID and Answer ID: Do Not Mix Them Up</h2>
+
+<p>The test ran over several days and the questions came in a different order on each screen. So "question 14" says nothing to the board. It looks only at two numbers:</p>
+
+<table class="detail-table">
+<tr><th>Number</th><th>What it means</th></tr>
+<tr><td>Question ID</td><td>The one question you talk about</td></tr>
+<tr><td>Answer ID</td><td>One of its options. Every option has its own ID</td></tr>
+</table>
+
+<p>An example with invented numbers: the key gives Answer ID 5502 for Question ID 1377, and you believe that the option with the ID 5504 is right. Then you write "Question 1377: 5504 instead of 5502, see textbook, page 61". Copy both numbers from the sheet. Do not type them from your head.</p>
+
+<h2>Which Proof Helps</h2>
+
+<table class="detail-table">
+<tr><th>Proof</th><th>Useful?</th></tr>
+<tr><td>Page of a school textbook</td><td>Good choice</td></tr>
+<tr><td>Page of a government book or an Act</td><td>Good choice</td></tr>
+<tr><td>Answer of an AI tool</td><td>Not accepted</td></tr>
+<tr><td>Screenshot of a search result</td><td>Not accepted</td></tr>
+<tr><td>Page of an unofficial website</td><td>Not accepted</td></tr>
+</table>
+
+<p>Many candidates will copy an answer from an AI tool this week. The board is reported to refuse exactly that. Go to a library or ask a teacher for the book.</p>
+
+<p>400 KB is not much. One photo of a page from a phone can have 3 MB, which is more than seven times too big. Cut the picture to the paragraph that matters, save it in black and white, and check that you can still read it.</p>
+
+<h2>Plan Your Week</h2>
+
+<table class="detail-table">
+<tr><th>Day</th><th>Task</th></tr>
+<tr><td>2 January</td><td>Save the sheet, count your right and wrong answers</td></tr>
+<tr><td>3 and 4 January</td><td>Look for the doubtful ones in books</td></tr>
+<tr><td>5 January</td><td>Make the files smaller than 400 KB</td></tr>
+<tr><td>6 January</td><td>Send your objections</td></tr>
+<tr><td>7 January</td><td>Spare day, if the website is slow</td></tr>
+</table>
+
+<h2>Your Count Is Not Your Final Score</h2>
+
+<p>The key is provisional. Experts read the objections, and answers can change for everybody. Also, people wrote on different days, and one day can be harder than another. Boards often level such scores, and our guide explains <a href="/guide/normalisation-aur-percentile-kya-hai.html">how normalisation works</a>. We found no cut-off and no result date, so do not trust a website that names one already.</p>
+
+<h2>Official Links</h2>
+<table class="detail-table">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Board, notices and key</td><td><a href="https://gsssb.gujarat.gov.in/" target="_blank" rel="nofollow noopener">gsssb.gujarat.gov.in</a></td></tr>
+<tr><td>Application portal</td><td><a href="https://ojas.gujarat.gov.in/" target="_blank" rel="nofollow noopener">ojas.gujarat.gov.in</a></td></tr>
+</table>
+
+<p><small>Written on 1 January 2027 with details from a job portal, because the official notice did not open for us. The official website is final.</small></p>
+`;
+
 ANSWER_KEY_CONTENT["csir-ugc-net-december-2026-answer-key"] = `
 <div class="article-meta">
 <strong>By Ankush Jain</strong> | <time datetime="2027-01-01">Published: 1 January 2027</time>
@@ -453,8 +636,11 @@ ANSWER_KEY_CONTENT["answer-keys-december-2026"] = `
 <tr><td><a href="/answer-key/up-tgt-2026-answer-key.html">UP TGT 2026, Advt 07/2026</a></td><td>1 January, 11:59 PM</td><td>Rs. 100</td></tr>
 <tr><td><a href="https://psc.ap.gov.in/" target="_blank" rel="nofollow noopener">APPSC Assistant Professor, and Lecturer in RGUKT</a>, tests of 20 to 24 December</td><td>2 January, only online</td><td>None mentioned</td></tr>
 <tr><td><a href="/answer-key/csir-ugc-net-december-2026-answer-key.html">CSIR UGC NET December 2026</a></td><td>3 January, 11:50 PM</td><td>Rs. 200</td></tr>
+<tr><td><a href="https://oav.edu.in/" target="_blank" rel="nofollow noopener">Odisha Adarsha Vidyalaya: Principal and Teacher</a>, computer tests of 21 to 30 December</td><td>3 January, as reported; open since 1 January</td><td>Not reported</td></tr>
 <tr><td><a href="/answer-key/cgssb-assistant-teacher-lsat26-answer-key.html">CGSSB Assistant Teacher (LSAT26)</a></td><td>4 January, 3 PM</td><td>Rs. 50</td></tr>
 <tr><td><a href="https://hprca.hp.gov.in/" target="_blank" rel="nofollow noopener">HPRCA Teacher and Radiographer, Himachal</a>, tests of 25 and 26 December</td><td>4 January, 11:55 PM</td><td>On the portal</td></tr>
+<tr><td><a href="/answer-key/telangana-police-constable-answer-key-2026.html">Telangana Police Constable, 7,112 posts</a></td><td>2 January, 8 AM, to 4 January, 5 PM</td><td>Rs. 500, paid back if accepted</td></tr>
+<tr><td><a href="/answer-key/gsssb-cce-prelims-answer-key-2026.html">GSSSB CCE prelims, Gujarat</a></td><td>7 January, 11:55 PM</td><td>Not reported</td></tr>
 <tr><td><a href="/answer-key/jtet-2026-answer-key.html">JTET 2026, Jharkhand</a></td><td>11 January, as reported</td><td>Not reported</td></tr>
 </table>
 <p><strong>HPRCA, Himachal Pradesh:</strong> the keys are for the Teacher posts in Political Science (26049), Physics (26052), Sanskrit (26055), Music (26057) and Fine Arts (26060), and for Radiographer (26061). Each post code has its own link and login, so open the one with your number.</p>

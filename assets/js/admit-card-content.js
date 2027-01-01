@@ -651,110 +651,6 @@ ADMIT_CARD_CONTENT["tg-tet-hall-ticket-january-2027"] = `
 
 <p><small>Written on 30 December 2026 with details from a job portal, because the official notice did not open for us. The official website is final.</small></p>
 `;
-ADMIT_CARD_CONTENT["rvunl-junior-assistant-admit-card-january-2027"] = `
-<div class="article-meta">
-<strong>By Ankush Jain</strong> | <time datetime="2026-12-30">Published: 30 December 2026</time>
-</div>
-
-<p>The last day of the <strong>Junior Assistant pre-exam of the Rajasthan power companies</strong> is <strong>Friday, 1 January 2027</strong>. The admit card for this day came out on 28 December 2026. If you did not write the exam in December, download the card today.</p>
-
-<p><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
-
-<h2>Which Days Are Over</h2>
-
-<table class="detail-table">
-<tr><th>Exam day</th><th>State</th></tr>
-<tr><td>4, 5 and 8 December 2026</td><td>Over</td></tr>
-<tr><td>19, 20 and 22 December 2026</td><td>Over</td></tr>
-<tr><td><strong>1 January 2027</strong></td><td><strong>Card is out</strong></td></tr>
-</table>
-
-<p>Your shift, your reporting time and your centre are only on your own card. No portal gives the times, so do not trust a time that somebody sends you in a group.</p>
-
-<h2>How to Download</h2>
-
-<ol>
-<li>Open the login page with the button above. It belongs to IBPS, which runs the exam. You can also reach it from energy.rajasthan.gov.in.</li>
-<li>Enter your registration number or roll number.</li>
-<li>Enter your password or your date of birth.</li>
-<li>Type the code from the picture, if one is shown.</li>
-<li>Save the PDF and print it. The link is reported to close on 1 January 2027, the exam day itself.</li>
-</ol>
-
-<p>Do not leave the print for the last evening. On 31 December and 1 January many shops close early or stay shut.</p>
-
-<h2>The Paper: 60 Minutes, 70 Questions</h2>
-
-<table class="detail-table">
-<tr><th>Subject</th><th>Questions</th><th>Marks</th></tr>
-<tr><td>Rajasthan GK</td><td>23</td><td>46</td></tr>
-<tr><td>World, India, everyday science</td><td>7</td><td>14</td></tr>
-<tr><td>Reasoning</td><td>10</td><td>10</td></tr>
-<tr><td>Mathematics</td><td>10</td><td>10</td></tr>
-<tr><td>Hindi</td><td>10</td><td>10</td></tr>
-<tr><td>English</td><td>10</td><td>10</td></tr>
-<tr><td>Total</td><td>70</td><td>100</td></tr>
-</table>
-
-<h2>Where the Marks Are</h2>
-
-<p>A GK question gives 2 marks, every other question gives 1. So the 30 GK questions bring <strong>60 of 100 marks</strong>, and Rajasthan alone brings 46. That changes what you should do in the last two days:</p>
-
-<table class="detail-table">
-<tr><th>If you get right</th><th>Marks</th></tr>
-<tr><td>10 of 10 in Mathematics</td><td>10</td></tr>
-<tr><td>5 more questions on Rajasthan</td><td>10</td></tr>
-</table>
-
-<p>Five facts about Rajasthan are worth as much as a perfect maths part. Go through districts, rivers, forts, fairs, rulers and the energy sector of the state once more. In the exam do the GK part first, because it needs little time for each question.</p>
-
-<p>There is <strong>no negative marking</strong>, as reported. You have about 51 seconds for each question. Keep the last two minutes to mark an answer everywhere, also where you are not sure.</p>
-
-<h2>765 Posts in Five Companies</h2>
-
-<table class="detail-table">
-<tr><th>Company</th><th>Posts</th></tr>
-<tr><td>Jaipur Vidyut Vitran Nigam</td><td>288</td></tr>
-<tr><td>Ajmer Vidyut Vitran Nigam</td><td>201</td></tr>
-<tr><td>Jodhpur Vidyut Vitran Nigam</td><td>190</td></tr>
-<tr><td>RVUNL, power plants</td><td>45</td></tr>
-<tr><td>RVPNL, transmission</td><td>41</td></tr>
-</table>
-
-<p>The post is Junior Assistant or Commercial Assistant-II, advertisement RVUN/Rectt.-2026-27/03.</p>
-
-<h2>Take With You</h2>
-
-<ul>
-<li>The printed admit card</li>
-<li>An original photo ID: Aadhaar, PAN, voter card, passport or driving licence</li>
-<li>A new passport photo, like the one on the form</li>
-<li>Anything else that your card names</li>
-</ul>
-
-<p>Phone, smartwatch and calculator stay outside.</p>
-
-<h2>Twelve Exam Cities</h2>
-
-<p>Ajmer, Alwar, Bharatpur, Bikaner, Dausa, Hanumangarh, Jaipur, Jodhpur, Kota, Sikar, Sri Ganganagar and Udaipur. In the north of the state the first days of January are foggy. If your centre is in Hanumangarh or Sri Ganganagar and you live far away, travel on 31 December.</p>
-
-<h2>After This Exam</h2>
-
-<p>The pre-exam only selects who goes on. Its marks do not count in the final list. There the main exam has 40 percent and the <strong>typing test 60 percent</strong>. So start typing practice in the week after the exam, not when the result comes. The dates of both are not announced.</p>
-
-<p>Junior Accountant candidates: your exam is planned for 13 and 15 January 2027. That card was not out on 29 December.</p>
-
-<h2>Official Links</h2>
-
-<table class="detail-table">
-<tr><th>Purpose</th><th>Link</th></tr>
-<tr><td>Admit card</td><td><a href="https://ibpsreg.ibps.in/rrvunljun26/joecla_nov26/login.php?appid=a71bd986aac4e5fd76e48fcd32480228" target="_blank" rel="nofollow noopener">Open</a></td></tr>
-<tr><td>Official website</td><td><a href="https://energy.rajasthan.gov.in/" target="_blank" rel="nofollow noopener">energy.rajasthan.gov.in</a></td></tr>
-</table>
-
-<p><small>Written on 30 December 2026 with details from a job portal, because the official notice did not open for us. The official website is final.</small></p>
-
-`;
 ADMIT_CARD_CONTENT["rrb-ntpc-undergraduate-cbt-1-admit-card-2027"] = `
 <div class="article-meta">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-29">Published: 29 December 2026</time>
@@ -1257,7 +1153,6 @@ ADMIT_CARD_CONTENT["admit-cards-out-january-2027"] = `
 <tr><td><a href="/admit-card/ap-dsc-hall-ticket-2026.html">AP DSC, 2,721 teacher posts</a></td><td>Until 9 January</td></tr>
 <tr><td><a href="https://recruitment.crpf.gov.in/login" target="_blank" rel="nofollow noopener">CRPF Tradesman physical test, 9,183 posts</a></td><td>Until 13 January; day on your card</td></tr>
 <tr><td><a href="/admit-card/jk-bank-po-prelims-admit-card-2026.html">J&amp;K Bank PO, 343 posts</a></td><td>First day was 31 December; next 4 and 5 January</td></tr>
-<tr><td><a href="/admit-card/rvunl-junior-assistant-admit-card-january-2027.html">RVUNL Junior Assistant, Rajasthan, 765 posts</a></td><td>1 January</td></tr>
 <tr><td><a href="/admit-card/haryana-police-constable-pst-admit-card-2027.html">Haryana Police Constable, men: physical screening</a></td><td>1 to 7 January, by registration number</td></tr>
 <tr><td><a href="/admit-card/rrb-ntpc-undergraduate-cbt-1-admit-card-2027.html">RRB NTPC Undergraduate, CEN 07/2026</a></td><td>2 to 11 January; card 4 days before</td></tr>
 <tr><td><a href="/admit-card/kea-fda-sda-kannada-test-hall-ticket-2027.html">KEA FDA and SDA, Karnataka: Kannada test</a></td><td>2 January, 3 PM to 5 PM</td></tr>
