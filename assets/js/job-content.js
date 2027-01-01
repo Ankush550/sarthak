@@ -1,5 +1,83 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
+JOB_CONTENT["mp-medical-college-professor-1011-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2027-01-01">Published: 1 January 2027</time>
+</div>
+<p style="font-size:20px;line-height:1.9;">Eleven government medical colleges of Madhya Pradesh are looking for teachers, and the state fills all levels at the same time: <strong>462 Assistant Professors, 375 Associate Professors and 174 Professors</strong>. The notices are of 29 December 2026. The online form is open <strong>until 19 January 2027, 5 PM</strong>.</p>
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+<h2 style="font-size:36px;margin-top:40px;">Which of the Three Posts Fits You?</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Point</th><th>Assistant Professor</th><th>Associate Professor</th></tr>
+<tr><td>Posts</td><td>462</td><td>375</td></tr>
+<tr><td>Advertisement</td><td>335</td><td>334</td></tr>
+<tr><td>Pay</td><td>Level 11, Rs. 68,900 to 2,05,500</td><td>Level 13A, Rs. 1,31,400 to 2,17,100</td></tr>
+<tr><td>Age on 29 December 2026</td><td>21 or more, and not yet 50</td><td>At least 5 years left until 65</td></tr>
+<tr><td>Experience</td><td>1 year as Senior Resident in the subject, or another route of the notice</td><td>4 years as Assistant Professor; 5 if directly appointed in a government college</td></tr>
+<tr><td>Papers</td><td>Not reported</td><td>2 after becoming Assistant Professor, among the first three authors</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">The degree must fit the National Medical Commission rules for teachers of 2025. For Associate Professors the basic courses in research (BCBR) and medical education (BCME) are asked too. Officers of the Armed Forces, and specialists with ten years in a government hospital of 220 or more beds, have their own way in. The 174 Professor posts are in a separate notice with the same last date. We have no details of it, so read it on the website.</p>
+<h2 style="font-size:36px;margin-top:40px;">No MBBS? There Is Still a Door</h2>
+<p style="font-size:20px;line-height:1.9;">In Anatomy, Physiology, Biochemistry, Microbiology and Pharmacology, up to 30 percent of the Associate Professor posts can go to non-medical teachers. Which degree they need is in the notice and in the NMC rules, so check that line before you pay. The Assistant Professor notice also has six places for a Statistician in Community Medicine.</p>
+<h2 style="font-size:36px;margin-top:40px;">Seats by Department</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Department</th><th>Assistant</th><th>Associate</th></tr>
+<tr><td>Anatomy</td><td>27</td><td>16</td></tr>
+<tr><td>Physiology</td><td>19</td><td>14</td></tr>
+<tr><td>Biochemistry</td><td>17</td><td>18</td></tr>
+<tr><td>Pharmacology</td><td>28</td><td>17</td></tr>
+<tr><td>Pathology</td><td>20</td><td>24</td></tr>
+<tr><td>Microbiology</td><td>26</td><td>19</td></tr>
+<tr><td>Forensic Medicine</td><td>9</td><td>8</td></tr>
+<tr><td>Community Medicine</td><td>32</td><td>13</td></tr>
+<tr><td>Community Medicine, Statistician</td><td>6</td><td>–</td></tr>
+<tr><td>General Medicine</td><td>44</td><td>43</td></tr>
+<tr><td>Paediatrics</td><td>24</td><td>20</td></tr>
+<tr><td>Dermatology</td><td>9</td><td>10</td></tr>
+<tr><td>Psychiatry</td><td>6</td><td>9</td></tr>
+<tr><td>General Surgery</td><td>46</td><td>42</td></tr>
+<tr><td>Orthopaedics</td><td>19</td><td>21</td></tr>
+<tr><td>ENT</td><td>15</td><td>10</td></tr>
+<tr><td>Ophthalmology</td><td>15</td><td>10</td></tr>
+<tr><td>Obstetrics and Gynaecology</td><td>31</td><td>32</td></tr>
+<tr><td>Anaesthesiology</td><td>44</td><td>31</td></tr>
+<tr><td>Radiodiagnosis</td><td>20</td><td>11</td></tr>
+<tr><td>Dental</td><td>5</td><td>7</td></tr>
+<tr><td><strong>Total</strong></td><td><strong>462</strong></td><td><strong>375</strong></td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">General Medicine, General Surgery and Anaesthesiology together have 134 of the 462 Assistant Professor seats. The Associate seats are split into 236 unreserved, 81 ST and 58 SC. The numbers can still change.</p>
+<h2 style="font-size:36px;margin-top:40px;">The Fee Is Not the Same in Both Notices</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>You are</th><th>Assistant</th><th>Associate</th></tr>
+<tr><td>SC or ST of Madhya Pradesh</td><td>Rs. 1,500</td><td>Rs. 1,500</td></tr>
+<tr><td>OBC (non-creamy layer), EWS or disabled, of Madhya Pradesh</td><td>Rs. 1,500</td><td>Rs. 2,500</td></tr>
+<tr><td>General, or from another state</td><td>Rs. 2,500</td><td>Rs. 2,500</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">Doctors from Rajasthan, Uttar Pradesh or any other state can apply, but for the Associate posts they count as unreserved, even with an SC or ST certificate from home. They also need registration with the Madhya Pradesh Medical Council before they join.</p>
+<h2 style="font-size:36px;margin-top:40px;">How the Selection Works</h2>
+<p style="font-size:20px;line-height:1.9;">There is no written exam. First the papers are turned into points, and up to five people for every seat are called. With 44 seats in General Medicine, about 220 doctors can get an interview. The final list adds the interview marks to these points. If two people are equal in the Associate list, the higher points decide, then the older person. Nobody gets travel money.</p>
+<p style="font-size:20px;line-height:1.9;">Research papers count in these points. Upload a clear copy of each one, because what is missing there cannot help you.</p>
+<h2 style="font-size:36px;margin-top:40px;">Before You Open the Form</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Class 10 marksheet: your name, father's name and date of birth must be the same in the form</li>
+<li>Marksheets of all years, degree and medical registration</li>
+<li>Experience certificates that name the post and the exact dates</li>
+<li>Clear copies of your research papers; BCBR and BCME certificates for the Associate posts</li>
+<li>Digital caste certificate of Madhya Pradesh, if you use the reservation</li>
+<li>No-objection certificate, if you work for a government or a public body. Ask for it today, as this takes longest</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">Then open the Recruitment tab on the website of the directorate, fill in the form for your department and pay. Forms by post or email are not accepted.</p>
+<h2 style="font-size:36px;margin-top:40px;">Where You Will Work</h2>
+<p style="font-size:20px;line-height:1.9;">The colleges are in Satna, Seoni, Neemuch, Mandsaur, Singrauli, Sheopur, Budhni, Damoh, Chhatarpur, Rajgarh and Ujjain. Many of these are smaller towns. Both posts begin with two years of probation under the state service rules of 2023. Think about the school of your children and the work of your partner before the interview, not after it.</p>
+<p style="font-size:20px;line-height:1.9;">More teaching posts for doctors are open at <a href="/jobs/aiims-bathinda-faculty-38-posts-2027.html">AIIMS Bathinda until 29 January</a>.</p>
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Form and all three notices</td><td><a href="https://medicaleducation.mp.gov.in" target="_blank" rel="nofollow noopener">medicaleducation.mp.gov.in</a></td></tr>
+<tr><td>Assistant Professor notice</td><td><a href="https://medicaleducation.mp.gov.in/uploads/%E0%A4%B8%E0%A4%B9%E0%A4%BE%E0%A4%AF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AA%E0%A4%95%20%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%AA%E0%A4%A8%2029.12.2026.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 1 January 2027 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
 JOB_CONTENT["cci-sriganganagar-multi-tasking-staff-2027"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2027-01-01">Published: 1 January 2027</time>

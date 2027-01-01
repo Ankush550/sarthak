@@ -615,6 +615,8 @@ RESULT_CONTENT["results-december-2026"] = `
 <tr><td><a href="https://drdo.res.in/ceptam_noticeboard/drentrystatus/" target="_blank" rel="nofollow noopener">DRDO CEPTAM-11 Technician-A</a></td><td>Final status by post code since 29 December, only with your login. No common list</td></tr>
 <tr><td><a href="https://rectt.bsf.gov.in/" target="_blank" rel="nofollow noopener">BSF ASI (Stenographer)</a></td><td>Computer test result of 28 December: 4,534 roll numbers go to the skill test</td></tr>
 <tr><td><a href="https://dsssb.delhi.gov.in/" target="_blank" rel="nofollow noopener">DSSSB Assistant Superintendent, Delhi</a></td><td>Physical test (PET) result, reported on 29 December</td></tr>
+<tr><td><a href="https://dsssb.delhi.gov.in/" target="_blank" rel="nofollow noopener">DSSSB Caretaker, Delhi</a></td><td>Result reported on 31 December. Look for your roll number on the website</td></tr>
+<tr><td><a href="https://www.isro.gov.in/" target="_blank" rel="nofollow noopener">ISRO ISTRAC, various posts</a></td><td>Result reported on 30 December</td></tr>
 <tr><td><a href="https://upsc.gov.in/" target="_blank" rel="nofollow noopener">UPSC Engineering Services (ESE)</a></td><td>Final result of 23 December</td></tr>
 <tr><td><a href="https://www.ibps.in" target="_blank" rel="nofollow noopener">IBPS RRB XIV, Office Assistant</a></td><td>Reserve list with provisional allotment, reported at the end of December</td></tr>
 <tr><td><a href="https://canarabank.bank.in/" target="_blank" rel="nofollow noopener">Canara Bank Apprentice</a></td><td>Result of 22 December</td></tr>
@@ -626,6 +628,7 @@ RESULT_CONTENT["results-december-2026"] = `
 <tr><td><a href="https://nhmssd.assam.gov.in/eHRMIS_latest/uploadAdmin/uploads/job245-doc-2.pdf" target="_blank" rel="nofollow noopener">Assam Food Safety Officer (MHRB)</a></td><td>Shortlist of 29 December. Interview on 12 and 13 January in Guwahati</td></tr>
 <tr><td><a href="https://upessc.up.gov.in/" target="_blank" rel="nofollow noopener">UP TGT 2021, court petitioners</a></td><td>66 people provisionally selected; documents on 2 January in Prayagraj</td></tr>
 <tr><td><a href="https://upcisb.upsdc.gov.in/Home/ResultDetails" target="_blank" rel="nofollow noopener">UP Cooperative Bank Assistant/Cashier, and Junior Engineer</a></td><td>Final result of 28 December: 66 and 7 selected. UR cut-off 153.25 and 142.75 of 200</td></tr>
+<tr><td><a href="https://upsssc.gov.in/" target="_blank" rel="nofollow noopener">UPSSSC Junior Assistant and Junior Analyst, UP</a></td><td>Result reported on 29 December</td></tr>
 <tr><td><a href="https://esb.mp.gov.in/" target="_blank" rel="nofollow noopener">MP ESB Subedar (Steno) and ASI</a></td><td>First phase result of 28 December</td></tr>
 <tr><td><a href="https://cetonline.karnataka.gov.in/kea/" target="_blank" rel="nofollow noopener">KEA SDA, Karnataka</a></td><td>Final score list of 29 December with the marks of Paper 1 and Paper 2. It names no cut-off</td></tr>
 <tr><td><a href="https://www.mahapolice.gov.in/" target="_blank" rel="nofollow noopener">Mumbai Police Constable</a></td><td>Provisional selection list, reported on 30 December</td></tr>

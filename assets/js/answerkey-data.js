@@ -1,5 +1,24 @@
 const ANSWER_KEYS_DATA = [
   {
+    "id": "csir-ugc-net-december-2026-answer-key",
+    "title": "CSIR UGC NET December 2026 Answer Key – Objections Until 3 January",
+    "organization": "National Testing Agency (NTA)",
+    "image": "CSIR-NET-Answer-Key-Dec-2026.jpg",
+    "examName": "Joint CSIR-UGC NET December 2026 (5 subjects)",
+    "examDate": "19, 22 and 27 December 2026",
+    "releaseDateDisplay": "31 December 2026",
+    "objectionDeadline": "3 January 2027, 11:50 PM",
+    "objectionFee": "Rs. 200 per question, not returned",
+    "datePosted": "2027-01-01",
+    "category": "Answer Key",
+    "answerKeyLink": "https://csirnet.nta.nic.in/",
+    "officialWebsite": "https://csirnet.nta.nic.in",
+    "notificationPdf": "https://cdnbbsr.s3waas.gov.in/s3efdf562ce2fb0ad460fd8e9d33e57f57/uploads/2026/12/20261231465639625.pdf",
+    "status": "released",
+    "isNew": true,
+    "description": "The CSIR UGC NET December 2026 answer key is out. Objections until 3 January 2027, 11:50 PM, Rs. 200 each. How to work out your marks in all five subjects."
+  },
+  {
     "id": "jtet-2026-answer-key",
     "title": "JTET 2026 Answer Key – Objections Until 11 January",
     "organization": "Jharkhand Academic Council (JAC), Ranchi",

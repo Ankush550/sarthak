@@ -1,4 +1,126 @@
 const ANSWER_KEY_CONTENT = {};
+ANSWER_KEY_CONTENT["csir-ugc-net-december-2026-answer-key"] = `
+<div class="article-meta">
+<strong>By Ankush Jain</strong> | <time datetime="2027-01-01">Published: 1 January 2027</time>
+</div>
+
+<p>Did you write the science NET on 19, 22 or 27 December? Your question paper, the answers you marked and the <strong>provisional answer key of the Joint CSIR-UGC NET December 2026</strong> are now in your login. NTA published them with a notice of 31 December 2026.</p>
+
+<p><strong>You can object until Sunday, 3 January 2027, 11:50 PM.</strong> The payment must go through before the same minute. You get one chance only: after the payment you cannot add a question or change anything.</p>
+
+<h2>Dates and Fee in Short</h2>
+
+<table class="detail-table">
+<tr><th>Point</th><th>Detail</th></tr>
+<tr><td>Notice and answer key</td><td>31 December 2026</td></tr>
+<tr><td>Objections</td><td>31 December 2026 to 3 January 2027, 11:50 PM</td></tr>
+<tr><td>Last time to pay</td><td>3 January 2027, 11:50 PM</td></tr>
+<tr><td>Fee</td><td>Rs. 200 for each question, not returned</td></tr>
+<tr><td>Payment</td><td>Credit card, debit card, net banking or UPI</td></tr>
+<tr><td>Exam</td><td>228 cities, 508 centres, 2,14,139 registered candidates</td></tr>
+<tr><td>Result</td><td>No date in the notice. It is made from the final key</td></tr>
+</table>
+
+<h2>Work Out Your Marks: Five Subjects, Five Schemes</h2>
+
+<p>Every subject has 200 marks, but the marks for one question are not the same. Use the row of your own subject. "Count" is the highest number of answers that NTA checks in Parts A, B and C.</p>
+
+<table class="detail-table">
+<tr><th>Subject</th><th>Count A, B, C</th><th>Right answer A, B, C</th><th>Wrong answer A, B, C</th></tr>
+<tr><td>Chemical</td><td>15, 35, 25</td><td>2, 2, 4</td><td>0.5, 0.5, 1</td></tr>
+<tr><td>Earth</td><td>15, 35, 25</td><td>2, 2, 4</td><td>0.5, 0.5, 1.32</td></tr>
+<tr><td>Life</td><td>15, 35, 25</td><td>2, 2, 4</td><td>0.5, 0.5, 1</td></tr>
+<tr><td>Maths</td><td>15, 25, 20</td><td>2, 3, 4.75</td><td>0.5, 0.75, 0</td></tr>
+<tr><td>Physical</td><td>15, 20, 20</td><td>2, 3.5, 5</td><td>0.5, 0.875, 1.25</td></tr>
+</table>
+
+<p>Two traps hide in this table:</p>
+
+<ul>
+<li><strong>You answered too many.</strong> Then only the first ones of that part are checked. With 38 answers in Part B of Life Sciences, the first 35 count and the last three are ignored, even if they are right.</li>
+<li><strong>Part C of Mathematical Sciences.</strong> A question there can have more than one right option. You get 4.75 marks only if you found all of them. A wrong answer costs nothing in this part.</li>
+</ul>
+
+<h2>An Example From Life Sciences</h2>
+
+<p>Meena marked 14 questions in Part A, 30 in Part B and 17 in Part C. She compares them with the key:</p>
+
+<table class="detail-table">
+<tr><th>Part</th><th>Right</th><th>Wrong</th><th>Marks</th></tr>
+<tr><td>A</td><td>12</td><td>2</td><td>24 − 1 = 23</td></tr>
+<tr><td>B</td><td>22</td><td>8</td><td>44 − 4 = 40</td></tr>
+<tr><td>C</td><td>11</td><td>6</td><td>44 − 6 = 38</td></tr>
+<tr><td>Total</td><td>45</td><td>16</td><td>101 of 200</td></tr>
+</table>
+
+<p>That is 50.5 percent. The bulletin asks for at least 33 percent, which is 66 marks, from General, EWS and OBC candidates, and 25 percent, which is 50 marks, from SC, ST and disabled candidates. This is only the floor. <strong>It is not the cut-off</strong>: the cut-offs for JRF, Assistant Professor and PhD admission come with the result, and there is no separate cut-off for Parts A, B and C.</p>
+
+<h2>Is an Objection Worth Rs. 200?</h2>
+
+<p>Look at what one question can change. If you marked option 2 and the key says option 3, you have lost the marks of the question and also the negative marks. If the experts agree with you, both come back:</p>
+
+<table class="detail-table">
+<tr><th>Question</th><th>Change in your marks</th></tr>
+<tr><td>Part B, Life or Chemical Sciences</td><td>+2 and +0.5 = 2.5</td></tr>
+<tr><td>Part C, Life or Chemical Sciences</td><td>+4 and +1 = 5</td></tr>
+<tr><td>Part B, Physical Sciences</td><td>+3.5 and +0.875 = 4.375</td></tr>
+<tr><td>Part C, Physical Sciences</td><td>+5 and +1.25 = 6.25</td></tr>
+</table>
+
+<p>So begin with Part C, and object only if a textbook or a research paper supports you. The bulletin says that objections without a reason or proof are not looked at. The fee stays with NTA in every case. In the UGC NET of the same month the notice promised the money back for an accepted objection. The CSIR notice has no such sentence, so do not count on it.</p>
+
+<h2>How to Send the Objection</h2>
+
+<ol>
+<li>Open <a href="https://csirnet.nta.nic.in/" target="_blank" rel="nofollow noopener">csirnet.nta.nic.in</a> and click the answer key challenge link.</li>
+<li>Log in with your application number, your password and the captcha.</li>
+<li>Click "View Question Paper". This is your response sheet. Save it as a PDF, even if you do not want to object.</li>
+<li>Click the link to view or challenge the answer key. The questions stand in the order of their <strong>Question ID</strong>, not in the order of your screen.</li>
+<li>The ID under "Correct Option(s)" is the answer that NTA wants to use. Tick the ID of the option that you think is right. More than one is possible.</li>
+<li>Save your claims and upload the proof: one PDF for everything, at most 500 KB.</li>
+<li>Read the list of your claims slowly. "Modify" works only until you pay.</li>
+<li>Click to save and pay, pay Rs. 200 for each question, and keep the receipt.</li>
+</ol>
+
+<p>500 KB is small. Five phone photos of book pages are often ten times as big. Scan in black and white, cut the page to the paragraph you need, and write the Question ID beside it.</p>
+
+<h2>What Happens if NTA Finds a Mistake?</h2>
+
+<ul>
+<li><strong>Another option is also right:</strong> everybody who marked one of the right options gets the marks.</li>
+<li><strong>The question itself is wrong:</strong> only those who attempted it get the marks. If you left it empty, you get nothing.</li>
+<li><strong>The key changes:</strong> the new key is used for all candidates, also for those who did not object.</li>
+</ul>
+
+<p>NTA will not write to you about your objection. You see the answer in the final key. After the result no complaint about the key is accepted.</p>
+
+<h2>Official Links</h2>
+
+<table class="detail-table">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Login and answer key</td><td><a href="https://csirnet.nta.nic.in/" target="_blank" rel="nofollow noopener">csirnet.nta.nic.in</a></td></tr>
+<tr><td>Notice of 31 December 2026</td><td><a href="https://cdnbbsr.s3waas.gov.in/s3efdf562ce2fb0ad460fd8e9d33e57f57/uploads/2026/12/20261231465639625.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Bulletin with the marking scheme</td><td><a href="https://cdnbbsr.s3waas.gov.in/s3efdf562ce2fb0ad460fd8e9d33e57f57/uploads/2026/10/202610071407707951.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Help</td><td>011-40759000, 011-69227700, csirnet@nta.ac.in</td></tr>
+</table>
+
+<h2>FAQs</h2>
+
+<h3>1. Can I send a second objection tomorrow?</h3>
+<p>No. NTA calls it a one-time facility. Collect all your questions first and pay once.</p>
+
+<h3>2. I forgot my password. What now?</h3>
+<p>Look for a password recovery on the login page today, not on Sunday night. If you cannot get in, call the helpdesk or write to the email address above with your application number.</p>
+
+<h3>3. Can I send my proof by email?</h3>
+<p>No. Only objections through the link, with the fee paid, are checked.</p>
+
+<h3>4. I also wrote UGC NET. Is it the same key?</h3>
+<p>No. That exam has its own key, and its window is closed. See our page on the <a href="/answer-key/ugc-net-december-2026-answer-key.html">UGC NET December 2026 answer key</a>.</p>
+
+<p><small>Source: NTA public notice of 31 December 2026 with Annexure I, and chapters 3 and 11 of the Information Bulletin. The official website is final.</small></p>
+`;
+
 ANSWER_KEY_CONTENT["jtet-2026-answer-key"] = `
 <div class="article-meta">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-30">Published: 30 December 2026</time>
@@ -330,6 +452,7 @@ ANSWER_KEY_CONTENT["answer-keys-december-2026"] = `
 <tr><td><a href="/answer-key/wbpsc-clerkship-part-1-answer-key-2026.html">WBPSC Clerkship Part I</a></td><td>1 January</td><td>Rs. 100, as reported</td></tr>
 <tr><td><a href="/answer-key/up-tgt-2026-answer-key.html">UP TGT 2026, Advt 07/2026</a></td><td>1 January, 11:59 PM</td><td>Rs. 100</td></tr>
 <tr><td><a href="https://psc.ap.gov.in/" target="_blank" rel="nofollow noopener">APPSC Assistant Professor, and Lecturer in RGUKT</a>, tests of 20 to 24 December</td><td>2 January, only online</td><td>None mentioned</td></tr>
+<tr><td><a href="/answer-key/csir-ugc-net-december-2026-answer-key.html">CSIR UGC NET December 2026</a></td><td>3 January, 11:50 PM</td><td>Rs. 200</td></tr>
 <tr><td><a href="/answer-key/cgssb-assistant-teacher-lsat26-answer-key.html">CGSSB Assistant Teacher (LSAT26)</a></td><td>4 January, 3 PM</td><td>Rs. 50</td></tr>
 <tr><td><a href="https://hprca.hp.gov.in/" target="_blank" rel="nofollow noopener">HPRCA Teacher and Radiographer, Himachal</a>, tests of 25 and 26 December</td><td>4 January, 11:55 PM</td><td>On the portal</td></tr>
 <tr><td><a href="/answer-key/jtet-2026-answer-key.html">JTET 2026, Jharkhand</a></td><td>11 January, as reported</td><td>Not reported</td></tr>

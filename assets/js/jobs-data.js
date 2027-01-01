@@ -1,6 +1,84 @@
 // Auto structure: one object per job. Newest first.
 const JOBS_DATA = [
   {
+    "id": "mp-medical-college-professor-1011-2027",
+    "shortName": "MP Medical College Faculty",
+    "needShort": "Medical PG with teaching experience, NMC rules",
+    "title": "MP Medical College Professor Recruitment 2027 – 1,011 Posts",
+    "organization": "Directorate of Medical Education, Madhya Pradesh",
+    "image": "MP-Medical-College-Faculty-2027.jpg",
+    "totalPosts": 1011,
+    "lastDate": "2027-01-19",
+    "lastDateDisplay": "19 January 2027, 5 PM",
+    "validThrough": "2027-01-19T17:00:00+05:30",
+    "employmentType": "FULL_TIME",
+    "salary": "Assistant Professor: Level 11, from Rs. 68,900 | Associate Professor: Level 13A, from Rs. 1,31,400",
+    "location": "Madhya Pradesh",
+    "addressRegion": "Madhya Pradesh",
+    "places": [
+      {
+        "addressLocality": "Satna",
+        "addressRegion": "Madhya Pradesh"
+      },
+      {
+        "addressLocality": "Seoni",
+        "addressRegion": "Madhya Pradesh"
+      },
+      {
+        "addressLocality": "Neemuch",
+        "addressRegion": "Madhya Pradesh"
+      },
+      {
+        "addressLocality": "Mandsaur",
+        "addressRegion": "Madhya Pradesh"
+      },
+      {
+        "addressLocality": "Singrauli",
+        "addressRegion": "Madhya Pradesh"
+      },
+      {
+        "addressLocality": "Sheopur",
+        "addressRegion": "Madhya Pradesh"
+      },
+      {
+        "addressLocality": "Budhni",
+        "addressRegion": "Madhya Pradesh"
+      },
+      {
+        "addressLocality": "Damoh",
+        "addressRegion": "Madhya Pradesh"
+      },
+      {
+        "addressLocality": "Chhatarpur",
+        "addressRegion": "Madhya Pradesh"
+      },
+      {
+        "addressLocality": "Rajgarh",
+        "addressRegion": "Madhya Pradesh"
+      },
+      {
+        "addressLocality": "Ujjain",
+        "addressRegion": "Madhya Pradesh"
+      }
+    ],
+    "qualification": "Medical teacher qualification and experience under the NMC rules of 2025",
+    "ageLimit": "Assistant Professor: 21 to under 50 Years | Associate Professor: under 60 on 29 December 2026",
+    "fee": "Rs. 2,500 | Rs. 1,500 for reserved groups of Madhya Pradesh, by post",
+    "description": "Madhya Pradesh wants 462 Assistant, 375 Associate and 174 Professors for 11 government medical colleges. Online form until 19 January 2027. Seats by department.",
+    "category": "Medical Jobs",
+    "applyLink": "https://medicaleducation.mp.gov.in",
+    "officialNotification": "https://medicaleducation.mp.gov.in/uploads/%E0%A4%B8%E0%A4%B9%E0%A4%BE%E0%A4%AF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AA%E0%A4%95%20%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%AA%E0%A4%A8%2029.12.2026.pdf",
+    "officialWebsite": "https://medicaleducation.mp.gov.in",
+    "fits": [
+      "med",
+      "pg"
+    ],
+    "addressCountry": "IN",
+    "status": "open",
+    "isNew": true,
+    "datePosted": "2027-01-01"
+  },
+  {
     "id": "cci-sriganganagar-multi-tasking-staff-2027",
     "shortName": "CCI MTS, Sriganganagar",
     "needShort": "12th, living in Sriganganagar",
