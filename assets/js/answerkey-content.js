@@ -387,7 +387,7 @@ ANSWER_KEY_CONTENT["wbpsc-clerkship-part-1-answer-key-2026"] = `
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-30">Published: 30 December 2026</time>
 </div>
 
-<p>The Public Service Commission of West Bengal has published the <strong>provisional answer key of Clerkship Part I</strong>. The exam was on 26 and 27 December 2026, the key followed on 29 December. Objections are open from <strong>30 December 2026 to 1 January 2027</strong>, so you have three days, and one of them is New Year's Day.</p>
+<p>The Public Service Commission of West Bengal has published the <strong>provisional answer key of Clerkship Part I</strong>. The exam was on 26 and 27 December 2026, the key followed on 29 December. <strong>Objections closed on 1 January 2027</strong>; they were open for three days from 30 December. You can still use the key to count your marks.</p>
 
 <p><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
 
@@ -422,13 +422,15 @@ ANSWER_KEY_CONTENT["wbpsc-clerkship-part-1-answer-key-2026"] = `
 
 <p>The way to count: right answers minus one quarter of the wrong ones. With 70 right and 20 wrong that is 70 minus 5.</p>
 
-<h2>Is an Objection Worth It?</h2>
+<h2>What an Accepted Objection Changes</h2>
 
-<p>One portal names a fee of <strong>Rs. 100 for each objection</strong>; another says only that a fee applies. So three questions would cost about Rs. 300. An accepted objection usually helps everybody who wrote the same paper, not only you. Somebody close to the cut-off gains the most from it.</p>
+<p>One portal names a fee of <strong>Rs. 100 for each objection</strong>; another says only that a fee applies. An accepted objection usually helps everybody who wrote the same paper, not only you. Somebody close to the cut-off gains the most from it.</p>
 
-<p>Think about it like this. If a question is corrected from "wrong" to "right" for you, you gain 1.25 marks: the 0.25 comes back and 1 is added. With about 5 lakh people in this exam, many of them share nearly the same score, so 1.25 marks can move you far.</p>
+<p>If a question is corrected from "wrong" to "right" for you, you gain 1.25 marks: the 0.25 comes back and 1 is added. With about 5 lakh people in this exam, many of them share nearly the same score, so 1.25 marks can move you far.</p>
 
-<h2>How to Object</h2>
+<h2>How Objections Worked</h2>
+
+<p>The window is closed. This is how it went, and how it will go again if the board opens it once more:</p>
 
 <ol>
 <li>Write a small list: session, booklet set, question number, answer in the key, your answer.</li>
@@ -438,7 +440,7 @@ ANSWER_KEY_CONTENT["wbpsc-clerkship-part-1-answer-key-2026"] = `
 <li>Pay, submit and save the receipt.</li>
 </ol>
 
-<p>Neither portal gives an hour for the end on 1 January. Do it on 31 December, when you can still ask somebody if the payment fails.</p>
+<p>If you paid, keep the receipt until the final key is out. It shows which question you objected to.</p>
 
 <h3>Good reasons and weak reasons</h3>
 
@@ -470,7 +472,7 @@ ANSWER_KEY_CONTENT["up-tgt-2026-answer-key"] = `
 
 <p>UPESSC has opened the <strong>first answer key of the TGT exam</strong> of 23 and 24 December 2026. You see it after the login, together with a way to object. There is no open PDF for everybody.</p>
 
-<p>The time ends on <strong>1 January 2027 at 11:59 PM</strong>. Each question costs Rs. 100.</p>
+<p><strong>The time for objections ended on 1 January 2027 at 11:59 PM.</strong> Each question cost Rs. 100. Now the final key and the result come next, and until then you can work out your marks.</p>
 
 <p><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
 
@@ -481,7 +483,7 @@ ANSWER_KEY_CONTENT["up-tgt-2026-answer-key"] = `
 <tr><td>Exam</td><td>TGT 2026, Advertisement 07/2026</td></tr>
 <tr><td>Dates</td><td>23 and 24 December 2026</td></tr>
 <tr><td>Key</td><td>Since 25 December 2026, 2 PM</td></tr>
-<tr><td>Objections</td><td>Until 1 January 2027, 11:59 PM</td></tr>
+<tr><td>Objections</td><td>Closed on 1 January 2027, 11:59 PM</td></tr>
 <tr><td>Fee</td><td>Rs. 100 for each question</td></tr>
 <tr><td>Kind of key</td><td>First version. It can change</td></tr>
 </table>
@@ -497,7 +499,7 @@ ANSWER_KEY_CONTENT["up-tgt-2026-answer-key"] = `
 
 <p>If the login fails, first check the date of birth. Many people type 5898 or put lines between the numbers.</p>
 
-<h2>Which Questions Are Worth Rs. 100?</h2>
+<h2>Which Objections Have a Good Chance?</h2>
 
 <table class="detail-table">
 <tr><th>Your doubt</th><th>Good idea?</th></tr>
@@ -510,7 +512,7 @@ ANSWER_KEY_CONTENT["up-tgt-2026-answer-key"] = `
 
 <p>In TGT subjects such as Hindi, Sanskrit and Art, books often disagree. Then the book of the board counts more than a guide book from the market. Give the class, the chapter and the page.</p>
 
-<h2>How to Object</h2>
+<h2>How Objections Worked</h2>
 
 <ol>
 <li>Choose the question number.</li>
@@ -520,7 +522,7 @@ ANSWER_KEY_CONTENT["up-tgt-2026-answer-key"] = `
 <li>Look at the summary at the end. <strong>An objection without payment is not read.</strong></li>
 </ol>
 
-<p>On the last evening the payment page is often slow. Finish by 31 December and enjoy the new year.</p>
+<p>If you sent one in time, keep the summary with the payment. New objections are not possible now, unless UPESSC opens the window again.</p>
 
 <h2>Work Out Your Marks</h2>
 
@@ -528,7 +530,7 @@ ANSWER_KEY_CONTENT["up-tgt-2026-answer-key"] = `
 
 <h2>For People From the 2021 Court Case</h2>
 
-<p>The exam on <strong>2 January 2027</strong> and the document check for petitioners of the 2021 advertisement are separate things. If you are one of them, read the notices with "01/2021" on the same website.</p>
+<p>The exam of <strong>2 January 2027</strong> and the document check for petitioners of the 2021 advertisement are separate things. If you are one of them, read the notices with "01/2021" on the same website.</p>
 
 <h2>What Comes Next</h2>
 
@@ -632,8 +634,6 @@ ANSWER_KEY_CONTENT["answer-keys-december-2026"] = `
 <h2>Objections: Nearest Date First</h2>
 <table class="detail-table">
 <tr><th>Exam</th><th>Until</th><th>Fee for one question</th></tr>
-<tr><td><a href="/answer-key/wbpsc-clerkship-part-1-answer-key-2026.html">WBPSC Clerkship Part I</a></td><td>1 January</td><td>Rs. 100, as reported</td></tr>
-<tr><td><a href="/answer-key/up-tgt-2026-answer-key.html">UP TGT 2026, Advt 07/2026</a></td><td>1 January, 11:59 PM</td><td>Rs. 100</td></tr>
 <tr><td><a href="https://psc.ap.gov.in/" target="_blank" rel="nofollow noopener">APPSC Assistant Professor, and Lecturer in RGUKT</a>, tests of 20 to 24 December</td><td>2 January, only online</td><td>None mentioned</td></tr>
 <tr><td><a href="/answer-key/csir-ugc-net-december-2026-answer-key.html">CSIR UGC NET December 2026</a></td><td>3 January, 11:50 PM</td><td>Rs. 200</td></tr>
 <tr><td><a href="https://oav.edu.in/" target="_blank" rel="nofollow noopener">Odisha Adarsha Vidyalaya: Principal and Teacher</a>, computer tests of 21 to 30 December</td><td>3 January, as reported; open since 1 January</td><td>Not reported</td></tr>
@@ -641,9 +641,11 @@ ANSWER_KEY_CONTENT["answer-keys-december-2026"] = `
 <tr><td><a href="https://hprca.hp.gov.in/" target="_blank" rel="nofollow noopener">HPRCA Teacher and Radiographer, Himachal</a>, tests of 25 and 26 December</td><td>4 January, 11:55 PM</td><td>On the portal</td></tr>
 <tr><td><a href="/answer-key/telangana-police-constable-answer-key-2026.html">Telangana Police Constable, 7,112 posts</a></td><td>2 January, 8 AM, to 4 January, 5 PM</td><td>Rs. 500, paid back if accepted</td></tr>
 <tr><td><a href="/answer-key/gsssb-cce-prelims-answer-key-2026.html">GSSSB CCE prelims, Gujarat</a></td><td>7 January, 11:55 PM</td><td>Not reported</td></tr>
+<tr><td><a href="https://hcmimphal.nic.in/" target="_blank" rel="nofollow noopener">Manipur High Court System Assistant</a>, test of 27 December</td><td>8 January, only by email</td><td>None mentioned</td></tr>
 <tr><td><a href="/answer-key/jtet-2026-answer-key.html">JTET 2026, Jharkhand</a></td><td>11 January, as reported</td><td>Not reported</td></tr>
 </table>
 <p><strong>HPRCA, Himachal Pradesh:</strong> the keys are for the Teacher posts in Political Science (26049), Physics (26052), Sanskrit (26055), Music (26057) and Fine Arts (26060), and for Radiographer (26061). Each post code has its own link and login, so open the one with your number.</p>
+<p><strong>Closed on 1 January:</strong> <a href="/answer-key/wbpsc-clerkship-part-1-answer-key-2026.html">WBPSC Clerkship Part I</a> and <a href="/answer-key/up-tgt-2026-answer-key.html">UP TGT 2026</a>. The final keys and the results are still to come.</p>
 <p><strong>Closed on 1 January at 11:59 AM:</strong> <a href="https://cisfrectt.cisf.gov.in/login.php" target="_blank" rel="nofollow noopener">CISF ASI Paramedical</a>.</p>
 <p><strong>Closed on 29 December:</strong> <a href="/answer-key/ugc-net-december-2026-answer-key.html">UGC NET December 2026</a> and <a href="/answer-key/supreme-court-junior-court-attendant-answer-key-2026.html">Supreme Court Junior Court Attendant</a>. Our pages show how to count your marks.</p>
 <p><strong>Closed on 30 December, 5 PM:</strong> <a href="/answer-key/htet-2026-answer-key.html">HTET 2026, Haryana</a>. The result comes next, then the final key.</p>

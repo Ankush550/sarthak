@@ -1,5 +1,24 @@
 const ADMIT_CARDS_DATA = [
   {
+    "id": "upsc-geo-scientist-prelims-admit-card-2027",
+    "title": "UPSC Geo-Scientist Admit Card 2027 – Prelims on 10 January",
+    "organization": "Union Public Service Commission (UPSC)",
+    "image": "UPSC-Geo-Scientist-Admit-Card-2027.jpg",
+    "postName": "Combined Geo-Scientist (Preliminary) Examination 2027",
+    "postType": "Admit Card",
+    "totalPosts": 127,
+    "releaseDate": "2027-01-01",
+    "releaseDateDisplay": "1 January 2027",
+    "examDate": "10 January 2027, 9:30 AM and 2:00 PM",
+    "admitCardLink": "https://upsconline.nic.in/",
+    "status": "Released",
+    "category": "Admit Card",
+    "officialWebsite": "https://www.upsc.gov.in/",
+    "datePosted": "2027-01-02",
+    "isNew": true,
+    "description": "The UPSC Geo-Scientist admit card is out for 10 January 2027. Both gate closing times, the weight of each paper, when a guess pays, and what to leave at home."
+  },
+  {
     "id": "allahabad-high-court-private-secretary-stage-2-admit-card-2027",
     "title": "Allahabad High Court Private Secretary Admit Card – 3 January",
     "organization": "High Court of Judicature at Allahabad",

@@ -74,13 +74,13 @@ const ANSWER_KEYS_DATA = [
   },
   {
     "id": "wbpsc-clerkship-part-1-answer-key-2026",
-    "title": "WBPSC Clerkship Answer Key 2026 – Objections Until 1 January",
+    "title": "WBPSC Clerkship Answer Key 2026 – Count Your Marks",
     "organization": "Public Service Commission, West Bengal (WBPSC)",
     "image": "WBPSC-Clerkship-Answer-Key-2026.jpg",
     "examName": "Clerkship Examination 2024, Part I, Advertisement 12/2024",
     "examDate": "26 and 27 December 2026",
     "releaseDateDisplay": "29 December 2026",
-    "objectionDeadline": "1 January 2027",
+    "objectionDeadline": "Closed on 1 January 2027",
     "objectionFee": "Rs. 100 per objection, as reported by one portal",
     "answerKeyLink": "https://psc.wb.gov.in/",
     "status": "released",
@@ -88,17 +88,17 @@ const ANSWER_KEYS_DATA = [
     "officialWebsite": "https://psc.wb.gov.in/",
     "datePosted": "2026-12-30",
     "isNew": true,
-    "description": "The provisional key of WBPSC Clerkship Part I is out for three sessions. Find your booklet set, count your marks and object until 1 January 2027."
+    "description": "The provisional key of WBPSC Clerkship Part I is out for three sessions. Find your booklet set, count your marks and see what comes after Part I. Objections closed on 1 January 2027."
   },
   {
     "id": "up-tgt-2026-answer-key",
-    "title": "UP TGT 2026 Answer Key – Objections Until 1 January",
+    "title": "UP TGT 2026 Answer Key – Log In and Count Your Marks",
     "organization": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
     "image": "UP-TGT-Answer-Key-2026.jpg",
     "examName": "Trained Graduate Teacher (TGT) 2026, Advertisement 07/2026",
     "examDate": "23 and 24 December 2026",
     "releaseDateDisplay": "25 December 2026",
-    "objectionDeadline": "1 January 2027, 11:59 PM",
+    "objectionDeadline": "Closed on 1 January 2027, 11:59 PM",
     "objectionFee": "Rs. 100 per question",
     "answerKeyLink": "https://upessc.up.gov.in/",
     "status": "released",
@@ -106,7 +106,7 @@ const ANSWER_KEYS_DATA = [
     "officialWebsite": "https://upessc.up.gov.in",
     "datePosted": "2026-12-28",
     "isNew": true,
-    "description": "The first answer key of UP TGT 2026 is open for login. You can object until 1 January 2027, 11:59 PM, for Rs. 100 per question."
+    "description": "The first answer key of UP TGT 2026 is open for login. How to log in and work out your marks. Objections closed on 1 January 2027."
   },
   {
     "id": "cgssb-assistant-teacher-lsat26-answer-key",

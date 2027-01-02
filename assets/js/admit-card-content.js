@@ -1,4 +1,107 @@
 const ADMIT_CARD_CONTENT = {};
+ADMIT_CARD_CONTENT["upsc-geo-scientist-prelims-admit-card-2027"] = `
+<div class="article-meta">
+<strong>By Nitesh Jain</strong> | <time datetime="2027-01-02">Published: 2 January 2027</time>
+</div>
+
+<p>Geology, geophysics and chemistry graduates have one long Sunday ahead. The <strong>UPSC Combined Geo-Scientist prelims are on 10 January 2027</strong>, with one paper in the morning and one in the afternoon. The e-admit card has been on the UPSC website since 1 January. The exam fills 127 posts in the Geological Survey of India (GSI) and the Central Ground Water Board (CGWB).</p>
+
+<h2>Two Papers, Two Gate Times</h2>
+
+<table class="detail-table">
+<tr><th>Paper</th><th>Gate closes</th><th>Exam</th></tr>
+<tr><td>Paper I, General Studies (all)</td><td>9:00 AM</td><td>9:30 to 11:30 AM</td></tr>
+<tr><td>Paper II, your stream</td><td>1:30 PM</td><td>2:00 to 4:00 PM</td></tr>
+</table>
+
+<p>The gate closes 30 minutes before <strong>each</strong> paper, so you can also miss the second one. Between the papers you have two hours, from 11:30 AM to 1:30 PM. Do not travel home for lunch. Carry food, or look up a place near the centre the day before.</p>
+
+<p>Before you enter, your face is checked against your photo and you are searched. That takes time when many people arrive together, so plan to be at the gate about an hour before it closes.</p>
+
+<h2>Download the Card</h2>
+
+<ol>
+<li>Open <a href="https://upsconline.nic.in/" target="_blank" rel="nofollow noopener">upsconline.nic.in</a> and log in with the account you used for the form.</li>
+<li>Choose the e-admit card of the Combined Geo-Scientist (Preliminary) Examination 2027.</li>
+<li>Read your name, your photo, your stream and the centre.</li>
+<li>Print it. UPSC sends nothing by post.</li>
+</ol>
+
+<p>If something on it is wrong, or the card does not open, call UPSC at once: <strong>011-24041001 or 011-40303444</strong>. The notice wants candidates without a card to speak up one week before the exam, and that is <strong>Sunday, 3 January</strong>. So try the download today, and do not wait until Monday.</p>
+
+<p>Go only to the centre on your card. Papers written at another centre are not marked, and you can lose your candidature.</p>
+
+<h2>What Each Paper Is Worth</h2>
+
+<p>Many UPSC prelims are only a filter. This one is different: <strong>the prelims marks stay in your final total</strong>.</p>
+
+<table class="detail-table">
+<tr><th>Part</th><th>Marks</th><th>Share of 1,200</th></tr>
+<tr><td>Paper I, General Studies</td><td>100</td><td>8.3%</td></tr>
+<tr><td>Paper II, stream paper</td><td>300</td><td>25%</td></tr>
+<tr><td>Main exam, three papers</td><td>600</td><td>50%</td></tr>
+<tr><td>Interview</td><td>200</td><td>16.7%</td></tr>
+</table>
+
+<p>The afternoon paper alone counts more than the interview. If you have five free evenings left, four for your own subject and one for General Studies is a fair split. But do not drop General Studies: UPSC can set minimum marks for both papers, and the notice gives no number for them.</p>
+
+<h2>Should You Guess?</h2>
+
+<p>Every question has four options. A wrong answer costs one third of the marks of that question, and a blank costs nothing. Here is what a guess brings on average, if a question is worth 3 marks (an example, the notice does not name the marks of one question):</p>
+
+<table class="detail-table">
+<tr><th>Options you can rule out</th><th>Average gain</th></tr>
+<tr><td>None</td><td>0</td></tr>
+<tr><td>One</td><td>about +0.33</td></tr>
+<tr><td>Two</td><td>+1</td></tr>
+</table>
+
+<p>So a blind guess is a waste of time, but if you are sure that two options are wrong, mark one of the others. Never fill two circles: that counts as a wrong answer.</p>
+
+<h2>How Many Go On to the Main Exam?</h2>
+
+<p>UPSC calls about six to seven times the number of vacancies. For 127 posts that is roughly 760 to 890 people over all streams. The seats are not spread evenly:</p>
+
+<table class="detail-table">
+<tr><th>Subject</th><th>GSI</th><th>CGWB</th><th>Total</th></tr>
+<tr><td>Geology, hydrogeology</td><td>63</td><td>12</td><td>75</td></tr>
+<tr><td>Geophysics</td><td>35</td><td>2</td><td>37</td></tr>
+<tr><td>Chemistry</td><td>13</td><td>2</td><td>15</td></tr>
+</table>
+
+<p>These numbers can still change. In geophysics all 35 GSI seats are for Assistant Geophysicist, because the higher post of Geophysicist has none this time.</p>
+
+<h2>In Your Bag, and Not in Your Bag</h2>
+
+<ul>
+<li><strong>Take:</strong> the printed card, the photo ID whose number you gave UPSC, two or three good black ball pens, and a clipboard with nothing written on it.</li>
+<li><strong>Leave at home:</strong> phone (also switched off), smartwatch, Bluetooth devices, pen drive, books and notes. Write nothing on the admit card.</li>
+<li><strong>Calculator:</strong> not allowed in the prelims, not even in the chemistry or geophysics paper. In the main exam a simple, non-programmable one is allowed.</li>
+</ul>
+
+<p>Nobody at the centre looks after bags. On the OMR sheet use only black ball pen, no pencil. Copy the roll number and the booklet series slowly, because one mistake there can cancel the whole sheet.</p>
+
+<h2>More Time for Candidates With a Disability</h2>
+
+<p>Candidates with blindness, a locomotor disability or cerebral palsy get 20 extra minutes for each hour, so 40 minutes more per paper, and a scribe if they want one. Others need the certificate from Appendix IV or VI of the notice. Bring the original.</p>
+
+<h2>After the Exam</h2>
+
+<p>If a question was wrong, you can tell UPSC online. The notice counts from the exam date: the window opens on the third day and ends at 6:00 PM on the seventh. It gives no calendar dates, so look at upsconline.nic.in from 12 January. Letters and emails are not read. The main exam is on <strong>19 and 20 June 2027</strong>. It has long written answers, so start writing by hand in January and do not wait for the result.</p>
+
+<p>Another UPSC exam is one day earlier: see the <a href="/admit-card/upsc-principal-vice-principal-admit-card-2026.html">test for Principal and Vice Principal on 9 January</a>.</p>
+
+<h2>Official Links</h2>
+<table class="detail-table">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Admit card</td><td><a href="https://upsconline.nic.in/" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Exam page</td><td><a href="https://www.upsc.gov.in/active-examinations/combined-geo-scientist-preliminary-examination-2027-2/" target="_blank" rel="nofollow noopener">Open</a></td></tr>
+<tr><td>Timetable</td><td><a href="https://www.upsc.gov.in/uploads/2026/10/TT-CGeoScnstPre-2027-Engl-261026.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Exam notice 01/2027-GEOL</td><td><a href="https://upsc.gov.in/uploads/2026/08/Notif-CGSPE-2027-Engl-020926.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+</table>
+
+<p><small>Written on 2 January 2027 from the exam page, the timetable and the exam notice of UPSC. If your admit card says something else, the card is right.</small></p>
+`;
 ADMIT_CARD_CONTENT["allahabad-high-court-private-secretary-stage-2-admit-card-2027"] = `
 <div class="article-meta">
 <strong>By Ankush Jain</strong> | <time datetime="2026-12-31">Published: 31 December 2026</time>
@@ -1167,6 +1270,7 @@ ADMIT_CARD_CONTENT["admit-cards-out-january-2027"] = `
 <tr><td><a href="/admit-card/upsc-principal-vice-principal-admit-card-2026.html">UPSC Principal and Vice Principal, 828 posts</a></td><td>9 January, 9:30 AM</td></tr>
 <tr><td><a href="https://cpri.res.in/index.php/en/career" target="_blank" rel="nofollow noopener">CPRI Assistant, Technician, MTS and more</a></td><td>9 or 10 January, not final. Only the city slip is out, no admit card yet</td></tr>
 <tr><td><a href="/admit-card/tnpsc-group-4-hall-ticket-2027.html">TNPSC Group IV, Tamil Nadu, 6,574 posts</a></td><td>10 January, 9:30 AM</td></tr>
+<tr><td><a href="/admit-card/upsc-geo-scientist-prelims-admit-card-2027.html">UPSC Geo-Scientist prelims, 127 posts</a></td><td>10 January, 9:30 AM and 2 PM</td></tr>
 <tr><td><a href="https://grse.in/career/" target="_blank" rel="nofollow noopener">GRSE Journeyman and Driver, Kolkata, 58 posts</a></td><td>10 January, in Kolkata and Ranchi. The card is not out yet; it is planned for 4 January</td></tr>
 <tr><td><a href="https://iforms.mponline.gov.in/" target="_blank" rel="nofollow noopener">NHM Madhya Pradesh Staff Nurse, 301 contract posts</a></td><td>13 January</td></tr>
 <tr><td><a href="/admit-card/wbsetcl-je-linesman-admit-card-2027.html">WBSETCL, West Bengal: JE, Linesman and more, 202 posts</a></td><td>13 and 14 January</td></tr>
