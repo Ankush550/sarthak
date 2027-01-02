@@ -1,5 +1,739 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
+JOB_CONTENT["hssc-lineman-junior-engineer-06-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2027-01-02">Published: 2 January 2027</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Power companies, bus workshops, canals and mines: advertisement 06/2027 of HSSC collects <strong>1,205 technical posts</strong> in Haryana. The largest single job is Assistant Lineman at DHBVN, the power company of south Haryana, with <strong>456 posts</strong>.</p>
+<p style="font-size:20px;line-height:1.9;">There is one gate before everything else. You must have passed the <strong>Group C CET of advertisement 01/2025</strong>, with 50% marks, or 40% in a reserved group. The form is free and runs from <strong>11 to 23 January 2027, 11:59 PM</strong>.</p>
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Point</th><th>Details</th></tr>
+<tr><td>Notice</td><td>Advt. 06/2027, dated 1 January 2027</td></tr>
+<tr><td>Form</td><td>11 to 23 January 2027, 11:59 PM</td></tr>
+<tr><td>Corrections</td><td>24 to 26 January, 11:59 PM</td></tr>
+<tr><td>Posts</td><td>1,205 in 29 categories</td></tr>
+<tr><td>Age</td><td>18 to 42 years</td></tr>
+<tr><td>Pay level</td><td>FPL-4 (trades) or FPL-6 (engineers, inspectors)</td></tr>
+<tr><td>Fee</td><td>Nothing, for any candidate</td></tr>
+</table>
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You have the CET pass and an ITI in Electrician or Wireman, a diploma or degree in electrical, civil or mechanical engineering, or a B.Sc in Geology.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> Your marks are a little under the line. Several power company posts ask for 60%, and the notice says for the lineman that marks are not rounded up.</p>
+</div>
+<h2 style="font-size:36px;margin-top:40px;">Which Posts Are in the List</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Where</th><th>Posts</th></tr>
+<tr><td>Assistant Lineman</td><td>DHBVN</td><td>456</td></tr>
+<tr><td>Electrician</td><td>State Transport</td><td>161</td></tr>
+<tr><td>Junior Engineer, Electrical</td><td>DHBVN</td><td>148</td></tr>
+<tr><td>Junior Engineer, Electrical</td><td>HVPNL</td><td>74</td></tr>
+<tr><td>Mining Inspector</td><td>Mines and Geology</td><td>64</td></tr>
+<tr><td>Junior Engineer, Electrical</td><td>UHBVNL</td><td>57</td></tr>
+<tr><td>Junior Engineer, Civil</td><td>Public Health Engineering</td><td>45</td></tr>
+<tr><td>Technician, Electrician</td><td>HPGCL</td><td>33</td></tr>
+<tr><td>Plant Attendant, Electrician</td><td>HPGCL</td><td>32</td></tr>
+<tr><td>Surveyor</td><td>Irrigation</td><td>20</td></tr>
+<tr><td>Surveyor</td><td>Agriculture</td><td>19</td></tr>
+<tr><td>Junior Engineer, Civil</td><td>DHBVN</td><td>17</td></tr>
+<tr><td>Junior Engineer, Civil</td><td>UHBVNL</td><td>17</td></tr>
+<tr><td>Tubewell Operator</td><td>HSIIDC</td><td>10</td></tr>
+<tr><td>15 smaller categories</td><td>Several offices</td><td>52</td></tr>
+</table>
+<h2 style="font-size:36px;margin-top:40px;">Assistant Lineman: Five Doors, Five Mark Lines</h2>
+<p style="font-size:20px;line-height:1.9;">Most readers will come for this post, so here it is in detail. No work experience is asked.</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Your course</th><th>Marks needed</th><th>SC of Haryana</th></tr>
+<tr><td>10th and two-year ITI, Electrician or Wireman</td><td>60%</td><td>55%</td></tr>
+<tr><td>Vocational institute course, Lineman and Electrician</td><td>60%</td><td>55%</td></tr>
+<tr><td>Two-year NSQF level 4 course in the trade</td><td>60%</td><td>55%</td></tr>
+<tr><td>CBSE vocational course, Electrical Technology</td><td>60%</td><td>55%</td></tr>
+<tr><td>Diploma in Electrical Engineering</td><td>55%</td><td>50%</td></tr>
+<tr><td>Degree in Electrical Engineering</td><td>50%</td><td>45%</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;"><strong>Example:</strong> Rohit has an ITI with 59.8%. That is below 60%, and nothing is rounded, so this door is closed for him. His cousin has a three-year electrical diploma with 56% and may apply. Work out your percentage from the mark sheet before 11 January.</p>
+<p style="font-size:20px;line-height:1.9;">The 456 seats: General 152, BCA 62, DSC 44, EWS 44, BCB 35, OSC 34. Another 63 are kept for ex-servicemen and 22 for ex-Agniveers.</p>
+<h2 style="font-size:36px;margin-top:40px;">The Other Posts Ask for Different Things</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Electrician, State Transport:</strong> ITI certificate and 2 years of work as an electrician. A fresh ITI pass-out does not fit here, but fits the lineman post</li>
+<li><strong>Technician and Plant Attendant, HPGCL:</strong> 10th and a two-year ITI as Electrician</li>
+<li><strong>Junior Engineer in the power companies:</strong> three-year diploma or a degree, each with 60%, SC of Haryana 55%</li>
+<li><strong>Junior Engineer, Civil, Public Health:</strong> diploma or degree in civil engineering; no percentage is printed</li>
+<li><strong>Mining Inspector:</strong> diploma in mining or B.Sc Geology, and one year of work in mining</li>
+<li><strong>Surveyor:</strong> 10th and the surveying certificate of an ITI</li>
+<li><strong>Tubewell Operator, HSIIDC:</strong> ITI or diploma in an electrical or mechanical trade, and 4 years of work</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">For every post you need Hindi or Sanskrit in the 10th, or Hindi in a higher class.</p>
+<h2 style="font-size:36px;margin-top:40px;">Read the Seat Table Before You Set Preferences</h2>
+<p style="font-size:20px;line-height:1.9;">The total of a post can mislead. UHBVNL has 57 Junior Engineers (Electrical), but look at how they are shared: EWS 14, BCB 1, ex-servicemen 28, ex-Agniveers 14. <strong>There is not one ordinary General seat.</strong> At DHBVN the same post has 49 General seats, and at HVPNL 25.</p>
+<p style="font-size:20px;line-height:1.9;">You rank the posts in the online form. A post without your preference is never considered for you, and the order cannot be changed later. So list every post that you are qualified for, with the ones you really want on top.</p>
+<h2 style="font-size:36px;margin-top:40px;">From CET Marks to the Exam Hall</h2>
+<p style="font-size:20px;line-height:1.9;">HSSC calls at most <strong>ten people for each post</strong>. For 456 linemen that means up to 4,560 people, for the 64 mining inspectors up to 640. The selection itself is then made from the marks of the new exam. CET marks come back only at the very end of the tie rules, after the older person has been placed first.</p>
+<p style="font-size:20px;line-height:1.9;">The paper has 100 questions in 105 minutes, in Hindi and English, on an OMR sheet.</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Part</th><th>Share</th><th>What to revise</th></tr>
+<tr><td>Your trade or subject</td><td>70%</td><td>Electricians: wiring, earthing, transformers, motors, meters, batteries, solar cells. Civil: surveying, concrete, water supply, irrigation</td></tr>
+<tr><td>General part</td><td>20%</td><td>Reasoning, maths, science, current affairs, Haryana</td></tr>
+<tr><td>Computer</td><td>10%</td><td>Word, Excel, internet, email</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">You pass with 50%, reserved groups with 40%. A wrong answer takes nothing away. A question that you skip needs its fifth circle filled, otherwise you lose one mark. The notice calls these shares tentative.</p>
+<h2 style="font-size:36px;margin-top:40px;">Certificates With an Expiry Date</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>BCA, BCB and EWS: issued between 1 April 2026 and 23 January 2027</li>
+<li>DSC and OSC: issued after 13 November 2024</li>
+<li>Ex-servicemen: eligibility certificate issued or renewed on or after 12 January 2026</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">Reservation is only for residents of Haryana. People from other states compete in the General list.</p>
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Find your CET result and check that it is from advertisement 01/2025.</li>
+<li>Open adv062027.hryssc.com from 11 January.</li>
+<li>Choose the categories that match your course and put them in order.</li>
+<li>Upload the mark sheets from the 10th upwards, photo, signature and the signed undertaking (Annexure IX).</li>
+<li>Submit, download the form and read it again before 26 January.</li>
+</ol>
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:24px;">1. My result comes in February. Can I apply?</h3>
+<p style="font-size:20px;line-height:1.9;">Your qualification is judged on the closing date, 23 January 2027. The parts of the notice that we read have no exception for a result that is still awaited.</p>
+<h3 style="font-size:24px;">2. When is the exam?</h3>
+<p style="font-size:20px;line-height:1.9;">No date is fixed. HSSC will announce the admit card and the exam separately.</p>
+<h3 style="font-size:24px;">3. I am a driver, blacksmith or tyreman. Is there something for me?</h3>
+<p style="font-size:20px;line-height:1.9;">Yes, in <a href="/jobs/hssc-driver-tyreman-fisheries-officer-04-2027.html">advertisement 04/2027</a>. Conductors and bus mechanics find their posts in <a href="/jobs/haryana-roadways-conductor-mechanic-02-2027.html">advertisement 02/2027</a>.</p>
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Notice 06/2027</td><td><a href="https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cde81619004d/advertisements" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Form, from 11 January</td><td><a href="https://adv062027.hryssc.com" target="_blank" rel="nofollow noopener">adv062027.hryssc.com</a></td></tr>
+<tr><td>Commission</td><td><a href="https://hssc.gov.in" target="_blank" rel="nofollow noopener">hssc.gov.in</a></td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;"><em>Details on this page are based on the official notice 06/2027, read on 2 January 2027. We did not read its annexure on age relaxation, so check that part yourself if you are older than 42.</em></p>
+`;
+JOB_CONTENT["jkssb-driver-panchayat-secretary-18-2026"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2027-01-02">Published: 2 January 2027</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">A driving licence for hill roads and a class 8 certificate are enough for 55 of these posts. Another 51 are for graduates who want to run the papers of a village panchayat in Kashmir. JKSSB has put both into one notice, number <strong>18 of 2026, with 132 posts</strong>.</p>
+<p style="font-size:20px;line-height:1.9;">You have time. The form opens on <strong>22 February 2027</strong> and closes on <strong>23 March 2027</strong>. That is good, because one or two of the papers take weeks to get.</p>
+<h2 style="font-size:36px;margin-top:40px;">Overview</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Point</th><th>Details</th></tr>
+<tr><td>Board</td><td>Jammu and Kashmir Services Selection Board</td></tr>
+<tr><td>Notice</td><td>18 of 2026, dated 30 December 2026</td></tr>
+<tr><td>Form</td><td>22 February to 23 March 2027, online</td></tr>
+<tr><td>Posts</td><td>Driver 55, Panchayat Secretary 51, Welfare Organiser 23, Junior Assistant 3</td></tr>
+<tr><td>Departments</td><td>Rural Development 106, Home (Sainik Welfare) 26</td></tr>
+<tr><td>Who</td><td>Only people with a J&K domicile certificate</td></tr>
+<tr><td>Pay</td><td>Rs. 19,900 to 63,200 or Rs. 25,500 to 81,100</td></tr>
+</table>
+<div style="background:#eef8f2;border-left:4px solid #1e7a46;padding:18px 20px;margin:30px 0;border-radius:6px;">
+<h3 style="font-size:22px;color:#1e7a46;margin-top:0;">Is This Job Right for You?</h3>
+<p style="font-size:18px;line-height:1.8;"><strong>Apply if:</strong> You have the domicile of Jammu and Kashmir, and a hill driving licence or a degree in any subject.</p>
+<p style="font-size:18px;line-height:1.8;"><strong>Think first:</strong> You look at the 26 posts of Welfare Organiser and Junior Assistant. They are only for men and women who retired from the forces as JCO or NCO.</p>
+</div>
+<h2 style="font-size:36px;margin-top:40px;">Four Posts Side by Side</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Needs</th><th>Pay</th></tr>
+<tr><td>Driver</td><td>Class 8 and a valid hill driving licence</td><td>Level 2, from Rs. 19,900</td></tr>
+<tr><td>Panchayat Secretary</td><td>Any degree</td><td>Level 4, from Rs. 25,500</td></tr>
+<tr><td>Welfare Organiser</td><td>Retired JCO or NCO, graduate or equal, 35 words a minute, six-month computer course, medical category SHAPE-I</td><td>Level 2, from Rs. 19,900</td></tr>
+<tr><td>Junior Assistant</td><td>Retired JCO or NCO, graduate or equal, 35 words a minute</td><td>Level 4, from Rs. 25,500</td></tr>
+</table>
+<h2 style="font-size:36px;margin-top:40px;">Where the 55 Drivers Are Needed</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Cadre</th><th>Seats</th><th>Open merit</th></tr>
+<tr><td>Division Jammu</td><td>10</td><td>4</td></tr>
+<tr><td>Bandipora</td><td>4</td><td>2</td></tr>
+<tr><td>Kulgam</td><td>4</td><td>2</td></tr>
+<tr><td>Shopian</td><td>4</td><td>2</td></tr>
+<tr><td>Anantnag, Budgam, Baramulla, Ganderbal (each)</td><td>3</td><td>2</td></tr>
+<tr><td>Kishtwar, Reasi, Samba (each)</td><td>3</td><td>2</td></tr>
+<tr><td>Ramban, Doda, Pulwama, Kupwara (each)</td><td>2</td><td>1</td></tr>
+<tr><td>Rajouri, Poonch, Srinagar, Division Kashmir (each)</td><td>1</td><td>1</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">Open merit has 32 of the 55 seats. Most of the others are for SC, and a few for ST. OBC, RBA and EWS drivers find a seat of their own only in the Division Jammu cadre. People with a benchmark disability cannot apply as Driver, the notice says.</p>
+<h2 style="font-size:36px;margin-top:40px;">Panchayat Secretary: One District Has More Than a Third</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>District</th><th>Seats</th><th>Open merit</th></tr>
+<tr><td>Bandipora</td><td>19</td><td>7</td></tr>
+<tr><td>Ganderbal</td><td>9</td><td>3</td></tr>
+<tr><td>Anantnag</td><td>8</td><td>3</td></tr>
+<tr><td>Budgam</td><td>6</td><td>3</td></tr>
+<tr><td>Kulgam</td><td>5</td><td>2</td></tr>
+<tr><td>Shopian</td><td>3</td><td>2</td></tr>
+<tr><td>Baramulla</td><td>1</td><td>1</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">All seven districts are in Kashmir; the Jammu side has no seat for this post. Bandipora is also the only place with a seat for the ALC/IB group. Every line of the table has its own item number, and you send <strong>one form for each item</strong>. Two forms for the same item can lead to a ban, so do not send a second one to "correct" the first.</p>
+<h2 style="font-size:36px;margin-top:40px;">Is Your Date of Birth Inside?</h2>
+<p style="font-size:20px;line-height:1.9;">Age is counted on <strong>1 January 2026</strong>, not on the day you apply.</p>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Open merit: born from 1 January 1986 to 1 January 2008</li>
+<li>SC, ST, OBC, RBA, ALC/IB and EWS: born on or after 1 January 1983</li>
+<li>Benchmark disability: born on or after 1 January 1984</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;"><strong>Example:</strong> Aijaz was born on 20 March 2008. He will be 19 when the form closes, but he was not yet 18 on the day that counts, so he has to wait for the next notice. Ex-servicemen may take their years of service off their age. For the two Sainik Welfare posts there is a separate rule of 25 to 52 years.</p>
+<h2 style="font-size:36px;margin-top:40px;">How People Are Chosen</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Driver:</strong> first a driving test, which you only have to pass. Then a written test, and only its marks make the list</li>
+<li><strong>Panchayat Secretary:</strong> written test only</li>
+<li><strong>Welfare Organiser and Junior Assistant:</strong> 80 marks written, 20 marks typing</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">The written test has multiple-choice questions, <strong>in English only</strong>. Each wrong answer costs a quarter of the marks of that question. Four wrong answers eat up one right one, so a blind guess does not pay.</p>
+<p style="font-size:20px;line-height:1.9;">For a driver with class 8 the English paper is the real hurdle, not the road. Use the weeks until February to read simple English questions on traffic signs, engine parts and general knowledge. The syllabus is not out yet; the Board will publish it later, with the exam dates.</p>
+<h2 style="font-size:36px;margin-top:40px;">What the Form Costs</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Posts with</th><th>General</th><th>SC, ST, EWS, PwBD</th></tr>
+<tr><td>One stage</td><td>Rs. 600</td><td>Rs. 500</td></tr>
+<tr><td>Two stages</td><td>Rs. 700</td><td>Rs. 600</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">The notice does not write next to each post which line applies. The payment page will show your amount. The money is not returned, and payment is online only.</p>
+<h2 style="font-size:36px;margin-top:40px;">Start These Papers in January</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li><strong>Domicile certificate</strong> in the printed format. It must be valid by 23 March 2027.</li>
+<li><strong>Category certificate</strong>, if you use one. It has to go up with the form, and nothing can be added afterwards.</li>
+<li><strong>Hill endorsement</strong> on the driving licence. Ask your transport office now if yours is only for the plains.</li>
+<li>Scans: certificates as PDF of at most 200 KB each, signature of 10 to 20 KB.</li>
+</ol>
+<p style="font-size:20px;line-height:1.9;">The photo is taken live in the form, so apply in good light and not in a hurry.</p>
+<h2 style="font-size:36px;margin-top:40px;">FAQs</h2>
+<h3 style="font-size:24px;">1. Can somebody from another state apply?</h3>
+<p style="font-size:20px;line-height:1.9;">No. The domicile certificate of Jammu and Kashmir is a must for all 132 posts.</p>
+<h3 style="font-size:24px;">2. Can I correct the form after sending it?</h3>
+<p style="font-size:20px;line-height:1.9;">No. The notice allows no corrections, and the cadre choice stays as it is.</p>
+<h3 style="font-size:24px;">3. Which other forms of the Board are open?</h3>
+<p style="font-size:20px;line-height:1.9;">Police posts for 10th pass: see the <a href="/jobs/jkssb-constable-executive-police-15-2026.html">1,346 constable posts</a>, open from 8 February to 9 March.</p>
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Notice 18 of 2026</td><td><a href="https://jkssb.nic.in/Pdf/Advertisement_18OF2026_30122026.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Form, from 22 February</td><td><a href="https://www.jkssb.nic.in" target="_blank" rel="nofollow noopener">jkssb.nic.in</a></td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;"><em>Details on this page are based on the official notice, read on 2 January 2027. The Board can move the last date, so look at its website again in February.</em></p>
+`;
+JOB_CONTENT["hssc-canal-patwari-auction-recorder-01-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2027-01-02">Published: 2 January 2027</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">You cleared the Haryana CET and have a degree, but no technical course. Then advertisement 01/2027 is the one made for you. It is the largest of the nine HSSC notices of 1 January 2027: <strong>2,331 posts in 47 categories</strong>.</p>
+<p style="font-size:20px;line-height:1.9;">Three names fill more than half of it: <strong>Auction Recorder 471, Canal Patwari 400 and Sub Inspector of Cooperative Societies 392</strong>. The form is open from <strong>11 to 23 January 2027</strong> and costs nothing.</p>
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+<h2 style="font-size:36px;margin-top:40px;">The Biggest Posts</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Office</th><th>Posts</th></tr>
+<tr><td>Auction Recorder</td><td>Agricultural Marketing Board</td><td>471</td></tr>
+<tr><td>Canal Patwari</td><td>Irrigation</td><td>400</td></tr>
+<tr><td>Sub Inspector</td><td>Cooperative Societies</td><td>392</td></tr>
+<tr><td>Sub Inspector</td><td>Food and Supplies</td><td>135</td></tr>
+<tr><td>Godown Keeper</td><td>Warehousing Corporation</td><td>114</td></tr>
+<tr><td>Supervisor, women only</td><td>Women and Child Development</td><td>101</td></tr>
+<tr><td>Field Publicity Assistant</td><td>Public Relations</td><td>91</td></tr>
+<tr><td>Lower Division Clerk</td><td>HVPNL</td><td>86</td></tr>
+<tr><td>Mandi Supervisor and Fee Collector</td><td>Agricultural Marketing Board</td><td>71</td></tr>
+<tr><td>Auditor</td><td>Local Audit</td><td>67</td></tr>
+<tr><td>Store Keeper</td><td>Skill Development</td><td>66</td></tr>
+<tr><td>Wildlife Guard</td><td>Wildlife</td><td>56</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">The other posts are small: 32 Election Kanungo, 27 Zilledar, 24 Taxation Inspector, 2 Excise Inspector, some translators, hostel staff and eight library posts.</p>
+<h2 style="font-size:36px;margin-top:40px;">Three Groups, and the One You Belong To</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>Posts</th><th>Level</th></tr>
+<tr><td>1</td><td>685</td><td>12th class</td></tr>
+<tr><td>2</td><td>1,638</td><td>Degree</td></tr>
+<tr><td>3</td><td>8</td><td>Library science</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">People who stopped after the 12th often close this notice too early. Group 1 has both kinds of Sub Inspector, 527 posts together. In the women and child department a training as Bal Sevika is reported as a condition for the Supervisor, so read that line in the notice yourself.</p>
+<p style="font-size:20px;line-height:1.9;">In the degree group some posts want more than the plain degree:</p>
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Auction Recorder:</strong> degree with 50% and a six-month computer course</li>
+<li><strong>Lower Division Clerk, HVPNL:</strong> degree with 60%</li>
+<li><strong>Canal Patwari:</strong> degree, no extra course is reported</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;"><strong>Example:</strong> Meena has a BA with 52% and no computer certificate. Canal Patwari is open for her. Auction Recorder would be too, if she had finished a six-month computer course. The clerk post at HVPNL stays closed because of the 60%.</p>
+<h2 style="font-size:36px;margin-top:40px;">What Does the Work Look Like?</h2>
+<p style="font-size:20px;line-height:1.9;">An Auction Recorder stands in the grain market when the crop arrives and writes down lots, buyers and prices. In April and October the days are long. A Canal Patwari keeps the register of who takes canal water for which field, so he or she walks a lot and deals with farmers. A Sub Inspector of Cooperative Societies sits over the account books of village societies. If you dislike numbers, put this one lower in your list.</p>
+<h2 style="font-size:36px;margin-top:40px;">Your Chance to Be Called</h2>
+<p style="font-size:20px;line-height:1.9;">CET marks decide who may write the second exam: up to ten people for every post are called. That makes around 4,700 for Auction Recorder, 4,000 for Canal Patwari and only 20 for Excise Inspector. With middle marks, the famous inspector posts are the hardest way in.</p>
+<p style="font-size:20px;line-height:1.9;">The second exam brings 100 questions in 1 hour and 45 minutes: 70 from the subject part, 20 from general knowledge with a good share of Haryana, 10 from computer. 50 marks are a pass, 40 for reserved groups. Do not leave a question fully blank. HSSC takes away one mark if neither an answer nor the circle for "not attempted" is filled.</p>
+<h2 style="font-size:36px;margin-top:40px;">Who Cannot Apply</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>People without the Group C CET of advertisement 01/2025</li>
+<li>People under 18 or over 42, unless Haryana gives their group extra years</li>
+<li>People who had neither Hindi nor Sanskrit in the 10th, nor Hindi later</li>
+</ul>
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Write down the posts that match your degree, marks and computer course.</li>
+<li>Open the form for 01/2027 from 11 January and fill in your preferences in that order.</li>
+<li>Upload the papers and send the form by 23 January, 11:59 PM.</li>
+<li>Small mistakes can be repaired from 24 to 26 January.</li>
+</ol>
+<p style="font-size:20px;line-height:1.9;">A graduate between 21 and 27 years should also look at the <a href="/jobs/haryana-police-sub-inspector-09-2027.html">374 posts of Police Sub Inspector</a>. It is a separate form on the same days.</p>
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Notice 01/2027</td><td><a href="https://www.hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cdcb92880041/advertisements" target="_blank" rel="nofollow noopener">Open on hssc.gov.in</a></td></tr>
+<tr><td>Form, from 11 January</td><td><a href="https://adv012027.hryssc.com" target="_blank" rel="nofollow noopener">adv012027.hryssc.com</a></td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 2 January 2027 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+JOB_CONTENT["haryana-roadways-conductor-mechanic-02-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2027-01-02">Published: 2 January 2027</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Haryana Roadways needs people for the bus and people for the workshop. HSSC advertisement 02/2027 has <strong>2,013 posts</strong>: 737 Conductors, 1,238 workshop posts and 38 posts that run a bus station.</p>
+<p style="font-size:20px;line-height:1.9;">It is not an open form for everybody. Only those who passed the <strong>Group C CET of advertisement 01/2025</strong> can send it, between <strong>11 and 23 January 2027</strong>. No fee is taken.</p>
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+<h2 style="font-size:36px;margin-top:40px;">All 17 Posts</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Posts</th><th>Pay level</th></tr>
+<tr><td>Conductor</td><td>737</td><td>FPL-2</td></tr>
+<tr><td>Mechanic</td><td>385</td><td>FPL-4</td></tr>
+<tr><td>Assistant Mechanic</td><td>381</td><td>FPL-2</td></tr>
+<tr><td>Assistant Tyreman</td><td>61</td><td>FPL-2</td></tr>
+<tr><td>Assistant Blacksmith</td><td>55</td><td>FPL-2</td></tr>
+<tr><td>Assistant Electrician</td><td>54</td><td>FPL-2</td></tr>
+<tr><td>Assistant Carpenter</td><td>54</td><td>FPL-2</td></tr>
+<tr><td>Battery Attendant</td><td>51</td><td>FPL-4</td></tr>
+<tr><td>Assistant Welder</td><td>41</td><td>FPL-2</td></tr>
+<tr><td>Station Incharge</td><td>28</td><td>FPL-6</td></tr>
+<tr><td>Assistant Turner</td><td>28</td><td>FPL-2</td></tr>
+<tr><td>Assistant Upholsterer</td><td>28</td><td>FPL-2</td></tr>
+<tr><td>Assistant Painter</td><td>27</td><td>FPL-2</td></tr>
+<tr><td>Assistant Battery Attendant</td><td>27</td><td>FPL-2</td></tr>
+<tr><td>Turner</td><td>26</td><td>FPL-4</td></tr>
+<tr><td>Upholsterer</td><td>20</td><td>FPL-4</td></tr>
+<tr><td>Station Supervisor</td><td>10</td><td>FPL-6</td></tr>
+</table>
+<h2 style="font-size:36px;margin-top:40px;">Conductor: The Licence Is the Key</h2>
+<p style="font-size:20px;line-height:1.9;">The school part is easy: 12th class. The second part is the <strong>conductor's licence</strong>, and it has to be valid. A driving licence is something else and does not replace it.</p>
+<p style="font-size:20px;line-height:1.9;">No licence yet? Ask at the licensing office of your district this week what it needs and how many days it takes. If the answer is "three weeks", you will miss 23 January, and it is better to know that today than on the last evening. Do not enter a licence number that you do not have.</p>
+<h2 style="font-size:36px;margin-top:40px;">Workshop Posts: Count Your Two Years</h2>
+<p style="font-size:20px;line-height:1.9;">For most trades the rule is an ITI in the trade and <strong>two years of work</strong>, mostly in a motor workshop. The Mechanic also needs the 10th with Hindi.</p>
+<p style="font-size:20px;line-height:1.9;"><strong>Example:</strong> Sunil finished his ITI as Motor Mechanic in July 2024 and has worked in a garage since August 2024. By January 2027 that is almost two and a half years, so he fits for Mechanic and for Assistant Mechanic. His friend finished in July 2025. He has only one and a half years and does not fit, however good his marks are.</p>
+<p style="font-size:20px;line-height:1.9;">A garage owner often says "I will write you a letter" and then forgets it. Get the letter now, with the dates of the first and last day, your trade, the address and a stamp. Bank entries of your wage help if somebody asks.</p>
+<h2 style="font-size:36px;margin-top:40px;">Station Incharge or Station Supervisor?</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Way in</th></tr>
+<tr><td>Station Incharge, 28</td><td>Diploma in mechanical or automobile engineering, or 10th with ITI and 5 years in a government or PSU workshop</td></tr>
+<tr><td>Station Supervisor, 10</td><td>Degree and 5 years in government or PSU road transport</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">For the diploma the portal names no years of work. If the notice confirms that, it is the quickest way to FPL-6 in this list, so read this line first.</p>
+<h2 style="font-size:36px;margin-top:40px;">Mechanic or Assistant Mechanic?</h2>
+<p style="font-size:20px;line-height:1.9;">Both have nearly the same number of posts, but the Mechanic starts two pay levels higher. Someone who meets both conditions should place Mechanic first and Assistant Mechanic second, not tick only one. HSSC looks at no post that is missing in your preferences.</p>
+<h2 style="font-size:36px;margin-top:40px;">What Happens After the Form</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>A list by CET marks, with up to ten names for every post. For 737 conductors that is about 7,370 people.</li>
+<li>A paper test of 100 questions for 100 marks, in Hindi and English, 105 minutes.</li>
+<li>Checking of certificates.</li>
+</ol>
+<p style="font-size:20px;line-height:1.9;">You need 50 marks, or 40 in a reserved group. Right now there is no exam date, and the portals give no syllabus for these posts.</p>
+<h2 style="font-size:36px;margin-top:40px;">Papers to Keep in One Folder</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>CET result of 01/2025 and mark sheet of the 10th with Hindi or Sanskrit</li>
+<li>Conductor's licence or ITI certificate</li>
+<li>Experience letter for the workshop posts</li>
+<li>Haryana residence and category certificate, if you claim a reserved seat</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">The age limit is 18 to 42 years. A lorry or car driver finds no driver post here; those are in <a href="/jobs/hssc-driver-tyreman-fisheries-officer-04-2027.html">advertisement 04/2027</a>. Full tradesmen such as Tyreman, Blacksmith, Carpenter, Painter and Welder are there as well. The "Assistant" posts of these trades are in this notice.</p>
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Notice 02/2027</td><td><a href="https://www.hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cdcdc1cd0043/advertisements" target="_blank" rel="nofollow noopener">Open on hssc.gov.in</a></td></tr>
+<tr><td>Form, from 11 January</td><td><a href="https://adv022027.hryssc.com" target="_blank" rel="nofollow noopener">adv022027.hryssc.com</a></td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 2 January 2027 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+JOB_CONTENT["haryana-tgt-teacher-03-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2027-01-02">Published: 2 January 2027</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Good news for teachers who never sat in the CET: <strong>this HSSC form does not ask for it</strong>. Haryana has <strong>1,470 posts of Trained Graduate Teacher (TGT)</strong>. What counts here is your degree, your teacher training and your HTET.</p>
+<p style="font-size:20px;line-height:1.9;">Apply online from <strong>11 to 23 January 2027</strong>. There is a fee, and it can be paid until 25 January.</p>
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+<h2 style="font-size:36px;margin-top:40px;">Seats by Subject</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Subject</th><th>Rest of Haryana</th><th>Mewat</th><th>Total</th></tr>
+<tr><td>Social Studies</td><td>700</td><td>100</td><td>800</td></tr>
+<tr><td>Mathematics</td><td>400</td><td>25</td><td>425</td></tr>
+<tr><td>Urdu</td><td>15</td><td>80</td><td>95</td></tr>
+<tr><td>Home Science</td><td>80</td><td>5</td><td>85</td></tr>
+<tr><td>Science</td><td>0</td><td>40</td><td>40</td></tr>
+<tr><td>Music</td><td>25</td><td>0</td><td>25</td></tr>
+<tr><td>Total</td><td>1,220</td><td>250</td><td>1,470</td></tr>
+</table>
+<h2 style="font-size:36px;margin-top:40px;">Rest of Haryana or Mewat: It Is Not a Detail</h2>
+<p style="font-size:20px;line-height:1.9;">The two columns are two separate cadres. For some subjects the choice is already made for you. All 40 Science posts are in the Mewat cadre, which means schools in the Nuh area. All Music posts are outside it. Urdu teachers find 80 of their 95 seats in Mewat.</p>
+<p style="font-size:20px;line-height:1.9;">Before you choose Mewat, think about a daily life there: distance from home, rent, school of your own children. A Mathematics teacher has 400 seats on one side and 25 on the other, so for most people the bigger list is the natural choice.</p>
+<p style="font-size:20px;line-height:1.9;">Some news reports give about 1,430 posts in total. The difference is the 40 Science seats in Mewat.</p>
+<h2 style="font-size:36px;margin-top:40px;">What You Must Have</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>A degree with the subject that you want to teach, with the marks that the notice asks for.</li>
+<li>A teacher training: B.Ed, D.El.Ed or B.El.Ed.</li>
+<li>The <strong>HTET or STET in the same subject</strong>. A pass in another subject does not help.</li>
+<li>Hindi or Sanskrit in the 10th or a higher class.</li>
+</ol>
+<p style="font-size:20px;line-height:1.9;"><strong>Example:</strong> Kavita has a BA with History and Political Science, a B.Ed and an HTET pass in Social Studies. She aims at the 800 Social Studies posts, and only has to check that the notice accepts her two degree subjects. Her sister has a B.Sc and a B.Ed, but her HTET is in Mathematics. She can apply for Mathematics, but not for Science.</p>
+<p style="font-size:20px;line-height:1.9;">The age is 18 to 42 years on 23 January 2027, and Haryana gives some groups more years.</p>
+<h2 style="font-size:36px;margin-top:40px;">The Fee</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>You are</th><th>Fee</th></tr>
+<tr><td>Man in the General group, or woman from another state</td><td>Rs. 150</td></tr>
+<tr><td>Woman of Haryana, General group</td><td>Rs. 75</td></tr>
+<tr><td>Man of Haryana, SC, BCA, BCB or EWS</td><td>Rs. 35</td></tr>
+<tr><td>Woman of Haryana, SC, BCA, BCB or EWS</td><td>Rs. 18</td></tr>
+<tr><td>Person with disability, ex-serviceman or ex-Agniveer of Haryana</td><td>Nothing</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">The form ends on 23 January and the payment on 25 January. A form without payment is an empty envelope, so do both on one day.</p>
+<p style="font-size:20px;line-height:1.9;">One third of the seats in every group are for women.</p>
+<h2 style="font-size:36px;margin-top:40px;">The Exam</h2>
+<p style="font-size:20px;line-height:1.9;">Teachers write a single OMR paper: 100 questions, 100 marks, 1 hour and 45 minutes. Wrong answers do not cost marks. Only a question with no circle at all costs one mark. So nobody should hand in a sheet with empty rows.</p>
+<p style="font-size:20px;line-height:1.9;">The pay is reported as level FPL-7, above the FPL-6 of a Junior Engineer or Pharmacy Officer in the other HSSC notices.</p>
+<h2 style="font-size:36px;margin-top:40px;">Check This Before 11 January</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Is the subject on your HTET certificate the one you will choose?</li>
+<li>Do your degree mark sheets show the subject in the years that the rule asks for?</li>
+<li>Is your BC or EWS certificate fresh? For its other notices of this month HSSC wants one issued on or after 1 April 2026</li>
+<li>Is the spelling of your name the same on the degree, the B.Ed and the HTET?</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">Mistakes in the form can be corrected from <strong>26 to 28 January</strong>, two days later than in the other HSSC notices.</p>
+<h2 style="font-size:36px;margin-top:40px;">And If You Have No HTET?</h2>
+<p style="font-size:20px;line-height:1.9;">Then this round is not possible, and no promise of a later certificate will change that. Graduates who passed the CET can look at the <a href="/jobs/hssc-canal-patwari-auction-recorder-01-2027.html">2,331 posts of advertisement 01/2027</a> instead.</p>
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Notice 03/2027</td><td><a href="https://www.hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cdd132dc0045/advertisements" target="_blank" rel="nofollow noopener">Open on hssc.gov.in</a></td></tr>
+<tr><td>Way to the form, from 11 January</td><td><a href="https://hssc.gov.in" target="_blank" rel="nofollow noopener">hssc.gov.in</a></td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 2 January 2027 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+JOB_CONTENT["hssc-driver-tyreman-fisheries-officer-04-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2027-01-02">Published: 2 January 2027</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">From lawyer to lorry driver: HSSC advertisement 04/2027 is the mixed bag of January, with <strong>1,257 posts of 56 kinds</strong>. Many have only one or two seats. But a handful are large, and for them the class 10 or 12 and a trade are enough.</p>
+<p style="font-size:20px;line-height:1.9;">Like most HSSC notices of this month it is for people with a pass in the <strong>Group C CET, advertisement 01/2025</strong>. The form runs from <strong>11 to 23 January 2027</strong>, without a fee.</p>
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+<h2 style="font-size:36px;margin-top:40px;">Where the Seats Really Are</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Posts</th><th>Needs</th></tr>
+<tr><td>Driver, ten departments</td><td>290</td><td>12th and a driving licence at least 3 years old</td></tr>
+<tr><td>Tyreman</td><td>233</td><td>10th, ITI, 2 years of work</td></tr>
+<tr><td>Blacksmith</td><td>104</td><td>10th, ITI, 2 years of work</td></tr>
+<tr><td>Carpenter</td><td>100</td><td>10th, ITI, 2 years of work</td></tr>
+<tr><td>Field Inspector, Store</td><td>85</td><td>Degree and a one-year computer diploma</td></tr>
+<tr><td>Fisheries Officer</td><td>60</td><td>B.Sc Zoology or B.F.Sc</td></tr>
+<tr><td>Painter</td><td>51</td><td>10th, ITI, 2 years of work</td></tr>
+<tr><td>Cinema Operator and Video Technician</td><td>48</td><td>10th, electronics mechanic course, 1 year of work</td></tr>
+<tr><td>Welder</td><td>40</td><td>10th, ITI, 2 years of work</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">These nine lines hold 1,011 of the 1,257 posts. The trades from Tyreman to Welder are in State Transport.</p>
+<h2 style="font-size:36px;margin-top:40px;">Drivers: 290 Posts, but Not in One Place</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Department</th><th>Posts</th></tr>
+<tr><td>Revenue and Disaster Management</td><td>225</td></tr>
+<tr><td>Irrigation, heavy vehicles</td><td>39</td></tr>
+<tr><td>Economic and Statistical Analysis</td><td>12</td></tr>
+<tr><td>Employment, light vehicles</td><td>5</td></tr>
+<tr><td>State Audit</td><td>4</td></tr>
+<tr><td>Rural Development</td><td>3</td></tr>
+<tr><td>New and Renewable Energy</td><td>2</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">Look at the date on your licence, not at how long you have really been driving. <strong>Example:</strong> the licence was issued on 10 March 2024. Three years are full only in March 2027, so it is too young for this form. With an issue date in December 2023 or earlier it is old enough by 23 January.</p>
+<p style="font-size:20px;line-height:1.9;">A driving test is part of the selection. For the 39 irrigation posts the vehicle is a heavy one, so a licence for a car will not do.</p>
+<h2 style="font-size:36px;margin-top:40px;">Forensic Lab: The Quiet Chance for Science Graduates</h2>
+<p style="font-size:20px;line-height:1.9;">Few people search for it, but the Forensic Science Laboratory has <strong>127 posts</strong> in this notice: scientific assistants for ballistics (39), scene of crime (31 senior, 37 assistant), physics, photo and chemistry, and three laboratory assistants. These people collect and test traces after a crime. If you have a science degree, read the conditions of these categories one by one in the notice. The portals do not give them in full.</p>
+<p style="font-size:20px;line-height:1.9;">HPGCL has 16 more posts for an Analyst: B.Sc with Physics, Chemistry and Mathematics and 60%, or 55% for SC of Haryana.</p>
+<h2 style="font-size:36px;margin-top:40px;">Small Posts, Small Lists</h2>
+<p style="font-size:20px;line-height:1.9;">An artist, a cameraman, an article writer in English, a modeller, a carpenter of Grade II: each of them has between one and five seats. Up to ten people per seat are called to the exam by CET marks. For a single seat that is ten people in all Haryana. Tick it if it is your own profession, but put a larger post into your list as well.</p>
+<h2 style="font-size:36px;margin-top:40px;">The Way to the Job</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Your CET marks bring you onto the list for the exam.</li>
+<li>The exam has 100 marks. 50 are needed, 40 in reserved groups.</li>
+<li>Drivers show on the road what they can do.</li>
+<li>Certificates are checked, and the final list follows.</li>
+</ol>
+<p style="font-size:20px;line-height:1.9;">Ages from 18 to 42 are accepted, and some groups get more.</p>
+<h2 style="font-size:36px;margin-top:40px;">Mistakes We Expect to See</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>A Tyreman without a letter for his two years of work</li>
+<li>A certificate of a short computer course where a one-year diploma is asked</li>
+<li>The "Assistant" trades searched here. Assistant Tyreman, Assistant Blacksmith and the rest belong to <a href="/jobs/haryana-roadways-conductor-mechanic-02-2027.html">Haryana Roadways, 02/2027</a></li>
+<li>Waiting for 26 January. That day closes the corrections, not the form</li>
+</ul>
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+<p style="font-size:20px;line-height:1.9;">Open the form of 04/2027 from 11 January, give your CET details, choose the posts and set them in order. Upload the licence or the ITI certificate on both sides, if both are printed. Then save the finished form on your phone and send it to yourself by email, so that it does not get lost.</p>
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Notice 04/2027</td><td><a href="https://www.hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cddf31f90048/advertisements" target="_blank" rel="nofollow noopener">Open on hssc.gov.in</a></td></tr>
+<tr><td>Form, from 11 January</td><td><a href="https://adv042027.hryssc.com" target="_blank" rel="nofollow noopener">adv042027.hryssc.com</a></td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 2 January 2027 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+JOB_CONTENT["haryana-iti-craft-instructor-08-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2027-01-02">Published: 2 January 2027</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">You know your trade so well that you could teach it? The industrial training institutes of Haryana are looking for <strong>600 instructors</strong>. Computer people have the best numbers: 151 posts for the COPA trade and 35 for computer instructors.</p>
+<p style="font-size:20px;line-height:1.9;">The form is free and open from <strong>11 to 23 January 2027</strong>. The Group C CET of advertisement 01/2025 must be behind you.</p>
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+<h2 style="font-size:36px;margin-top:40px;">Trades With the Most Posts</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Trade</th><th>Posts</th></tr>
+<tr><td>COPA, computer operator and programming</td><td>151</td></tr>
+<tr><td>Employability Skill Instructor</td><td>81</td></tr>
+<tr><td>Electrician</td><td>75</td></tr>
+<tr><td>Mill Wright Mechanic</td><td>44</td></tr>
+<tr><td>Computer Instructor</td><td>35</td></tr>
+<tr><td>Welder</td><td>30</td></tr>
+<tr><td>Refrigeration and Air Conditioning</td><td>24</td></tr>
+<tr><td>Machinist</td><td>24</td></tr>
+<tr><td>Stenography, English</td><td>20</td></tr>
+<tr><td>Stenography, Hindi</td><td>16</td></tr>
+<tr><td>Basic Cosmetology, women</td><td>14</td></tr>
+<tr><td>Wireman</td><td>13</td></tr>
+<tr><td>Fitter</td><td>12</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">25 more trades have between one and seven posts, for example Carpenter (5), Diesel Mechanic (7), Draughtsman, Physiotherapy Technician or Soil Testing. In total there are 38.</p>
+<h2 style="font-size:36px;margin-top:40px;">Certificate Plus Instructor Training Plus Years</h2>
+<p style="font-size:20px;line-height:1.9;">For the trade posts three things come together:</p>
+<ol style="font-size:18px;line-height:1.8;">
+<li>The national trade certificate (NTC) or apprentice certificate (NAC) in the trade.</li>
+<li>The <strong>instructor training certificate</strong>, known as CITS or NCIC.</li>
+<li><strong>Five years in the field.</strong> The time of the training is counted in it.</li>
+</ol>
+<p style="font-size:20px;line-height:1.9;">If no CITS course exists for a trade, seven years are asked instead of five.</p>
+<p style="font-size:20px;line-height:1.9;"><strong>Example:</strong> Harpreet got his NTC as Welder in 2020, worked for four years in a factory in Faridabad and then did the one-year CITS course. Four years plus one year make five. He fits. Without the CITS year he would not, even with six years in the factory, because for welders such a course exists.</p>
+<h2 style="font-size:36px;margin-top:40px;">The Proof That Many Will Miss</h2>
+<p style="font-size:20px;line-height:1.9;">An experience letter alone may not be enough. The reports name salary slips, bank statements, EPF or ESI records as proof. That is hard for people who were paid in cash. Do this now:</p>
+<ul style="font-size:18px;line-height:1.8;">
+<li>Download your EPF passbook and check that every employer is in it</li>
+<li>Ask the bank for statements of the years in which your wage came in</li>
+<li>Put both next to the letter and compare the dates</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">A gap between the letter and the bank statement is the first thing that an officer sees.</p>
+<h2 style="font-size:36px;margin-top:40px;">81 Posts Without a Workshop</h2>
+<p style="font-size:20px;line-height:1.9;">The Employability Skill Instructor teaches communication, office manners, basic computer use and how to find work. Here the way in is different: a <strong>full-time MBA after a BBA</strong>. A B.Com with an MBA is not named, so ask HSSC before you count on it.</p>
+<p style="font-size:20px;line-height:1.9;">Four posts of Technical Assistant want a full-time engineering degree, for example in IT, mechanical, electrical or electronics.</p>
+<h2 style="font-size:36px;margin-top:40px;">Is Teaching Something for You?</h2>
+<p style="font-size:20px;line-height:1.9;">An instructor stands in front of twenty or more young people, and not all of them chose the trade with joy. You show, they copy, you correct, and the next day you do it again. On the other side you leave the shop floor, and with it some of the overtime that a good welder or electrician earns. Talk to your old ITI teacher before you decide. He knows both sides.</p>
+<h2 style="font-size:36px;margin-top:40px;">The Selection</h2>
+<p style="font-size:20px;line-height:1.9;">HSSC calls up to ten candidates per post, in the order of their CET marks. They write 100 questions in 105 minutes, in Hindi and English. Half of the marks are a pass, 40% in reserved groups. For trades with one seat the calling list is very short, so the CET marks weigh more there than anywhere else.</p>
+<p style="font-size:20px;line-height:1.9;">The pay level is reported as FPL-6. Ages from 18 to 42 years may apply, and Hindi or Sanskrit in the 10th is needed.</p>
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Find the exact name of your trade in the notice. "Computer Instructor" and "COPA" are two categories.</li>
+<li>Fill in the form 08/2027 from 11 January and add NTC or NAC, CITS and the proofs of work.</li>
+<li>Look at the saved PDF. Until 26 January it can still be corrected.</li>
+</ol>
+<p style="font-size:20px;line-height:1.9;">An ITI Electrician without the instructor course should look at <a href="/jobs/hssc-lineman-junior-engineer-06-2027.html">456 posts of Assistant Lineman</a> in place of this notice. In Uttarakhand there are <a href="/jobs/uksssc-iti-instructor-297-posts-2027.html">297 posts for ITI instructors</a>, open until 11 February.</p>
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Notice 08/2027</td><td><a href="https://www.hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cdfa23d30052/advertisements" target="_blank" rel="nofollow noopener">Open on hssc.gov.in</a></td></tr>
+<tr><td>Form, from 11 January</td><td><a href="https://adv082027.hryssc.com" target="_blank" rel="nofollow noopener">adv082027.hryssc.com</a></td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 2 January 2027 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+JOB_CONTENT["haryana-police-sub-inspector-09-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2027-01-02">Published: 2 January 2027</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">Two stars on the shoulder straight after college: Haryana Police wants <strong>374 men as Sub Inspector</strong>, 353 in the regular cadre and 21 in the railway police, the GRP. A degree in any subject is enough on paper. The running track decides the rest.</p>
+<p style="font-size:20px;line-height:1.9;">The form is open from <strong>11 to 25 January 2027</strong>, two days longer than the other HSSC forms of this month. No fee is charged.</p>
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+<h2 style="font-size:36px;margin-top:40px;">Can You Apply?</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Point</th><th>Rule</th></tr>
+<tr><td>Who</td><td>Men only</td></tr>
+<tr><td>Degree</td><td>Any subject</td></tr>
+<tr><td>Language</td><td>Hindi or Sanskrit up to the 10th</td></tr>
+<tr><td>CET</td><td>Group C, advertisement 01/2025, passed</td></tr>
+<tr><td>Age</td><td>21 to 27 years on 1 January 2027</td></tr>
+<tr><td>Pay</td><td>Rs. 35,400 basic, Level 6</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;"><strong>Example:</strong> Vikas turned 27 in November 2026. On 1 January 2027 he is 27, so look closely at how the notice words the upper limit before you plan with it. Anybody born after 1 January 2006 is still too young. SC, BC and EWS candidates of Haryana get extra years.</p>
+<h2 style="font-size:36px;margin-top:40px;">Seats by Category</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Regular</th><th>GRP</th></tr>
+<tr><td>General</td><td>133</td><td>9</td></tr>
+<tr><td>BCA</td><td>52</td><td>2</td></tr>
+<tr><td>BCB</td><td>37</td><td>2</td></tr>
+<tr><td>EWS</td><td>34</td><td>1</td></tr>
+<tr><td>DSC</td><td>30</td><td>2</td></tr>
+<tr><td>OSC</td><td>30</td><td>1</td></tr>
+<tr><td>Ex-servicemen</td><td>20</td><td>4</td></tr>
+<tr><td>Ex-Agniveers</td><td>17</td><td>0</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">Reserved seats are only for residents of Haryana.</p>
+<h2 style="font-size:36px;margin-top:40px;">Height, Chest and 2.5 Kilometres</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Test</th><th>General</th><th>Reserved</th></tr>
+<tr><td>Height</td><td>170 cm</td><td>168 cm</td></tr>
+<tr><td>Chest</td><td>83 cm</td><td>81 cm</td></tr>
+<tr><td>Chest, expansion</td><td>4 cm more</td><td>4 cm more</td></tr>
+<tr><td>Run</td><td>2.5 km in 12 minutes</td><td>2.5 km in 12 minutes</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">Ex-servicemen run 1 km in 5 minutes. None of this gives marks: you are in or out.</p>
+<p style="font-size:20px;line-height:1.9;">Twelve minutes for 2.5 km is 4 minutes and 48 seconds for each kilometre, or a little under two minutes for every round of a 400 metre track. Someone who jogs now and then will not manage that on the first day. A plan that is easy to remember: three runs a week, one of them slow and long, one with short fast parts, one over the full 2.5 km with a watch. Somebody with a heart or joint problem should see a doctor first.</p>
+<p style="font-size:20px;line-height:1.9;">Measure your height in the morning and without shoes. If you are at 169 cm and in the General group, no training will help, and another post from the HSSC list is the better use of your January.</p>
+<h2 style="font-size:36px;margin-top:40px;">The Knowledge Test</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>97 marks for 100 questions, so each right answer brings 0.97</li>
+<li>NCC certificate: 1 mark for A, 2 for B, 3 for C. That completes the 100</li>
+<li>At least 20% of the questions are about Haryana and 10% about computers</li>
+<li>No minus marks for wrong answers</li>
+<li>Pass mark 50%, in reserved groups 40%</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">What is an NCC "C" certificate worth? Three marks, or a bit more than three right answers. It is nice to have, but it does not save a weak paper.</p>
+<h2 style="font-size:36px;margin-top:40px;">Order of the Steps</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Form, until 25 January. Corrections from 26 to 28 January.</li>
+<li>Measuring of height and chest, called by CET marks.</li>
+<li>The run.</li>
+<li>Knowledge test, for up to ten people per seat in each category.</li>
+<li>Papers and medical check, then the final list.</li>
+</ol>
+<p style="font-size:20px;line-height:1.9;">So you run before you write. Begin with the legs, and read in the evening.</p>
+<h2 style="font-size:36px;margin-top:40px;">GRP or Regular?</h2>
+<p style="font-size:20px;line-height:1.9;">The Government Railway Police works at stations and on trains: theft, lost children, accidents, crowds at festival time. The regular cadre sends you to a police station or a post in a district. With 21 seats the GRP is a very small list, and four of them go to ex-servicemen. Most people will put the regular cadre first.</p>
+<p style="font-size:20px;line-height:1.9;">Women cannot use this notice. Graduates of any gender with the same CET find <a href="/jobs/hssc-canal-patwari-auction-recorder-01-2027.html">2,331 other posts in advertisement 01/2027</a>.</p>
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Notice 09/2027</td><td><a href="https://www.hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cdfb09910054/advertisements" target="_blank" rel="nofollow noopener">Open on hssc.gov.in</a></td></tr>
+<tr><td>Form, from 11 January</td><td><a href="https://adv092027.hryssc.com" target="_blank" rel="nofollow noopener">adv092027.hryssc.com</a></td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 2 January 2027 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+JOB_CONTENT["kerala-high-court-e-sewa-kendra-162-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2027-01-02">Published: 2 January 2027</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">In an e-Sewa Kendra a clerk helps people who stand lost in front of the court computer: How do I file this case online? When is my next date? The High Court of Kerala is looking for <strong>162 technical persons</strong> for these counters in all 14 districts.</p>
+<p style="font-size:20px;line-height:1.9;">Know this before you read on: it is <strong>work paid by the day</strong>, Rs. 840, and not a permanent court job. The form opens on <strong>15 January 2027</strong> and closes on <strong>5 February 2027</strong>. No exam is planned, only an interview.</p>
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+<h2 style="font-size:36px;margin-top:40px;">Places by District</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>District</th><th>Persons</th></tr>
+<tr><td>Ernakulam</td><td>21</td></tr>
+<tr><td>Kollam</td><td>19</td></tr>
+<tr><td>Kottayam</td><td>13</td></tr>
+<tr><td>Alappuzha</td><td>12</td></tr>
+<tr><td>Palakkad</td><td>12</td></tr>
+<tr><td>Malappuram</td><td>12</td></tr>
+<tr><td>Thiruvananthapuram</td><td>11</td></tr>
+<tr><td>Idukki</td><td>11</td></tr>
+<tr><td>Thrissur</td><td>11</td></tr>
+<tr><td>Kozhikode</td><td>11</td></tr>
+<tr><td>Kannur</td><td>10</td></tr>
+<tr><td>Pathanamthitta</td><td>9</td></tr>
+<tr><td>Wayanad</td><td>5</td></tr>
+<tr><td>Kasaragod</td><td>4</td></tr>
+<tr><td>High Court, Kochi</td><td>1</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">You may choose <strong>one</strong> place only, a district or the High Court. Ernakulam has the most seats, but also the most people with IT experience. Someone from the border of two districts should think about the bus connection first, because on Rs. 840 a day every rupee for travel counts.</p>
+<h2 style="font-size:36px;margin-top:40px;">Two Conditions</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Education:</strong> a three-year diploma in any subject, recognised in Kerala, or a degree</li>
+<li><strong>Experience:</strong> one year at an IT help desk, an IT call centre, an e-Sewa Kendra in a court, an Akshaya Kendra or a Common Service Centre (CSC)</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">The second point sorts out most people. Work in a private computer shop or as a data entry operator is not on this list, as far as it is reported.</p>
+<p style="font-size:20px;line-height:1.9;"><strong>Example:</strong> Anju did a diploma in commercial practice and has worked for 14 months in an Akshaya centre in Kollam. She fits. Her brother has a B.Tech but no such year of work, so he does not, although his course is the higher one.</p>
+<p style="font-size:20px;line-height:1.9;">Ask your centre for a letter now. It should name the centre, its approval, your work and the exact dates.</p>
+<p style="font-size:20px;line-height:1.9;">Only Indian citizens born on or after <strong>1 January 1981</strong> can apply.</p>
+<h2 style="font-size:36px;margin-top:40px;">What Will You Earn?</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Days of work</th><th>Money</th></tr>
+<tr><td>10</td><td>Rs. 8,400</td></tr>
+<tr><td>20</td><td>Rs. 16,800</td></tr>
+<tr><td>27</td><td>Rs. 22,680, the highest amount for a month</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">The list of selected people is a pool. The court calls people from it when a counter needs somebody. Nobody is promised 27 days, and the time does not turn into a permanent post later. Do not give up a steady job only for this.</p>
+<p style="font-size:20px;line-height:1.9;">It can still be a good step. You learn e-filing, the case information system and the daily life of a court, and you can show that in the next application. Lawyers' offices need people who know these systems.</p>
+<h2 style="font-size:36px;margin-top:40px;">The Interview</h2>
+<p style="font-size:20px;line-height:1.9;">If far more people apply than a district needs, the court makes a shorter list first. The talk usually takes place at the High Court or at the main court of the district. Expect simple, practical questions. Try these at home:</p>
+<ol style="font-size:18px;line-height:1.8;">
+<li>A farmer of 70 wants to know the next date of his case. He has only a paper with a number. What do you do?</li>
+<li>The website does not open and ten people are waiting. What do you tell them?</li>
+<li>How do you make a large PDF smaller?</li>
+</ol>
+<p style="font-size:20px;line-height:1.9;">If you can answer calmly and in clear Malayalam, you have shown most of what this counter needs.</p>
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>From 15 January open the recruitment portal of the High Court and do the one-time registration.</li>
+<li>Fill in "My Profile", then click "Apply Now".</li>
+<li>Choose your district. Think twice: after the final click nothing can be changed.</li>
+<li>Save the form. Do not post any papers to the High Court.</li>
+</ol>
+<p style="font-size:20px;line-height:1.9;">There is no fee. Anybody who asks you for money for this form is cheating you.</p>
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Notice ECC-1/2026 and form</td><td><a href="https://hckrecruitment.keralacourts.in/hckrecruitment/" target="_blank" rel="nofollow noopener">hckrecruitment.keralacourts.in</a></td></tr>
+<tr><td>High Court</td><td><a href="https://highcourt.kerala.gov.in" target="_blank" rel="nofollow noopener">highcourt.kerala.gov.in</a></td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 2 January 2027 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+JOB_CONTENT["indian-air-force-ldc-civilian-clerk-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2027-01-02">Published: 2 January 2027</time>
+</div>
+
+<p style="font-size:20px;line-height:1.9;">No uniform, no parade and no run: the Indian Air Force also has ordinary office clerks. It wants <strong>7 civilian Lower Division Clerks (LDC)</strong>, and the 12th class with typing is enough.</p>
+<p style="font-size:20px;line-height:1.9;">The form goes by post and must <strong>arrive</strong> by <strong>1 February 2027</strong>. With seven seats in three cities the first thing to check is whether one of them is open for your category at all.</p>
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+<h2 style="font-size:36px;margin-top:40px;">Seven Seats, Seven Labels</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Place</th><th>Seats</th><th>For</th></tr>
+<tr><td>New Delhi, Subroto Park</td><td>5</td><td>General 3, SC 1, EWS 1</td></tr>
+<tr><td>Kanpur</td><td>1</td><td>OBC</td></tr>
+<tr><td>Trivandrum, Akkulam</td><td>1</td><td>SC</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">Three of the five Delhi seats are set aside for people with a disability in seeing or hearing. So the list is shorter than it looks for a General candidate without a disability, and a real chance for a person with low vision or hearing loss.</p>
+<p style="font-size:20px;line-height:1.9;">An OBC candidate has a seat of his own only in Kanpur, an EWS candidate only in Delhi.</p>
+<h2 style="font-size:36px;margin-top:40px;">Who Can Apply</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li>12th pass from a recognised board</li>
+<li>Typing: 35 words a minute in English <strong>or</strong> 30 in Hindi</li>
+<li>Age 18 to 25 years on the last day for the form</li>
+<li>OBC up to 28 years; people with a disability get 10 years more, with OBC 13 and with SC or ST 15</li>
+</ul>
+<p style="font-size:20px;line-height:1.9;">For SC and ST without a disability the portal tells its readers to look up the age rule in the notice. Former soldiers may take their years of service off.</p>
+<h2 style="font-size:36px;margin-top:40px;">Can You Type Fast Enough?</h2>
+<p style="font-size:20px;line-height:1.9;">The test lasts ten minutes. 35 words a minute means 10,500 key strokes in an hour, or 1,750 in the ten minutes. For Hindi it is 9,000 an hour, or 1,500 in ten minutes.</p>
+<p style="font-size:20px;line-height:1.9;">Test yourself tonight. Open any free typing page, set ten minutes and not one minute, and write down the result. Most people lose speed after minute four. If you reach 28 now, half an hour a day over the next two months is a realistic way to 35. Use a normal desktop keyboard, because a laptop feels different under the fingers.</p>
+<p style="font-size:20px;line-height:1.9;">The typing test only has to be passed. Your place in the list comes from the written paper alone: reasoning, English, numbers and general awareness, printed in English and Hindi.</p>
+<h2 style="font-size:36px;margin-top:40px;">The Pay</h2>
+<p style="font-size:20px;line-height:1.9;">The post is in Pay Level 2, Rs. 19,900 to 63,200, with the usual allowances. A clerk can later be sent to any Air Force station in India. For somebody who wants to stay in Kerala or Uttar Pradesh for ever, this is the line to think about.</p>
+<h2 style="font-size:36px;margin-top:40px;">How to Build the Envelope</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Type the application on an A4 sheet, in the form printed in the notice (Annexure I). The acknowledgement goes on a second sheet.</li>
+<li>Glue on a recent photo and sign it. Add two more of the same photo.</li>
+<li>Add signed copies of the 10th and 12th mark sheets, category or disability certificate.</li>
+<li>Add an envelope with your own address and stamps of Rs. 10.</li>
+<li>Write the name of the post and your category on the outside, as the notice shows.</li>
+</ol>
+<p style="font-size:20px;line-height:1.9;">Send it only to the unit where your seat is: the Central Accounts Office in Subroto Park for Delhi, the Air Force Station for Kanpur, the unit of Southern Air Command in Akkulam for Trivandrum. Copy the full address from the notice, letter by letter.</p>
+<p style="font-size:20px;line-height:1.9;"><strong>When should you post it?</strong> A Speed Post from a small town to Delhi can take a week. Count ten days back from 1 February and you get <strong>22 January</strong>. After that you are trusting to luck. No fee is named for this post.</p>
+<h2 style="font-size:36px;margin-top:40px;">Is It Worth the Effort for 7 Posts?</h2>
+<p style="font-size:20px;line-height:1.9;">The work is one evening and some stamps. If you already type 35 words, yes. If you are still learning, look at a larger list at the same time, for example all open <a href="/pages/12th-pass-govt-jobs.html">jobs for 12th pass</a>.</p>
+<h2 style="font-size:36px;margin-top:40px;">Official Link</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Indian Air Force</td><td><a href="https://indianairforce.nic.in" target="_blank" rel="nofollow noopener">indianairforce.nic.in</a></td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 2 January 2027 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
 JOB_CONTENT["becil-medical-staff-575-2027"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2027-01-01">Published: 1 January 2027</time>
@@ -978,11 +1712,9 @@ JOB_CONTENT["hssc-pharmacy-officer-lab-technician-07-2027"] = `
 <strong>By Ankush Jain</strong> | <time datetime="2027-01-01">Published: 1 January 2027</time>
 </div>
 
-<p style="font-size:20px;line-height:1.9;">More than half of this list is one job: <strong>496 Pharmacy Officers</strong> in the Health Department of Haryana. Together with lab staff, operation theatre assistants and Ayurvedic dispensers there are <strong>877 posts</strong>.</p>
+<p style="font-size:20px;line-height:1.9;">Anyone with a pharmacy degree should look here first: more than half of advertisement 07/2027 is one job, <strong>496 Pharmacy Officers</strong> in the Health Department of Haryana. Together with lab staff, operation theatre assistants and Ayurvedic dispensers there are <strong>877 posts</strong>.</p>
 
 <p style="font-size:20px;line-height:1.9;">Two things are needed, and one alone is not enough: the right medical course, and a pass in the Group C CET of advertisement 01/2025. The form is open from <strong>11 to 23 January 2027</strong> and free of charge.</p>
-
-<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
 
 <h2 style="font-size:36px;margin-top:40px;">All 11 Posts</h2>
 
@@ -1005,7 +1737,7 @@ JOB_CONTENT["hssc-pharmacy-officer-lab-technician-07-2027"] = `
 
 <p style="font-size:20px;line-height:1.9;">This is the question that decides for most pharmacists. For the 496 posts in the Health Department the rule is 12th with Physics and Chemistry, a B.Pharm or Pharm.D, and registration with the Haryana State Pharmacy Council.</p>
 
-<p style="font-size:20px;line-height:1.9;">A diploma holder is not always out. People with a diploma, or who had started it, before the new rules of <strong>17 December 2021</strong> are reported to be allowed as well. If this is your case, read the remark under category 1 in the notice word by word, and keep the admission paper of your diploma ready.</p>
+<p style="font-size:20px;line-height:1.9;">A diploma holder is not always out. People with a diploma, or who had taken admission, before the rules of <strong>17 December 2021</strong> can apply too. The notice says this in Note 1 under category 1. Keep the admission paper of your diploma ready, because its date proves your case.</p>
 
 <p style="font-size:20px;line-height:1.9;">The other 58 pharmacist posts ask for the 10th with Science and a <strong>Diploma in Pharmacy</strong>. So with a new D.Pharm your real choice is 58 posts and not 554.</p>
 
@@ -1018,6 +1750,21 @@ JOB_CONTENT["hssc-pharmacy-officer-lab-technician-07-2027"] = `
 </ul>
 
 <p style="font-size:20px;line-height:1.9;">For all posts Hindi or Sanskrit must have been a subject in the 10th, or Hindi in a higher class. The age is 18 to 42 years.</p>
+
+<h2 style="font-size:36px;margin-top:40px;">How the Large Posts Are Shared</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>Pharmacy Officer</th><th>Dispenser</th><th>OT Assistant</th><th>Lab, Health</th></tr>
+<tr><td>General</td><td>167</td><td>50</td><td>31</td><td>22</td></tr>
+<tr><td>BCA</td><td>71</td><td>18</td><td>12</td><td>9</td></tr>
+<tr><td>EWS</td><td>48</td><td>14</td><td>9</td><td>8</td></tr>
+<tr><td>DSC</td><td>42</td><td>12</td><td>9</td><td>6</td></tr>
+<tr><td>BCB</td><td>38</td><td>10</td><td>8</td><td>5</td></tr>
+<tr><td>OSC</td><td>37</td><td>13</td><td>9</td><td>6</td></tr>
+<tr><td>Ex-servicemen</td><td>69</td><td>19</td><td>13</td><td>11</td></tr>
+<tr><td>Ex-Agniveers</td><td>24</td><td>5</td><td>5</td><td>5</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">A family member of an ex-serviceman should look at this table twice: 112 of the seats in these four posts are in that row. The eligibility certificate for it must be issued or renewed on or after 12 January 2026.</p>
+<p style="font-size:20px;line-height:1.9;">The small posts are far less even. The three laboratory posts of AYUSH and the one at HVPNL are General seats only, and the two pharmacist seats at DHBVN are one DSC and one OSC.</p>
 
 <h2 style="font-size:36px;margin-top:40px;">The Written Exam</h2>
 
@@ -1039,7 +1786,7 @@ JOB_CONTENT["hssc-pharmacy-officer-lab-technician-07-2027"] = `
 <h2 style="font-size:36px;margin-top:40px;">Get These Ready Before 11 January</h2>
 
 <ul style="font-size:18px;line-height:1.8;">
-<li>Registration of the pharmacy council, still valid</li>
+<li>Registration with the pharmacy council of Haryana, still valid</li>
 <li>Diploma or degree and all mark sheets</li>
 <li>BC or EWS certificate issued on or after 1 April 2026</li>
 <li>SC certificate in the new DSC or OSC form, issued after 13 November 2024</li>
@@ -1063,11 +1810,11 @@ JOB_CONTENT["hssc-pharmacy-officer-lab-technician-07-2027"] = `
 
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
 <tr><th>Purpose</th><th>Link</th></tr>
-<tr><td>Notice 07/2027, in the list</td><td><a href="https://hssc.gov.in/advertisement" target="_blank" rel="nofollow noopener">hssc.gov.in</a></td></tr>
+<tr><td>Notice 07/2027</td><td><a href="https://www.hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cde9956c004f/advertisements" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
 <tr><td>Form, from 11 January</td><td><a href="https://adv072027.hryssc.com" target="_blank" rel="nofollow noopener">adv072027.hryssc.com</a></td></tr>
 </table>
 
-<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 1 January 2027 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+<p style="font-size:20px;line-height:1.9;"><em>We checked the details on this page with the official notice 07/2027 on 2 January 2027. Its annexure with the age relaxation is not explained here, so read it there if you are older than 42.</em></p>
 `;
 
 JOB_CONTENT["maharashtra-rto-vehicle-driver-117-2027"] = `

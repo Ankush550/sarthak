@@ -33,6 +33,7 @@
     {"text": "Formal clothes for the interview", "search": "formal shirt trousers office wear"}
   ],
   "interviewJobs": [
+    "kerala-high-court-e-sewa-kendra-162-2027",
     "jalandhar-court-peon-process-server-2027", "esic-varanasi-medical-college-faculty-34-2027",
     "cci-sriganganagar-multi-tasking-staff-2027", "gtb-hospital-delhi-junior-resident-39-2027", "dhs-goa-walk-in-health-worker-doctor-68-2027", "aiims-bathinda-faculty-38-posts-2027",
     "grid-india-graduate-apprentice-2027",
@@ -69,6 +70,15 @@
     "mandya-district-court-peon-process-server-2027"
   ],
   "jobs": {
+    "hssc-lineman-junior-engineer-06-2027": [{"text": "Electrician and lineman exam books", "search": "electrician wireman ITI exam book"}, {"text": "Junior Engineer electrical questions", "search": "junior engineer electrical objective book"}],
+    "jkssb-driver-panchayat-secretary-18-2026": [{"text": "JKSSB general knowledge", "search": "JKSSB general knowledge book"}, {"text": "Traffic signs and motor mechanics", "search": "driver exam traffic rules motor vehicle book"}],
+    "hssc-canal-patwari-auction-recorder-01-2027": [{"text": "HSSC CET Phase 2 general studies", "search": "HSSC CET group C book"}],
+    "haryana-roadways-conductor-mechanic-02-2027": [{"text": "Motor mechanic theory", "search": "motor mechanic vehicle ITI theory book"}],
+    "haryana-tgt-teacher-03-2027": [{"text": "HSSC TGT teacher exam", "search": "HSSC TGT exam book"}],
+    "hssc-driver-tyreman-fisheries-officer-04-2027": [{"text": "ITI fitter and welder questions", "search": "ITI trade theory objective book"}],
+    "haryana-iti-craft-instructor-08-2027": [{"text": "COPA trade theory", "search": "COPA ITI theory book"}],
+    "haryana-police-sub-inspector-09-2027": [{"text": "Haryana Police Sub Inspector practice sets", "search": "Haryana Police sub inspector book"}],
+    "indian-air-force-ldc-civilian-clerk-2027": [{"text": "LDC clerk exam practice", "search": "LDC clerk exam book"}, {"text": "English typing practice", "search": "English typing tutor book"}],
     "lic-hfl-junior-assistant-2027": [{"text": "LIC HFL Junior Assistant practice sets", "search": "LIC HFL assistant exam book"}, {"text": "Reasoning and numerical ability", "search": "bank clerk reasoning quantitative aptitude book"}],
     "hssc-group-c-cet-phase-2-05-2027": [{"text": "HSSC Group C commerce and accounts", "search": "HSSC Group C accounts commerce book"}, {"text": "Haryana general knowledge", "search": "Haryana GK book HSSC"}],
     "hssc-pharmacy-officer-lab-technician-07-2027": [{"text": "Pharmacist exam books", "search": "pharmacist recruitment exam book"}, {"text": "Lab technician objective questions", "search": "lab technician DMLT exam book"}],

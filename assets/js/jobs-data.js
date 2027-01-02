@@ -1,6 +1,452 @@
 // Auto structure: one object per job. Newest first.
 const JOBS_DATA = [
   {
+    "id": "hssc-lineman-junior-engineer-06-2027",
+    "shortName": "HSSC Lineman, Junior Engineer",
+    "needShort": "Haryana CET passed + ITI or diploma",
+    "title": "HSSC 06/2027 Assistant Lineman, Junior Engineer, Electrician – 1,205 Posts",
+    "organization": "Haryana Staff Selection Commission (HSSC)",
+    "image": "HSSC-Lineman-JE-06-2027.jpg",
+    "totalPosts": 1205,
+    "lastDate": "2027-01-23",
+    "lastDateDisplay": "23 January 2027, 11:59 PM",
+    "validThrough": "2027-01-23T23:59:00+05:30",
+    "employmentType": "FULL_TIME",
+    "salary": "Pay levels FPL-4 and FPL-6, by post",
+    "location": "Haryana",
+    "addressRegion": "Haryana",
+    "qualification": "Group C CET of Advt 01/2025 passed; ITI Electrician or Wireman, engineering diploma or degree, or B.Sc Geology, by post",
+    "ageLimit": "18 to 42 Years | relaxation by Haryana rules",
+    "fee": "No fee",
+    "description": "1,205 technical posts in Haryana: Assistant Lineman 456, Junior Engineer 379, Electrician, Mining Inspector, Surveyor. Mark lines, seats and how to apply.",
+    "category": "State Government Jobs",
+    "advertisementNo": "06/2027",
+    "applicationStartDate": "2027-01-11",
+    "applyLink": "https://adv062027.hryssc.com",
+    "officialNotification": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cde81619004d/advertisements",
+    "officialWebsite": "https://hssc.gov.in",
+    "fits": [
+      "iti",
+      "dip",
+      "be"
+    ],
+    "addressCountry": "IN",
+    "status": "open",
+    "isNew": true,
+    "datePosted": "2027-01-02"
+  },
+  {
+    "id": "jkssb-driver-panchayat-secretary-18-2026",
+    "shortName": "JKSSB Driver, Panchayat Secretary",
+    "needShort": "Class 8 + hill licence, or any degree",
+    "title": "JKSSB Driver and Panchayat Secretary Recruitment 2027 – 132 Posts",
+    "organization": "Jammu and Kashmir Services Selection Board (JKSSB)",
+    "image": "JKSSB-Driver-Panchayat-Secretary-2027.jpg",
+    "totalPosts": 132,
+    "lastDate": "2027-03-23",
+    "lastDateDisplay": "23 March 2027",
+    "validThrough": "2027-03-23T23:59:00+05:30",
+    "employmentType": "FULL_TIME",
+    "salaryMin": 19900,
+    "salaryMax": 81100,
+    "location": "Jammu and Kashmir",
+    "addressRegion": "Jammu and Kashmir",
+    "places": [
+      {
+        "addressLocality": "Jammu",
+        "addressRegion": "Jammu and Kashmir"
+      },
+      {
+        "addressLocality": "Srinagar",
+        "addressRegion": "Jammu and Kashmir"
+      },
+      {
+        "addressLocality": "Anantnag",
+        "addressRegion": "Jammu and Kashmir"
+      },
+      {
+        "addressLocality": "Bandipora",
+        "addressRegion": "Jammu and Kashmir"
+      },
+      {
+        "addressLocality": "Budgam",
+        "addressRegion": "Jammu and Kashmir"
+      },
+      {
+        "addressLocality": "Baramulla",
+        "addressRegion": "Jammu and Kashmir"
+      },
+      {
+        "addressLocality": "Ganderbal",
+        "addressRegion": "Jammu and Kashmir"
+      },
+      {
+        "addressLocality": "Kulgam",
+        "addressRegion": "Jammu and Kashmir"
+      },
+      {
+        "addressLocality": "Shopian",
+        "addressRegion": "Jammu and Kashmir"
+      },
+      {
+        "addressLocality": "Pulwama",
+        "addressRegion": "Jammu and Kashmir"
+      },
+      {
+        "addressLocality": "Kupwara",
+        "addressRegion": "Jammu and Kashmir"
+      },
+      {
+        "addressLocality": "Doda",
+        "addressRegion": "Jammu and Kashmir"
+      },
+      {
+        "addressLocality": "Kishtwar",
+        "addressRegion": "Jammu and Kashmir"
+      },
+      {
+        "addressLocality": "Ramban",
+        "addressRegion": "Jammu and Kashmir"
+      },
+      {
+        "addressLocality": "Reasi",
+        "addressRegion": "Jammu and Kashmir"
+      },
+      {
+        "addressLocality": "Samba",
+        "addressRegion": "Jammu and Kashmir"
+      },
+      {
+        "addressLocality": "Rajouri",
+        "addressRegion": "Jammu and Kashmir"
+      },
+      {
+        "addressLocality": "Poonch",
+        "addressRegion": "Jammu and Kashmir"
+      },
+      {
+        "addressLocality": "Kathua",
+        "addressRegion": "Jammu and Kashmir"
+      },
+      {
+        "addressLocality": "Udhampur",
+        "addressRegion": "Jammu and Kashmir"
+      }
+    ],
+    "qualification": "Driver: class 8 and hill driving licence; Panchayat Secretary: any degree; other posts: retired JCO or NCO",
+    "ageLimit": "18 to 40 Years on 1 January 2026 | reserved groups: 43 | PwBD: 42",
+    "fee": "Rs. 600 or 700 | SC/ST/EWS/PwBD: Rs. 500 or 600",
+    "description": "JKSSB has 55 Driver and 51 Panchayat Secretary posts, and 26 for retired soldiers. District tables, age example and fee. Form 22 February to 23 March 2027.",
+    "category": "State Government Jobs",
+    "advertisementNo": "18 of 2026",
+    "applicationStartDate": "2027-02-22",
+    "applyLink": "https://www.jkssb.nic.in",
+    "officialNotification": "https://jkssb.nic.in/Pdf/Advertisement_18OF2026_30122026.pdf",
+    "officialWebsite": "https://www.jkssb.nic.in",
+    "fits": [
+      "ba",
+      "bcom",
+      "bsc",
+      "bca"
+    ],
+    "addressCountry": "IN",
+    "status": "open",
+    "isNew": true,
+    "datePosted": "2027-01-02"
+  },
+  {
+    "id": "hssc-canal-patwari-auction-recorder-01-2027",
+    "shortName": "HSSC Canal Patwari, Auction Recorder",
+    "needShort": "Haryana CET passed + degree or 12th",
+    "title": "HSSC 01/2027 Canal Patwari, Auction Recorder, Sub Inspector – 2,331 Posts",
+    "organization": "Haryana Staff Selection Commission (HSSC)",
+    "image": "HSSC-Canal-Patwari-01-2027.jpg",
+    "totalPosts": 2331,
+    "lastDate": "2027-01-23",
+    "lastDateDisplay": "23 January 2027, 11:59 PM",
+    "validThrough": "2027-01-23T23:59:00+05:30",
+    "employmentType": "FULL_TIME",
+    "location": "Haryana",
+    "addressRegion": "Haryana",
+    "qualification": "Group C CET of Advt 01/2025 passed; degree for most posts, 12th for some",
+    "ageLimit": "18 to 42 Years | relaxation by Haryana rules",
+    "fee": "No fee",
+    "description": "2,331 Haryana posts for CET pass people with a degree or the 12th: Auction Recorder 471, Canal Patwari 400, Sub Inspector 527. Which post fits your marks.",
+    "category": "State Government Jobs",
+    "advertisementNo": "01/2027",
+    "applicationStartDate": "2027-01-11",
+    "applyLink": "https://adv012027.hryssc.com",
+    "officialNotification": "https://www.hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cdcb92880041/advertisements",
+    "officialWebsite": "https://hssc.gov.in",
+    "fits": [
+      "12",
+      "ba",
+      "bcom",
+      "bsc"
+    ],
+    "addressCountry": "IN",
+    "status": "open",
+    "isNew": true,
+    "datePosted": "2027-01-02"
+  },
+  {
+    "id": "haryana-roadways-conductor-mechanic-02-2027",
+    "shortName": "Haryana Roadways Conductor",
+    "needShort": "Haryana CET passed + 12th or ITI",
+    "title": "Haryana Roadways Conductor, Mechanic 02/2027 – 2,013 Posts",
+    "organization": "Haryana Staff Selection Commission (HSSC)",
+    "image": "Haryana-Roadways-02-2027.jpg",
+    "totalPosts": 2013,
+    "lastDate": "2027-01-23",
+    "lastDateDisplay": "23 January 2027, 11:59 PM",
+    "validThrough": "2027-01-23T23:59:00+05:30",
+    "employmentType": "FULL_TIME",
+    "salary": "Pay levels FPL-2 to FPL-6, by post",
+    "location": "Haryana",
+    "addressRegion": "Haryana",
+    "qualification": "Group C CET of Advt 01/2025 passed; 12th with conductor licence, or ITI with 2 years of work",
+    "ageLimit": "18 to 42 Years | relaxation by Haryana rules",
+    "fee": "No fee",
+    "description": "Haryana Roadways needs 737 Conductors, 385 Mechanics and 381 Assistant Mechanics. Licence, work experience and all 17 posts explained. Until 23 January 2027.",
+    "category": "State Government Jobs",
+    "advertisementNo": "02/2027",
+    "applicationStartDate": "2027-01-11",
+    "applyLink": "https://adv022027.hryssc.com",
+    "officialNotification": "https://www.hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cdcdc1cd0043/advertisements",
+    "officialWebsite": "https://hssc.gov.in",
+    "fits": [
+      "12",
+      "iti",
+      "dip"
+    ],
+    "addressCountry": "IN",
+    "status": "open",
+    "isNew": true,
+    "datePosted": "2027-01-02"
+  },
+  {
+    "id": "haryana-tgt-teacher-03-2027",
+    "shortName": "Haryana TGT Teacher",
+    "needShort": "Degree + B.Ed + HTET, no CET",
+    "title": "Haryana TGT Teacher Recruitment 03/2027 – 1,470 Posts",
+    "organization": "Haryana Staff Selection Commission (HSSC)",
+    "image": "Haryana-TGT-03-2027.jpg",
+    "totalPosts": 1470,
+    "lastDate": "2027-01-23",
+    "lastDateDisplay": "23 January 2027, 11:59 PM",
+    "validThrough": "2027-01-23T23:59:00+05:30",
+    "employmentType": "FULL_TIME",
+    "salary": "Pay level FPL-7",
+    "location": "Haryana",
+    "addressRegion": "Haryana",
+    "qualification": "Degree in the subject, B.Ed, D.El.Ed or B.El.Ed, and HTET or STET in the subject",
+    "ageLimit": "18 to 42 Years on 23 January 2027 | relaxation by Haryana rules",
+    "fee": "Rs. 150 | women of Haryana: Rs. 75 | SC/BC/EWS of Haryana: Rs. 35, women Rs. 18",
+    "description": "1,470 TGT posts in Haryana without CET: Social Studies 800, Mathematics 425, Urdu 95. Seats in Mewat and the rest of Haryana, fee and HTET rule.",
+    "category": "State Government Jobs",
+    "advertisementNo": "03/2027",
+    "applicationStartDate": "2027-01-11",
+    "applyLink": "https://hssc.gov.in",
+    "officialNotification": "https://www.hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cdd132dc0045/advertisements",
+    "officialWebsite": "https://hssc.gov.in",
+    "fits": [
+      "ba",
+      "bsc"
+    ],
+    "addressCountry": "IN",
+    "status": "open",
+    "isNew": true,
+    "datePosted": "2027-01-02"
+  },
+  {
+    "id": "hssc-driver-tyreman-fisheries-officer-04-2027",
+    "shortName": "HSSC Driver, Tyreman, Blacksmith",
+    "needShort": "Haryana CET passed + 12th, ITI or degree",
+    "title": "HSSC 04/2027 Driver, Tyreman, Fisheries Officer – 1,257 Posts",
+    "organization": "Haryana Staff Selection Commission (HSSC)",
+    "image": "HSSC-Driver-Tyreman-04-2027.jpg",
+    "totalPosts": 1257,
+    "lastDate": "2027-01-23",
+    "lastDateDisplay": "23 January 2027, 11:59 PM",
+    "validThrough": "2027-01-23T23:59:00+05:30",
+    "employmentType": "FULL_TIME",
+    "location": "Haryana",
+    "addressRegion": "Haryana",
+    "qualification": "Group C CET of Advt 01/2025 passed; 12th with driving licence, 10th with ITI and 2 years of work, or degree, by post",
+    "ageLimit": "18 to 42 Years | relaxation by Haryana rules",
+    "fee": "No fee",
+    "description": "1,257 posts of 56 kinds in Haryana: Driver 290, Tyreman 233, Blacksmith 104, forensic lab 127. Where the large lists are and which papers you need.",
+    "category": "State Government Jobs",
+    "advertisementNo": "04/2027",
+    "applicationStartDate": "2027-01-11",
+    "applyLink": "https://adv042027.hryssc.com",
+    "officialNotification": "https://www.hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cddf31f90048/advertisements",
+    "officialWebsite": "https://hssc.gov.in",
+    "fits": [
+      "12",
+      "iti",
+      "bsc"
+    ],
+    "addressCountry": "IN",
+    "status": "open",
+    "isNew": true,
+    "datePosted": "2027-01-02"
+  },
+  {
+    "id": "haryana-iti-craft-instructor-08-2027",
+    "shortName": "Haryana ITI Craft Instructor",
+    "needShort": "Haryana CET passed + trade certificate + CITS",
+    "title": "Haryana ITI Craft Instructor Recruitment 08/2027 – 600 Posts",
+    "organization": "Haryana Staff Selection Commission (HSSC)",
+    "image": "Haryana-Craft-Instructor-08-2027.jpg",
+    "totalPosts": 600,
+    "lastDate": "2027-01-23",
+    "lastDateDisplay": "23 January 2027, 11:59 PM",
+    "validThrough": "2027-01-23T23:59:00+05:30",
+    "employmentType": "FULL_TIME",
+    "location": "Haryana",
+    "addressRegion": "Haryana",
+    "qualification": "Group C CET of Advt 01/2025 passed; NTC or NAC with CITS and 5 years in the field, or MBA after BBA",
+    "ageLimit": "18 to 42 Years | relaxation by Haryana rules",
+    "fee": "No fee",
+    "description": "Haryana ITIs need 600 instructors in 38 trades: COPA 151, Electrician 75, Employability Skill 81. How the five years are counted and proved.",
+    "category": "State Government Jobs",
+    "advertisementNo": "08/2027",
+    "applicationStartDate": "2027-01-11",
+    "applyLink": "https://adv082027.hryssc.com",
+    "officialNotification": "https://www.hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cdfa23d30052/advertisements",
+    "officialWebsite": "https://hssc.gov.in",
+    "fits": [
+      "iti",
+      "mba",
+      "be"
+    ],
+    "addressCountry": "IN",
+    "status": "open",
+    "isNew": true,
+    "datePosted": "2027-01-02"
+  },
+  {
+    "id": "haryana-police-sub-inspector-09-2027",
+    "shortName": "Haryana Police Sub Inspector",
+    "needShort": "Degree + Haryana CET, men 21 to 27",
+    "title": "Haryana Police Sub Inspector Recruitment 09/2027 – 374 Posts",
+    "organization": "Haryana Staff Selection Commission (HSSC)",
+    "image": "Haryana-Police-SI-09-2027.jpg",
+    "totalPosts": 374,
+    "lastDate": "2027-01-25",
+    "lastDateDisplay": "25 January 2027",
+    "validThrough": "2027-01-25T23:59:00+05:30",
+    "employmentType": "FULL_TIME",
+    "salary": "Rs. 35,400 basic pay, Level 6",
+    "location": "Haryana",
+    "addressRegion": "Haryana",
+    "qualification": "Degree in any subject, Hindi or Sanskrit in the 10th, Group C CET of Advt 01/2025 passed",
+    "ageLimit": "21 to 27 Years on 1 January 2027 | relaxation by Haryana rules",
+    "fee": "No fee",
+    "description": "Haryana Police has 374 Sub Inspector posts for men: seats by category, height 170 cm, 2.5 km in 12 minutes, 97-mark test. Form 11 to 25 January 2027.",
+    "category": "Police Jobs",
+    "advertisementNo": "09/2027",
+    "applicationStartDate": "2027-01-11",
+    "applyLink": "https://adv092027.hryssc.com",
+    "officialNotification": "https://www.hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cdfb09910054/advertisements",
+    "officialWebsite": "https://hssc.gov.in",
+    "fits": [
+      "ba",
+      "bcom",
+      "bsc",
+      "bca",
+      "be"
+    ],
+    "addressCountry": "IN",
+    "status": "open",
+    "isNew": true,
+    "datePosted": "2027-01-02"
+  },
+  {
+    "id": "kerala-high-court-e-sewa-kendra-162-2027",
+    "shortName": "Kerala High Court e-Sewa Kendra",
+    "needShort": "Diploma or degree + 1 year IT help desk",
+    "title": "Kerala High Court Technical Person, e-Sewa Kendra 2027 – 162 Posts",
+    "organization": "High Court of Kerala",
+    "image": "Kerala-High-Court-e-Sewa-2027.jpg",
+    "totalPosts": 162,
+    "lastDate": "2027-02-05",
+    "lastDateDisplay": "5 February 2027",
+    "validThrough": "2027-02-05T23:59:00+05:30",
+    "employmentType": "TEMPORARY",
+    "salary": "Rs. 840 a day, up to Rs. 22,680 a month",
+    "location": "Kerala",
+    "addressRegion": "Kerala",
+    "qualification": "Three-year diploma or degree, and 1 year at an IT help desk, call centre, e-Sewa Kendra, Akshaya Kendra or CSC",
+    "ageLimit": "Born on or after 1 January 1981",
+    "fee": "No fee",
+    "description": "162 daily-wage places at court e-Sewa Kendras in 14 districts of Kerala, by interview. Rs. 840 a day. What the pool means. Form 15 January to 5 February 2027.",
+    "category": "Kerala Government Jobs",
+    "advertisementNo": "ECC-1/2026",
+    "applicationStartDate": "2027-01-15",
+    "applyLink": "https://hckrecruitment.keralacourts.in/hckrecruitment/",
+    "officialNotification": "https://hckrecruitment.keralacourts.in/hckrecruitment/",
+    "officialWebsite": "https://highcourt.kerala.gov.in",
+    "fits": [
+      "dip",
+      "ba",
+      "bcom",
+      "bsc",
+      "bca",
+      "be"
+    ],
+    "addressCountry": "IN",
+    "status": "open",
+    "isNew": true,
+    "datePosted": "2027-01-02"
+  },
+  {
+    "id": "indian-air-force-ldc-civilian-clerk-2027",
+    "shortName": "Air Force LDC, civilian clerk",
+    "needShort": "12th pass + typing 35 words a minute",
+    "title": "Indian Air Force LDC Civilian Clerk Recruitment 2027 – 7 Posts",
+    "organization": "Indian Air Force",
+    "image": "Indian-Air-Force-LDC-2027.jpg",
+    "totalPosts": 7,
+    "lastDate": "2027-02-01",
+    "lastDateDisplay": "1 February 2027 (form must arrive)",
+    "validThrough": "2027-02-01T23:59:00+05:30",
+    "employmentType": "FULL_TIME",
+    "salaryMin": 19900,
+    "salaryMax": 63200,
+    "location": "New Delhi, Kanpur and Trivandrum",
+    "places": [
+      {
+        "addressLocality": "New Delhi",
+        "addressRegion": "Delhi"
+      },
+      {
+        "addressLocality": "Kanpur",
+        "addressRegion": "Uttar Pradesh"
+      },
+      {
+        "addressLocality": "Thiruvananthapuram",
+        "addressRegion": "Kerala"
+      }
+    ],
+    "qualification": "12th pass and typing, 35 words a minute in English or 30 in Hindi",
+    "ageLimit": "18 to 25 Years | OBC: 28 | PwBD: 10 years more",
+    "description": "7 civilian clerk posts of the Indian Air Force in Delhi, Kanpur and Trivandrum for 12th pass people who can type. Seats by category and how to send the form.",
+    "category": "Defence Jobs",
+    "advertisementNo": "05/2026",
+    "applyLink": "https://indianairforce.nic.in",
+    "officialNotification": "https://indianairforce.nic.in",
+    "officialWebsite": "https://indianairforce.nic.in",
+    "fits": [
+      "12"
+    ],
+    "addressCountry": "IN",
+    "status": "open",
+    "isNew": true,
+    "datePosted": "2027-01-02"
+  },
+  {
     "id": "becil-medical-staff-575-2027",
     "shortName": "BECIL Hospital Staff, Advt 575",
     "needShort": "10th, 12th, DMLT, dental diploma, M.Sc",
@@ -539,7 +985,7 @@ const JOBS_DATA = [
     "advertisementNo": "07/2027",
     "applicationStartDate": "2027-01-11",
     "applyLink": "https://hssc.gov.in",
-    "officialNotification": "https://hssc.gov.in/advertisement",
+    "officialNotification": "https://www.hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cde9956c004f/advertisements",
     "officialWebsite": "https://hssc.gov.in",
     "fits": [
       "med",
