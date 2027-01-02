@@ -158,6 +158,7 @@ ANSWER_KEY_CONTENT["answer-keys-december-2026"] = `
 <li>HP TET, key of 24 December: <a href="https://www.hpbose.org/" target="_blank" rel="nofollow noopener">hpbose.org</a>. We found no last date for objections, so look there today</li>
 <li>Konkan Railway JE, Assistant Loco Pilot and more, key of 23 December: <a href="https://konkanrailway.com/" target="_blank" rel="nofollow noopener">konkanrailway.com</a></li>
 <li>Maa Shakumbhari University, Saharanpur, Assistant Professor exam of 26 December, one PDF for 28 subjects. Objections closed on 31 December at 12 noon: <a href="https://msuniversity.ac.in/advertisement" target="_blank" rel="nofollow noopener">msuniversity.ac.in</a></li>
+<li>IREL Tradesman, key reported on 30 December: <a href="https://www.irel.co.in/" target="_blank" rel="nofollow noopener">irel.co.in</a></li>
 <li>Tripura TPSC Assistant Tourist Officer: <a href="https://tpsc.tripura.gov.in/answer-key" target="_blank" rel="nofollow noopener">tpsc.tripura.gov.in</a></li>
 </ul>
 <h2>Final Keys: No Objection Possible</h2>

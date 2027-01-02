@@ -162,6 +162,8 @@ RESULT_CONTENT["results-december-2026"] = `
 <tr><td><a href="https://cetonline.karnataka.gov.in/kea/" target="_blank" rel="nofollow noopener">KEA Residential School (KREIS) Teacher, Karnataka</a></td><td>Provisional score list, reported on 31 December. Provisional means that marks can still change</td></tr>
 <tr><td><a href="https://www.mahapolice.gov.in/" target="_blank" rel="nofollow noopener">Mumbai Police Constable</a></td><td>Provisional selection list, reported on 30 December</td></tr>
 <tr><td><a href="https://www.opsc.gov.in/" target="_blank" rel="nofollow noopener">Odisha Assistant Horticulture Officer (OPSC)</a></td><td>Result reported on 29 December</td></tr>
+<tr><td><a href="https://www.keralapsc.gov.in/" target="_blank" rel="nofollow noopener">Kerala PSC, Assistant Salesman and other posts</a></td><td>Lists reported on 31 December</td></tr>
+<tr><td><a href="https://visvabharati.ac.in/" target="_blank" rel="nofollow noopener">Visva-Bharati Upper Division Clerk, West Bengal</a></td><td>Result reported on 31 December</td></tr>
 <tr><td><a href="https://rites.com/" target="_blank" rel="nofollow noopener">RITES Apprentice</a></td><td>Merit list of 28 December</td></tr>
 <tr><td><a href="https://www.secl-cil.in/" target="_blank" rel="nofollow noopener">SECL Mining Sirdar</a></td><td>Result of 22 December</td></tr>
 <tr><td><a href="/result/ongc-apprentice-result-2026.html">ONGC Apprentice</a></td><td>Lists of five centres</td></tr>
