@@ -913,7 +913,7 @@
  },
  {
   "id": "wbprb-constable-38-2026",
-  "title": "West Bengal Police Constable 2026",
+  "title": "West Bengal Police Constable (9,281) and Lady Constable (1,775)",
   "org": "West Bengal Police Recruitment Board",
   "need": "Madhyamik (10th) or equal; must speak, read and write Bengali, with an exception for the hill areas",
   "level": "10th",
@@ -922,12 +922,14 @@
   "last": "2027-02-15",
   "age": "18 to 35 years on 1 January 2026; SC, ST +5, OBC +3",
   "apply": "Online on prb.wb.gov.in from 15 January to 15 February 2027",
-  "note": "Notice 2026/38 of 30 December 2026. Men, women and transgender candidates. The number of posts, the fee and the pay are not reported yet. We could not open the official notice ourselves. These details are as reported by a job portal, so match them with the notice before you apply.",
+  "note": "Notices 2026/38, 39 and 41. Written exam 90 marks, physical tests, interview 10 marks. The fee and the pay are not reported yet. We could not open the official notice ourselves. These details are as reported by a job portal, so match them with the notice before you apply.",
   "link": "https://prb.wb.gov.in/uploads/recruitment/179863406046034.pdf",
   "fits": [
    "10"
   ],
-  "added": "2026-12-31"
+  "added": "2026-12-31",
+  "posts": 11056,
+  "page": "/jobs/west-bengal-police-constable-11056-2027.html"
  },
  {
   "id": "mppsc-mining-inspector-19-2026",
@@ -1672,13 +1674,15 @@
   "age": "18 to 40 years; 2A, 2B, 3A, 3B 43; SC, ST, Category 1 45",
   "pay": "Peon Rs 27,000 to 46,675; Typist Rs 34,100 to 67,600",
   "apply": "Online on the court website until 19 January 2027, 11:59 PM; fee until 22 January",
-  "note": "No written exam for Peon and Process Server. See the fee in the notice. We could not open the official notice ourselves. These details are as reported by a job portal, so match them with the notice before you apply.",
+  "note": "No written exam for Peon and Process Server; typing or shorthand test for the other posts. We could not open the official notice ourselves. These details are as reported by a job portal, so match them with the notice before you apply.",
   "link": "https://chikkaballapur.dcourts.gov.in/online-recruitment/",
   "fits": [
    "10",
    "12",
    "dip"
-  ]
+  ],
+  "fee": "Rs 300; SC, ST, Category 1, 2A, 2B, 3A, 3B Rs 150; PwD nil",
+  "page": "/jobs/chikkaballapur-district-court-peon-typist-2027.html"
  },
  {
   "id": "ri-bhoi-district-posts-2026",

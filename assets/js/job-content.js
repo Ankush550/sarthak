@@ -1,5 +1,181 @@
 /* SarthakYojana.in – full job articles, keyed by job id */
 const JOB_CONTENT = {};
+JOB_CONTENT["west-bengal-police-constable-11056-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2027-01-02">Published: 2 January 2027</time>
+</div>
+<p style="font-size:20px;line-height:1.9;">West Bengal Police wants new Constables, and a class 10 pass is enough to apply. Two lists are reported: <strong>9,281 Constable posts</strong> for men, women and transgender candidates, and <strong>1,775 Lady Constable posts</strong> only for women. Together that is 11,056.</p>
+<p style="font-size:20px;line-height:1.9;">You cannot fill in the form today. It opens on <strong>15 January 2027</strong> and closes on <strong>15 February 2027 at 11:59 PM</strong>. The physical test is the part that needs time, so this page is mostly about what you can do before the form opens.</p>
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+<h2 style="font-size:36px;margin-top:40px;">How Many of the 9,281 Posts Are Open to You?</h2>
+<p style="font-size:20px;line-height:1.9;">The big number hides something. Six out of ten posts are kept for special groups. If you are not in one of them, you compete for the "Open" column:</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Category</th><th>All posts</th><th>Open</th></tr>
+<tr><td>Unreserved</td><td>5,118</td><td>1,809</td></tr>
+<tr><td>SC</td><td>2,055</td><td>857</td></tr>
+<tr><td>EWS</td><td>952</td><td>476</td></tr>
+<tr><td>OBC</td><td>626</td><td>191</td></tr>
+<tr><td>ST</td><td>530</td><td>286</td></tr>
+<tr><td>Total</td><td>9,281</td><td>3,619</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">The other 5,662 posts are divided like this: Exempted Category 2,615, Ex-Agniveer 1,905, ex-servicemen 476, Home Guard and NVF 476, sports 190. An Ex-Agniveer therefore has a real advantage here. He or she is also reported to be free from the physical measurement and the running test.</p>
+<h2 style="font-size:36px;margin-top:40px;">The Second List: Lady Constable</h2>
+<p style="font-size:20px;line-height:1.9;">Notice 39 is for the Women SPRF Battalions and the women police stations. Its 1,775 posts are 976 Unreserved, 391 SC, 177 EWS, 124 OBC and 107 ST. Women can also apply in the first list. Whether one woman may send both forms is not clear from what we found, so look for this rule in the "Information to Applicants" before you send two forms.</p>
+<h2 style="font-size:36px;margin-top:40px;">Who Can Apply</h2>
+<ul style="font-size:18px;line-height:1.8;">
+<li><strong>Education:</strong> Madhyamik or an equal class 10 exam, passed before you send the form.</li>
+<li><strong>Language:</strong> you speak, read and write Bengali. Permanent residents of the hill sub-divisions of Darjeeling and Kalimpong are excused.</li>
+<li><strong>Citizenship:</strong> Indian.</li>
+<li><strong>Age:</strong> 18 to 35 years, counted on 1 January 2026 and not on the day of the form.</li>
+</ul>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>Upper age</th></tr>
+<tr><td>General, EWS</td><td>35</td></tr>
+<tr><td>OBC of West Bengal, transgender</td><td>38</td></tr>
+<tr><td>SC, ST of West Bengal</td><td>40</td></tr>
+<tr><td>Home Guard, NVF with 3 years of service</td><td>40</td></tr>
+<tr><td>Ex-servicemen</td><td>35 plus years of service, not above 45</td></tr>
+</table>
+<h2 style="font-size:36px;margin-top:40px;">Measure Yourself First</h2>
+<p style="font-size:20px;line-height:1.9;">Height is the one thing that no training changes. Stand barefoot against a wall and measure before you spend weeks on books:</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Candidate</th><th>Height</th><th>Weight</th></tr>
+<tr><td>Man</td><td>167 cm</td><td>57 kg</td></tr>
+<tr><td>Man: Gorkha, Garhwali, Rajbanshi, ST</td><td>160 cm</td><td>53 kg</td></tr>
+<tr><td>Woman</td><td>157 cm</td><td>48 kg</td></tr>
+<tr><td>Woman: Gorkha, Garhwali, Rajbanshi, ST</td><td>150 cm</td><td>44 kg</td></tr>
+<tr><td>Transgender</td><td>163 cm</td><td>52 kg</td></tr>
+<tr><td>Transgender: Gorkha, Garhwali, Rajbanshi, ST</td><td>155 cm</td><td>48 kg</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">Men also need a chest of 78 cm that grows to 83 cm with a deep breath. For the communities in the second line it is 76 and 81 cm.</p>
+<h2 style="font-size:36px;margin-top:40px;">What the Run Means on a 400 Metre Track</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Candidate</th><th>Run</th><th>Laps</th><th>Time for one lap</th><th>Long jump</th></tr>
+<tr><td>Man</td><td>3,200 m in 15 min</td><td>8</td><td>1 min 52 sec</td><td>13 ft</td></tr>
+<tr><td>Woman</td><td>1,600 m in 8 min</td><td>4</td><td>2 min</td><td>9 ft</td></tr>
+<tr><td>Transgender</td><td>1,600 m in 7 min 30 sec</td><td>4</td><td>1 min 52 sec</td><td>11 ft</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">You get three tries for the long jump. For the run, use the lap time as your guide: a man who needs 1 minute 40 seconds for the first lap is too fast and will pay for it after lap five. Practise an even speed. If you have a heart or breathing problem, or have not run for years, see a doctor before you start.</p>
+<h2 style="font-size:36px;margin-top:40px;">The Written Exam: 90 Marks in 60 Minutes</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Part</th><th>Marks</th></tr>
+<tr><td>General awareness and general knowledge</td><td>25</td></tr>
+<tr><td>Elementary mathematics, Madhyamik level</td><td>25</td></tr>
+<tr><td>Reasoning</td><td>25</td></tr>
+<tr><td>English</td><td>15</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">The paper is on an OMR sheet, in Bengali and Nepali. A wrong answer costs a quarter of a mark. With 60 right and 20 wrong answers you have 60 minus 5, so 55 marks. You have 40 seconds for a question. Leave a long sum and come back to it.</p>
+<p style="font-size:20px;line-height:1.9;">The physical tests only decide pass or fail. The final list is made from the written marks plus an interview of 10 marks. Half of those 10 you can collect with papers: up to 2 for an NCC certificate, 1 for basic computer knowledge, up to 2 for a driving licence (light vehicle 1, heavy vehicle 2). The papers must be dated before you send the form.</p>
+<h2 style="font-size:36px;margin-top:40px;">Certificates That Are Refused</h2>
+<p style="font-size:20px;line-height:1.9;">An old OBC-A or OBC-B certificate does not help any more; only one issued from 1 April 2026 is taken. The EWS certificate must be for 2026-27. Your category is fixed once the form is closed, and SC, ST, OBC and EWS reservation is for people of West Bengal only.</p>
+<h2 style="font-size:36px;margin-top:40px;">Plan for the Next Six Weeks</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>When</th><th>What</th></tr>
+<tr><td>Until 14 January</td><td>Measure height and chest, order new certificates, start easy running three days a week</td></tr>
+<tr><td>15 to 25 January</td><td>Read the "Information to Applicants", fill in the form, save the PDF</td></tr>
+<tr><td>26 January to 15 February</td><td>One practice paper of 90 questions every second day; run the full distance once a week</td></tr>
+<tr><td>After 15 February</td><td>Wait for the exam date on the website of the board</td></tr>
+</table>
+<h2 style="font-size:36px;margin-top:40px;">Not Announced, as Far as We Found</h2>
+<p style="font-size:20px;line-height:1.9;">The fee, the pay and the exam date are missing in the reports about the new notice. Figures that go round on the internet, such as a fee of Rs. 170, are from the last recruitment. We will not print them as facts of this one.</p>
+<h2 style="font-size:36px;margin-top:40px;">Questions</h2>
+<p style="font-size:20px;line-height:1.9;"><strong>Can a person from Bihar or Jharkhand apply?</strong><br>The reports name no rule against it, but you need good Bengali, and you count as a general candidate.</p>
+<p style="font-size:20px;line-height:1.9;"><strong>Is this the same as the Rifleman job?</strong><br>No. The <a href="/jobs/west-bengal-police-efr-rifleman-2027.html">985 EFR Rifleman posts</a> are for men of a few communities, and that form is open earlier, from 10 to 31 January.</p>
+<p style="font-size:20px;line-height:1.9;"><strong>Somebody offers me a post for money.</strong><br>The board itself warns about such people. There is no way around the exam.</p>
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Notice 2026/38</td><td><a href="https://prb.wb.gov.in/uploads/recruitment/179863406046034.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Notice 2026/41 with the posts</td><td><a href="https://prb.wb.gov.in/uploads/recruitment/179871430076641.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Form, from 15 January</td><td><a href="https://prb.wb.gov.in/recruitments" target="_blank" rel="nofollow noopener">Recruitment page</a></td></tr>
+<tr><td>Official website</td><td><a href="https://prb.wb.gov.in/" target="_blank" rel="nofollow noopener">prb.wb.gov.in</a></td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 2 January 2027 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
+JOB_CONTENT["chikkaballapur-district-court-peon-typist-2027"] = `
+<div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
+<strong>By Ankush Jain</strong> | <time datetime="2027-01-02">Published: 2 January 2027</time>
+</div>
+<p style="font-size:20px;line-height:1.9;">The district court of Chikkaballapur, north of Bengaluru, has <strong>45 posts</strong> to fill: 16 Peons, 11 Process Servers and 18 people who can type or write shorthand. The online form is open until <strong>19 January 2027, 11:59 PM</strong>.</p>
+<p style="font-size:20px;line-height:1.9;">On the website of the court we could check the notification number ADM/01/2026, its date of publication (19 December 2026) and the names of the five posts. The notification itself is a PDF that did not open for us.</p>
+<p style="font-size:20px;line-height:1.9;"><strong>Please note:</strong> we could not open the official notice ourselves. The details on this page come from a job portal, in our own words. Match dates, posts and fee with the official notice before you act.</p>
+<h2 style="font-size:36px;margin-top:40px;">Posts and Pay</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Posts</th><th>Pay a month</th></tr>
+<tr><td>Peon</td><td>16</td><td>Rs. 27,000 to 46,675</td></tr>
+<tr><td>Process Server</td><td>11</td><td>Rs. 31,775 to 61,300</td></tr>
+<tr><td>Typist</td><td>9</td><td>Rs. 34,100 to 67,600</td></tr>
+<tr><td>Stenographer Grade III</td><td>6</td><td>Rs. 44,425 to 83,700</td></tr>
+<tr><td>Typist-Copyist</td><td>3</td><td>Rs. 34,100 to 67,600</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">Allowances are added to these amounts. The first two years are a probation period, with departmental exams and a Kannada exam.</p>
+<h2 style="font-size:36px;margin-top:40px;">Which Posts Exist for Your Category?</h2>
+<p style="font-size:20px;line-height:1.9;">In a small recruitment this is the first thing to look at. Some categories have no seat at all in some posts. PS means Process Server, Typ. Typist and Copy Typist-Copyist:</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>Peon</th><th>PS</th><th>Typ.</th><th>Copy</th><th>Steno</th></tr>
+<tr><td>General</td><td>8</td><td>5</td><td>5</td><td>1</td><td>2</td></tr>
+<tr><td>SC</td><td>2</td><td>2</td><td>1</td><td>1</td><td>2</td></tr>
+<tr><td>ST</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>Category 1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>2A</td><td>2</td><td>2</td><td>1</td><td>0</td><td>1</td></tr>
+<tr><td>2B</td><td>0</td><td>1</td><td>1</td><td>0</td><td>0</td></tr>
+<tr><td>3A</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>3B</td><td>1</td><td>0</td><td>1</td><td>1</td><td>0</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">Two examples: an ST candidate finds a reserved seat only as Peon, and a 2B candidate only as Process Server or Typist. For every other post you would compete for the General Merit seats. Many seats are also marked for women, rural candidates or ex-servicemen, so read the column for your group in the notification.</p>
+<h2 style="font-size:36px;margin-top:40px;">Peon and Process Server: No Written Exam</h2>
+<p style="font-size:20px;line-height:1.9;">Your SSLC marks bring you to the interview, and after that only the interview counts. About 160 people can be called for the Peon posts (10 for each) and about 275 for Process Server (25 for each). For Process Server an SSLC pass is asked, and a driving licence gives preference.</p>
+<p style="font-size:20px;line-height:1.9;">Is 65 percent enough for the call? Nobody can tell you, because the line depends on who applies. The fee is low, so a try makes sense with average marks too.</p>
+<h2 style="font-size:36px;margin-top:40px;">Your Mark Sheet Shows Grades? Act Before 19 January</h2>
+<p style="font-size:20px;line-height:1.9;">This is the point where good candidates can lose. The form wants maximum marks, marks obtained and the percentage. If your mark sheet has grades or a CGPA, the authority that is responsible must turn it into marks, and this paper has to be ready <strong>by the last date</strong>. Ask your school or board on the first working day.</p>
+<p style="font-size:20px;line-height:1.9;">With a normal SSLC sheet it is simple. 500 of 625 marks: 500 divided by 625, times 100, is 80 percent. Write exactly what is printed and do not round up.</p>
+<h2 style="font-size:36px;margin-top:40px;">Typist, Copyist and Stenographer</h2>
+<p style="font-size:20px;line-height:1.9;">All three need second PUC or a three-year diploma in commercial practice, together with typewriting certificates in Kannada and English. The grade decides where you fit:</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Post</th><th>Certificates</th><th>Test</th></tr>
+<tr><td>Typist</td><td>Senior grade typing</td><td>15 minutes of typing on a computer</td></tr>
+<tr><td>Typist-Copyist</td><td>First grade typing</td><td>15 minutes of typing from dictation</td></tr>
+<tr><td>Stenographer</td><td>Senior grade typing and shorthand</td><td>5 minutes of dictation at 120 words a minute, 45 minutes to type it</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">The test has 100 marks and you need 50. Five people for each post go to the interview. The result is then counted from the percentage in your studies and the percentage in the test. So a candidate with 60 percent in PUC and 85 in the test (145) is behind one with 80 and 70 (150). If your PUC marks are low, every extra mark in the typing test matters.</p>
+<p style="font-size:20px;line-height:1.9;">For the stenographer, 120 words a minute for five minutes means a text of about 600 words, once in Kannada and once in English. Practise with that length and not with short pieces.</p>
+<h2 style="font-size:36px;margin-top:40px;">Age</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Group</th><th>Age on the last date</th></tr>
+<tr><td>General</td><td>18 to 40</td></tr>
+<tr><td>2A, 2B, 3A, 3B</td><td>18 to 43</td></tr>
+<tr><td>SC, ST, Category 1</td><td>18 to 45</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">A one-time bonus of five years from the state is already counted here. Widows and persons with disabilities can get ten years more with a certificate.</p>
+<h2 style="font-size:36px;margin-top:40px;">Fee: SC and ST Pay Here Too</h2>
+<p style="font-size:20px;line-height:1.9;">General candidates pay Rs. 300. Category 1, 2A, 2B, 3A, 3B, SC and ST pay Rs. 150. Only persons with disabilities are free. That is different from <a href="/jobs/mandya-district-court-peon-process-server-2027.html">Mandya court</a>, where SC and ST pay nothing. Pay online through State Bank Collect until 22 January. Cash, challan and demand draft are refused, and the money does not come back.</p>
+<h2 style="font-size:36px;margin-top:40px;">How to Apply</h2>
+<ol style="font-size:18px;line-height:1.8;">
+<li>Keep ready: SSLC mark sheet as PDF, a colour photo on white (5 cm high, 3.6 cm wide, about 50 KB, JPG) and your signature in black ink (2.5 cm high, 7.5 cm wide, about 25 KB).</li>
+<li>Open the recruitment page of the court and choose the post.</li>
+<li>Tick every reservation that you want to use in the same form: women, rural, Kannada medium and so on. The certificates must be issued by 19 January.</li>
+<li>Give a mobile number and an email that you will keep. The court writes only by SMS and email.</li>
+<li>Pay, then download the form and the receipt. You show both later.</li>
+</ol>
+<h2 style="font-size:36px;margin-top:40px;">Three Courts, Three Dates</h2>
+<p style="font-size:20px;line-height:1.9;">Other courts in Karnataka are taking forms in the same weeks. Each needs its own form and its own fee:</p>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Court</th><th>Peon posts</th><th>Last date</th></tr>
+<tr><td>Chikkaballapur</td><td>16</td><td>19 January</td></tr>
+<tr><td><a href="/jobs/mandya-district-court-peon-process-server-2027.html">Mandya</a></td><td>39</td><td>20 January</td></tr>
+<tr><td><a href="/jobs/belagavi-district-court-peon-typist-2027.html">Belagavi</a></td><td>72</td><td>21 January</td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;">The interviews could fall on the same day. If you can choose only one or two, take the district where you could really live, because the pay of a Peon leaves little for a long journey every day.</p>
+<h2 style="font-size:36px;margin-top:40px;">Official Links</h2>
+<table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">
+<tr><th>Purpose</th><th>Link</th></tr>
+<tr><td>Form</td><td><a href="https://chikkaballapur.dcourts.gov.in/online-recruitment/" target="_blank" rel="nofollow noopener">Online recruitment</a></td></tr>
+<tr><td>Page of the notification</td><td><a href="https://chikkaballapur.dcourts.gov.in/recruitment-notification-no-adm-01-2026-for-the-post-of-stenographer-grade-iii-typist-typist-copyist-process-servers-and-peons/" target="_blank" rel="nofollow noopener">ADM/01/2026</a></td></tr>
+<tr><td>Notification</td><td><a href="https://cdnbbsr.s3waas.gov.in/s3ec01e4a93f0332b2519177ed55741ea4/uploads/2026/12/2026121914-1.pdf" target="_blank" rel="nofollow noopener">Open (PDF)</a></td></tr>
+<tr><td>Official website</td><td><a href="https://chikkaballapur.dcourts.gov.in/" target="_blank" rel="nofollow noopener">chikkaballapur.dcourts.gov.in</a></td></tr>
+</table>
+<p style="font-size:20px;line-height:1.9;"><em>We wrote this page on 2 January 2027 with details from a job portal, because the official notice did not open for us. The official notice is final.</em></p>
+`;
 JOB_CONTENT["becil-medical-staff-575-2027"] = `
 <div class="article-meta" style="font-size:15px;color:#666;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid #bb2424;">
 <strong>By Ankush Jain</strong> | <time datetime="2027-01-01">Published: 1 January 2027</time>
@@ -3698,7 +3874,7 @@ JOB_CONTENT["krfb-kerala-site-supervisor-project-engineer-2027"] = `
 
 <p style="font-size:20px;line-height:1.9;">With a degree in Civil you fit both. The Project Engineer earns Rs. 17,000 more each month, which makes Rs. 2,04,000 in the contract year. But the Site Supervisor has more than twice as many posts, and there you also compete with diploma holders.</p>
 
-<p style="font-size:20px;line-height:1.9;">The notice does not say whether one person may apply for both posts, or whether two fees are due. Ask the help desk before you pay twice. If you choose only one, let your site experience decide: two years on a road or bridge site speak for Project Engineer.</p>
+<p style="font-size:20px;line-height:1.9;">The notice does not say whether one person may apply for both posts, or whether two fees are due. Ask the help desk before you send two forms. If you choose only one, let your site experience decide: two years on a road or bridge site speak for Project Engineer.</p>
 
 <h2 style="font-size:36px;margin-top:40px;">Is Experience Needed?</h2>
 
@@ -5536,7 +5712,7 @@ JOB_CONTENT["jkssb-constable-executive-police-15-2026"] = `
 <ul style="font-size:18px;line-height:1.8;">
 <li>The preferences in the form cannot be changed later.</li>
 <li>The domicile certificate must be there on or before 9 March 2027.</li>
-<li>The notice does not say clearly if one person may apply for both divisions. Ask JKSSB before you pay twice.</li>
+<li>The notice does not say clearly if one person may apply for both divisions. Ask JKSSB before you send two forms.</li>
 </ul>
 </div>
 
@@ -13351,7 +13527,7 @@ JOB_CONTENT["iiit-lucknow-non-teaching-recruitment-2026-27"] = `
 <h3 style="font-size:22px;">1. Can final-year students apply?</h3>
 <p style="font-size:20px;line-height:1.9;">The notice asks for the degree. We did not find a line that allows candidates without a result, so please ask the institute first.</p>
 <h3 style="font-size:22px;">2. Can I apply for two posts?</h3>
-<p style="font-size:20px;line-height:1.9;">We did not find a rule on this in the notice. Ask the institute before you pay twice.</p>
+<p style="font-size:20px;line-height:1.9;">We did not find a rule on this in the notice. Ask the institute before you send two forms.</p>
 <h3 style="font-size:22px;">3. Is the job permanent?</h3>
 <p style="font-size:20px;line-height:1.9;">The notice also speaks of deputation for some posts. Read the line of your own post to see the kind of appointment.</p>
 <h3 style="font-size:22px;">4. When is the exam?</h3>
@@ -15209,7 +15385,7 @@ JOB_CONTENT["gujarat-district-court-stenographer-2026"] = `
 <tr><td>Language of the first test</td><td>English, with some Gujarati</td><td>Gujarati, with some English</td></tr>
 </table>
 
-<p style="font-size:20px;line-height:1.9;">The English job asks for more speed and gives less time to type. If you studied in Gujarati and can type with a Gujarati Indic keyboard, the second notice is the more realistic choice. The first tests are on two different Sundays. The notices do not say whether one person may apply for both, so check with the High Court before you pay twice.</p>
+<p style="font-size:20px;line-height:1.9;">The English job asks for more speed and gives less time to type. If you studied in Gujarati and can type with a Gujarati Indic keyboard, the second notice is the more realistic choice. The first tests are on two different Sundays. The notices do not say whether one person may apply for both, so check with the High Court before you send two forms.</p>
 
 <h2 style="font-size:36px;margin-top:40px;">Vacancies by Category</h2>
 <table class="table table-bordered" style="width:100%;font-size:18px;border-collapse:collapse;">

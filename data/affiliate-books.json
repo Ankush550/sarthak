@@ -7,6 +7,7 @@
   ],
   "running": {"text": "Running shoes for the physical test", "search": "running shoes"},
   "runningJobs": [
+    "west-bengal-police-constable-11056-2027",
     "assam-rifles-technical-tradesman-354-2027",
     "crpf-paramedical-staff-recruitment-2027",
     "hprca-fireman-sub-fire-officer-2026",
@@ -33,6 +34,7 @@
     {"text": "Formal clothes for the interview", "search": "formal shirt trousers office wear"}
   ],
   "interviewJobs": [
+    "chikkaballapur-district-court-peon-typist-2027",
     "jalandhar-court-peon-process-server-2027", "esic-varanasi-medical-college-faculty-34-2027",
     "cci-sriganganagar-multi-tasking-staff-2027", "gtb-hospital-delhi-junior-resident-39-2027", "dhs-goa-walk-in-health-worker-doctor-68-2027", "aiims-bathinda-faculty-38-posts-2027",
     "grid-india-graduate-apprentice-2027",
@@ -69,6 +71,7 @@
     "mandya-district-court-peon-process-server-2027"
   ],
   "jobs": {
+    "west-bengal-police-constable-11056-2027": [{"text": "WB Police Constable practice sets", "search": "West Bengal Police constable exam book"}, {"text": "Madhyamik level mathematics", "search": "WBP constable mathematics book Bengali"}],
     "lic-hfl-junior-assistant-2027": [{"text": "LIC HFL Junior Assistant practice sets", "search": "LIC HFL assistant exam book"}, {"text": "Reasoning and numerical ability", "search": "bank clerk reasoning quantitative aptitude book"}],
     "hssc-group-c-cet-phase-2-05-2027": [{"text": "HSSC Group C commerce and accounts", "search": "HSSC Group C accounts commerce book"}, {"text": "Haryana general knowledge", "search": "Haryana GK book HSSC"}],
     "hssc-pharmacy-officer-lab-technician-07-2027": [{"text": "Pharmacist exam books", "search": "pharmacist recruitment exam book"}, {"text": "Lab technician objective questions", "search": "lab technician DMLT exam book"}],
