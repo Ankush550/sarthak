@@ -5,3 +5,7 @@ exclude:
   - vendor
   - Gemfile
   - Gemfile.lock
+  - data/drafts.json
+  - assets/old-js
+  - assets/job-content.js
+  - assets/main.js

@@ -11,7 +11,7 @@
 process.env.TZ = 'Asia/Kolkata';
 const fs = require('fs'), path = require('path'), vm = require('vm');
 const ROOT = path.join(__dirname, '..'), DOMAIN = 'https://sarthakyojana.in';
-const MIN_WORDS = 300;            // shorter articles stay readable but are not sent to Google
+const MIN_WORDS = 450;            // shorter articles stay readable but are not sent to Google and carry no ad code
 const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 const write = (f, s) => { const p = path.join(ROOT, f); fs.mkdirSync(path.dirname(p), { recursive: true }); if (!fs.existsSync(p) || fs.readFileSync(p, 'utf8') !== s) fs.writeFileSync(p, s); };
 const esc = s => String(s == null ? '' : s).replace(/&(?!#?\w+;)/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -102,11 +102,13 @@ function booksBox(t, x, status) {
   return `<div class="books"><h2>${exam ? (run ? 'Useful for this exam' : 'Books for this exam') : 'Useful for job seekers'}</h2><p class="books-ad">Affiliate links</p>${list.map(b => `<a href="${esc(url(b))}" target="_blank" rel="sponsored nofollow noopener">${esc(b.text)}<small>See on Amazon</small></a>`).join('')}<p class="books-ad">${exam ? 'You do not need to buy anything to apply. Check the syllabus in the official notification before you buy a book.' : 'You do not need to buy anything to apply for this job.'}</p></div>\n`;
 }
 
+const GONE = JSON.parse(read('data/gone.json'));   // old address -> list, written by scripts/drafts.js
 const pages = [];                 // for sitemap and feed
 function detailPage(t, x) {
   const K = KIND[t], url = G.itemUrl(t, x.id), status = t === 'job' ? G.resolveJobStatus(x) : '';
   const raw = G.content[t][x.id] || `<h2>About ${esc(x.title)}</h2><p>${esc(x.description || x.shortDescription || '')}</p>`;
   let article = G.cleanArticle(raw, { expired: status === 'expired', exists });
+  article = article.replace(/href="(\/(?:jobs|result|admit-card|answer-key)\/[\w-]+\.html)"/g, (m, u) => (GONE[u] ? `href="${GONE[u]}"` : m)); // a page that was taken off: link to its row in the list
   // the author line: Ankush Jain on jobs, Nitesh Jain on admit cards, results and answer keys (Ankush asked for it on 28 December 2026)
   const author = t === 'job' ? 'Ankush Jain' : 'Nitesh Jain', line = `<strong>Content by ${author}</strong>`;
   article = article.replace(/<strong>By (Ankush Jain|Nitesh Jain|SarthakYojana Editorial Team)<\/strong>/, line);
@@ -156,8 +158,8 @@ function detailPage(t, x) {
 <link rel="stylesheet" href="/assets/style.css">
 <link rel="preload" href="/assets/fonts/hind-latin-700.woff2" as="font" type="font/woff2" crossorigin>
 ${schema.map(s => `<script type="application/ld+json">${JSON.stringify(s).replace(/</g, '\\u003c')}</script>`).join('\n')}
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8602963796651751" crossorigin="anonymous"></script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-HG8H9C38KD"></script>
+${index ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8602963796651751" crossorigin="anonymous"></script>
+` : ''}<script async src="https://www.googletagmanager.com/gtag/js?id=G-HG8H9C38KD"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-HG8H9C38KD');</script>
 </head>
 <body>
@@ -282,13 +284,6 @@ for (const t of Object.keys(KIND)) {
   report[t] = [G[t].length, G[t].filter(x => detailPage(t, x)).length];
   for (const f of fs.readdirSync(dir)) if (f.endsWith('.html') && !keep.has(f)) fs.unlinkSync(path.join(dir, f));
 }
-// old addresses of pages taken off the site: visitors go to the list, Google drops them
-const MOVED = { result: ['rpsc-aso-marks-2026', 'rpsc-aso-main-merit-list-2026', 'rssb-4th-grade-revised-result-2026', 'tnpsc-group-2-mains-result-2026', 'upsssc-aso-mains-result-2026'], answer: ['mpsc-group-b-prelims-final-answer-key-2026'] };
-for (const [t, ids] of Object.entries(MOVED)) for (const id of ids) if (!has[t].has(id)) {
-  const to = KIND[t].list;
-  fs.writeFileSync(path.join(ROOT, KIND[t].dir, id + '.html'), `<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="UTF-8">\n<title>SarthakYojana.in</title>\n<meta name="robots" content="noindex, follow">\n<meta http-equiv="refresh" content="0; url=${to}">\n</head>\n<body><p>This page is no longer here. <a href="${to}">Open ${KIND[t].listName}</a></p></body>\n</html>\n`);
-}
-
 // ---- every new government job in one short list (data/daily-jobs.json). No ads on this page: it is a list of links.
 const daily = require('./daily-jobs.js').load();
 daily.bad.forEach(x => console.log('daily job left out:', x));
@@ -296,9 +291,10 @@ daily.bad.forEach(x => console.log('daily job left out:', x));
   const short = d => new Date(d + 'T00:00:00+05:30').toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
   const opt = (k, all) => `<select data-k="${k}" aria-label="${all}"><option value="">${all}</option>${[...new Set(daily.list.map(x => x[k]))].sort((a, b) => (k === 'level' ? require('./daily-jobs.js').LEVELS.indexOf(a) - require('./daily-jobs.js').LEVELS.indexOf(b) : a < b ? -1 : 1)).map(v => `<option value="${esc(v)}">${esc(v)}</option>`).join('')}</select>`;
   // a click anywhere on a row opens the job's own page; a job without a page opens its known facts right there
+  const PORTAL = /\s*We could not open the official notice ourselves\.[\s\S]*$/;
   const row = x => {
     const pg = x.page && fs.existsSync(path.join(ROOT, x.page)) ? x.page : '', soon = x.opens && x.opens > require('./daily-jobs.js').today();
-    const facts = [['Organisation', x.org], ['Number of posts', x.posts ? x.posts.toLocaleString('en-IN') : 'See the official notice'], ['Qualification', x.need], ['State', x.state], ...(x.opens ? [['Form opens', short(x.opens)]] : []), ['Last date', short(x.last)], ...[['Age limit', x.age], ['Pay', x.pay], ['Fee', x.fee], ['How to apply', x.apply], ['Good to know', x.note]].filter(r => r[1])];
+    const facts = [['Organisation', x.org], ['Number of posts', x.posts ? x.posts.toLocaleString('en-IN') : 'See the official notice'], ['Qualification', x.need], ['State', x.state], ...(x.opens ? [['Form opens', short(x.opens)]] : []), ['Last date', short(x.last)], ...[['Age limit', x.age], ['Pay', x.pay], ['Fee', x.fee], ['How to apply', x.apply], ['Good to know', String(x.note || '').replace(PORTAL, '').trim()], ['Source', PORTAL.test(x.note || '') ? 'A job portal. We have not read the official notice yet' : '']].filter(r => r[1])];
     return `<div class="dj" id="${esc(x.id)}" data-level="${esc(x.level)}" data-state="${esc(x.state)}"><div><strong><a class="t" href="${pg || '#' + esc(x.id)}"${pg ? '' : ' aria-expanded="false"'}>${esc(x.title)}</a></strong><small>${esc(x.org)}</small><small>${esc(x.need)} | ${esc(x.state)}</small></div><div class="n">${x.posts ? `<b>${x.posts.toLocaleString('en-IN')}</b> post${x.posts > 1 ? 's' : ''}` : 'Posts: see notice'}<em>${soon ? `Opens ${short(x.opens)}<br>` : ''}Last date ${short(x.last)}</em></div><div class="go">${pg ? `<a href="${pg}">Full details</a>` : `<a class="t" href="#${esc(x.id)}">See details</a>`}${link(x.link, 'Official site')}</div>${pg ? '' : `<div class="dm" hidden><table>${facts.map(([k, v]) => `<tr><th>${k}</th><td>${esc(v)}</td></tr>`).join('')}</table><p>These are the facts we could confirm on the official website. Read the official notice before you apply.</p>${link(x.link, 'Open the official notice')}</div>`}</div>`;
   };
   const days = [...new Set(daily.list.map(x => x.added))], url = '/pages/new-jobs.html';
@@ -329,7 +325,7 @@ const liveTopics = [], liveStates = [];
   const now = new Date(T + 'T00:00:00+05:30'), month = `${MONTH_FULL[now.getMonth()]} ${now.getFullYear()}`;
   for (const t of all) {
     const url = '/pages/' + t.file, n = t.rows.length, live = n >= (t.state ? SP.MIN : MIN), by = t.state ? 'Jobs by state' : 'Jobs by qualification', list = t.state ? liveStates : liveTopics, other = t.state ? liveTopics : liveStates;
-    write(url.slice(1), shell({ url, noindex: !live, title: live ? `${t.h1} ${now.getFullYear()}: ${n} Open Now` : t.h1, desc: live ? `${t.lead} ${n} notices open in ${month}, with last date, qualification and official link. Sarkari naukri in simple English.` : t.lead, noads: !live, C: chrome('Latest Job'), crumb: '<a href="/pages/jobs.html">Jobs</a>', bar: topicChips(list, t.file), barName: by,
+    write(url.slice(1), shell({ url, noindex: !live, title: live ? `${t.h1} ${now.getFullYear()}: ${n} Open Now` : t.h1, desc: live ? `${t.lead} ${n} notices open in ${month}, with last date, qualification and official link. Sarkari naukri in simple English.` : t.lead, noads: true, C: chrome('Latest Job'), crumb: '<a href="/pages/jobs.html">Jobs</a>', bar: topicChips(list, t.file), barName: by,
       schema: [{ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [['Home', '/'], ['Govt Jobs', '/pages/jobs.html'], [t.h1, url]].map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, item: DOMAIN + u })) }],
       body: `<div class="page-title-box"><h1>${t.h1}</h1><p>${t.lead}</p></div>
 <div class="with-side"><nav class="topic-side" aria-label="${by}"><strong>${by}</strong>${topicChips(list, t.file)}<a href="/pages/new-jobs.html">All new jobs</a></nav><div>
@@ -349,7 +345,7 @@ ${other.length ? `<h2 class="sub">${t.state ? 'Jobs by qualification' : 'Jobs by
 
 // ---- 404 page. The old pages/job-detail.html, item-detail.html and admit-card-detail.html were deleted on 31 December 2026: Search Console listed about 120 of their ?id= addresses
 // as "crawled, not indexed". Google now gets a plain 404 for them; a visitor with an old link is taken to the new page if it exists. Never bring these three files back.
-const C404 = chrome('');
+const C404 = chrome(''); // addresses taken off the site by scripts/drafts.js: a visitor with an old link is led to the list, Google gets a plain 404
 write('404.html', `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -365,7 +361,7 @@ write('404.html', `<!DOCTYPE html>
 <p>This page does not exist or has moved.</p>
 <p><a href="/pages/jobs.html">Latest jobs</a> | <a href="/pages/results.html">Results</a> | <a href="/pages/schemes.html">Schemes</a> | <a href="/pages/search.html">Search</a></p></div></div>
 <div id="site-footer">${C404.footer}</div>
-<script>(function(){var m=location.pathname.match(/^\\/pages\\/(job|item|admit-card)-detail\\.html$/),q=new URLSearchParams(location.search),id=q.get('id');if(!m||!/^[a-z0-9-]+$/i.test(id||''))return;var d=m[1]==='job'?'jobs':m[1]==='admit-card'?'admit-card':{job:'jobs',admit:'admit-card',result:'result',answer:'answer-key',answerkey:'answer-key'}[q.get('type')];if(!d)return;var u='/'+d+'/'+id+'.html';fetch(u,{method:'HEAD'}).then(function(r){if(r.ok)location.replace(u)}).catch(function(){})})();</script>
+<script>(function(){var g=${JSON.stringify(GONE)}[location.pathname];if(g){location.replace(g);return}var m=location.pathname.match(/^\\/pages\\/(job|item|admit-card)-detail\\.html$/),q=new URLSearchParams(location.search),id=q.get('id');if(!m||!/^[a-z0-9-]+$/i.test(id||''))return;var d=m[1]==='job'?'jobs':m[1]==='admit-card'?'admit-card':{job:'jobs',admit:'admit-card',result:'result',answer:'answer-key',answerkey:'answer-key'}[q.get('type')];if(!d)return;var u='/'+d+'/'+id+'.html';fetch(u,{method:'HEAD'}).then(function(r){if(r.ok)location.replace(u)}).catch(function(){})})();</script>
 </body>
 </html>
 `);

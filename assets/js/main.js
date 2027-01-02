@@ -43,7 +43,7 @@ function renderFooter() {
     <div><strong>Jobs</strong>${a('pages/jobs.html', 'All jobs')}${a('pages/new-jobs.html', 'New jobs today')}${a('pages/jobs.html#cat=Railway', 'Railway')}${a('pages/jobs.html#cat=Banking', 'Banking')}${a('pages/jobs.html#cat=Defence', 'Defence')}${a('pages/jobs.html#cat=PSU', 'PSU')}${a('pages/job-finder.html', 'Job Finder')}</div>
     <div><strong>Exams and help</strong>${a('pages/results.html', 'Results')}${a('pages/results.html#admit', 'Admit cards')}${a('pages/results.html#answer', 'Answer keys')}${a('pages/form-help.html', 'Form Help')}${a('pages/job-guides.html', 'Job Guides')}${a('pages/ai-taiyari.html', 'Study with AI')}${a('pages/sarkari-app.html', 'Government apps')}</div>
     <div><strong>Website</strong>${a('pages/about-us.html', 'About Us')}${a('pages/contact.html', 'Contact Us')}${a('pages/privacy-policy.html', 'Privacy Policy')}${a('pages/disclaimer.html', 'Disclaimer')}${a('pages/terms-conditions.html', 'Terms &amp; Conditions')}${a('pages/sitemap.html', 'Sitemap')}</div>
-  </div><p class="copy">As an Amazon Associate I earn from qualifying purchases.</p><p class="copy">&copy; 2026 ${SITE.fullName}</p></div>`;
+  </div><p class="copy">As an Amazon Associate I earn from qualifying purchases.</p><p class="copy">&copy; ${new Date().getFullYear()} ${SITE.fullName}</p></div>`;
 }
 
 // ---- rows used on the home, jobs, finder, search and results pages
