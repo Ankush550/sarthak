@@ -259,6 +259,7 @@ ADMIT_CARD_CONTENT["admit-cards-out-january-2027"] = `
 <tr><td><a href="https://www.tnpsc.gov.in/English/" target="_blank" rel="nofollow noopener">TNPSC Group IV, Tamil Nadu, 6,574 posts</a></td><td>10 January, 9:30 AM</td></tr>
 <tr><td><a href="/admit-card/upsc-geo-scientist-prelims-admit-card-2027.html">UPSC Geo-Scientist prelims, 127 posts</a></td><td>10 January, 9:30 AM and 2 PM</td></tr>
 <tr><td><a href="https://grse.in/career/" target="_blank" rel="nofollow noopener">GRSE Journeyman and Driver, Kolkata, 58 posts</a></td><td>10 January, in Kolkata and Ranchi. The card is not out yet; it is planned for 4 January</td></tr>
+<tr><td><a href="https://rrb.indianrailways.gov.in/" target="_blank" rel="nofollow noopener">RRB Isolated Categories, CEN 09/2026, 191 posts</a></td><td>11 and 12 January. Only the city slip is out; the card is expected about 4 days before your exam</td></tr>
 <tr><td><a href="https://iforms.mponline.gov.in/" target="_blank" rel="nofollow noopener">NHM Madhya Pradesh Staff Nurse, 301 contract posts</a></td><td>13 January</td></tr>
 <tr><td><a href="/admit-card/wbsetcl-je-linesman-admit-card-2027.html">WBSETCL, West Bengal: JE, Linesman and more, 202 posts</a></td><td>13 and 14 January</td></tr>
 </table>
