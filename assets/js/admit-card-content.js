@@ -246,7 +246,6 @@ ADMIT_CARD_CONTENT["admit-cards-out-january-2027"] = `
 <tr><td><a href="https://jkb.bank.in" target="_blank" rel="nofollow noopener">J&amp;K Bank PO, 343 posts</a></td><td>First day was 31 December; next 4 and 5 January</td></tr>
 <tr><td><a href="https://www.hssc.gov.in/" target="_blank" rel="nofollow noopener">Haryana Police Constable, men: physical screening</a></td><td>1 to 7 January, by registration number</td></tr>
 <tr><td><a href="https://rrb.indianrailways.gov.in" target="_blank" rel="nofollow noopener">RRB NTPC Undergraduate, CEN 07/2026</a></td><td>2 to 11 January; card 4 days before</td></tr>
-<tr><td><a href="https://cetonline.karnataka.gov.in/kea/" target="_blank" rel="nofollow noopener">KEA FDA and SDA, Karnataka: Kannada test</a></td><td>2 January, 3 PM to 5 PM</td></tr>
 <tr><td><a href="https://cgssb.cgstate.gov.in" target="_blank" rel="nofollow noopener">CGSSB Forest Guard</a></td><td>3 January</td></tr>
 <tr><td><a href="https://www.allahabadhighcourt.in/" target="_blank" rel="nofollow noopener">Allahabad High Court Private Secretary: shorthand test</a></td><td>3 January; shift on your card</td></tr>
 <tr><td><a href="https://gpssb.gujarat.gov.in/" target="_blank" rel="nofollow noopener">GPSSB Mukhya Sevika, Gujarat, 169 posts</a></td><td>3 and 4 January, two shifts a day</td></tr>
